@@ -5,9 +5,30 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 27 Nov 2026 22:40:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:41:44 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Early detection of drug-resistant epilepsy via multi-domain EEG fusion with prefrontal candidate biomarkers</title>
+      <link>https://europepmc.org/article/PMC/PMC13811950</link>
+      <guid isPermaLink="false">PMC:PMC13811950</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>What Have We Learned from fMRI Meta-Analyses of Episodic Memory Encoding? Five Broad Principles.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107121</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107121</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Over the past two decades, fMRI meta-analyses have refined our understanding of the neural mechanisms underlying episodic memory encoding. However, the broader conceptual insights from this literature have yet to be synthesized. This review integrates these meta-analytic findings, from which five broad principles emerge. First, successful encoding recruits task-dependent neural systems that reflect the cognitive operations required by the task rather than a single, fixed encoding network. Second, moment-to-moment shifts between task-related and task-unrelated processing may shape encoding outcomes, giving rise to strong memory, weak memory, or encoding failure. Third, goal-directed and stimulus-driven encoding recruit partly distinct neural systems, with the former primarily engaging cortical systems supporting task-relevant processing and the latter more strongly engaging limbic regions, including the hippocampus. Fourth, novelty may broadly influence encoding-related activity, as suggested by the extensive spatial overlap between subsequent memory effects and repetition suppression. Fifth, hippocampal engagement may vary along the anterior-posterior axis with task demands, with semantic processing preferentially engaging anterior regions and perceptual or visuospatial processing preferentially engaging posterior regions. Together, these principles characterize episodic encoding as a flexible, distributed, and dynamically regulated process shaped by task demands, attentional state, and the significance and novelty of information.</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
     <item>
       <title>3D segmentation of brain white matter microstructures from sparsely annotated X-ray Nano-Holotomography data.</title>
       <link>https://doi.org/10.1007/s00429-026-03210-9</link>
@@ -101,7 +122,7 @@ We explored whether MRI-derived geometry near the superior frontal-precentral su
       <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105834</guid>
       <description>Brain and language
 
-Multiparty communication challenges speakers to adjust their messages for multiple addressees with varying knowledge levels. Such studies of multiparty audience design in both typical and clinical populations have narrowly focused on spoken language only. In the current study, we extend this analysis to examine how speakers with and without TBI adjust their gesture and eye gaze behaviors for multiparty audience design. 30 adults with moderate-severe TBI and 30 non-injured participants played a referential communication game with two Matchers. In the Sorting phase, they described abstract images repeatedly across four rounds. In a subsequent Test phase, participants described the images again to groups of two Matchers who were either both knowledgeable, both naïve, or mixed. We used video-based motion tracking to quantify adjustments in gesture form kinematics for groups of listeners with different levels of knowledge and manually annotated gaze events toward Matchers. Non-injured participants demonstrated a coordinated effort for multiparty audience design across modalities, maximizing the informativeness of their spoken and gestural descriptions and using gaze to monitor understanding in naïve and mixed group conditions. In contrast, despite showing reduced spoken language adjustment, participants with TBI showed preserved adjustment of kinematic features of gesture form and appropriately allocated gaze to naïve Matchers, signaling awareness of partner-specific knowledge representations. Participants with TBI produced gestures at significantly higher rates than non-injured peers. The results highlight the importance of a multimodal approach to studying cognitive-communication disorders and new insights into cognitive mechanisms underlying disruptions to multiparty audience design.</description>
+Background Multiparty communication challenges speakers to adjust their messages for multiple addressees with varying knowledge levels. Such studies of multiparty audience design in both typical and clinical populations have narrowly focused on spoken language only. In the current study, we extend this analysis to examine how speakers with and without TBI adjust their gesture and eye gaze behaviors for multiparty audience design. Method 30 adults with moderate-severe TBI and 30 non-injured participants played a referential communication game with two Matchers. In the Sorting phase, they described abstract images repeatedly across four rounds. In a subsequent Test phase, participants described the images again to groups of two Matchers who were either both knowledgeable, both naïve, or mixed. We used video-based motion tracking to quantify adjustments in gesture form kinematics for groups of listeners with different levels of knowledge and manually annotated gaze events toward Matchers. Results Non-injured participants demonstrated a coordinated effort for multiparty audience design across modalities, maximizing the informativeness of their spoken and gestural descriptions and using gaze to monitor understanding in naïve and mixed group conditions. In contrast, despite showing reduced spoken language adjustment, participants with TBI showed preserved adjustment of kinematic features of gesture form and appropriately allocated gaze to naïve Matchers, signaling awareness of partner-specific knowledge representations. Participants with TBI produced gestures at significantly higher rates than non-injured peers. Conclusions The results highlight the importance of a multimodal approach to studying cognitive-communication disorders and new insights into cognitive mechanisms underlying disruptions to multiparty audience design.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>其他认知与脑</category>
@@ -516,26 +537,6 @@ Background and objectives Essential tremor (ET) is characterized not only by mot
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Nonconscious Multisensory Integration in the Ventriloquist Effect.</title>
-      <link>https://doi.org/10.1162/jocn.a.2753</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2753</guid>
-      <description>Journal of cognitive neuroscience
-
-The degree to which information from distinct sensory modalities can interact in the absence of conscious awareness remains controversial. The ventriloquist effect is a classical multisensory integration phenomenon that refers to the misperception of sound location toward concurrent visual stimulation, such as perceiving the voice of a ventriloquist actor as coming from the moving dummy. Here, we used metacontrast masking to render a brief flash stimulus nonconscious while 30 participants performed a sound localization task. We found that, despite being subjectively invisible and at chance at discriminating the flash location, participants were nevertheless biased to localize sounds toward the unconscious flash locations. The effect was present in virtually all participants, was nearly as large as the effect on conscious trials, and was robust to controls for individual differences in task performance. Decoding and ERP analyses of concurrently recorded EEG signals showed that the nonconscious flash location information was present until around 220 msec but not thereafter, suggesting that the visual influence on sound perception may have occurred before conscious broadcast. In support of this, early decoding accuracy on nonconscious trials predicted individual variation in the size of the unconscious ventriloquist effect. Our findings suggest that subjective perception is not required for the integration of signals originating in distinct sensory modalities prompting new questions about the role of subjective perception in multisensory integration.</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Current Topics in the Encephalographic Study of Visual Attention.</title>
-      <link>https://doi.org/10.1162/jocn.a.2752</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2752</guid>
-      <description>Journal of cognitive neuroscience
-
-An enduring topic of scientific interest since the beginning of cognitive psychological research is visual attention. This phenomenon describes the process by which certain visual percepts are prioritized for deeper processing in the brain, while others receive reduced processing and thereby exert less influence on perception and behavior. In our daily lives, visual attention is critical to performance across countless situations-from navigating busy traffic to maintaining focus on a friend in a crowded room. Therefore, understanding the neural mechanisms that dictate how we select relevant visual information and filter out distractions is central to understanding one of the brain's most fundamental cognitive abilities. Because these attentional processes unravel rapidly in time and are reflected in dynamic patterns of cortical activity, encephalographic measures (i.e., electro- and magneto-encephalography) have been popular tools for their study. In 2025, attention researchers from across Europe gathered in Amsterdam for 2 days of meetings, discussion, and debate on current issues and future avenues in the encephalographic investigation of attention. This perspective piece distills the ideas and topics that emerged from that meeting into a field guide to contemporary encephalographic research on visual attention. It provides a partial snapshot of several ongoing research fields related to the study of visual attention, highlights where they are heading, and highlights which questions are likely to shape their future. We hope that this piece will be especially useful for early career researchers looking to enter the field but unsure about what their next research question should be.</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
     </item>
   </channel>
 </rss>
