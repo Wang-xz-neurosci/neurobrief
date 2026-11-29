@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:41:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:41:24 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -66,6 +66,17 @@ Primary open-angle glaucoma (POAG) is increasingly recognized as a neurodegenera
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>The Neurobiology of Hopelessness: A Systematic Review.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107123</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107123</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Hopelessness is a key correlate of and precursor for depression and suicide risk. Understanding its neurobiological underpinnings may thus provide important avenues for both prevention and treatment of at-risk individuals. This systematic review evaluated neurobiological correlates of hopelessness across psychiatric and non-psychiatric samples. Results of the systematic review included 129 articles; key findings linked hopelessness to alterations in blood pressure, inflammation, stress responsivity, and neural correlates of emotion and reward processing, highlighting the broad, systemic correlates of hopeless thoughts. However, the specific mechanisms of hopelessness remain elusive, in part due to discrepancies in participant samples, study design, and assessment methods, a major limitation of this research literature. A critical need thus exists for systematic longitudinal research using hopelessness-specific assessments and neural probes to isolate neurobiological signatures. Such an approach could identify promising targets for early identification and prevention efforts for those individuals at risk for depression and suicide.</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>Basal forebrain atrophy links short-latency afferent inhibition to cognition in Parkinson's disease.</title>
       <link>https://doi.org/10.1093/brain/awag281</link>
       <guid isPermaLink="false">doi:10.1093/brain/awag281</guid>
@@ -108,6 +119,17 @@ Event segmentation-the parsing of continuous experience into meaningful temporal
       <category>其他认知与脑</category>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Insomnia reorganizes large-scale functional connectivity abnormalities in depression: Evidence from functional gradients and neurotransmitter mapping.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122369</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122369</guid>
+      <description>NeuroImage
+
+Sleep disorders are one of the most prevalent and clinically important features of depression, yet their impact on the large-scale organization of brain functional abnormalities remains unclear. Here, we investigated whether insomnia reshapes whole-brain resting-state functional connectivity (RSFC) abnormalities in depression and alter their hierarchical and neurochemical organization. Resting-state fMRI data were acquired from depressed patients with (INS, n = 32) and without insomnia symptoms (NINS, n = 24), and healthy controls (HC, n = 45). Network-based statistics (NBS) was used to identify altered RSFC subnetworks. We then examined the hierarchical distribution of network abnormalities using the principal functional gradient, assessed clinical relevance, and evaluated their spatial correspondence with neurotransmitter atlas. Results showed that the INS group exhibited more widespread functional connectivity impairments, primarily concentrated in the visual and sensorimotor networks. Moreover, these abnormal connections showed a hierarchical distribution pattern along the principal functional gradient, with lower-level sensory systems more affected than higher-level cognitive networks. Significant differences in node degree were observed in the visual network, and functional connectivity within this network was associated with anxiety scores in the INS group. Spatial similarity analyses revealed overlapping but distinct neurotransmitter profiles across groups, with shared correlations for mGluR5 and stronger μ-opioid-related associations in the INS group. These findings suggest that insomnia symptoms in depression are associated not simply with more severe dysfunction, but with a reorganization of large-scale functional abnormalities toward lower-order sensory systems, characterized by a gradient-dependent connectivity distribution and altered associations with specific neurotransmitter systems, particularly μ-opioid receptors.</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>A novel anatomo-functional aphasia screening (D-AFAS) for patients with left-hemispheric brain lesions.</title>
@@ -155,17 +177,6 @@ The relationship between biotin and mental health remains largely unexplored. Le
       <category>其他认知与脑</category>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Insomnia reorganizes large-scale functional connectivity abnormalities in depression: Evidence from functional gradients and neurotransmitter mapping.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122369</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122369</guid>
-      <description>NeuroImage
-
-Sleep disorders are one of the most prevalent and clinically important features of depression, yet their impact on the large-scale organization of brain functional abnormalities remains unclear. Here, we investigated whether insomnia reshapes whole-brain resting-state functional connectivity (RSFC) abnormalities in depression and alter their hierarchical and neurochemical organization. Resting-state fMRI data were acquired from depressed patients with (INS, n = 32) and without insomnia symptoms (NINS, n = 24), and healthy controls (HC, n = 45). Network-based statistics (NBS) was used to identify altered RSFC subnetworks. We then examined the hierarchical distribution of network abnormalities using the principal functional gradient, assessed clinical relevance, and evaluated their spatial correspondence with neurotransmitter atlas. Results showed that the INS group exhibited more widespread functional connectivity impairments, primarily concentrated in the visual and sensorimotor networks. Moreover, these abnormal connections showed a hierarchical distribution pattern along the principal functional gradient, with lower-level sensory systems more affected than higher-level cognitive networks. Significant differences in node degree were observed in the visual network, and functional connectivity within this network was associated with anxiety scores in the INS group. Spatial similarity analyses revealed overlapping but distinct neurotransmitter profiles across groups, with shared correlations for mGluR5 and stronger μ-opioid-related associations in the INS group. These findings suggest that insomnia symptoms in depression are associated not simply with more severe dysfunction, but with a reorganization of large-scale functional abnormalities toward lower-order sensory systems, characterized by a gradient-dependent connectivity distribution and altered associations with specific neurotransmitter systems, particularly μ-opioid receptors.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Differential vulnerability of stimulus-locked and persistent gamma oscillations: Implications in schizophrenia.</title>
@@ -221,15 +232,15 @@ Executive dysfunction and white matter microstructural alterations in the superi
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Network Control Theory in Psychiatry: From Connectivity-Derived Controllability to Brain-State Transitions and Interventions.</title>
+      <title>Network control theory in psychiatry: From connectivity-derived controllability to brain-state transitions and interventions.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107112</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107112</guid>
       <description>Neuroscience and biobehavioral reviews
 
-Psychiatric disorders are increasingly conceptualized as disruptions in brain dynamics, particularly in how activity patterns evolve over time. Network Control Theory (NCT), a framework derived from control engineering, has emerged as a promising approach for studying these dynamics. Yet, despite its growing application in psychiatry, it remains unclear whether NCT has provided mechanistic or clinical insights beyond conventional measures of network topology. Here, we conducted a PRISMA-guided systematic review of NCT applications across major psychiatric disorders in adults. Of 178 records identified, 26 studies met inclusion criteria, representing 17 unique cohorts spanning schizophrenia spectrum disorders, major depressive disorder, bipolar disorder, obsessive-compulsive disorder, and post-traumatic stress disorder. Across studies, a recurring pattern of lower modal controllability was reported in several disorders (3 independent cohorts), although regional findings were heterogeneous and diagnostic specificity was limited. In contrast, task-based analyses under cognitive load (2 cohorts) and energy-based metrics (2 cohorts), though scarce, revealed more extensive case-control abnormalities and between-disorder differentiation. Intervention studies provided preliminary evidence that NCT-derived measures may predict treatment response and inform individualized neuromodulation targets (4 cohorts). However, 21 of 26 studies exclusively relied on connectivity-derived controllability metrics that were closely related to conventional measures of network topology and characterized model-implied control properties rather than directly observed state transitions. Furthermore, translational evidence came largely from single-arm, retrospective and simulation studies. The distinct value of NCT in psychiatry therefore remains to be established. Future progress requires the use of empirically observed brain states, energy-based measures, and prospective intervention studies.</description>
+Psychiatric disorders are increasingly conceptualized as disruptions in brain dynamics, particularly in how activity patterns evolve over time. Network Control Theory (NCT), a framework derived from control engineering, has emerged as a promising approach for studying these dynamics. Yet, despite its growing application in psychiatry, it remains unclear whether NCT has provided mechanistic or clinical insights beyond conventional measures of network topology. Here, we conducted a PRISMA-guided systematic review of NCT applications across major psychiatric disorders predominantly in adults. Of 178 records identified, 26 studies met inclusion criteria, representing 17 unique cohorts spanning schizophrenia spectrum disorders, major depressive disorder, bipolar disorder, obsessive-compulsive disorder, and post-traumatic stress disorder. Across studies, a recurring pattern of lower modal controllability was reported in several disorders (3 independent cohorts), although regional findings were heterogeneous and diagnostic specificity was limited. In contrast, task-based analyses under cognitive load (2 cohorts) and energy-based metrics (2 cohorts), though scarce, revealed more extensive case-control abnormalities and between-disorder differentiation. Intervention studies provided preliminary evidence that NCT-derived measures may predict treatment response and inform individualized neuromodulation targets (4 cohorts). However, 21 of 26 studies exclusively relied on connectivity-derived controllability metrics that were closely related to conventional measures of network topology and characterized model-implied control properties rather than directly observed state transitions. Furthermore, translational evidence came largely from single-arm, retrospective and simulation studies. The distinct value of NCT in psychiatry therefore remains to be established. Future progress requires the use of empirically observed brain states, energy-based measures, and prospective intervention studies.</description>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
       <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Combined Neuromelanin-Sensitive and Functional Magnetic Resonance Imaging Links Midbrain Dopaminergic Dysfunction to Connectome Architecture in First-Episode, Medication-Naïve Major Depressive Disorder.</title>
@@ -432,7 +443,7 @@ Fixel-based analysis (FBA) resolves fiber-specific white matter properties withi
       <guid isPermaLink="false">doi:10.3389/fneur.2026.1893667</guid>
       <description>Frontiers in neurology
 
-Trigeminal neuralgia (TN) is a neuropathic pain disorder characterized by paroxysmal unilateral facial pain evoked by innocuous cutaneous stimulation or manoeuvres. In classical and idiopathic TN, objective evidence of somatosensory system damage is often difficult to demonstrate. Neuroimaging studies suggest cortical structural alterations, though findings have been inconsistent, likely reflecting variability in case definitions and cortical measurement methodologies. We therefore investigated cortical thickness changes in a biologically homogeneous cohort of patients with right-sided TN using a whole-brain surface-based morphometry (SBM) approach. 60 patients with classical or idiopathic right-sided TN and 30 age- and sex-matched healthy controls underwent 3 T structural MRI. Cortical thickness was computed using FreeSurfer. Whole-brain vertex-wise group comparisons were performed using a General Linear Model (GLM) with a non-parametric permutation-based cluster-wise correction for multiple comparisons. Compared with controls, patients with TN showed significantly reduced cortical thickness in eight clusters. The largest and most significant cluster was located in the left postcentral gyrus. Additional clusters were identified in the bilateral insular-temporal regions, the right precentral-postcentral region, the right lateral occipital cortex, and the right parieto-occipital junction. Cortical thickness within significant clusters did not correlate with disease duration. Right-sided TN is associated with focal cortical thinning involving both somatosensory and associative cortical regions. While involvement of insular, parietal, and occipital cortices is consistent with network-level structural reorganization observed in chronic pain conditions, thinning of the contralateral postcentral cortex may reflect central changes secondary to damage of primary trigeminal afferents.</description>
+Introduction Trigeminal neuralgia (TN) is a neuropathic pain disorder characterized by paroxysmal unilateral facial pain evoked by innocuous cutaneous stimulation or manoeuvres. In classical and idiopathic TN, objective evidence of somatosensory system damage is often difficult to demonstrate. Neuroimaging studies suggest cortical structural alterations, though findings have been inconsistent, likely reflecting variability in case definitions and cortical measurement methodologies. We therefore investigated cortical thickness changes in a biologically homogeneous cohort of patients with right-sided TN using a whole-brain surface-based morphometry (SBM) approach. Methods 60 patients with classical or idiopathic right-sided TN and 30 age- and sex-matched healthy controls underwent 3 T structural MRI. Cortical thickness was computed using FreeSurfer. Whole-brain vertex-wise group comparisons were performed using a General Linear Model (GLM) with a non-parametric permutation-based cluster-wise correction for multiple comparisons. Results Compared with controls, patients with TN showed significantly reduced cortical thickness in eight clusters. The largest and most significant cluster was located in the left postcentral gyrus. Additional clusters were identified in the bilateral insular-temporal regions, the right precentral-postcentral region, the right lateral occipital cortex, and the right parieto-occipital junction. Cortical thickness within significant clusters did not correlate with disease duration. Conclusion Right-sided TN is associated with focal cortical thinning involving both somatosensory and associative cortical regions. While involvement of insular, parietal, and occipital cortices is consistent with network-level structural reorganization observed in chronic pain conditions, thinning of the contralateral postcentral cortex may reflect central changes secondary to damage of primary trigeminal afferents.</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
@@ -546,16 +557,6 @@ Addiction-related cues trigger craving and precipitate relapse, yet whether subs
 Habits allow repeated behaviors to be executed efficiently, but habitual control can contribute to maladaptive inflexibility when it dominates despite changing goals or consequences. This review examines recent advances in understanding habitual control across neural circuits, computation, clinical phenotypes, and measurement. We first consider dorsomedial striatal mechanisms that support action-outcome learning and flexible goal-directed behavior and how chronic stress can alter striatal inputs to bias learning toward habitual control. Progress on what computational reinforcement-learning accounts for arbitration between goal-directed and habitual systems is described along prefrontal mechanisms guiding model-based control, action perseveration, and compulsivity in obsessive-compulsive disorder (OCD). A wider behavioral spectrum beyond action initiation is provided, reviewing emerging work on habitual inhibition and frontostriatal circuit dynamics of avoidance in OCD. Recent laboratory paradigms aim to reveal habit formation more sensitively than traditional outcome-devaluation paradigms, whereas real-world digital approaches use smartphones, wearables, and intensive longitudinal measurement to track habit formation and expression in everyday life. Integrating these approaches can help link habits to physiology, symptoms and neural circuits across laboratory to real-world and clinical contexts.</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Hormonal Effects during the Reproductive Years on Brain and Behavior: Molecular Discovery to Promising Therapeutics for Women's Mental Health.</title>
-      <link>https://doi.org/10.1523/jneurosci.1189-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.1189-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Beginning at puberty and throughout the lifespan, women experience greater rates of depression, anxiety disorders, eating disorders, post-traumatic stress disorder, and hormone-linked mood disorders relative to men. How these disorders relate to hormonal fluctuations and associated changes in physiology and brain circuitry in women during the reproductive years is only partially understood. In this review, the molecular, structural, and functional brain changes during the reproductive years are discussed, with a specific focus on transitional changes during the perinatal period. Preclinical and clinical models of neuroplastic change are also discussed, along with neuromodulatory approaches that account for the contextual, spatial, and temporal parameters of interventions delivered during the postpartum period. Future directions may consider how hormonal fluctuations during reproductive years may improve preclinical and clinical models for women's mental health while acknowledging that greater work is needed to understand the role of a broader range of hormonal and environmental factors linked to mental health including lactation, trauma, contraceptive use, menstruation, and perimenopause.</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
     </item>
   </channel>

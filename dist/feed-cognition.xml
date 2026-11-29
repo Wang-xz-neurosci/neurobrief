@@ -5,9 +5,21 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:41:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:41:24 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anterior commissure microstructure predicts integrative visual cognition: evidence for commissural specialisation.</title>
+      <link>https://doi.org/10.1007/s00429-026-03228-z</link>
+      <guid isPermaLink="false">doi:10.1007/s00429-026-03228-z</guid>
+      <description>Brain structure &amp; function
+
+The roles of non-callosal interhemispheric tracts remain poorly understood. This study examined whether microstructural variation in the anterior commissure (AC) predicts visual cognition in healthy adults, and whether any relationships are task-specific and dissociate from the hippocampal commissure (HC). Using diffusion MRI (n = 85) and tractography, AC posterior limb diffusion-tensor metrics were combined into a microstructure factor via principal component analysis. Primary analyses correlated this factor with Penn Matrix Reasoning (PMR), Oral Reading Recognition (ORR), and Picture Vocabulary Test (PVT) scores (5% false discovery rate adjustment). Secondary regression analyses included the HC (n = 64) to isolate unique variance, with task specificity gauged using three additional tasks. AC microstructure correlated with PMR (r = 0.29, q = 0.02), PVT (r = 0.25, q = 0.02), and ORR (r = 0.26, q = 0.02). In regression models, AC and HC microstructure together explained 10-18% of variance across tasks (PMR/PVT q = 0.031; ORR q = 0.009). The AC contributed uniquely to PMR (β = 0.366, p = 0.006) and PVT (β = 0.305, p = 0.021), and the HC to ORR (β = 0.281, p = 0.027). No significant associations emerged with the additional tasks. These findings reveal tract-specific task dissociations among non-callosal pathways. The AC associated with higher-order, integrative visual processing beyond simple visual decisions, whereas the HC preferentially related to reading. These results provide the first direct neuroimaging evidence of differing roles for the AC and HC in visually-mediated cognition, with potential implications for precision neuropsychological assessment and outcome prediction across conditions affecting these under-studied commissural tracts.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Early detection of drug-resistant epilepsy via multi-domain EEG fusion with prefrontal candidate biomarkers</title>
       <link>https://europepmc.org/article/PMC/PMC13811950</link>
@@ -20,6 +32,17 @@
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>The Neurobiology of Hopelessness: A Systematic Review.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107123</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107123</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Hopelessness is a key correlate of and precursor for depression and suicide risk. Understanding its neurobiological underpinnings may thus provide important avenues for both prevention and treatment of at-risk individuals. This systematic review evaluated neurobiological correlates of hopelessness across psychiatric and non-psychiatric samples. Results of the systematic review included 129 articles; key findings linked hopelessness to alterations in blood pressure, inflammation, stress responsivity, and neural correlates of emotion and reward processing, highlighting the broad, systemic correlates of hopeless thoughts. However, the specific mechanisms of hopelessness remain elusive, in part due to discrepancies in participant samples, study design, and assessment methods, a major limitation of this research literature. A critical need thus exists for systematic longitudinal research using hopelessness-specific assessments and neural probes to isolate neurobiological signatures. Such an approach could identify promising targets for early identification and prevention efforts for those individuals at risk for depression and suicide.</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>What Have We Learned from fMRI Meta-Analyses of Episodic Memory Encoding? Five Broad Principles.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107121</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107121</guid>
@@ -28,17 +51,6 @@
 Over the past two decades, fMRI meta-analyses have refined our understanding of the neural mechanisms underlying episodic memory encoding. However, the broader conceptual insights from this literature have yet to be synthesized. This review integrates these meta-analytic findings, from which five broad principles emerge. First, successful encoding recruits task-dependent neural systems that reflect the cognitive operations required by the task rather than a single, fixed encoding network. Second, moment-to-moment shifts between task-related and task-unrelated processing may shape encoding outcomes, giving rise to strong memory, weak memory, or encoding failure. Third, goal-directed and stimulus-driven encoding recruit partly distinct neural systems, with the former primarily engaging cortical systems supporting task-relevant processing and the latter more strongly engaging limbic regions, including the hippocampus. Fourth, novelty may broadly influence encoding-related activity, as suggested by the extensive spatial overlap between subsequent memory effects and repetition suppression. Fifth, hippocampal engagement may vary along the anterior-posterior axis with task demands, with semantic processing preferentially engaging anterior regions and perceptual or visuospatial processing preferentially engaging posterior regions. Together, these principles characterize episodic encoding as a flexible, distributed, and dynamically regulated process shaped by task demands, attentional state, and the significance and novelty of information.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>3D segmentation of brain white matter microstructures from sparsely annotated X-ray Nano-Holotomography data.</title>
-      <link>https://doi.org/10.1007/s00429-026-03210-9</link>
-      <guid isPermaLink="false">doi:10.1007/s00429-026-03210-9</guid>
-      <description>Brain structure &amp; function
-
-We present a multi-class 3D segmentation framework for white matter (WM) microstructures in large field-of-view (FOV) volumes up to (~ 202 × 202 × 780 µm3) acquired using synchrotron X-ray Nano-Holotomography (XNH) imaging. XNH offers wide FOV, nanoscale resolution, and fast volumetric acquisition. However, manual segmentation of tiny and densely packed WM microstructures it resolves is infeasible at this scale. We implemented an expert-in-the-loop deep learning approach for segmenting long-range axons, blood vessels, cells, and vacuoles from large XNH volumes of monkey brain WM. Our initial model, a 3D U-Net, was trained on sparsely annotated corpus callosum (CC) data, a region with relatively homogeneous axonal structure. High-confidence predictions (p ≥ 0.7) from CC and more anatomically complex fiber-crossing regions were refined by an expert and incorporated into an iterative training process, expanding the segmented dataset sixfold within four iterations. Using the expanded dataset, we investigated multiple well-established 3D convolutional and transformer-based architectures with multiple loss functions in this segmentation context. We evaluated model performance at two complementary scales: voxel-wise across entire XNH volumes and object-wise on 3D segmented objects. All trained models performed strongly across every class at both scales, with average voxel-wise Dice &gt; 0.8. This work presents an enabling segmentation framework for XNH-based neuroanatomy, demonstrating feasibility at large FOVs approaching a single MRI voxel. We show that integrating deep learning with iterative expert refinement substantially reduces manual annotation burden, providing a scalable framework for microstructural mapping in XNH data and a basis for informing biophysical models used to interpret MRI.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
     </item>
     <item>
       <title>The acute effects of decaffeinated coffee on cognitive function and brain activity: a single-center experience</title>
@@ -183,7 +195,7 @@ The relationship between biotin and mental health remains largely unexplored. Le
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Linking Theory of Mind and Cardiac Vagal Regulation: the Integrative Role of the Posterior Cerebellum.</title>
+      <title>Linking theory of mind and cardiac vagal regulation: the integrative role of the posterior cerebellum.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122367</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122367</guid>
       <description>NeuroImage
@@ -340,17 +352,6 @@ We experience our limbs as our own, but how does the brain generate this fundame
 The neural substrates of inhibitory control in early childhood are poorly understood. Behavioral studies suggest that in early childhood, stimulus salience may engage context monitoring processes that support successful response inhibition rather than distract from it, though the underlying neural correlates of this process have not been examined during this early period of development. The present fMRI study addresses these gaps in a developmental sample of N = 158 children aged 4 - 8 years (M = 6.48 years, SD = 0.9, 48.7% female). Participants completed a Go/No-Go paradigm in which the salience of one no-go target was manipulated through conditioned reward history while the other no-go target was not. During inhibitory control, we observed neural activation generally consistent with patterns observed in older children and adults. We observed expected age-related improvement in overall task performance and increases in bilateral inferior frontal gyrus activation during correct No-Go compared to Go trials. Contrary to our hypotheses, we did not observe a difference in errors of commission for previously rewarded compared to previously neutral No-Go targets. We did observe age-related decreases in errors of commission to previously rewarded No-Go targets and increases in activation in regions associated with value-driven attentional capture during correctly inhibited previously rewarded no-go trials compared to previously neutral no-go trials. Taken together, our findings replicate and extend other developmental studies of neural correlates of inhibitory control to an early childhood sample. The findings also suggest a unique pattern of value-driven attentional capture that may facilitate inhibitory control during this developmental period.</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Network Control Theory in Psychiatry: From Connectivity-Derived Controllability to Brain-State Transitions and Interventions.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107112</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107112</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Psychiatric disorders are increasingly conceptualized as disruptions in brain dynamics, particularly in how activity patterns evolve over time. Network Control Theory (NCT), a framework derived from control engineering, has emerged as a promising approach for studying these dynamics. Yet, despite its growing application in psychiatry, it remains unclear whether NCT has provided mechanistic or clinical insights beyond conventional measures of network topology. Here, we conducted a PRISMA-guided systematic review of NCT applications across major psychiatric disorders in adults. Of 178 records identified, 26 studies met inclusion criteria, representing 17 unique cohorts spanning schizophrenia spectrum disorders, major depressive disorder, bipolar disorder, obsessive-compulsive disorder, and post-traumatic stress disorder. Across studies, a recurring pattern of lower modal controllability was reported in several disorders (3 independent cohorts), although regional findings were heterogeneous and diagnostic specificity was limited. In contrast, task-based analyses under cognitive load (2 cohorts) and energy-based metrics (2 cohorts), though scarce, revealed more extensive case-control abnormalities and between-disorder differentiation. Intervention studies provided preliminary evidence that NCT-derived measures may predict treatment response and inform individualized neuromodulation targets (4 cohorts). However, 21 of 26 studies exclusively relied on connectivity-derived controllability metrics that were closely related to conventional measures of network topology and characterized model-implied control properties rather than directly observed state transitions. Furthermore, translational evidence came largely from single-arm, retrospective and simulation studies. The distinct value of NCT in psychiatry therefore remains to be established. Future progress requires the use of empirically observed brain states, energy-based measures, and prospective intervention studies.</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
     </item>
     <item>
       <title>Motor pre-selection modulates action observation effects in sensorimotor cortices: a MEG study.</title>

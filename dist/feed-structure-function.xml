@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:41:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:41:24 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pubertal timing is associated with white matter microstructure and mental health during adolescence</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11806007/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11806007/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract Background Puberty is a period of increased risk for mental health problems, particularly among early maturing youth. However, underlying neurobiological mechanisms remain unclear. This study examined longitudinal associations between pubertal timing, white matter (WM) microstructure and mental health. Methods The analytical samples between comprised 6,370 and 3,350 participants from the Adolescent Brain Cognitive Development Study. Pubertal timing was estimated by regressing chronological age from pubertal development scores. Mixed-effects models tested associations between pubertal timing and WM restriction spectrum imaging (RSI) metrics (hindered normalized total [HNT], restricted normalized isotropic [RNI], normalized directional [RND] diffusion), and mental health. Significant WM tracts were examined as potential mediators. Results Earlier pubertal timing was associated with lower HNT and higher RNI in both sexes, particularly within limbic and projection tracts, mediating higher depressive and somatic symptoms in females. In males alone, earlier timing was associated with lower RND in commissural and limbic tracts but higher RND in a projection tract. WM change analysis showed that earlier pubertal timing in males was associated with greater decreases in HNT and greater increases in RNI and RND over time across multiple tracts, mediating links to lower attention and social difficulties. In females, earlier timing was associated with greater increases in RNI and smaller increases in RND. Conclusion Earlier pubertal timing was associated with sex-specific alterations in WM microstructure that partially explained links to mental health. While WM alterations mediated risk for internalising symptoms in females, they mediated lower attention and social difficulties in males, highlighting divergent neurodevelopmental pathways.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Subcortical zone: A transient structure with lasting impact on evolution, circuit assembly and cognitive functions.</title>
       <link>https://doi.org/10.1111/joa.70281</link>
@@ -15,6 +25,28 @@
       <description>Journal of anatomy
 
 The cortical subplate (SP) is one of the first structures formed during mammalian cerebral cortical development. Our conceptualization of the SP has evolved from a transient developmental region to a multifunctional hub in which the remaining cells perform active functions related to arousal, attention, and brain-state regulation. During development, the SP provides a scaffold enabling thalamic projections to cross the pallial subpallial boundary, accumulate, indirectly and directly interact with intrinsic synaptic networks, and finally enter the cortical plate. Its rich extracellular matrix and dynamic circuitry facilitate rapid plasticity during critical developmental windows, providing a transient synaptic relay for thalamocortical and corticocortical axons while simultaneously supporting radial and tangential neuronal migration, lamination, and cortical arealization. Developmental molecular gradients within the SP align with prospective cortical territories, providing transient circuits that match spontaneous and sensory-driven activity during development, where intrinsic patterning is refined by thalamic input. While all mammals have SP-analogous cell populations, comparative neuroanatomy and cross-species volume, single-cell and spatial transcriptomics have revealed laminar and regional differences within the SP. In marsupials, while the SP is more continuous with the cortical plate, SP-analogous neurons are nevertheless present. In carnivores and in pigs, the SP is proportionally larger. In rodents, a subset of SP neurons persists into adulthood as a compact layer 6b at the base of the mature cortex; this layer is characterized by elaborate cortical and extracortical connectivity while exhibiting sensitivity to neuromodulators including orexin, dopamine, serotonin, and neurotensin. These properties similarly emerge in analogous white matter interstitial neurons in primates, thus implicating SP-derived neurons in the regulation of critical brain states such as attention, arousal, sleep-wake cycles, anxiety, and psychedelic-induced experiences. Furthermore, elaborated SP expansion in humans may lend itself to more protracted cortical development and support species-specific changes leading to higher cognitive capacities. The dual role of the SP as an early-maturing developmental scaffold and as an extensive neuromodulatory hub through adulthood confers a potential central role for remnant populations in the etiology of neuropsychiatric diseases, with conceivable origins including but not being limited to heightened vulnerability to hypoxia-ischemia and prematurity. Together, insights to date and ongoing research efforts implicate the SP as a crucial node in human brain development, evolution, and disease.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Anterior commissure microstructure predicts integrative visual cognition: evidence for commissural specialisation.</title>
+      <link>https://doi.org/10.1007/s00429-026-03228-z</link>
+      <guid isPermaLink="false">doi:10.1007/s00429-026-03228-z</guid>
+      <description>Brain structure &amp; function
+
+The roles of non-callosal interhemispheric tracts remain poorly understood. This study examined whether microstructural variation in the anterior commissure (AC) predicts visual cognition in healthy adults, and whether any relationships are task-specific and dissociate from the hippocampal commissure (HC). Using diffusion MRI (n = 85) and tractography, AC posterior limb diffusion-tensor metrics were combined into a microstructure factor via principal component analysis. Primary analyses correlated this factor with Penn Matrix Reasoning (PMR), Oral Reading Recognition (ORR), and Picture Vocabulary Test (PVT) scores (5% false discovery rate adjustment). Secondary regression analyses included the HC (n = 64) to isolate unique variance, with task specificity gauged using three additional tasks. AC microstructure correlated with PMR (r = 0.29, q = 0.02), PVT (r = 0.25, q = 0.02), and ORR (r = 0.26, q = 0.02). In regression models, AC and HC microstructure together explained 10-18% of variance across tasks (PMR/PVT q = 0.031; ORR q = 0.009). The AC contributed uniquely to PMR (β = 0.366, p = 0.006) and PVT (β = 0.305, p = 0.021), and the HC to ORR (β = 0.281, p = 0.027). No significant associations emerged with the additional tasks. These findings reveal tract-specific task dissociations among non-callosal pathways. The AC associated with higher-order, integrative visual processing beyond simple visual decisions, whereas the HC preferentially related to reading. These results provide the first direct neuroimaging evidence of differing roles for the AC and HC in visually-mediated cognition, with potential implications for precision neuropsychological assessment and outcome prediction across conditions affecting these under-studied commissural tracts.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Blood‐ and MRI‐Based Biomarkers for Characterizing Mixed Dementia in Clinical Cohorts</title>
+      <link>https://europepmc.org/article/PMC/PMC13816170</link>
+      <guid isPermaLink="false">PMC:PMC13816170</guid>
+      <description>Annals of clinical and translational neurology
+
+来源未提供摘要。</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -106,14 +138,13 @@ Primary open-angle glaucoma (POAG) is increasingly recognized as a neurodegenera
       <category>静息态与自然刺激</category>
     </item>
     <item>
-      <title>3D segmentation of brain white matter microstructures from sparsely annotated X-ray Nano-Holotomography data.</title>
-      <link>https://doi.org/10.1007/s00429-026-03210-9</link>
-      <guid isPermaLink="false">doi:10.1007/s00429-026-03210-9</guid>
-      <description>Brain structure &amp; function
+      <title>Relative tracer delivery from [&lt;sup&gt;18&lt;/sup&gt;F]MK6240 PET imaging as a perfusion-sensitive biomarker across aging and clinically defined cognitive impairment.</title>
+      <link>https://doi.org/10.1007/s00259-026-08272-9</link>
+      <guid isPermaLink="false">doi:10.1007/s00259-026-08272-9</guid>
+      <description>European journal of nuclear medicine and molecular imaging
 
-We present a multi-class 3D segmentation framework for white matter (WM) microstructures in large field-of-view (FOV) volumes up to (~ 202 × 202 × 780 µm3) acquired using synchrotron X-ray Nano-Holotomography (XNH) imaging. XNH offers wide FOV, nanoscale resolution, and fast volumetric acquisition. However, manual segmentation of tiny and densely packed WM microstructures it resolves is infeasible at this scale. We implemented an expert-in-the-loop deep learning approach for segmenting long-range axons, blood vessels, cells, and vacuoles from large XNH volumes of monkey brain WM. Our initial model, a 3D U-Net, was trained on sparsely annotated corpus callosum (CC) data, a region with relatively homogeneous axonal structure. High-confidence predictions (p ≥ 0.7) from CC and more anatomically complex fiber-crossing regions were refined by an expert and incorporated into an iterative training process, expanding the segmented dataset sixfold within four iterations. Using the expanded dataset, we investigated multiple well-established 3D convolutional and transformer-based architectures with multiple loss functions in this segmentation context. We evaluated model performance at two complementary scales: voxel-wise across entire XNH volumes and object-wise on 3D segmented objects. All trained models performed strongly across every class at both scales, with average voxel-wise Dice &gt; 0.8. This work presents an enabling segmentation framework for XNH-based neuroanatomy, demonstrating feasibility at large FOVs approaching a single MRI voxel. We show that integrating deep learning with iterative expert refinement substantially reduces manual annotation burden, providing a scalable framework for microstructural mapping in XNH data and a basis for informing biophysical models used to interpret MRI.</description>
+Purpose Recent studies indicate that dynamic [18 F]MK6240 PET can provide information on cerebral perfusion in addition to tau pathology. This study evaluates [18 F]MK6240 relative tracer delivery R1 as a surrogate for perfusion across aging and clinical stages of cognitive impairment and examines its associations with demographic variables, regional brain volume, Alzheimer disease (AD) pathology and cognitive performance. Methods A total of 116 participants, including cognitively unimpaired (CU) individuals and those with mild cognitive impairment (MCI) or AD, underwent dynamic [18 F]MK6240 and [11 C]PiB PET, and structural MRI. AD-specific regions of interest (ROIs) were used to quantify R1 (cerebral perfusion), [18 F]MK6240 distribution volume ratio DVR (tau pathology), and [11 C]PiB DVR (amyloid-beta Aβ). Associations between R1 and demographic factors, ROI volume, AD pathology, and cognitive function were evaluated. Additional analyses examined R1 across tau PET staging regions, and secondary analyses explored effects within clinical and Aβ status subgroups. Multiple comparisons were corrected using the false discovery rate (FDR) and results were reported as q-values. Results R1 values exhibited a distinct regional rank order that followed the anatomical sequence of typical AD tau progression. In the full cohort, older age was associated with lower regional R1 (Spearman's |rs |= 0.237-0.360, q = 0.022-0.001) and remained significant after adjustment for tau and Aβ burdens. Minimal associations were observed between R1 and ROI volumes, suggesting that regional R1 variability was not driven by cortical atrophy. Associations between R1 and global or regional Aβ burden were not significant after FDR correction. In contrast, moderate negative associations were observed between regional R1 and tau burden (|rs | = 0.247-0.421, q = 0.0003-0.043). Better global cognition was associated with higher R1 (|rs | = 0.243-0.252, q = 0.043), although associations were attenuated after age adjustment. Secondary subgroup analyses suggested disease stage-dependent effects, with stronger R1 -tau and R1 -volume associations in symptomatic participants and stronger R1 -age, and R1 -Aβ associations in CU Aβ⁻ individuals. Conclusion These findings highlight age, tau burden and cognition as key correlates of cerebral perfusion, while supporting [18 F]MK6240 R1 as a complementary marker of brain function.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
       <category>结构与功能</category>
     </item>
     <item>
@@ -305,7 +336,7 @@ Pregnancy is a period of profound neuroplasticity, marked by widespread, spatial
       <category>结构与功能</category>
     </item>
     <item>
-      <title>Microstructural Analysis of Language Pathways' Development in Term Neonates</title>
+      <title>Microstructural Analysis of Language Pathways’ Development in Term Neonates</title>
       <link>https://doi.org/10.64898/2026.11.23.767641</link>
       <guid isPermaLink="false">doi:10.64898/2026.11.23.767641</guid>
       <description>[预印本] bioRxiv
@@ -380,7 +411,7 @@ The relationship between biotin and mental health remains largely unexplored. Le
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Linking Theory of Mind and Cardiac Vagal Regulation: the Integrative Role of the Posterior Cerebellum.</title>
+      <title>Linking theory of mind and cardiac vagal regulation: the integrative role of the posterior cerebellum.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122367</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122367</guid>
       <description>NeuroImage
@@ -502,36 +533,6 @@ Executive dysfunction and white matter microstructural alterations in the superi
       <category>其他认知与脑</category>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Regional cortical thickness differences between progressive and stable mild cognitive impairment.</title>
-      <link>https://doi.org/10.1007/s00221-026-07439-y</link>
-      <guid isPermaLink="false">doi:10.1007/s00221-026-07439-y</guid>
-      <description>Experimental brain research
-
-Accurately differentiating progressive mild cognitive impairment (pMCI) from stable mild cognitive impairment (sMCI) may help characterize individuals with different patterns of cognitive progression toward Alzheimer's disease (AD). This 24-month MRI study aimed to compare regional cortical thickness and hemispheric asymmetry between the pMCI and sMCI groups. A total of 40 participants, including 20 with sMCI and 20 with pMCI, were selected from the Alzheimer's Disease Neuroimaging Initiative (ADNI) database. For each participant, baseline and 24-month follow-up T1-weighted MRI scans were analyzed. Cortical thickness measurements were performed using FreeSurfer software, and bilaterally averaged regional cortical thickness values were analyzed using ANCOVA to assess group differences in baseline-adjusted follow-up cortical thickness, asymmetry, and laterality indices. To correct for multiple comparisons, the Benjamini-Hochberg procedure was applied at an FDR of 0.10. The pMCI group exhibited significantly lower baseline-adjusted follow-up cortical thickness than the sMCI group in the inferior temporal, middle temporal, parahippocampal, and fusiform gyri. No significant between-group differences were observed in the Asymmetry Index or Laterality Index. Overall, these findings suggest that regional cortical thickness may provide useful information on structural differences between pMCI and sMCI, particularly in temporal regions.</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Being Born versus Being Born Early: Disentangling Birth from Prematurity in Perinatal Brain Development</title>
-      <link>https://doi.org/10.64898/2026.11.21.768316</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.21.768316</guid>
-      <description>[预印本] bioRxiv
-
-ABSTRACT Studies of preterm birth report both delayed and accelerated brain maturation, depending on whether preterm infants are compared with term newborns or with fetuses. We propose that these mixed observations arise because such comparisons conflate two distinct influences, the effect of birth on term-aged infants and the independent effects of being born prematurely. Using MRI data from 330 term and 118 preterm neonates in the developing Human Connectome Project (dHCP), we developed a simple piecewise linear model that estimates prenatal and postnatal rates of development separately for term and preterm infants across volumetric, microstructural and connectivity measures. In term infants, birth accelerated volumetric growth, with total brain volume growing 44% faster post-birth, with regionally specific alterations in microstructural trajectories. Deep white matter continued to mature, whereas superficial and cerebellar white matter reversed direction. Changes in cortical connectivity at birth followed the sensorimotor to association axis, shifting towards specialisation in sensory and insular cortex and towards more diverse connectivity in association cortex. In contrast, the effect of birth on preterm infants was much weaker, where development largely continued at prenatal rates. These results show that the impact of birth depends on brain region and maturational state at birth. Separating birth from prematurity offers a framework for interpreting mixed findings in the perinatal literature.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Individualized Atypicality of Structure-Function Configuration Marks Subthreshold Depression in Adolescents</title>
-      <link>https://doi.org/10.64898/2026.11.20.26368597</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.20.26368597</guid>
-      <description>[预印本] medRxiv
-
-Background Subthreshold depression (StD) in adolescence represents a critical state preceding major depressive disorder, yet its neurobiological substrates remain poorly characterized. Conventional structure-function coupling rely on DTI tractography, which produces non-isomorphic matrices and unstable single-subject estimates, limiting their clinical utility. We developed a novel isomorphic and multi-omics framework to quantify individualized structure-function configurations and tested whether adolescents with StD show reproducible deviations from a group-mean reference in a validation sample. Methods We integrated five structural (cortical thickness, mean curvature, sulcal depth, fractional anisotropy, mean diffusivity) and five functional (ReHo, ALFF, CBF, local and global connectivity strength) features to construct regional SIND-FIND configurations using symmetric KL divergence in a discovery-validation design (N = 131). Individual typicality scores were defined as the correspondence between each participant’s regional configuration profile and HC reference (Leave one out). The score has undergone parallel validations using conventional SC-FC coupling, molecular alignment (PET/AHBA), and behavioral correlations. Results Group-mean configuration maps were spatially correlated across samples (ρ = .93, p spin &lt; .001). StD participants showed lower typicality than HC (F (1,94) = 8.73, p = .004); the conventional SC–FC comparison was not significant (F (1,92) = 3.31, p = .072). Regional differences involved frontoparietal and salience regions and aligned with PET (r = .55, p spin &lt; .001) and AHBA (r = .47, p spin = .003) maps. After covariate adjustment, typicality correlated with SCL-90 (ρ = −.262, q = .013), SDS (ρ = −.234, q = .022), ISI (ρ = −.296, q = .012) and PSQI (ρ = −.288, q = .012; BH-FDR across five scales); coupling tracked depressive but not sleep symptoms (ISI ρ = −.161, q = .124). Within validation StD participants, SCL-90 remained negatively associated with typicality (ρ = −.42, p = .023). Conclusion Our isomorphic, multimodal framework captures coordinated structures-function deviation in adolescent StD with greater group-effect sensitivity than conventional SC-FC coupling, together with regional specificity, molecular spatial alignment, and behavioral relevance. Configuration typicality, defined relative to an HC group-mean reference, may serve as an individual-level marker of organizational deviation during adolescence, pending larger, demographic stratified samples.</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
     </item>
   </channel>
 </rss>
