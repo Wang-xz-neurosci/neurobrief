@@ -5,9 +5,65 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:41:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:40:33 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mapping Amyloid Networks in Alzheimer's Disease: A High-Order Independent Component Analysis Approach to Gray and White Matter Pathology.</title>
+      <link>https://doi.org/10.1002/hbm.70694</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70694</guid>
+      <description>Human brain mapping
+
+Alzheimer's Disease (AD) is a neurodegenerative disorder marked by gray matter (GM) changes driven by amyloid-beta (Aβ) plaques and neurofibrillary tangles. While GM alterations are well documented, spatially distinct patterns of homogeneous Aβ uptake and white matter (WM) involvement remain underexplored. We applied high-order independent component analysis (ICA) to 716 [18 F]Florbetapir PET scans, identifying 80 GM and 13 WM networks. Diagnostic and cognitive associations were evaluated via statistical modeling. Identified networks delineated a population-level gradient, wherein temporoparietal and frontal subdomains revealed early signs of transitions from mild cognitive impairment (MCI) toward AD. GM networks, including the hippocampal-entorhinal complex and precuneus, and WM networks, including the retrolenticular internal capsule, demonstrated robust associations with cognitive performance. Our findings highlight the utility of high-order ICA in identifying reproducible Aβ networks and the contribution of WM networks, such as the posterior corpus callosum, in the early pathological landscape of AD.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Neurotransmitter and Transcriptomic Basis of Gray Matter Volume Abnormalities in Alzheimer's Disease: A Meta-Analysis.</title>
+      <link>https://doi.org/10.1002/hbm.70691</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70691</guid>
+      <description>Human brain mapping
+
+Alzheimer's disease (AD), the commonest neurodegenerative disorder, is characterized by progressive cognitive decline. However, much remains unclear about brain morphological alterations in AD and the underlying molecular mechanisms. We conducted a whole-brain voxel-wise meta-analysis using Seed-based d Mapping with Permutation of Subject Images to identify consistent gray matter volume (GMV) alterations in AD. Significant clusters were assigned to AAL regions and Yeo 7 functional networks and further annotated via Neurosynth. Spatial correspondence between the meta-analysis results and 29 neurotransmitter maps was assessed with JuSpace. Transcriptional associations were assessed using Allen Human Brain Atlas data with partial least squares regression and gene enrichment analysis. The meta-analysis included 70 voxel-based morphometry studies, reporting 2628 AD patients and 2508 healthy controls. AD patients had lower GMV than controls in the bilateral hippocampus, bilateral parahippocampal gyrus and bilateral amygdala (p &lt; 0.05, FWE corrected), regions mainly involved in the default mode network, ventral attention network and the limbic network. Sensitivity analyses indicated high robustness, with low heterogeneity. Neurosynth decoding found the regions of lower GMV to be related to emotional processing and facial expression recognition. Neurotransmitter mapping revealed multiple spatial correlations, notably with the dopaminergic and serotonergic systems (p &lt; 0.001, FDR corrected). Genes associated with the lower-GMV regions were enriched mainly in cytoplasmic translation, ribosomal subunits, cadherin-mediated cell adhesion, and ligand-gated ion channel activity. These findings suggest that GMV alterations in AD predominantly affect temporal regions within specific functional networks and are associated with neurotransmitter systems and molecular pathways.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect.</title>
+      <link>https://doi.org/10.7554/elife.107993</link>
+      <guid isPermaLink="false">doi:10.7554/elife.107993</guid>
+      <description>eLife
+
+Unilateral spatial neglect (USN) is a common consequence of right-hemisphere stroke, traditionally attributed to structural lesions and dysfunctional attention networks. However, the brain is fundamentally a rhythmic and dynamical system, and how disrupted neural synchronization underlies USN remains unknown. We recorded steady-state visual evoked potentials (3-30 Hz flicker) in human stroke patients with USN, without USN, and healthy controls. Only the USN group exhibited significant hemispheric asymmetry at 9 Hz, driven by exaggerated responses in the intact hemisphere rather than suppression in the lesioned hemisphere. This effect appeared only during stimulation, not at rest, indicating its specificity to sensory processing. The enhanced 9 Hz entrainment in the intact hemisphere was accompanied by increased phase-amplitude coupling between alpha phase and gamma amplitude, reflecting systematic coordination of high-frequency activity. Transfer entropy analysis further revealed increased feedforward information flow from the right visual to the left frontal cortex, highlighting large-scale asymmetry. To explore the mechanism underlying this frequency-specific bias, we implemented a coupled-oscillator model. The model showed that the hemispheric asymmetry arises from resonance between intrinsic alpha rhythms and external input, amplified by asymmetric right-to-left interhemispheric coupling. These findings suggest that USN arises from a selective impairment of alpha-band synchrony capacity. This study offers a novel framework conceptualizing USN as a disorder of disrupted oscillatory dynamics underlying spatial attention and points toward frequency-specific neuromodulatory intervention as a potential therapeutic approach.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Inner Speech, Emotions, and Musical Skills in Aphasia: The Precursor Studies of Jules "the Little" Falret.</title>
+      <link>https://doi.org/10.1212/wnl.0000000000218875</link>
+      <guid isPermaLink="false">doi:10.1212/wnl.0000000000218875</guid>
+      <description>Neurology
+
+Jules Falret, better known for his work on the shared delusional disorder "folie à deux,"introduced the first critical review of language disorders and aphasia in 1864. Drawing on existing literature, observations, and case reports, he organized aphasic symptoms clinically and broadened the concept of aphasia beyond speech (articulate language) to include writing and reading, as well as drawing, music, and arithmetic as language-related functions. Falret also described in aphasia the phenomenon of speech in song, that is, words that could be sung but were otherwise unavailable to be spoken voluntarily, as well as speech elicited by strong emotions such as anger or fear. These observations of emotionally evoked involuntary speech, which he meticulously highlighted, were congruent with subsequent ones by Baillarger and Hughlings Jackson, the latter of whom recognized Falret's contribution. Debate over the terms aphasia (Trousseau), aphemia (Broca), and alalia (Lordat) culminated in the 1865 discussions at the Academy of Medicine in Paris, as ideas about aphasia, language localization, and functional cerebral asymmetry took shape. Along with a review of language disorders, Falret provided an exposition of 19th-century views of aphasia that dominated academic debate. In his critical review of aphasia, Falret innovatively linked emotions and music (song) to speech facilitation in aphasia, adding to the clinical semiology. He also provided an impressively rich historical overview. His fundamental contributions to the study of aphasia are highlighted, giving Jules Falret the recognition he deserves in the history of aphasia and language disorders.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Individualized multimodal deviations reveal a depression-dominant functional-structural axis.</title>
+      <link>https://doi.org/10.1093/brain/awag417</link>
+      <guid isPermaLink="false">doi:10.1093/brain/awag417</guid>
+      <description>Brain : a journal of neurology
+
+Major depressive disorder (MDD) is characterised by profound clinical and neurobiological heterogeneity. Although previous neuroimaging studies have characterised individual differences in MDD, the joint organisation of functional and structural deviations remains incompletely understood. We therefore developed a symptom-informed multimodal normative-deviation framework to integrate individualized functional and structural abnormalities into continuous multimodal axes and characterise their clinical, network-level, biological, and treatment-related relevance. Across large-scale, multisite resting-state fMRI and T1-weighted MRI cohorts comprising 1,450 patients with MDD and 2,234 healthy controls (HC), individualized deviation profiles were estimated for functional connectivity (FC) and T1-derived grey-matter density (GMD) features relative to covariate-adjusted HC reference distributions. Structural deviation burden was consistently elevated in MDD, while FC burden showed greater variation across reference analyses and cohorts. Block-weighted multimodal decomposition identified a dominant functional-structural deviation axis associated with depressive symptom variation after adjustment for covariates and other symptom dimensions. Its network-centred profile showed higher relative loadings in frontoparietal, somatomotor and ventral-attention systems, and lower loadings in limbic and visual systems. In the independent cohort, the association with depressive symptoms was positive in unadjusted analyses and attenuated after covariate adjustment. Individual scores showed high concordance across parcellations. Transcriptomic enrichment highlighted mitochondrial and synaptic processes, while neurochemical and cellular reference maps suggested complementary spatial correspondences. In exploratory analyses, higher scores on a separate multimodal overlap-burden component were associated with less symptomatic improvement after ketamine treatment. These findings reveal a coordinated functional-structural organisation of individual differences in MDD and establish a framework for investigating their clinical and biological relevance.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Postcentral cortical thickness reduction in trigeminal neuralgia: a whole-brain surface-based morphometry MRI study</title>
       <link>https://europepmc.org/article/PMC/PMC13811966</link>
@@ -42,12 +98,12 @@ Opioid use disorder (OUD) is associated with persistent catecholaminergic dysfun
       <category>静息态与自然刺激</category>
     </item>
     <item>
-      <title>Age-Dependent Associations Between Left Uncinate Fasciculus Microstructure, Phonological Working Memory, and Visual Attention Span in Children with Reading Disability.</title>
+      <title>Age-dependent associations between left uncinate fasciculus microstructure, phonological working memory, and visual attention span in children with reading disability.</title>
       <link>https://doi.org/10.1016/j.neuropsychologia.2026.109627</link>
       <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109627</guid>
       <description>Neuropsychologia
 
-Reading disability (RD) is linked to altered white matter microstructure, but prior diffusion studies emphasized dorsal pathways and phonological outcomes, rarely testing whether brain-behavior associations shift with age. Our exploratory screen of six bilateral dorsal and ventral tracts tested fractional anisotropy (FA) associations with visual attention span (VAS), phonological working memory (PWM), and phonological awareness in 184 children in grades 3-5 (98 research-defined RD, 53 typically developing [TD], 11 ADHD-only, 22 other). Under global FDR correction across 36 tests, only the left uncinate fasciculus (UF-L) FA-PWM association survived (r = .24, q = .044). In follow-ups conditioned on this result, the UF-L showed an age-dependent crossover in RD: in younger children (&lt; 10 years), FA correlated with VAS (r = .45; multiple-imputation pooled r = .35, 95% CI [-.00, .63]) but not PWM. In older children (≥ 10 years) it reversed (PWM r = .34; VAS r = -.07). The FA × Age × Outcome interaction was significant in RD (β = .45, p = .004; permutation p = .008), held with partial-report VAS, which avoids verbal serial recall (β = .50, p &lt; .001), was not detected in TD or non-RD, specific to FA and radial diffusivity, and survived motion and outlier controls. Whole-report VAS and PWM were uncorrelated within RD (r = .07), so phonological demands are unlikely to account for the younger-group association. Null results in 11 other tracts and the age-bounded UF-L pattern suggest narrower, more age-dependent structure-function relationships in pediatric RD than age-collapsed analyses reveal.</description>
+Reading disability (RD) is linked to altered white matter microstructure, but prior diffusion studies emphasized dorsal pathways and phonological outcomes, rarely testing whether brain-behavior associations shift with age. Our exploratory screen of six bilateral dorsal and ventral tracts tested fractional anisotropy (FA) associations with visual attention span (VAS), phonological working memory (PWM), and phonological awareness in 184 children in grades 3-5 (98 research-defined RD, 53 typically developing [TD], 11 ADHD-only, 22 other). Under global FDR correction across 36 tests, only the left uncinate fasciculus (UF-L) FA-PWM association survived (r = .24, q = .044). In follow-ups conditioned on this result, the UF-L showed an age-dependent crossover in RD: in younger children (&lt;10 years), FA correlated with VAS (r = .45; multiple-imputation pooled r = .35, 95% CI [-.00, .63]) but not PWM. In older children (≥10 years) it reversed (PWM r = .34; VAS r = -.07). The FA × Age × Outcome interaction was significant in RD (β = .45, p = .004; permutation p = .008), held with partial-report VAS, which avoids verbal serial recall (β = .50, p &lt; .001), was not detected in TD or non-RD, specific to FA and radial diffusivity, and survived motion and outlier controls. Whole-report VAS and PWM were uncorrelated within RD (r = .07), so phonological demands are unlikely to account for the younger-group association. Null results in 11 other tracts and the age-bounded UF-L pattern suggest narrower, more age-dependent structure-function relationships in pediatric RD than age-collapsed analyses reveal.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>结构与功能</category>
@@ -72,6 +128,17 @@ Primary open-angle glaucoma (POAG) is increasingly recognized as a neurodegenera
       <description>Neuroscience and biobehavioral reviews
 
 Hopelessness is a key correlate of and precursor for depression and suicide risk. Understanding its neurobiological underpinnings may thus provide important avenues for both prevention and treatment of at-risk individuals. This systematic review evaluated neurobiological correlates of hopelessness across psychiatric and non-psychiatric samples. Results of the systematic review included 129 articles; key findings linked hopelessness to alterations in blood pressure, inflammation, stress responsivity, and neural correlates of emotion and reward processing, highlighting the broad, systemic correlates of hopeless thoughts. However, the specific mechanisms of hopelessness remain elusive, in part due to discrepancies in participant samples, study design, and assessment methods, a major limitation of this research literature. A critical need thus exists for systematic longitudinal research using hopelessness-specific assessments and neural probes to isolate neurobiological signatures. Such an approach could identify promising targets for early identification and prevention efforts for those individuals at risk for depression and suicide.</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>A dual-engine model of maladaptive daydreaming in ADHD: A convergent dopaminergic and attentional co-regulation loop.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107120</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107120</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+The frequent co-occurrence of ADHD and Maladaptive Daydreaming (MD) presents a clinical paradox. Current frameworks treat them as distinct comorbid entities or assume linear causality, leaving the overlap unexplained. We introduce the Dual-Engine Model, which conceptualises MD not as a passive symptom but as a hypothesised compensatory co-regulation loop within the frontostriatal network. We posit that during low-stimulation phases, the ADHD brain experiences the convergence of a dopaminergic engine (a tonic dopaminergic deficit contributing to task-evoked dysphoria) and an attentional engine (an attentional overflow arising from prefrontal inhibition failure and Default Mode Network activation). To offset this understimulation, the system may capture task-unrelated thoughts to scaffold narrative scenarios. Under a proposed striatal source blindness, this self-generated activity is hypothesised to engage the reward prediction error mechanism, which may increase dopamine release and transiently offset the deficit. We grade each link of the proposed chain by its evidential status and propose ethically feasible tests of this attentional-to-dopaminergic recycling hypothesis, combining dynamic causal modelling, [11 C]raclopride PET and a methylphenidate challenge. If supported, the model would shift clinical focus from behavioural suppression toward stabilisation of the underlying deficit.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
@@ -109,7 +176,7 @@ Electroconvulsive therapy (ECT) is among the most effective treatments in psychi
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Disrupted Event Segmentation in Amnestic Mild Cognitive Impairment: Everyday Memory and Entorhinal Correlates.</title>
+      <title>Disrupted event segmentation in amnestic mild cognitive impairment: Everyday memory and entorhinal correlates.</title>
       <link>https://doi.org/10.1016/j.neuropsychologia.2026.109629</link>
       <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109629</guid>
       <description>Neuropsychologia
@@ -404,7 +471,7 @@ Background The impact of anosmia on brain cortical structure and the underlying 
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>The disrupted navigational compass: pathophysiological mechanisms and clinical interventions for spatial navigation deficits.</title>
+      <title>The disrupted navigational compass: Pathophysiological mechanisms and clinical interventions for spatial navigation deficits.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107093</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107093</guid>
       <description>Neuroscience and biobehavioral reviews
@@ -492,72 +559,6 @@ Functional brain networks vary substantially across individuals, yet this variab
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Microstructural alterations of human medial temporal lobe in dementia: volumetric and DTI findings correlate with cell number and neuropathology.</title>
-      <link>https://doi.org/10.1007/s00429-026-03223-4</link>
-      <guid isPermaLink="false">doi:10.1007/s00429-026-03223-4</guid>
-      <description>Brain structure &amp; function
-
-Volumetric and diffusion tensor imaging (DTI) alterations in medial temporal lobe (MTL) regions are consistently reported in Alzheimer's disease (AD). However, their biological basis remains poorly understood. We combined Magnetic Resonance Imaging (MRI) metrics with cellular quantification and neuropathological burden assessment to investigate microstructural substrates underlying MTL imaging alterations in human donors with known cognitive and neuropathological status. Absolute cell numbers were quantified in a cohort of 54 brain donors using the isotropic fractionator, and postmortem MRI was performed on a subset of 18 fixed brain hemispheres. To assess microstructural brain alterations associated with disease progression, in vivo volumetric and DTI metrics were analyzed in 39 cognitively unimpaired controls (CU), 31 individuals with mild cognitive impairment (MCI), and 14 patients with clinical AD dementia. In the postmortem cohort, MTL diffusivity metrics showed moderate negative correlations with total cell numbers. Mean, axial, and radial diffusivity positively correlated with Braak stage, whereas fractional anisotropy (FA) correlated negatively with CERAD score, linking diffusion alterations to AD-related pathology. In vivo MTL analyses revealed increased mean, axial, and radial diffusivity, and reduced FA in AD patients compared with both CU and MCI individuals. The MCI group exhibited intermediate alterations in diffusivity. Differences between in vivo and postmortem diffusion values were consistent with tissue fixation, temperature, and variations in acquisition protocols. Our findings suggest that diffusion MRI alterations in the MTL are associated with reduced cellularity and neuropathological burden, supporting the biological relevance of DTI metrics as markers of microstructural degeneration in AD.</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The role of network connectivity and transcriptomic vulnerability in shaping gray matter atrophy in multiple sclerosis</title>
-      <link>https://europepmc.org/article/PMC/PMC13754032</link>
-      <guid isPermaLink="false">PMC:PMC13754032</guid>
-      <description>Science advances
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Convergent and divergent neural signatures of cue-induced response in substance and behavioral addictions: A coordinate-based neuroimaging meta-analysis.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107087</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107087</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Addiction-related cues trigger craving and precipitate relapse, yet whether substance use disorders (SUDs) and behavioral addictions (BAs) share a universal neurobiological cue-reactivity core remains unresolved. We conducted a coordinate-based meta-analysis using Seed-based d Mapping with Permutation of Subject Images (SDM-PSI) to synthesize whole-brain fMRI studies comparing visually evoked cue-reactivity in strictly diagnosed SUDs and BAs versus healthy controls. An updated systematic search through September 12, 2026, yielded 50 eligible articles comprising 53 independent contrasts and 2578 participants. Pooled analyses across all addictions revealed convergent cue-elicited activations in the mid-cingulate cortex, precentral gyrus, and a midline midbrain region. However, a formal SUD ∩ BA conjunction analysis yielded no family-wise error (FWE)-corrected shared clusters. Direct comparisons demonstrated greater activation in the left hippocampus, pregenual anterior cingulate cortex, and precuneus for SUDs relative to BAs. Importantly, the left hippocampal and precuneus differences survived age adjustment; furthermore, the hippocampal finding remained robust when restricting analyses to highly controlled cue-versus-neutral paradigms, while the precuneus finding was retained within picture-cue modalities. Furthermore, exploratory analyses of clinical characteristics indicated that cue-elicited neural responses were associated with specific clinical states and treatment variables (e.g., methadone maintenance in heroin use disorder), highlighting the modulatory effect of clinical symptom profiles on these regional functional signatures. Overall, the results motivate further investigation of memory- and self-related processes, as well as control- or action-related processes. These findings offer a critical foundation for developing targeted clinical interventions, distinguishing between generalized transdiagnostic neuromodulation targets and disorder-specific therapies tailored to distinct clinical and demographic profile.</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Acupuncture-related brain network findings across clinical stages of the Alzheimer’s disease continuum: a critical review of functional MRI evidence</title>
-      <link>https://europepmc.org/article/PMC/PMC13752398</link>
-      <guid isPermaLink="false">PMC:PMC13752398</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Cortical thinning and altered directed connectivity in Parkinson’s disease: a cortical thickness–guided voxel-wise granger causality study</title>
-      <link>https://europepmc.org/article/PMC/PMC13751517</link>
-      <guid isPermaLink="false">PMC:PMC13751517</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Capturing Habits in Humans: Neural Circuitry, Computations, and Clinical Mechanisms.</title>
-      <link>https://doi.org/10.1523/jneurosci.1241-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.1241-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Habits allow repeated behaviors to be executed efficiently, but habitual control can contribute to maladaptive inflexibility when it dominates despite changing goals or consequences. This review examines recent advances in understanding habitual control across neural circuits, computation, clinical phenotypes, and measurement. We first consider dorsomedial striatal mechanisms that support action-outcome learning and flexible goal-directed behavior and how chronic stress can alter striatal inputs to bias learning toward habitual control. Progress on what computational reinforcement-learning accounts for arbitration between goal-directed and habitual systems is described along prefrontal mechanisms guiding model-based control, action perseveration, and compulsivity in obsessive-compulsive disorder (OCD). A wider behavioral spectrum beyond action initiation is provided, reviewing emerging work on habitual inhibition and frontostriatal circuit dynamics of avoidance in OCD. Recent laboratory paradigms aim to reveal habit formation more sensitively than traditional outcome-devaluation paradigms, whereas real-world digital approaches use smartphones, wearables, and intensive longitudinal measurement to track habit formation and expression in everyday life. Integrating these approaches can help link habits to physiology, symptoms and neural circuits across laboratory to real-world and clinical contexts.</description>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
     </item>
   </channel>
 </rss>
