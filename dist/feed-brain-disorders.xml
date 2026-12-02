@@ -5,9 +5,31 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:40:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:26:49 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fetal growth restriction-related brain developmental compromises and implications for interventions.</title>
+      <link>https://doi.org/10.1093/brain/awag426</link>
+      <guid isPermaLink="false">doi:10.1093/brain/awag426</guid>
+      <description>Brain : a journal of neurology
+
+Fetal growth restriction (FGR) is characterized by a failure to achieve genetically determined growth potential due to intrauterine pathological insults, which is associated with increased risk of adverse neurodevelopmental outcomes. This review synthesizes evidence from mechanistic studies, neuroimaging, and longitudinal follow-up to establish a framework that how neuroimaging bridges the connections between neuropathological processes and brain developmental compromises, and how such brain indications implicate future treatment development. Oxidative stress, neuroinflammation, impaired neurotrophic signaling, epigenetic dysregulation, neurotransmitter imbalance, and neurovascular instability have been associated with alterations in neurogenesis, oligodendrocyte maturation, synaptic development, and neural network organization. Neuroimaging studies indicate structural and functional brain alterations in FGR, mainly involving the hippocampus, frontal regions, cerebellum, and major white matter tracts, and these imaging phenotypes were associated with cognitive and motor compromises. The identified brain indications and underlying neuropathological processes offer biological alterations that future treatments with novel medications and interventions could target specifically with more precision and individualization. The integration with artificial intelligence into coordinated multicenter studies with dense phenotyping and longitudinally follow-up may accelerate the process by identifying imaging markers for risk stratification and treatment selection.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Network disruption in disorders of consciousness: a systematic review and coordinate-based meta-analysis.</title>
+      <link>https://doi.org/10.1007/s00415-026-14284-0</link>
+      <guid isPermaLink="false">doi:10.1007/s00415-026-14284-0</guid>
+      <description>Journal of neurology
+
+PURPOSE: Functional MRI (fMRI) can characterize brain dysfunction in disorders of consciousness (DoC), but published findings are clinically and methodologically heterogeneous. We systematically reviewed fMRI studies in DoC and performed an exploratory coordinate-based meta-analysis of resting-state abnormalities. METHODS: Medline/PubMed, Embase, and Web of Science were searched through April 23, 2024. Resting-state, passive stimulus-evoked, and active command-following findings were distinguished in the narrative synthesis. Resting-state patient-control peak coordinates were analyzed using Seed-based d Mapping with Permutation of Subject Images (SDM-PSI). Talairach coordinates and Z statistics were transformed within SDM-PSI. Cortical peaks were annotated using the Yeo-17 atlas. Family-wise error rate (FWER) correction used 1,000 permutations, p &lt; .05 and an extent threshold of 10 voxels. RESULTS: 79 studies included 2,521 patients and 1,251 controls. Five studies contributed 81 patients, 73 controls and 65 peaks to the quantitative synthesis. No clusters survived FWER correction in the overall DoC or coma analyses. In the mixed non-coma DoC subgroup, two medial frontal/anterior cingulate clusters survived correction, peaking at MNI (6, 60, 16; SDM-Z = - 2.865; corrected p = .023; 102 voxels) and (- 2, 52, 2; SDM-Z = - 2.610; corrected p = .041; 28 voxels). Both principal peaks mapped to the parcel labeled Default Mode C. Subgroup classification was limited by incomplete scan-time diagnostic reporting. CONCLUSION: The broad fMRI literature implicates distributed cortical and subcortical systems in DoC. The small quantitative evidence base yielded no corrected overall convergence, and subgroup findings remain exploratory.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Mapping Amyloid Networks in Alzheimer's Disease: A High-Order Independent Component Analysis Approach to Gray and White Matter Pathology.</title>
       <link>https://doi.org/10.1002/hbm.70694</link>
@@ -536,29 +558,6 @@ Asymmetry on the left-right axis is an organizing principle of the human brain t
 Delirium is a frequent and distressing neuropsychiatric syndrome characterized by acute disturbances of attention, awareness and cognition. Delirium emerges in response to diverse medical insults, particularly in hospitalized patients. Despite its high prevalence and association with accelerated cognitive decline, dementia and mortality, the neurobiology of delirium remains incompletely understood, and there are no treatments for delirium. Evidence from electrophysiology, neuroimaging, biomarkers and emerging animal models has begun to clarify the pathophysiological mechanisms underlying delirium. Delirium can be conceptualized as the interaction of acute systemic or cerebral stressors with pre-existing vulnerabilities, creating a 'perfect storm' for brain dysfunction. Generalized electroencephalographic slowing and network disintegration are convergent signatures across diverse types of delirium. Disruptions in neuromodulatory systems, energy metabolism and neuroimmune signalling may underlie impairment of large-scale brain function. The mechanisms that drive acute delirium may also contribute to subsequent brain injury and long-term decline, compounding its broad personal and societal impact.</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Alpha coherence is a network signature of cognitive recovery from disorders of consciousness.</title>
-      <link>https://doi.org/10.1016/j.cortex.2026.11.009</link>
-      <guid isPermaLink="false">doi:10.1016/j.cortex.2026.11.009</guid>
-      <description>Cortex; a journal devoted to the study of the nervous system and behavior
-
-Alpha (8-12 Hz) frequency band oscillations are among the most informative features in electroencephalographic (EEG) assessment of patients with disorders of consciousness (DoC). Because interareal alpha synchrony is thought to facilitate long-range communication in healthy brains, coherence measures of resting-state alpha oscillations may provide insights into a patient's capacity for higher-order cognition beyond channel-wise estimates of alpha power. In multi-channel EEG, global coherence methods may be used to augment standard spectral analysis methods by assessing both the strength and spatiotemporal structure of coherent oscillatory networks. We performed global coherence analysis in 95 separate clinical EEG recordings (28 healthy controls and 33 patients with acute or chronic DoC, 25 of whom returned for follow-up) collected between two academic medical centers. We found that posterior alpha coherence is associated with recovery of cognitive status represented by a CRS-R total score of 22 or above. We developed a measure of network organization based on the principal eigenvector of the cross-spectral matrix in the alpha band. This network measure performs well in classifying recovery from DoC (AUC = .78) compared to measures of functional connectivity based on the weighted phase lag index (AUC = .45 - .53). Our findings suggest that normalization of network activity in the alpha band may represent a sensitive signature of cognitive recovery in patients with DoC and that network-based methods may augment the utility of EEG assessments for DoC.</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Personalized Functional Network Mapping Across the Lifespan.</title>
-      <link>https://doi.org/10.1016/j.biopsych.2026.11.004</link>
-      <guid isPermaLink="false">doi:10.1016/j.biopsych.2026.11.004</guid>
-      <description>Biological psychiatry
-
-Functional brain networks vary substantially across individuals, yet this variability is obscured by conventional group-average atlases. Personalized functional network mapping addresses this limitation by characterizing individual-specific network organization, including the spatial topography of network territories, boundaries, and variants. Personalized mapping can be applied across large developmental and aging cohorts to study lifespan changes in such organization. Precision functional mapping (PFM), a specialized form of personalized mapping, uses extensive functional magnetic resonance imaging (fMRI) data per individual to achieve highly reliable and fine-grained characterization of individual functional organization. Here, we review individual-specific functional network organization from infancy through older adulthood. Evidence across life stages suggests a lifespan trajectory in which individual-specific network organization is detectable near birth, continues to refine through childhood and adolescence, and exhibits marked trait-like stability in adulthood, while its evolution in later life remains less well characterized. Across these stages, inter-individual topographic variability is greater in higher-order association than primary sensorimotor systems, positioning the sensorimotor-association axis as a unifying framework for understanding individual-specific network organization across the lifespan. We further review how individualized network features relate to cognition and psychopathology and how they are altered in psychiatric and neurodegenerative disorders. Finally, we discuss advances in MRI acquisition and analysis that facilitate personalized functional network mapping and opportunities for precision clinical translation.</description>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>

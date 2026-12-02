@@ -5,9 +5,32 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:40:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:26:49 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fetal growth restriction-related brain developmental compromises and implications for interventions.</title>
+      <link>https://doi.org/10.1093/brain/awag426</link>
+      <guid isPermaLink="false">doi:10.1093/brain/awag426</guid>
+      <description>Brain : a journal of neurology
+
+Fetal growth restriction (FGR) is characterized by a failure to achieve genetically determined growth potential due to intrauterine pathological insults, which is associated with increased risk of adverse neurodevelopmental outcomes. This review synthesizes evidence from mechanistic studies, neuroimaging, and longitudinal follow-up to establish a framework that how neuroimaging bridges the connections between neuropathological processes and brain developmental compromises, and how such brain indications implicate future treatment development. Oxidative stress, neuroinflammation, impaired neurotrophic signaling, epigenetic dysregulation, neurotransmitter imbalance, and neurovascular instability have been associated with alterations in neurogenesis, oligodendrocyte maturation, synaptic development, and neural network organization. Neuroimaging studies indicate structural and functional brain alterations in FGR, mainly involving the hippocampus, frontal regions, cerebellum, and major white matter tracts, and these imaging phenotypes were associated with cognitive and motor compromises. The identified brain indications and underlying neuropathological processes offer biological alterations that future treatments with novel medications and interventions could target specifically with more precision and individualization. The integration with artificial intelligence into coordinated multicenter studies with dense phenotyping and longitudinally follow-up may accelerate the process by identifying imaging markers for risk stratification and treatment selection.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Differences attributed to bilingualism track population background, not bilingual status</title>
+      <link>https://doi.org/10.64898/2026.11.29.769163</link>
+      <guid isPermaLink="false">doi:10.64898/2026.11.29.769163</guid>
+      <description>[预印本] bioRxiv
+
+Whether bilingualism reshapes the brain has been debated for over a decade, with studies reporting structural increases, decreases, and null effects. This inconsistency is often attributed to sample and method heterogeneity. We argue it is substantive: an effect is attributable to bilingualism only if it replicates across independent bilingual populations. We scanned English and Mandarin monolinguals and Mandarin-English and Spanish-English bilinguals (N = 115) with anatomical, resting-state, and diffusion-weighted MRI, and examined gray and white matter volume, cortical thickness, white matter integrity and resting-state connectivity. Across univariate contrasts, single-subject pattern analysis, and continuous models of language experience, with Bayesian evidence for the non-replication, no signature of bilingualism generalized across populations. Differences between bilinguals and monolinguals tracked the groups compared, not bilingual status. Bilingualism per se produces no consistent neuroanatomical signature, what has been attributed to it belongs to the languages and populations from which samples are drawn.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>White-matter microstructural alterations and cross-sectional thyroid hormone-cognition associations in hypothyroidism.</title>
       <link>https://doi.org/10.1530/etj-25-0397</link>
@@ -19,12 +42,72 @@ Purpose Hypothyroidism is associated with cognitive and emotional dysfunction, w
       <category>结构与功能</category>
     </item>
     <item>
+      <title>Cerebral small vessel disease as a mediator of hypertension-associated cognitive decline: A systematic review.</title>
+      <link>https://doi.org/10.1177/13872877261505825</link>
+      <guid isPermaLink="false">doi:10.1177/13872877261505825</guid>
+      <description>Journal of Alzheimer's disease : JAD
+
+BackgroundSubstantial evidence has highlighted an association between vascular risk factors, including hypertension, cognitive decline and dementia. Hypertension is a leading modifiable driver of cerebral small vessel disease (CSVD), characterized by microvascular disruption and white matter hyperintensities (WMH). CSVD may represent a plausible intermediate pathway linking vascular risk to cognitive decline.ObjectiveTo systematically review associations between hypertension, blood pressure-related vascular exposures, neuroimaging markers of CSVD and cognitive outcomes in adults, and evaluate whether CSVD may represent a plausible mechanistic pathway linking vascular exposure to cognitive impairment.MethodsPubMed, Embase, and Cochrane Library were searched for studies published from 2020-2025 examining hypertension, CSVD and cognition. Eleven studies met the inclusion criteria and were evaluated for risk of bias and qualitative analysis.ResultsHypertension or blood pressure-related exposure was associated with higher CSVD burden on neuroimaging. CSVD markers, particularly WMH, were associated with poorer cognitive performance, including processing speed and executive function. Several studies reported attenuation of associations between hypertension and cognitive outcomes after accounting for CSVD, while a smaller number used formal mediation analyses. Longitudinal evidence suggested that changes in blood pressure may be relevant to WMH progression. Two interventional studies demonstrated limited or mixed short-term cognitive effects despite blood pressure reduction.ConclusionsThis review supports a framework in which hypertension-related vascular exposure is associated with CSVD and poorer cognitive outcomes through a potentially temporally dynamic vascular and structural pathway. Evidence is compatible with CSVD acting as an intermediate pathway but does not establish a dominant causal role in cognitive impairment.Protocol and RegistrationThe protocol was pre-registered on PROSPERO (CRD420261336149).</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>Sources of Active Brain White Matter Injury in Virally Suppressed HIV Infection Revealed Through Fixel-Based Analysis.</title>
       <link>https://doi.org/10.1097/qai.0000000000003946</link>
       <guid isPermaLink="false">doi:10.1097/qai.0000000000003946</guid>
       <description>Journal of acquired immune deficiency syndromes (1999)
 
 Background To better understand HIV and cardiovascular disease (CVD) effects on brain white matter during HIV infection, advanced diffusion imaging and comprehensive predictor analyses are essential. Setting Prospective observational cohort study. Method In total, 84 virally suppressed people with HIV infection (PWH) and 48 uninfected controls underwent T1-weighted, FLAIR, and diffusion MRI at baseline and 24 months later (75 PWH and 40 controls). White matter hyperintensity (WMH) volumes were derived from structural scans. Fixel-based analysis of tract-based metrics included fiber density, fiber cross section (FC), and fiber density and cross section (FDC). Results Relative to controls, mixed models showed significant reductions ( P &lt; 0.05 to P &lt; 0.01) of FC and lower FDC to a lesser extent, in multiple long cortical association tracts, and within striatal-frontoparietal and thalamic-frontoparietal connections in PWH at both time points. Higher CVD risk was associated with reduced FC in the arcuate fasciculus and FDC in the cingulate gyrus ( P &lt; 0.05). In PWH, more severe cognitive impairment and longer duration of HIV disease was associated with worse FDC across multiple tracts ( P &lt; 0.03 to P &lt; 0.001). Lower baseline CD4 counts was associated with lower fiber density in the frontal association tracts ( P &lt; 0.05 to P &lt; 0.005). Higher WMH volume was associated with higher CVD risk (periventricular P &lt; 0.001, deep P &lt; 0.03), but not HIV status. Conclusions Major brain white matter tracts are impacted by HIV status, HIV duration, cognitive impairment, baseline CD4, and CVD risk to a lesser extent, despite equal WMH burden between infection groups. Our study provides further evidence of active immunovascular underpinning of HIV neuropathogenesis on fine white matter structure despite controlled HIV.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Microstructure regulation of Co&lt;sub&gt;3&lt;/sub&gt;O&lt;sub&gt;4&lt;/sub&gt;&lt;i&gt;via&lt;/i&gt; a variable temperature strategy for efficient azo dye degradation by peroxymonosulfate activation.</title>
+      <link>https://doi.org/10.1039/d6dt02131j</link>
+      <guid isPermaLink="false">doi:10.1039/d6dt02131j</guid>
+      <description>Dalton transactions (Cambridge, England : 2003)
+
+Peroxymonosulfate (PMS)-activated advanced oxidation processes (AOPs) are promising for the removal of refractory azo dyes, and the catalytic performance of Co3 O4 strongly depends on its surface and microstructural characteristics. Herein, Co3 O4 microspheres were prepared by a solvothermal-annealing route, and their microstructures were regulated by varying the annealing temperature from 350 to 650 °C without changing the spinel phase. Increasing the annealing temperature induced progressive nanoparticle coarsening and decreased the BET specific surface area from 7.68 m2 g-1 for Co3 O4 -350 to 1.08 m2 g-1 for Co3 O4 -650. Among the samples, Co3 O4 -350 exhibited the highest PMS activation activity, achieving 99.1% removal of Ponceau Red 2R (PR) within 3 min with an apparent pseudo-first-order rate constant of 1.6693 min-1 . Quantitative comparison with representative Co3 O4 -based PMS activation systems reported in the literature further demonstrates the competitive kinetic performance of Co3 O4 -350, with a catalyst-mass-normalized apparent rate constant of 5.5643 L g-1 min-1 . Radical quenching experiments and EPR measurements support the involvement of SO4 ˙- , ˙OH, O2 ˙- , and 1 O2 in the oxidation process. Co3 O4 -350 also retained 93.7% PR removal after eight consecutive cycles. These results show that simple annealing-temperature regulation can effectively tune the accessible surface structure of compositionally unmodified Co3 O4 and provide a competitive route for PMS activation toward azo-dye degradation.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Resolving neuroanatomical heterogeneity in adolescent internet gaming disorder using individualized structural covariance network analysis.</title>
+      <link>https://doi.org/10.1016/j.pnpbp.2026.112025</link>
+      <guid isPermaLink="false">doi:10.1016/j.pnpbp.2026.112025</guid>
+      <description>Progress in neuro-psychopharmacology &amp; biological psychiatry
+
+BACKGROUND: Internet gaming disorder (IGD) is a highly heterogeneous disorder with significant individual variabilities in clinical features. Disrupted structural covariance indicates a system-level brain maturational disruption in IGD. However, most studies examine covariance at the group level, which ignore individual-level heterogeneity. METHODS: This study obtained T1-weighted anatomical images from 164 adolescents, including 100 IGD patients and 64 healthy controls. We constructed an individual differential structural covariance network for each patient based on regional gray matter volume. Then, we identified IGD subtypes based on the individual differential edges shared by 100 IGD patients. Finally, the support vector regression (SVR) model and functional annotation analysis were used to examine the clinical and functional implications of subtype-specific differential edges. RESULTS: IGD patients exhibited significant heterogeneity in the distribution of the differentiated structural covariance edges. Despite this variability, the shared alterations within the subcortical-cerebellum network were observed across the majority of patients. More importantly, this study revealed two robust neuroanatomical subtypes. Specifically, subtype 1 was featured with increased visual network-related edges, whereas subtype 2 was characterized by increased edges within the subcortical-cerebellum networks. The differential edges could predict IAT scores in subtype 1 and showed exploratory associations with anxiety_disorders, affective, and emotion_regulation terms in subtype 2. CONCLUSIONS: In conclusion, we mapped individualized structural covariance abnormalities and identified two robust IGD subtypes, providing a new perspective on the heterogeneity of IGD.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Asymptomatic intracranial atherosclerotic stenosis is not truly asymptomatic: evidence from gray matter atrophy, cerebral Hypoperfusion, and cognitive impairment.</title>
+      <link>https://doi.org/10.1016/j.neuroscience.2026.11.066</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroscience.2026.11.066</guid>
+      <description>Neuroscience
+
+BACKGROUND: Asymptomatic anterior circulation intracranial atherosclerotic stenosis (AsICAS) provides a model for examining associations among chronic hypoperfusion, brain atrophy, and cognitive decline. We investigated whether gray matter (GM) asymmetry is associated with perfusion imbalance and cognition in AsICAS, and explored its neurotransmitter-related spatial basis. METHODS: Fifty-eight patients with AsICAS (26 left-sided and 32 right-sided stenosis) and 64 healthy controls underwent neuropsychological assessments and MRI. The GM asymmetry index was derived via voxel‑based morphometry, and the cerebral blood flow (CBF) asymmetry index was measured using pseudo‑continuous arterial spin labeling. The JuSpace toolbox was used to explore spatial correlations between GM atrophy patterns and neurotransmitter systems maps. RESULTS: Patients with AsICAS performed worse global cognition and multiple domains than controls (p &lt; 0.05). Asymmetric GM atrophy was prominent in two Clusters. CBF asymmetry index in MCA territory correlated positively with GM asymmetry index of Cluster 1 (r = 0.283, p = 0.036) and Cluster 2 (r = 0.321, p = 0.017). In left‑sided stenosis patients, GM atrophy patterns spatially correlated with dopamine D2 receptor, dopamine transporter, noradrenaline transporter, and NMDA receptor distributions, whereas right‑sided stenosis patients showed no such associations. Notably, in patients with right-sided stenosis, GM asymmetry index in the paracentral lobule cluster correlated positively with AVLT-recognition scores(r = 0.374, p = 0.035) and negatively with CTT-1 completion time(r = -0.426, p = 0.019). CONCLUSIONS: Hypoperfusion‑related asymmetric GM atrophy is associated with cognitive impairment in AsICAS, potentially through dysfunction of multiple neurotransmitter systems, with hemispheric differences suggesting distinct underlying mechanisms.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Comparison of Topological Organization of Structural Covariance Networks in Humans and Chimpanzees.</title>
+      <link>https://doi.org/10.1007/s12264-026-01756-6</link>
+      <guid isPermaLink="false">doi:10.1007/s12264-026-01756-6</guid>
+      <description>Neuroscience bulletin
+
+The specific topological principles and evolutionary trade-offs distinguishing the structural organization of the human brain from that of chimpanzees remain incompletely characterized. In this study, we applied graph theory to compare the structural covariance networks (SCNs) derived from T1-weighted magnetic resonance scans of 46 humans and 46 chimpanzees. Our results revealed that the human SCN exhibited significantly higher global efficiency. Furthermore, whereas the chimpanzee brain features an anatomically coherent and segregated modular structure, human modules display a spatially distributed topology that is integrated across distant regions via long-range connections. However, prioritizing global integration in humans is associated with reduced local clustering and greater vulnerability to targeted attacks on critical network hubs. These results demonstrate a human-specific topological shift favoring globally integrated morphological coupling at the expense of local segregation and network robustness. These findings provide crucial insights into the macro-anatomical network principles underlying human brain evolution.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Indocyanine green fluorescence-guided robot-assisted laparoscopic ureteral reconstruction for iatrogenic ureteral strictures after stone treatment: a single-center retrospective case series.</title>
+      <link>https://doi.org/10.1007/s11701-026-04253-0</link>
+      <guid isPermaLink="false">doi:10.1007/s11701-026-04253-0</guid>
+      <description>Journal of robotic surgery
+
+This study assessed the intraoperative utility and short-term outcomes of indocyanine green (ICG)-guided robot-assisted laparoscopic ureteral reconstruction (RALUR) for stone treatment-related ureteral strictures (STRUS). Fifty-three patients who had undergone ICG-guided RALUR at a single center were retrospectively (January 2022 - December 2025) evaluated. Evaluations included comparisons of white-light and ICG-based stricture-length estimates, perioperative findings, postoperative complications, imaging changes, renal biochemical measures, and recurrence. The mean estimated stricture length was 3.84 ± 0.87 cm under white light and 4.11 ± 0.78 cm with ICG, with a paired difference of 0.27 ± 0.25 cm (95% CI, 0.20-0.34; P &lt; 0.001). Qualitative differences in 48 patients (90.6%) were recorded by the operating surgeons; nine (17.0%) patients underwent additional margin trimming after ICG reassessment. Hydronephrosis improved in 50 patients (94.3%), and the mean renal pelvic anteroposterior diameter decreased from 3.44 ± 0.82 to 2.44 ± 1.18 cm (P &lt; 0.001). Renal cortical thickness did not change significantly (P = 0.085). Serum creatinine and blood urea nitrogen were decreased (both P &lt; 0.001), although recovery of the affected kidney could not be confirmed without split renal function assessment. Six patients (11.3%) developed symptomatic urinary tract infections; two (3.8%) had transient obstruction from anastomotic edema. No recurrent strictures were detected during a median follow-up duration of 16.47 months. RALUR with ICG guidance showed encouraging short-term outcomes. Multicenter investigations involving a conventional RALUR comparison group and longer postoperative surveillance are required to establish whether ICG guidance offers additional benefits over conventional RALUR.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -73,6 +156,38 @@ Alzheimer's disease (AD), the commonest neurodegenerative disorder, is character
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Neural Mechanisms of Contralateral Cervical 7 Nerve Transfer in Promoting Rehabilitation During the Sequelae Stage of Stroke Hemiplegia: A Multimodal Imaging Study.</title>
+      <link>https://doi.org/10.1002/brb3.71859</link>
+      <guid isPermaLink="false">doi:10.1002/brb3.71859</guid>
+      <description>Brain and behavior
+
+Background This study aimed to investigate the neuroimaging changes associated with functional reorganization and structural remodeling during the rehabilitation period following contralateral cervical 7 (CC7) nerve transfer in patients with stroke hemiplegia sequelae. Methods Thirteen patients with hemiplegic stroke who underwent CC7 transfer and 20 healthy controls (HC) were prospectively recruited. Multimodal MRI data were acquired within 1 week before surgery and at 1-6 months postoperatively. Resting-state functional MRI (fMRI) was used to assess the mean amplitude of low-frequency fluctuations (mALFF) and seed-based functional connectivity (FC). Voxel-based morphometry (VBM) was employed to evaluate whole-brain gray matter volume, and diffusion tensor imaging (DTI) was used to measure fractional anisotropy (FA) across the white matter. Preoperative and postoperative imaging metrics were compared, and their correlations with postoperative upper-extremity Simplified Fugl-Meyer Assessment (sFMA) scores were analyzed. Partial correlation analysis was performed between postoperative sFMA scores and preoperative variables, adjusting for age, sex, stroke type, and lesion volume. Multiple linear regression was subsequently conducted to exploratorily assess associations between preoperative imaging metrics and postoperative functional outcomes. Results During the postoperative rehabilitation period after CC7 transfer, patients exhibited reduced mALFF in the contralesional superior medial frontal gyrus and decreased FC between this region and the ipsilesional lingual gyrus. Additionally, gray matter volume decreased in the ipsilesional cerebellar lobule 9, while FA values declined in the contralesional superior frontal cortex and ipsilesional olfactory regions (p &lt; 0.05). Partial correlation analysis revealed that the preoperative FA in the ipsilesional fusiform gyrus was negatively correlated with postoperative sFMA scores (r = -0.712, p = 0.048). Multiple linear regression indicated that both preoperative sFMA scores (standardized β = 0.632, p = 0.025) and preoperative ipsilesional fusiform gyrus FA (β = -0.623, p = 0.048) were significantly associated with postoperative outcomes in this exploratory analysis (adjusted R2 = 0.55). Conclusion During the postoperative rehabilitation period of CC7 nerve transfer, significant functional reorganization and structural remodeling were observed in patients with post-stroke hemiplegic sequelae. Preoperative FA values in the ipsilesional fusiform gyrus were exploratorily associated with postoperative functional outcomes. Further validation in larger cohorts is required to determine its utility as a predictive marker.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Associating estimated gene expression with neuroimaging phenotypes across people and brain regions with AGENT-P.</title>
+      <link>https://doi.org/10.64898/2026.11.29.770010</link>
+      <guid isPermaLink="false">doi:10.64898/2026.11.29.770010</guid>
+      <description>[预印本] bioRxiv
+
+Investigations of the genetic basis of neuroimaging phenotypes largely center around genome-wide association studies (GWAS) or transcriptomic analyses. Transcriptome-wide association studies (TWAS) offer a middle ground by linking neuroimaging phenotypes with genetically regulated gene expression. Despite the potential of TWAS, however, these methods remain underused in neuroimaging research, in considerable part due to a fragmented set of methodologies. Here, we increase the accessibility of this approach by developing AGENT-P (Association of Gene Expression to Neural Traits Pipeline), an integrated, comprehensive, and accessible pipeline for TWAS of neuroimaging phenotypes. AGENT-P integrates four popular TWAS methods for eight brain regions and can be readily extended to include additional models and brain regions. It associates estimated gene expression with neural phenotypes by using either individual genotype data or pre-computed GWAS results. It can also combine associations across methods and regions through meta-analysis. To illustrate the use of AGENT-P, we used it to perform a TWAS on regional gray-matter volumes from 39,565 UK Biobank participants, and to enhance three prominent genome-wide association studies spanning 84 brain phenotypes of brain volume, surface area, and thickness. We found that 1) competing TWAS methods showed considerable but incomplete agreement, 2) meta-analyses increased the sensitivity of TWAS over individual associations, and 3) TWAS could find biologically relevant genes that were otherwise undetected by GWAS. Together, AGENT-P helps advance neuroimaging genomics by increasing the accessibility of TWAS to neuroimaging researchers.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Longitudinal fixel-based analysis reveals degeneration of speech motor white matter networks in nonfluent primary progressive aphasia</title>
+      <link>https://doi.org/10.64898/2026.11.29.26369220</link>
+      <guid isPermaLink="false">doi:10.64898/2026.11.29.26369220</guid>
+      <description>[预印本] medRxiv
+
+Speech production depends on distributed white matter networks. How degeneration of these networks, however, relates to progressive motor speech impairment in primary progressive aphasia (PPA) remains unclear. Previous characterisations of white matter integrity in PPAs have largely used diffusion tensor imaging analyses. Single-orientation tensor metrics, however, cannot accurately model crossing fibres and offer limited biological specificity. Fixel-based analysis (FBA) addresses these limitations by resolving individual fibre populations within each voxel. We applied whole-brain FBA, with a two-stage longitudinal slope approach, to characterise fibre-specific degeneration in the nonfluent (nfvPPA) and logopenic (lvPPA) variants of PPA, and the relationship with acoustic measures of motor speech over time. One hundred and eight people (36 nfvPPA, 36 lvPPA, and 36 healthy controls) participated. People with PPA were followed annually. Longitudinal diffusion MRI scans were available for 41 people with PPA (19 nfvPPA, 22 lvPPA; 104 scans in total), and speech assessments(64 nfvPPA, 78 lvPPA; 142 assessments in total) were followed for up to 3.3 years. Word duration and the pairwise variability index (PVI), a measure of stress contrast, were derived from a word repetition task. Speech timing deteriorated in nfvPPA only. At baseline, fibre density and cross-section (FDC) was reduced in callosal and left fronto-subcortical motor pathways in nfvPPA and in left temporoparietal pathways in lvPPA. Over time, more extensive white matter degeneration was observed than previously reported. In nfvPPA, the pattern of decline followed association, commissural, and subcortical-cortical pathways bilaterally. Whereas, in lvPPA, the pattern of decline was extensive and spread from temporoparietal pathways to include association, commissural, limbic, projection, subcortical, and cerebellar pathways bilaterally. In nfvPPA only, speech timing measures at baseline was associated with FDC of corticospinal, cortico-pontine, cerebellar, and thalamo- and striato-cortical projections. Significant associations between FDC and speech measures over time were observed, with right-lateralised striato-cortical regions associated with worse PVI, in line with disease progression in nfvPPA. Together, acoustic speech measures and fixel-based metrics of speech-motor pathways represent promising, clinically feasible markers for tracking disease progression in nfvPPA. This work advances the development of diffusion MRI biomarkers for disease monitoring and therapeutic trials in PPA and may be applied to other neurodegenerative diseases.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>Decoding Genetic and Environmental Influences on Brain Areas through Multilayer Connectomics</title>
       <link>https://doi.org/10.64898/2026.11.28.769848</link>
       <guid isPermaLink="false">doi:10.64898/2026.11.28.769848</guid>
@@ -83,12 +198,42 @@ The human connectome is a complex, multiscale system comprising anatomically con
       <category>结构与功能</category>
     </item>
     <item>
+      <title>Does Nucleus Basalis-Network Functional Connectivity Explain Cognition in Parkinson's Disease Beyond Structural and Free-Water Imaging?</title>
+      <link>https://doi.org/10.64898/2026.11.28.26369194</link>
+      <guid isPermaLink="false">doi:10.64898/2026.11.28.26369194</guid>
+      <description>[预印本] medRxiv
+
+Background: The nucleus basalis of Meynert (Ch4) supplies most cortical cholinergic innervation, including regions supporting attention and executive functions. Previous studies linked lower Ch4 gray-matter density (GMD) and higher free water (FW) to cognitive impairment in Parkinson's disease (PD), but the added value of Ch4 functional connectivity (FC) remains unclear. Objectives: To map Ch4 FC across PD cognitive groups and test whether FC adds to Ch4 GMD and FW in explaining differences in global cognition. Methods: This cross-sectional study included 81 PD participants (37 with normal cognition, 34 with mild cognitive impairment, 10 with dementia); 16 healthy controls served as a descriptive reference. We averaged Ch4 seed-to-voxel FC within 12 brain networks. We tested FC trends across cognitive groups using linear regression with robust standard errors, adjusted for age, sex, and head motion. Models of FC and global cognition (one per network) were further adjusted for education, Ch4 GMD, and Ch4 FW. Results: Ch4 FC with the salience, action-mode, and language networks was lower across the PD cognitive spectrum (q &lt;= 0.034). Higher Ch4-salience FC was associated with better global cognition after adjustment for Ch4 GMD and FW (0.30 per SD; 95% CI 0.13 to 0.47; p &lt; 0.001) and explained 9.2 percentage points more variance (R-squared 0.385 to 0.477; 9.5 points in cross-validation). Conclusions: Ch4-salience FC complemented Ch4 GMD and FW in explaining global cognition. Combining Ch4 functional and structural MRI may better characterize cognitive impairment in PD than structure alone.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>A multiscale state space for regional BOLD activity on the structural connectome: application to concurrent TMS–fMRI</title>
       <link>https://doi.org/10.64898/2026.11.27.768421</link>
       <guid isPermaLink="false">doi:10.64898/2026.11.27.768421</guid>
       <description>[预印本] bioRxiv
 
 Regional BOLD activity reflects spatial patterns supported by the structural connectome, but regional measures rarely describe how these structural scales combine within a region. We introduce an interpretable framework for regional multiscale BOLD organization. Graph filters decompose each parcel's signal into broad, middle and fine structural scales, and at every eligible frame three coordinates describe how the scales combine: how closely their phases are aligned, how unevenly their amplitude is distributed and whether it leans toward fine or broad scales. Each parcel's trajectory is summarized by its centroid, distribution, spread and movement. We applied it to 145 participants scanned at rest and during concurrent single-pulse TMS–fMRI. Correlation-based fingerprinting of state maps identified 79% of participants across acquisitions. At matched sampling, with adjustment for framewise displacement and DVARS, state centroids differed between acquisitions in 181 of 200 parcels: phase alignment was lower and tilt toward fine scales higher (adjusted standardized effects −0.47 and +0.61), reflecting a shift in relative amplitude toward fine scales and reduced broad–fine phase agreement. Phase-alignment and joint-state distributions remained different after removal of run-wise location, whereas tilt differences were predominantly associated with location; the tilt contrast exceeded those on 200 null graphs. Within stimulation runs, tilt exhibited a significant pulse-locked response 4.8–12 s after the pulses (q = 0.012), which individual scale-amplitude tests did not detect; target specificity was not established. Acquisition differences and tissue-signal dependence limit physiological interpretation of the acquisition contrast. Relationships between structural-scale components reveal regional information not fully described by their individual amplitudes or average configurations.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Multiscale analysis of hyperbolic geometry across neuroscience and artificial intelligence</title>
+      <link>https://doi.org/10.64898/2026.11.26.769613</link>
+      <guid isPermaLink="false">doi:10.64898/2026.11.26.769613</guid>
+      <description>[预印本] bioRxiv
+
+For decades, neuroscience and artificial intelligence have promoted each others development through a reciprocal exchange of ideas. However, whether biological and artificial neural networks may share common geometric principles remains unresolved. The growing evidence of hyperbolic geometry in biological neural systems, together with its increasing use in artificial intelligence, motivates this cross-scale investigation. Here, we synthesize existing research and present three complementary MRI-based analyses: we examined geometric constraints and uncertainty in brain microstructure, investigated hyperbolic interventions in the latent space of MRI generative models, and found that hyperbolic embeddings outperformed Euclidean embeddings in modeling connectome distances. Based on these findings and previous research, we propose the Multiscale Hyperbolic Brain Hypothesis and explore its implications toward Hyperbolic Neural-AI as a potential paradigm for artificial intelligence.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Beyond Learned Nonuse: Structural Connectivity Within Attentional and Premotor Networks Predicts Paretic Arm Use Post-stroke</title>
+      <link>https://doi.org/10.64898/2026.11.22.26368712</link>
+      <guid isPermaLink="false">doi:10.64898/2026.11.22.26368712</guid>
+      <description>[预印本] medRxiv
+
+Background: Reduced spontaneous use of the paretic arm after stroke is often attributed to learned nonuse, but neurological mechanisms may also contribute. This paper examines whether disconnection of brain structures implicated in motor neglect predicts nonuse of a paretic arm. Methods: We analyzed retrospective data from 102 stroke survivors with chronic mild-to-moderate upper-extremity hemiparesis. The Network Modification (NeMo) tool estimated white matter connectivity disruption by superimposing normalized lesion tracings onto the diffusion tractograms of 73 reference brains. Nonuse was quantified as the residual difference between observed daily arm use (Motor Activity Log) and motor capacity (Wolf Motor Function Test). Extreme learning machine models evaluated how white matter connectivity disruption within combinations of up to 20 brain regions predicted nonuse. Leave-one-subject-out cross-validation examined model fit (R2). Results were additionally compared with a voxel-based lesion-symptom mapping analysis. Results: Among 1,048,575 candidate subsets, 48 combinations of 8-16 brain regions predicted more than 90% of the variance in nonuse (cross-validated R2 &gt; 0.90). The most frequently selected regions were the ipsilesional thalamus, inferior parietal lobule, superior temporal gyrus, and midcingulate cortex, as well as the contralesional middle frontal gyrus and cuneus. Traditional voxel-based lesion-symptom mapping similarly revealed greater nonuse following lesions to inferior parietal lobule, superior temporal gyrus, and posterior cingulate. Conclusions: Results are consistent with a biological contribution to nonuse involving disruption to attentional and premotor neural networks.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -109,6 +254,16 @@ Abstract Growth cones are dynamic apparatuses governing neurite/synapse formatio
       <description>[预印本] Research Square
 
 Abstract Background Psychotic experiences such as auditory verbal hallucinations (AVH) can be experienced by patients in a wide range of psychiatric diagnoses, such as bipolar disorder, personality disorders, and in particular schizophrenia spectrum disorders. Despite numerous studies, there is no consensus on the underlying neurobiological mechanisms and structurally affected regions of AVH in patients with psychosis. Using magnetic resonance imaging (MRI) in regions previously reported to be implicated in psychosis, we hypothesized gray matter abnormalities in patients with psychosis experiencing AVH. Methods Structural MRI data were collected in 141 patients with psychosis (mean age 31 ± 11 yrs) and 141 age- and sex-matched healthy controls. Gray matter cortical thickness, surface area and volume density in cortical and subcortical structures (regions of interest: planum temporale, Heschl’s gyrus, superior temporal gyrus, prefrontal cortex, medial temporal lobe, hippocampus, amygdala, and thalamus), were examined in a group of patients with psychosis with low and high AVH severity compared to healthy controls. Results Patients with psychosis had an overall thinner cortex and reduced cortical volume, with volume reductions in the right medial temporal lobe and left hippocampus, and thickness reductions in the right superior temporal gyrus, left Heschl’s gyrus, right planum temporale, prefrontal cortex, and medial temporal lobe. High-hallucination patients with psychosis had a larger right thalamus compared to low-hallucination patients. Additionally, there were correlations between symptoms, volume and thickness of auditory areas, hippocampus, and thalamus. Conclusions The right thalamus may have a critical role in AVH in patients with psychosis and should be explored further as a potential biomarker for AVH in future studies. Trial registration Not applicable.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>White Matter Plasticity Induced by Motion-Perception Training: A Diffusion Tensor Imaging Study</title>
+      <link>https://doi.org/10.20944/preprints202611.3169.v1</link>
+      <guid isPermaLink="false">doi:10.20944/preprints202611.3169.v1</guid>
+      <description>[预印本] Preprints.org
+
+Background: /Objectives: This study aims to evaluate the white matter plasticity after a specific type of visual restoration therapy, motion perception training, in patients with homonymous hemianopia. Methods: This study is a proof-of-concept, prospective, quasi-experimental design. By employing diffusion tensor imaging, fiber connectivity density was measured between ipsilateral V5 (iV5) and ipsilateral lateral geniculate nucleus (iLGN), and between the corpus callosum (CC) and iV5. Imaging was performed before and after visual training in the treatment group (N = 5) and the non-treatment group (N = 11). The primary outcome is the difference in fiber connectivity density between the initial and follow-up measurements. Results: The training group showed a statistically significant increase in iV5-iLGN fiber connectivity density in the follow-up scan (R² = 0.3, p = 0.023), but not in the CC-iV5 connection. Conclusions: We showed, for the first time, an increase in fiber connectivity density in the motion perception pathway after a specific motion training program. The findings suggest that repetitive motion perception training may enhance neuroplasticity in the related pathway, and such training is encouraged after homonymous hemianopia. Further large randomized controlled trials are required to ensure generalizability and effectiveness.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -135,6 +290,26 @@ Infants born preterm (PT) and infants with complex congenital heart disease (CHD
       <category>结构与功能</category>
     </item>
     <item>
+      <title>&lt;sup&gt;18&lt;/sup&gt;F-DPA-714 PET/MR improves localization of bottom-of-sulcus dysplasia compared with &lt;sup&gt;18&lt;/sup&gt;F-FDG PET/MR and MRI.</title>
+      <link>https://doi.org/10.1007/s00259-026-08218-1</link>
+      <guid isPermaLink="false">doi:10.1007/s00259-026-08218-1</guid>
+      <description>European journal of nuclear medicine and molecular imaging
+
+Purpose Focal cortical dysplasia (FCD) is a major structural cause of drug-resistant epilepsy. Bottom-of-sulcus dysplasia (BOSD) is a subtype centered at a sulcal fundus and is frequently missed on magnetic resonance imaging (MRI). We compared 18 F-DPA-714 positron emission tomography/magnetic resonance imaging (PET/MR) with 18 F-fluorodeoxyglucose (18 F-FDG) PET/MR and MRI for target-sulcus localization and tracer distribution. Methods We retrospectively analyzed prospectively enrolled patients with BOSD-related focal epilepsy who underwent both PET/MR examinations. Two blinded readers evaluated lesion detection and target-sulcus localization against a multidisciplinary reference standard. Visual scores, standardized uptake value ratios, and lesion-to-contralateral asymmetry indices were assessed from the sulcal bottom to the gyral crown. Localization rates and imaging metrics were compared using McNemar, Friedman, and Wilcoxon tests. Results Twenty-six participants (median age, 17.3 years [interquartile range (IQR), 10.5-27.6 years]; 17 male) were evaluated. Accurate target-sulcus localization was higher with 18 F-DPA-714 PET/MR than with 18 F-FDG PET/MR (22/26 [84.6%; 95% confidence interval (CI), 65.1%-95.6%] vs 12/26 [46.2%; 95% CI, 26.6%-66.6%]; adjusted P = 0.010) and MRI (22/26 [84.6%] vs 9/26 [34.6%; 95% CI, 17.2%-55.7%]; adjusted P &lt; 0.001). 18 F-DPA-714 uptake was greatest at the sulcal bottom and decreased toward the gyral crown. The 18 F-DPA-714 lesion asymmetry index was higher in FCD IIb (n = 4) than in FCD IIa (n = 7) (50.1% [IQR, 47.7%-56.5%] vs 23.2% [IQR, 12.9%-30.3%]; adjusted P = 0.048). Conclusion 18 F-DPA-714 PET/MR more accurately localized the responsible sulcus than 18 F-FDG PET/MR and MRI and showed fundus-centered uptake.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Paramagnetic and diamagnetic MRI markers of cognitive decline in an aged population explored at 7T.</title>
+      <link>https://doi.org/10.1002/dad2.70547</link>
+      <guid isPermaLink="false">doi:10.1002/dad2.70547</guid>
+      <description>Alzheimer's &amp; dementia (Amsterdam, Netherlands)
+
+INTRODUCTION: Magnetic resonance imaging (MRI) markers are important for early, non-invasive detection of cognitive decline in aging. Here, we used χ-separation paramagnetic and diamagnetic signals as surrogate markers for iron deposition and myelination, respectively, to explore the correlation between these MRI markers and cognition in the aged population. METHODS: Sixty-two healthy older adults were included in this study. Participants underwent 7T T1-weighted and susceptibility-weighted imaging, along with cognitive testing. Paramagnetic and diamagnetic maps were reconstructed using the χ-sep-Net-R2' pipeline. Voxel-wise and atlas-based analyses assessed correlations between susceptibility metrics and cognitive scores. RESULTS: Conventional Quantitative Susceptibility Mapping (QSM) showed negative correlations with cognition in temporal cortices, deep nuclei, and major fiber tracts. In addition, χ-separation revealed negative correlations between cognition and paramagnetic susceptibility in the hippocampus, amygdala, and putamen/pallidum, and positive correlations with diamagnetic susceptibility in major white matter tracts. DISCUSSION: χ-Separation may advance biological interpretability of biomarkers for cognitive aging, reflecting gray matter iron accumulation and white matter myelin loss.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>Gray-white matter coactivation patterns, cortical receptor correspondence and cross-tissue coordination in major depression</title>
       <link>https://doi.org/10.64898/2026.11.27.26369119</link>
       <guid isPermaLink="false">doi:10.64898/2026.11.27.26369119</guid>
@@ -144,6 +319,17 @@ Brain function depends on coordinated activity across gray matter (GM) and white
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
       <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Beyond an Initially Non-Diagnostic MRI: Electroclinical Evolution of HSV-1 Encephalitis: Case Report.</title>
+      <link>https://doi.org/10.1002/ccr3.74013</link>
+      <guid isPermaLink="false">doi:10.1002/ccr3.74013</guid>
+      <description>Clinical case reports
+
+Herpes simplex virus type 1 encephalitis (HSE) is a neurological emergency in which early recognition and antiviral therapy are essential, yet initial neuroimaging may be non-diagnostic. A 66-year-old woman presented with fever, headache, acute behavioral change, disorientation, memory impairment, and progressive language dysfunction. Initial cranial computed tomography showed no acute lesion, and brain magnetic resonance imaging (MRI) performed early in the course showed no acute encephalitic abnormality. Cerebrospinal fluid (CSF) demonstrated mild lymphocytic pleocytosis, and molecular testing detected HSV-1. Electroencephalography (EEG) showed diffuse delta-theta slowing, greater over the left hemisphere, with bilateral asymmetric lateralized periodic discharges (LPDs), left-predominant, without electrographic seizures. Repeat MRI 6 days after the initial study demonstrated right temporal and insular cortico-subcortical edema compatible with HSE. Intravenous acyclovir was continued, and levetiracetam was used during the acute neurological course. Treatment was complicated by acute kidney injury, which improved after hydration, renal monitoring, and antiviral dose adjustment. At discharge, mixed aphasia and other higher cortical deficits persisted. At follow-up, the family reported marked functional recovery and no recurrent involuntary movements, although slowed speech and intermittent word-finding difficulty remained. A follow-up EEG showed disappearance of LPDs and no epileptiform discharges or electrographic seizures, with residual left hemispheric theta slowing. This case illustrates the value of serial multimodal assessment in HSE when early structural imaging is unrevealing.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
     </item>
     <item>
       <title>Pubertal timing is associated with white matter microstructure and mental health during adolescence</title>
@@ -342,196 +528,6 @@ Objectives (1) To determine structural connectivity between paired brain regions
 
 来源未提供摘要。</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Structural Brain Changes Across the Adult Lifespan: A Volumetric and Cortical Morphometric MRI Study</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11591064/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11591064/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Background The adult human brain undergoes continuous structural remodeling, with age-related changes exhibiting marked regional heterogeneity. Quantifying these alterations across anatomical levels is fundamental for delineating physiological structural aging and for providing a reference against which pathological processes may be evaluated. This study aimed to characterize age-related structural brain alterations across the adult lifespan (21–96 years) in neurologically healthy individuals using an automated, multilevel morphometric approach, and to establish a quantitative reference framework for structural brain aging. Methods In this study, T1 weighted magnetic resonance images from 403 adults aged 21 to 96 years were analyzed using an automated brain mapping system. Volumetric measures of tissue components, brain regions, and cortical thickness were obtained, normalized to intracranial volume, and evaluated against age using linear regression models. Segmented regression was additionally applied to each measure to test whether age related change proceeded at a constant rate across adulthood. Results Increasing age was associated with reduced brain parenchymal, gray matter, and white matter volumes and increased cerebrospinal fluid volume. Volumetric decline was more pronounced in the cerebrum than the cerebellum. Among subcortical structures, the thalamus showed the strongest association with age. Cortical thickness decreased preferentially in insular, parietal, and frontal regions, with higher sensitivity observed in motor and premotor areas. Segmented analysis identified a change in the rate of volumetric decline for the whole brain, the cerebrum, cerebral white matter, the cerebellum and the hippocampus, whereas cortical thinning proceeded at an essentially constant rate throughout adulthood. Conclusions Structural changes accompanying brain aging show regionally differentiated patterns across tissue compartments and anatomical regions. These findings indicate that brain aging is characterized by regional differences in structural sensitivity, and in the age at which change becomes evident, rather than by a uniform process.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>MRI Features of Endometrial Hyperplasia With and Without Atypia and Early-Stage Endometrioid Carcinoma.</title>
-      <link>https://doi.org/10.1097/rct.0000000000001956</link>
-      <guid isPermaLink="false">doi:10.1097/rct.0000000000001956</guid>
-      <description>Journal of computer assisted tomography
-
-Objective This study aimed to evaluate magnetic resonance imaging (MRI) features of endometrial hyperplasia (EH) and stage IA endometrial endometrioid carcinoma (EEC), and to assess MRI findings for distinguishing EH from EEC and for differentiating endometrial hyperplasia without atypia (EHWA) from endometrial atypical hyperplasia (EAH). Methods A total of 304 patients were retrospectively reviewed, including 107 with histopathologically confirmed EH (45 EHWAs and 62 EAHs) and 197 with stage IA EEC, all of whom underwent MRI with diffusion-weighted imaging within 3 months before hysterectomy or biopsy/dilation and curettage. MRI findings were compared across groups. Results The frequencies of small intralesional cysts on T2-weighted (21% vs. 5%) and fat-suppressed contrast-enhanced T1-weighted (19% vs. 4%) images and intraluminal linear structures on T2-weighted (12% vs. 2%) and fat-suppressed contrast-enhanced T1-weighted (23% vs. 5%) images were higher in EH than in stage IA EEC, respectively (P&lt;0.01). Signal intensity ratios on T2-weighted (2.45±1.14 vs. 1.66±0.65) and fat-suppressed contrast-enhanced T1-weighted (0.97±0.27 vs. 0.81±0.22) images, and apparent diffusion coefficient (ADC) values (1.29±0.34 vs. 0.84±0.18×10-3 mm2/s) were higher in EH than in stage IA EEC, respectively (P&lt;0.01). When comparing EHWA and EAH, the frequencies of small intralesional cysts on T2-weighted images (31% vs. 13%) and ADC values (1.38±0.34 vs. 1.22±0.33×10-3 mm2/s) were higher in EHWA than in EAH, respectively (P&lt;0.05). Conclusions Several MRI features, particularly ADC values, T2-weighted signal characteristics, small intralesional cysts, and intraluminal linear structures, may aid differentiation of EH from stage IA EEC. Discrimination between EHWA and EAH was modest and requires validation.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Basal forebrain atrophy links short-latency afferent inhibition to cognition in Parkinson's disease.</title>
-      <link>https://doi.org/10.1093/brain/awag281</link>
-      <guid isPermaLink="false">doi:10.1093/brain/awag281</guid>
-      <description>Brain : a journal of neurology
-
-Cognitive impairment in Parkinson's disease is closely associated with degeneration of the cholinergic system, yet the precise structure-function relationships underlying this link remain incompletely characterized. Short-latency afferent inhibition (SAI) is a widely used neurophysiological marker of cholinergic circuit integrity, but its specific anatomical substrate and relationship to domain-specific cognitive decline are not fully elucidated. This study integrated neurophysiology, structural MRI and cognitive data to characterize the association between cholinergic basal forebrain (cBF) atrophy, SAI and cognitive performance in Parkinson's disease. In this cross-sectional study, we enrolled 119 patients with Parkinson's disease spanning the cognitive continuum from normal cognition to dementia (mean age 63.9 ± 9 years) and 32 healthy controls. All participants underwent assessment of SAI and multimodal MRI for automated volumetry of anterior and posterior basal forebrain subregions and substantia nigra free-water mapping. Cognitive status was classified using the Parkinson's Disease Cognitive Rating Scale (PD-CRS), yielding scores for global cognition and fronto-subcortical and posterior-cortical functions. Regression models and bootstrap mediation analysis were used to examine the SAI-cognition association and decompose it into components shared with and independent of the cBF volume. SAI was reduced in patients compared with controls. Within the PD group, after adjustment for clinically relevant covariates, SAI was significantly associated with PD-CRS total (β = -0.19, P = 0.013) and posterior-cortical scores (β = -0.44, P &lt; 0.001), but not with the fronto-subcortical score (β = -0.13, P = 0.103). A mediation analysis identified a significant indirect path from SAI to global cognition through the posterior cBF volume [indirect β = -0.071, 95% confidence interval (CI) (-0.158, -0.013); 42% of the total association], with the residual direct path no longer statistically significant after inclusion of the mediator (β = -0.083, P = 0.260). A significant indirect path through the posterior cBF was additionally observed for the posterior-cortical score [indirect β = -0.061, 95% CI (-0.127, -0.006); 15% of the total association], alongside a substantial residual direct effect (β = -0.36, P &lt; 0.001), consistent with SAI capturing aspects of the cholinergic system relevant to posterior-cortical performance beyond macroscopic cBF atrophy alone. These findings are consistent with SAI reflecting cholinergic circuit integrity linked to cBF structural status. The observed pattern of association, in which the posterior cBF volume captures a substantial proportion of the SAI-cognition covariance, positions SAI as a candidate functional marker for tracking cholinergic contributions to cognitive decline in Parkinson's disease, pending longitudinal validation.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Limbic circuit alterations in bipolar disorder.</title>
-      <link>https://doi.org/10.1080/19585969.2026.2732800</link>
-      <guid isPermaLink="false">doi:10.1080/19585969.2026.2732800</guid>
-      <description>Dialogues in clinical neuroscience
-
-Introduction This study investigated the spatial and temporal pattern of brain white matter (WM) alterations and their relationship with intrinsic brain activity in bipolar disorder (BD). Methods Multimodal magnetic resonance imaging (MRI) data were collected from 67 BD patients (during manic, depressive, or euthymic phases) and 125 healthy controls (HC) at baseline, and from a subsample of 33 BD patients (in a different illness phase) and 23 HC after follow-up. Analyses of diffusion MRI and resting-state functional MRI were performed to characterise fixel-based metrics in WM and their relationship with intrinsic brain activity in BD and HC, as well as across timepoints. Results BD exhibited a spatial pattern of WM alterations characterised by reductions in fibre density and/or bundle cross-section involving fornix and cingulum (major limbic pathways), alongside portions of other tracts, compared with HC. Reduced fibre density in the fornix was associated with intrinsic activity changes involving midbrain, thalamus, and connected fronto-temporal cortical areas within the default-mode network in BD. These alterations showed no significant changes over time or across illness phases. Conclusions These findings converge on limbic circuit alterations and suggest a relationship between structural abnormalities of the fornix and functional changes in intrinsic brain architecture in BD.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Cognition in 6-17-year-olds with Generalized and Focal Pharmaco-responsive Non-structural Epilepsies and its Correlates on Diffusion Tensor Imaging and Quantitative EEG: A Comparative Observational Study.</title>
-      <link>https://doi.org/10.1055/a-3001-7831</link>
-      <guid isPermaLink="false">doi:10.1055/a-3001-7831</guid>
-      <description>Neuropediatrics
-
-Abstract The study compares cognition and its correlates on diffusion tensor imaging (DTI) and quantitative electroencephalogram (qEEG) between generalized and focal pharmaco-responsive non-structural epilepsies and evaluates behavioral comorbidities. Abstract The study was conducted in a tertiary care teaching hospital in north India in 20 generalized and 30 focal pharmaco-responsive non-structural epilepsies in 6- to 17-year-olds. Cognition was tested using Wechsler Intelligence Scale for Children-IV (WISC-IV) and Stroop test and behavior was evaluated using Childhood Behavior Checklist (CBCL). All the cases underwent DTI and a subset underwent resting and task-based qEEG evaluation. Abstract Cognition scores were comparable between generalized and focal epilepsies; however, both showed significant impairment compared with historical controls. On DTI, fractional anisotropy of corpus callosum (body in focal and splenium in generalized) and cingulate cortex (in both) correlated significantly with cognition scores. On resting qEEG, cognition scores correlated negatively with absolute α, δ (focal epilepsy), β and θ powers (generalized epilepsy), and positively with α and δ powers (generalized epilepsy). Performance on task-based qEEG showed negative correlation with absolute delta power in both. Impaired CBCL scores were seen in 25% generalized and 16.7% focal epilepsies. Abstract Similar correlates on DTI and qEEG for generalized and focal epilepsies highlight the effect of network model of epilepsy on cognition. The negative correlation of α and β powers with WISC-IV and Stroop scores probably indicates an underlying anxious, tensed, and inattentive state leading to impaired performance in these tests. These cases should be routinely screened for behavioral comorbidities providing a therapeutic target for cognition.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>A staged microstructural mechanism of electroconvulsive therapy: disruption, potentiation, and rewiring.</title>
-      <link>https://doi.org/10.1038/s41380-026-03975-9</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03975-9</guid>
-      <description>Molecular psychiatry
-
-Electroconvulsive therapy (ECT) is among the most effective treatments in psychiatry, yet its mechanism remains elusive. We tested the Disrupt, Potentiate, and Rewire (DPR) hypothesis, a staged model in which transient disruption is followed by neuroplastic potentiation and network reorganization, using densely sampled longitudinal multishell diffusion MRI in individuals with depression receiving ECT and age- and sex-matched healthy controls. MRI was acquired 2 h before (TP1) and after (TP2) the first ECT session, 7-14 days after the last session (TP3), and 6 months later (TP4). Multicompartment diffusion metrics were used to characterize diffusion-signal changes putatively related to edema-related changes (free water), extracellular microstructural complexity (hindered diffusion), and gray matter neurite density as well as white matter microstructural integrity (restricted diffusion). Analyses of 141 MRI scans from 22 individuals with depression receiving ECT and 15 healthy controls revealed two complementary findings. First, ECT increased hindered diffusion and decreased free water, predominantly in right-lateralized gray matter regions, suggesting that the well-replicated gray matter volume expansion following ECT may be more consistent with neuroplastic remodeling than with edema. Second, clinical improvement was associated with increased white matter restricted diffusion, with the most extensive associations and strongest statistical support emerging during the TP2-TP3 interval, after an initial TP1-TP2 reduction. These findings provide in vivo human evidence that ECT engages a staged disruption-rewiring process, offering a unifying framework for understanding how ECT-induced perturbation may evolve into therapeutic brain reorganization.Clinical Trial Registration: NCT04348825.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>White matter profiling in semantic variants of frontotemporal dementia and primary progressive aphasia: Associations with cortical atrophy and clinical features.</title>
-      <link>https://doi.org/10.1016/j.nicl.2026.104095</link>
-      <guid isPermaLink="false">doi:10.1016/j.nicl.2026.104095</guid>
-      <description>NeuroImage. Clinical
-
-Focal neurodegeneration of the anterior temporal lobe (ATL) leads to a progressive breakdown of semantic knowledge manifesting as the semantic variants of primary progressive aphasia (svPPA) and frontotemporal dementia (sbvFTD), with clinical heterogeneity partly related to the degree of lateralization of cortical atrophy. A network-based framework suggests that white matter (WM) connectivity may reflect neurodegeneration across and within hemispheres. We investigated tract-specific WM damage in interhemispheric commissural pathways connecting the ATLs and intrahemispheric association pathways and examined its relationship with spatial distribution of cortical atrophy and clinical impairment. Forty-six individuals with ATL degeneration (28 svPPA, 18 sbvFTD) and 60 healthy controls underwent clinical assessment and multimodal brain MRI. Tract-specific fixel-based analysis was performed in commissural (anterior commissure, tapetum) and association (inferior longitudinal, uncinate, inferior fronto-occipital, arcuate fasciculi) pathways. Cortical atrophy was quantified using W-maps, and its spatial distribution was characterized with laterality and anterior-posterior indices. Reduced integrity of the anterior commissure was associated with lower cortical laterality indices, indicating more bilateral ATL atrophy. Degeneration of left-lateralized association tracts was associated with more diffuse intrahemispheric atrophy. Commissural involvement was associated with greater clinical severity and behavioral impairment. Association tract damage showed hemispheric specialization in relation to cognitive, behavioral, verbal and visual-emotional semantic deficits. These findings support a network-based model of neurodegeneration within the semantic variants of PPA and FTD in which disruption of distinct WM pathways relates to the spatial distribution of cortical degeneration and clinical heterogeneity. Longitudinal multimodal studies are needed to clarify the temporal dynamics of network neurodegeneration.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Disrupted event segmentation in amnestic mild cognitive impairment: Everyday memory and entorhinal correlates.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109629</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109629</guid>
-      <description>Neuropsychologia
-
-Event segmentation-the parsing of continuous experience into meaningful temporal units-supports everyday memory. Although prior research has examined event segmentation and memory in healthy aging and very mild dementia, it remains unclear whether explicit segmentation performance in neuropsychologically characterized amnestic mild cognitive impairment (aMCI) is differentially related to distinct components of episodic memory, including immediate and delayed memory for event gist and specific details, and how it relates to broader cognitive abilities and medial temporal lobe integrity. Healthy older adults (HOA) and individuals with aMCI viewed a naturalistic video, completed immediate memory tests, and performed explicit event segmentation during a second viewing. Structural MRI was available for a subset of participants. Compared with HOA, individuals with aMCI identified fewer event boundaries and showed lower agreement with a young-adult normative pattern. Segmentation agreement was associated with memory and working memory/executive composites in pooled analyses; within-group models were nonsignificant, and pooled associations may reflect group differences. After correction for multiple comparisons, lower segmentation agreement was associated with poorer one-day delayed detail recall in the aMCI group. Both groups showed better recognition of non-boundary than boundary objects, and better temporal order memory for across-event than within-event pairs. In the MRI subset, greater left entorhinal cortical thickness was associated with higher segmentation agreement, whereas hippocampal volume and parahippocampal cortical thickness were not. These findings identify altered explicit segmentation performance in aMCI and associations with broader cognitive functioning, delayed memory for event details, and entorhinal cortical integrity, although their causal organization remains unresolved.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Superior frontal and precentral atlas label contact and naturalistic saccade amplitude across geometric estimators.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122371</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122371</guid>
-      <description>NeuroImage
-
-We explored whether MRI-derived geometry near the superior frontal-precentral sulcal junction differs between hemispheres and relates to naturalistic saccade amplitude. Structural MRI was available for 38 adults, and 37 had usable eye tracking during movie viewing. We compared two measurements of contact between atlas-defined sulcal regions: the length of their reconstructed shared border and the summed lengths of mesh edges that cross between them. The primary reconstructed-border measure did not provide statistically significant evidence of hemispheric asymmetry or an association with saccade amplitude after correction for the two principal tests. The amplitude estimate was negative (Spearman ρ = -.336; unadjusted bootstrap 95% confidence interval -.566 to -.045; Holm-adjusted P = .084). The crossing-edge measure showed a stronger association, but represents a different geometric quantity. Additional analyses examined mesh resolution, normalization, eye-tracking processing, movie segment, recording quality, anatomical comparison regions, and other saccade characteristics. The additional kinematic associations were nonsignificant after correction. Estimates depended on measurement choices, and regional specificity was not established. The primary analysis therefore did not establish an association between the reconstructed anatomical measure and naturalistic saccade amplitude. This exploratory study illustrates how the definition of an MRI-derived measure can affect brain-behavior results. A nonsignificant result does not demonstrate the absence of an association. Independent anatomical validation and replication with participant-specific functional localization are needed.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>A novel anatomo-functional aphasia screening (D-AFAS) for patients with left-hemispheric brain lesions.</title>
-      <link>https://doi.org/10.1016/j.bandl.2026.105864</link>
-      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105864</guid>
-      <description>Brain and language
-
-Language arises from distributed cortical regions interconnected by white-matter pathways. We aimed to develop an anatomo-functional language assessment for perioperative clinical evaluation. The Dresden Anatomo-Functional Aphasia Screening (D-AFAS) is a time-efficient language assessment comprising 43 subtests that was assessed in 79 patients with left-hemispheric lesions involving the language network. Subtest performance was analyzed in relation to cortical lobe involvement and disruption of major language-related white-matter tracts using diffusion tensor imaging tractography. Primarily expressive subtests such as phonemic fluency, tongue twisters, nonword spelling, and working memory sequences were most vulnerable, whereas predominantly receptive subtests such as phonological and semantic judgment, picture recognition, and word reading were relatively preserved. At the tract level, the lowest AFAS total scores were observed with involvement of the arcuate fasciculus and inferior fronto-occipital fasciculus. Inferior and middle longitudinal fasciculi showed intermediate effects with selective disorders in naming, semantic-driven tasks and reading. The uncinate fasciculus and frontal aslant tract were associated with more selective deficits like reduced performance in speech initiation and sentence construction in FAT- and unique-naming disorders in UF-involvement. Parietal and insular lesion involvement was linked to greater overall language impairment than frontal or temporal lesions. Comparing all multimodal subtests, linear regression analyses demonstrated strongest associations between AFAS total score and picture description and picture naming. Overall, these findings emphasize the dominant contribution of major white-matter pathways to language function and support the D-AFAS as a structured framework for perioperative network-level language assessment.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Distributed atrophy patterns link seizures, corticosteroids, and cognition in adults with primary brain tumors.</title>
-      <link>https://doi.org/10.1007/s11060-026-05853-4</link>
-      <guid isPermaLink="false">doi:10.1007/s11060-026-05853-4</guid>
-      <description>Journal of neuro-oncology
-
-Purpose Primary brain tumors are associated with widespread neuropathology, extending beyond the lesion itself and reflecting the broader impact of disease and treatment-related burden, but distributed structural injury is difficult to quantify across heterogeneous samples. We applied normative modeling to characterize these impacts, capturing how individual regional brain structure deviates from expectations on an individual basis across the adult lifespan in patients with primary brain tumors. Methods We studied 90 adults with primary brain tumors. Cortical thickness and subcortical volumes were converted to age- and sex-adjusted z-scores using CentileBrain normative models after manual censoring of tumor, edema, and resection cavities. Cortical and subcortical burden indices were derived as the sum of regions with z &lt; - 1. We related burden indices to clinical variables, lesion size, seizure history, anti-seizure medication, and corticosteroids, as well as to neuropsychological domain composite scores, with multivariable and hierarchical models accounting for age, sex, and lesion size. Results Cortical burden was higher in patients with larger tumors, seizure history, and corticosteroid use. After age, sex, and lesion size adjustment, steroids remained associated with cortical burden. Greater cortical burden was associated with poorer processing speed and language, while greater subcortical burden was associated with poorer motor performance. Conclusion Pre-radiotherapy normative burden in non-lesional tissue captures clinically linked distributed atrophy in adults with primary brain tumors. Lesion size and corticosteroid exposure were the most robust clinical correlates of cortical burden, likely indexing not only drug effects, but also greater disease- and edema-related burden that is not fully captured by lesion size or tumor grade. Domain-specific cognitive associations support burden as a candidate marker of structural and functional vulnerability entering radiotherapy. Clinical trial number Not applicable.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Associations of DTI-ALPS with structural network topology and cognition across white matter hyperintensity severity</title>
-      <link>https://europepmc.org/article/PMC/PMC13798011</link>
-      <guid isPermaLink="false">PMC:PMC13798011</guid>
-      <description>Frontiers in aging neuroscience
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Associations of white matter microstructural damage with both cross-sectional and longitudinal cognitive decline in cerebral amyloid angiopathy and non-CAA mild cognitive impairment</title>
-      <link>https://europepmc.org/article/PMC/PMC13796335</link>
-      <guid isPermaLink="false">PMC:PMC13796335</guid>
-      <description>Frontiers in aging neuroscience
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Reciprocal 16p11.2 Copy Number Variants Differentially Alter Regional Brain Anatomy and Allometric Scaling</title>
-      <link>https://doi.org/10.64898/2026.11.24.768986</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.24.768986</guid>
-      <description>[预印本] bioRxiv
-
-Reciprocal 16p11.2 copy-number variants (CNVs) confer substantial risk for neuropsychiatric disorders and produce opposing effects on brain size, with larger brain volume in deletion carriers and smaller volume in duplication carriers. Regional alterations broadly parallel this global phenotype, but because regional brain measures scale nonlinearly with brain size, it remains unclear whether regional differences reflect expected consequences of altered brain size, regional anatomy disproportionate to brain size, or fundamental alterations in allometric scaling. We analyzed 285 imaging sessions from 235 participants (49 deletion, 59 duplications, 127 controls) using log-log allometric models to distinguish these possibilities. Brain-size adjustment revealed widespread cortical disproportion in both CNVs, with predominantly reciprocal effects driven by surface area rather than cortical thickness, whereas subcortical structures showed convergent reductions disproportionate to brain size. Strikingly, examining genotype-specific scaling exponents revealed distinct allometric patterns between the CNVs. In duplication, regional differences predominantly reflected fixed shifts relative to brain size. In deletion, by contrast, regional differences more frequently varied with brain size, with substantial exponent deviations affecting 32% of disproportionate cortical regions compared with 12% in duplication. Thus, reciprocal 16p11.2 dosage does not simply shift regional anatomy in opposite directions: duplication largely preserves the normally conserved scaling of regional anatomy with brain size, whereas deletion more extensively disrupts it.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Functional and Neurotransmitter Organization of Cortical Gray Matter Remodeling During Pregnancy</title>
-      <link>https://doi.org/10.64898/2026.11.24.768907</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.24.768907</guid>
-      <description>[预印本] bioRxiv
-
-Pregnancy is a period of profound neuroplasticity, marked by widespread, spatially heterogeneous reductions in cortical gray matter volume (GMV). Yet, whether this remodeling affects cognition is unclear: subjective memory complaints are common during pregnancy, but objective findings are mixed. Using densely sampled longitudinal magnetic resonance imaging (MRI) across pregnancy, we examined whether gestational GMV change corresponds spatially with normative maps of cognitive function and neurotransmitter receptors. We analyzed 19 T1-weighted MRI sessions of 1 healthy primiparous woman spanning preconception to 36 weeks gestational age. The GMV change map was annotated using 10 cognitive domain maps comprised of 115 Neurosynth terms and 16 positron emission tomography receptor and transporter maps from healthy adults, using dominance analysis and partial least squares (PLS) analysis with spin tests to account for spatial autocorrelation. Total cortical GMV declined by 4.24%. The 10 cognitive domains accounted for significant spatial variation in GMV change (R 2 adj = 0.16; spin P = .03), with learning and memory (37.7%) and action (27.3%) accounting for the largest shares of explained variance. PLS revealed a shared spatial axis in which learning and memory were associated with smaller GMV reductions while action was associated with greater reductions (spin P = .046). The receptor and transporter maps also accounted for significant spatial variation (R 2 adj = 0.22; spin P = .02). PLS identified a significant neurochemical pattern (spin P = .009), with greater GMV reductions in regions rich in cholinergic (VAChT) and noradrenergic (NET) markers and smaller reductions in regions rich in serotonergic, GABA A , and muscarinic M1 receptors. This receptor-derived pattern was positively associated with social function and negatively associated with action. Together, these findings provide new evidence that pregnancy-related GMV remodeling is organized along functional and neurotransmitter receptor axes, suggesting that maternal brain plasticity is a targeted process that may support selective cognitive adaptation.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Microstructural Analysis of Language Pathways’ Development in Term Neonates</title>
-      <link>https://doi.org/10.64898/2026.11.23.767641</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.23.767641</guid>
-      <description>[预印本] bioRxiv
-
-Understanding the early development of language pathways is essential for elucidating how neonatal brain organization supports the acquisition of linguistic skills. In this study, we investigated microstructural changes in term human neonates scanned at postmenstrual ages (PMA) of 37 to 44 weeks. Using diffusion MRI data from 310 healthy infants in the developing Human Connectome Project, we employed q-space diffeomorphic reconstruction to map major language tracts involved in language processing. Fractional anisotropy, mean diffusivity, and other diffusion-based biomarkers were quantified in pathways such as the arcuate fasciculus, extreme capsule, and inferior fronto-occipital fasciculus. Our results revealed significant weekly differences in microstructural integrity across these tracts, with particularly robust age-related reductions in mean and radial diffusivity. In addition, we observed leftward asymmetries in multiple language pathways, suggesting that hemispheric specialization emerges by this early postnatal stage. Although PMA at scan predicted the most pronounced shifts in diffusion metrics, sex showed minimal impact on developmental trajectories. These findings highlight the rapid and tract-specific organization of language-relevant connections during the first weeks of life, providing normative data against which atypical patterns can be evaluated. More broadly, this work offers new insights into the foundation of language circuitry in neonates, informing future studies of neurodevelopmental disorders and potential early-life interventions.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Socioeconomic disadvantage alters developmental patterning during fetal cortical maturation: evidence from structural covariance network analysis</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11619442/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11619442/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Socioeconomic disadvantage is associated with differences in child neurodevelopment that are detectable in utero. Existing fetal imaging work characterizes these differences in terms of tissue volumetry. However, fetal brain development also hinges on tightly regulated spatiotemporal patterning which, if disrupted, can alter long-term neurodevelopment. A cohort of 213 typically developing fetuses underwent fetal brain MRI between 20 and 38 gestational weeks. Cortical thickness was estimated across 78 regions and used to construct structural covariance networks within overlapping gestational windows. We used the Child Opportunity Index (3.0) as a measure of socioeconomic disadvantage. Population-wide development was characterized by significant gestational age-related decline in global density (β = −0.038, p = 0.002) and global synchrony (β = −0.022, p = 0.001). Nodal degree distribution broadened from leptokurtic to platykurtic, consistent with a transition from globally synchronized to segregated and localized growth. The Low COI group showed an attenuated decline (adj R² = 0.21) and a greater dispersion around the fitted model than the High COI group (adj R² = 0.54) in global density. Low COI fetuses showed delayed emergence of architectural hubs, spatially restricted to primary sensory and motor cortical regions alongside slower cortical thickness accrual in seven hub regions. Socioeconomic disadvantage is associated with the synchrony and spatial organization of cortical maturation in-utero.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Within-person ovarian hormone variation and structural connectome topology: a three-visit diffusion MRI study</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11528524/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11528524/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Ovarian hormone variation has been associated with brain tissue measurements, but whether it accompanies changes in global structural network topology remains uncertain. We analysed 22 naturally cycling participants from OpenNeuro ds005360, with serum measurements and diffusion magnetic resonance imaging during menses, estimated ovulation and the mid-luteal phase. Longitudinal anatomical processing, anatomically constrained tractography and SIFT2 weighting yielded 66 connectomes with 84 nodes. Four primary mixed models tested within-person estradiol (E2) or progesterone (P4) associations with total-weight-normalized global efficiency and modularity Q, adjusting for participant-average hormone concentration, visit order and motion. No association survived four-test false-discovery-rate correction. The largest estimate was negative for E2–efficiency (standardized β = −0.132; 95% confidence interval − 0.258 to − 0.006; p = 0.0398; q = 0.159). Its participant-cluster bootstrap interval excluded zero, but permutation q = 0.111 also exceeded the corrected threshold. The negative direction persisted across participant omissions and alternative graph definitions, but 9 of 22 omissions gave p ≥ 0.05. Secondary global, nodal and connected-edge analyses yielded no corrected discovery. These findings provide no multiplicity-corrected evidence of a hormone association with the tested global topology measures. They do not establish structural invariance. The E2–efficiency direction warrants independent evaluation with larger samples and denser longitudinal measurements.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
   </channel>
