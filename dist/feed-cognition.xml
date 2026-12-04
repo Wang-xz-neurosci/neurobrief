@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:05:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:59:22 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Efficacy of BCI-based interventions for post-stroke cognitive impairment: a systematic review with quantitative synthesis of recent randomized controlled trials (2021–2026)</title>
+      <link>https://europepmc.org/article/PMC/PMC13830046</link>
+      <guid isPermaLink="false">PMC:PMC13830046</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
     <item>
       <title>Entorhinal grid-like coding during auditory-only navigation in a pitch-duration space.</title>
       <link>https://doi.org/10.1523/jneurosci.0960-25.2026</link>
@@ -18,6 +28,26 @@ Grid-like signals in human entorhinal cortex are well established during real-wo
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Rhythmic brain-behavior coupling in the visuo-motor system: theta-band coherence links saccades and oculomotor brain regions.</title>
+      <link>https://doi.org/10.1038/s42003-026-11340-3</link>
+      <guid isPermaLink="false">doi:10.1038/s42003-026-11340-3</guid>
+      <description>Communications biology
+
+To ensure stable visual perception, the brain requires sensorimotor integration. A proposed top-down predictive model for this integration is the internal forward model, previously suggested to operate rhythmically in the theta frequency band. This study examined how rhythmic brain activity coordinates with eye movements during smooth pursuit. We recorded magnetoencephalography and eye movement data from 22 participants performing a continuous smooth pursuit task. Saccades showed a preferred intersaccadic interval of 150-300 ms, corresponding to the theta band. Coherence analyses revealed significant coupling between eye-movement related measures and cortical activity in key oculomotor regions. Lateralization varied by eye movement direction. The networks identified by our coherence analysis correspond to those reported in fMRI studies. Our findings show delta-band stimulus-driven cortical activity in sensorimotor areas and saccade-related theta coherence between eye velocity and activity in V5 or parietal areas. Eye velocity showed alpha-band coherence with brain activity in visual areas, potentially optimizing neural excitability and perception. Together, these results indicate a rhythmic top-down regulation of saccades during pursuit, linked to theta activity in posterior oculomotor hubs.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Maps, models and mechanisms of transmodal association hubs in the mammalian cortex.</title>
+      <link>https://doi.org/10.1038/s41593-026-02507-6</link>
+      <guid isPermaLink="false">doi:10.1038/s41593-026-02507-6</guid>
+      <description>Nature neuroscience
+
+Connectivity hubs of the human brain are largely concentrated within the transmodal association cortex, where they exert a major influence on function by supporting coordinated dynamics and integrative processing. These transmodal cortical association hubs (TCAHs) have expanded dramatically in size through both ontogeny and phylogeny, implicating them in the emergence of uniquely human cognitive capacities; however, the specific mechanisms underlying their development and evolution remain poorly understood. Here, we review approaches for mapping TCAHs, models of their evolutionary origins and the candidate developmental mechanisms through which they arise. We propose that prolonged postnatal neurodevelopment in larger-brained species interacts with conserved areal patterning mechanisms to amplify differences in the maturational timing of the sensory and association cortices. These regional developmental heterochronicities drive the relative expansion of TCAHs and give rise to their characteristic structural and functional properties. Extending postnatal maturation thus provides a scalable developmental mechanism for regulating the balance of cortical resources devoted to unimodal or multimodal processing over the course of evolution.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
     </item>
     <item>
       <title>Spatial-Tactile lnterhemispheric Transfer and Task Complexity in Agenesis of the Corpus Callosum.</title>
@@ -346,6 +376,17 @@ Background Understanding the architecture of early vigilance states across ontog
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Compensatory Striatal Dopamine Release in Response to Set-Shift Relates to Abnormal Network Hemodynamics in Early Parkinson's Disease.</title>
+      <link>https://doi.org/10.1002/hbm.70700</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70700</guid>
+      <description>Human brain mapping
+
+Cortico-striatal circuits of the brain are dependent on the efficient release of dopamine within the striatum to assist with complex functions including motor performance, cognition, and reward processing. Diseases and disorders with alterations to striatal dopamine therefore exhibit symptoms related to downstream changes in cortical function. Focusing on early Parkinson's disease (PD), we examined alterations in striatal dopamine release using dynamic [11C]raclopride PET and corresponding alterations in whole-brain network hemodynamics using simultaneously acquired fMRI with Constrained Principal Component Analysis, while 13 PD subjects and 13 healthy controls performed the Wisconsin Card Sorting Test (WCST). Unimodal findings for dopamine release showed that PD subjects exhibited relatively elevated dopamine release in their less-affected putamen compared to healthy controls, interpreted as a compensatory response to loss of dopamine in their more-affected side. For fMRI, unimodal results showed alterations to hemodynamic responses of executive, motor, and external attention networks in PD, most notably reduced engagement of the re-evaluation network. We then assessed covariance among the PET, fMRI, and task performance metrics using multi-block partial least squares (PLS). Highly significant components were extracted for both the WCST "shift" condition ( p = 0.0011 ) and the WCST "solved" condition ( p &lt; 0.0001 ). In both conditions, the elevated dopamine release in the less-affected striatum in PD covaried strongly with abnormalities in network hemodynamics: for the cognitively demanding "shift" condition, executive networks showed weaker activations that negatively correlated with PD subject MoCA scores ( R 2 = 0.733 ), while in the "solved" condition, the executive network remained over-active and the motor network activated abnormally in PD, correlating with UPDRS III scores ( R 2 = 0.625 ). Interestingly, despite robust brain imaging abnormalities, 10 of 13 PD subjects performed similarly to healthy controls on WCST task metrics. This may indicate preserved outward cognitive function during task performance in early PD, possibly reflecting sufficient compensatory dopamine release in non-motor circuits.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>A Data-Driven Method to Map the Functional Organisation of Human Brain White Matter.</title>
       <link>https://doi.org/10.1002/hbm.70697</link>
       <guid isPermaLink="false">doi:10.1002/hbm.70697</guid>
@@ -492,49 +533,6 @@ The roles of non-callosal interhemispheric tracts remain poorly understood. This
       <category>语言与脑</category>
       <category>其他认知与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Early detection of drug-resistant epilepsy via multi-domain EEG fusion with prefrontal candidate biomarkers</title>
-      <link>https://europepmc.org/article/PMC/PMC13811950</link>
-      <guid isPermaLink="false">PMC:PMC13811950</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The Neurobiology of Hopelessness: A Systematic Review.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107123</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107123</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Hopelessness is a key correlate of and precursor for depression and suicide risk. Understanding its neurobiological underpinnings may thus provide important avenues for both prevention and treatment of at-risk individuals. This systematic review evaluated neurobiological correlates of hopelessness across psychiatric and non-psychiatric samples. Results of the systematic review included 129 articles; key findings linked hopelessness to alterations in blood pressure, inflammation, stress responsivity, and neural correlates of emotion and reward processing, highlighting the broad, systemic correlates of hopeless thoughts. However, the specific mechanisms of hopelessness remain elusive, in part due to discrepancies in participant samples, study design, and assessment methods, a major limitation of this research literature. A critical need thus exists for systematic longitudinal research using hopelessness-specific assessments and neural probes to isolate neurobiological signatures. Such an approach could identify promising targets for early identification and prevention efforts for those individuals at risk for depression and suicide.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>What Have We Learned from fMRI Meta-Analyses of Episodic Memory Encoding? Five Broad Principles.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107121</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107121</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Over the past two decades, fMRI meta-analyses have refined our understanding of the neural mechanisms underlying episodic memory encoding. However, the broader conceptual insights from this literature have yet to be synthesized. This review integrates these meta-analytic findings, from which five broad principles emerge. First, successful encoding recruits task-dependent neural systems that reflect the cognitive operations required by the task rather than a single, fixed encoding network. Second, moment-to-moment shifts between task-related and task-unrelated processing may shape encoding outcomes, giving rise to strong memory, weak memory, or encoding failure. Third, goal-directed and stimulus-driven encoding recruit partly distinct neural systems, with the former primarily engaging cortical systems supporting task-relevant processing and the latter more strongly engaging limbic regions, including the hippocampus. Fourth, novelty may broadly influence encoding-related activity, as suggested by the extensive spatial overlap between subsequent memory effects and repetition suppression. Fifth, hippocampal engagement may vary along the anterior-posterior axis with task demands, with semantic processing preferentially engaging anterior regions and perceptual or visuospatial processing preferentially engaging posterior regions. Together, these principles characterize episodic encoding as a flexible, distributed, and dynamically regulated process shaped by task demands, attentional state, and the significance and novelty of information.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>A dual-engine model of maladaptive daydreaming in ADHD: A convergent dopaminergic and attentional co-regulation loop.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107120</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107120</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-The frequent co-occurrence of ADHD and Maladaptive Daydreaming (MD) presents a clinical paradox. Current frameworks treat them as distinct comorbid entities or assume linear causality, leaving the overlap unexplained. We introduce the Dual-Engine Model, which conceptualises MD not as a passive symptom but as a hypothesised compensatory co-regulation loop within the frontostriatal network. We posit that during low-stimulation phases, the ADHD brain experiences the convergence of a dopaminergic engine (a tonic dopaminergic deficit contributing to task-evoked dysphoria) and an attentional engine (an attentional overflow arising from prefrontal inhibition failure and Default Mode Network activation). To offset this understimulation, the system may capture task-unrelated thoughts to scaffold narrative scenarios. Under a proposed striatal source blindness, this self-generated activity is hypothesised to engage the reward prediction error mechanism, which may increase dopamine release and transiently offset the deficit. We grade each link of the proposed chain by its evidential status and propose ethically feasible tests of this attentional-to-dopaminergic recycling hypothesis, combining dynamic causal modelling, [11 C]raclopride PET and a methylphenidate challenge. If supported, the model would shift clinical focus from behavioural suppression toward stabilisation of the underlying deficit.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
     </item>
   </channel>
 </rss>

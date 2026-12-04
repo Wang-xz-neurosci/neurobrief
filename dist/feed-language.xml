@@ -5,9 +5,29 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:05:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:59:22 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Single‑cell RNA sequencing reveals microglial remodelling associated with the GLP‑1 receptor agonist exendin‑4 in noise‑induced tinnitus.</title>
+      <link>https://doi.org/10.3892/ijmm.2026.6069</link>
+      <guid isPermaLink="false">doi:10.3892/ijmm.2026.6069</guid>
+      <description>International journal of molecular medicine
+
+Glucagon‑like peptide‑1 receptor (GLP‑1R) agonists have emerged as potential modulators of neuroinflammation and neuronal resilience in the central nervous system, but their effects on noise‑induced central auditory dysfunction remain poorly understood. The present study investigated whether exendin‑4 (EX‑4), a GLP‑1R agonist, promotes recovery from noise‑induced tinnitus‑like behaviour by remodelling the immune‑neural microenvironment of the primary auditory cortex (A1). Male Sprague‑Dawley rats were exposed to 16‑kHz narrowband noise at 100 dB sound pressure level for 4 h/day for 7 consecutive days and received EX‑4 (1 nmol/kg, intraperitoneally) or saline immediately after each exposure. Longitudinal auditory brainstem response, prepulse inhibition, and gap prepulse inhibition assessments of the acoustic startle reflex were integrated with single‑cell RNA sequencing of A1, histological and protein analyses, and complementary rat microglial and microglia‑neuron Transwell experiments. EX‑4 accelerated auditory threshold recovery and improved Gap Prepulse Inhibition of the Acoustic Startle Reflex (GPIAS) performance without significant changes in prepulse inhibition, supporting an improvement in tinnitus‑like behaviour. Single‑cell analysis revealed EX‑4‑associated microglial‑state remodelling, increased interleukin‑33 (Il33) expression, reduced microglial NLR family pyrin domain‑containing 3 (Nlrp3) expression, and neuronal transcriptional changes accompanied by increased brain‑derived neurotrophic factor (Bdnf) expression. In A1, EX‑4 reduced NLRP3‑associated microglial inflammation and apoptosis‑ and pyroptosis‑associated injury signals, while increasing IL‑33‑positive microglia and enhancing BDNF and nerve growth factor (NGF) expression. In vitro, EX‑4 suppressed inflammatory and cell‑death‑associated responses in rat microglia and increased neuronal nuclei (NeuN) and BDNF positivity in neurons while reducing cleaved caspase‑3 and terminal deoxynucleotidyl transferase dUTP nick‑end labeling (TUNEL) signals. IL‑33 neutralisation attenuated these effects. These findings extend the neuroprotective and immunomodulatory actions of GLP‑1R agonism to noise‑induced central auditory pathology and identify coordinated suppression of inflammatory injury and enhancement of neurotrophic support, with IL‑33 emerging as a candidate mediator of protective microglia‑neuron communication.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Assessing the relative impact of grasp type and object properties on activity in the inferior frontal gyrus during a grasping task</title>
+      <link>https://europepmc.org/article/PMC/PMC13830615</link>
+      <guid isPermaLink="false">PMC:PMC13830615</guid>
+      <description>Frontiers in neuroscience
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
     <item>
       <title>Dissociated neural tracking of visual and linguistic features during sign language processing</title>
       <link>https://doi.org/10.64898/2026.12.02.770002</link>
@@ -17,6 +37,17 @@
 In the present study, we investigated neural entrainment to continuous French Sign Language (LSF) using EEG, testing whether neural tracking reflects linguistic processing beyond visual motion. Deaf signers and hearing non-signers viewed forward and backward LSF videos. We extracted global motion features based on luminance changes across video frames, as well as linguistic annotations (sign onsets), and modelled neural responses using Temporal Response Functions. The full model including visual and linguistic features revealed a main effect of condition and a group by video interaction, with higher prediction accuracy for forward videos in signers only. Crucially, adding linguistic features significantly improved model performance: correlation gain was greater for deaf signers in the forward video condition than for all other conditions, especially in frontal regions. Finally, feature weights in the TRF model allowed characterization of the temporal dynamics for each feature. No group differences emerged in the temporal profiles of the visual features alone. Analysis of sign onsets, however, showed enhanced neural responses in signers, with greater negativity between 66-500 ms, mirroring previous findings in the ERP sign language literature. These findings indicate that neural tracking of sign language is dependent on knowledge of the language and driven by linguistic structure above and beyond low-level visual dynamics.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Dual Transition Organization of EEG Microstate Dynamics During Naturalistic Emotion Processing.</title>
+      <link>https://doi.org/10.34133/cbsystems.0738</link>
+      <guid isPermaLink="false">doi:10.34133/cbsystems.0738</guid>
+      <description>Cyborg and bionic systems (Washington, D.C.)
+
+Emotional experience unfolds continuously in naturalistic environments, yet how neural activity is temporally organized during sustained emotion processing remains unclear. We addressed this question using electroencephalography microstate (MS) analysis and a hierarchical transition-syntax framework to characterize emotion-shared (ES) and emotion-differentiated (ED) transition organization and its recurrent expression in local state sequences, extending beyond isolated directed state-to-state transitions. In healthy participants viewing sadness- and happiness-inducing movies, MS dynamics revealed a dual organization comprising a conserved ES scaffold and distinct ED organizations. The ES scaffold was centered on a hub-like MS associated with early visual-perceptual encoding. The sadness-related ED organization featured a recurrent MS A→C→D→A loop linking states associated with cognitive monitoring, higher-order visual interpretation, and early visual-perceptual encoding, whereas the happiness-related organization centered on a reciprocal MS E↔F core linking social-affective mentalizing and executive control, embedded within broader ordered sequences involving perceptual-attentional states MS B and MS D. MS transition representations tracked dynamic fluctuations in subjective valence and supported reproducible emotion discrimination in an independent dataset. An exploratory major depressive disorder extension revealed modest preliminary associations between pretreatment resting-state expression of the sadness-related, but not happiness-related, ED organization and clinical outcomes. Together, these findings support MS transition organization as an informative framework for affective neurodynamics, highlighting how MS configurations are coordinated into shared and emotion-specific architectures as experience unfolds and motivating potential avenues for future research across affective and clinical neuroscience.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Disrupted time-varying brain functional connectivity contributes to clinical disability and cognitive dysfunction in pediatric multiple sclerosis.</title>
@@ -383,20 +414,20 @@ An enhancement of an early brain signal in response to novel word forms has been
       <category>语言与脑</category>
     </item>
     <item>
-      <title>Predicting pediatric stroke outcomes using adult lesion-symptom models</title>
+      <title>Predicting pediatric stroke outcomes using adult lesion-symptom models.</title>
       <link>https://doi.org/10.64898/2026.11.25.26368989</link>
       <guid isPermaLink="false">doi:10.64898/2026.11.25.26368989</guid>
-      <description>[预印本] medRxiv
+      <description>[预印本] medRxiv : the preprint server for health sciences
 
 Lesion location is a key predictor of post-stroke outcomes in adults, but its relevance for predicting childhood stroke outcomes is unclear. Recent developmental neuroscience work suggests that the gross spatial organization of large-scale brain systems may be generally conserved across development, raising the possibility that damage to common anatomical substrates might underlie chronic domain-level impairments after both adult-onset and childhood stroke. If so, then it should be possible to leverage adult lesion-symptom relationships to predict chronic childhood stroke outcomes. We tested the hypothesis that lesion-symptom models trained to predict sensorimotor and language impairments in patients with adult-onset brain lesions can be translated to predict chronic sensorimotor and language outcomes after childhood stroke. We trained multivariate lesion-symptom models to predict sensorimotor (Grooved Peg-Board Test: N =463; median age=53.6, IQR=17.9 years) and language (Token Test: N =379; median age=53.2, IQR=19.4 years) impairments in patients with adult-onset brain lesions. We applied the trained models to lesion segmentations from childhood stroke survivors enrolled in the SCOUTS Study ( N =469; median age=9.3, IQR=11.0 years), resulting in outcome predictions that we compared against chronic (6+ month) measures of sensorimotor and language impairment derived from the Pediatric Stroke Outcome Measure and the Recurrence and Recovery Questionnaire. The adult lesion-symptom models generated outcome predictions that robustly correlated with pediatric impairment scores (sensorimotor: rho=0.43; language: rho=0.42; P FWE &lt;0.001), enabled classification of pediatric impairment status (both AUC=0.76; P FWE =0.004), and afforded unique predictive power in multivariable pediatric outcome models (sensorimotor: adjusted OR=3.6, 95% CI=2.4-5.2; language: adjusted OR=3.0, 95% CI=1.67-5.30). Lesion-symptom models trained using pediatric lesion and outcome data captured robust lesion-symptom relationships (both rho cv =0.40, P &lt;0.001), but yielded no advantage over the adult model predictions when compared directly via cross-validation in the pediatric cohort. Further, the adult and pediatric models made similar predictions when applied to the same lesion data even after adjusting for common effects of lesion size and laterality, suggesting a general convergence towards common anatomical signals present in both children and adults. Lesion-symptom models trained in patients with adult-onset brain lesions can be translated across outcome measures and developmental stages to predict chronic sensorimotor and language impairments after childhood stroke. These results establish lesion location as an important predictor of childhood stroke outcomes, demonstrate the feasibility of translating adult lesion-symptom models for chronic outcome prediction in children, and support the broader conclusion that the critical anatomy underlying post-stroke sensorimotor and language impairments may be generally conserved across development.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
     <item>
-      <title>Effects of age and lesion characteristics on chronic outcomes after childhood stroke: a large-scale study of 469 childhood stroke survivors</title>
+      <title>Effects of age and lesion characteristics on chronic outcomes after childhood stroke: a large-scale study of 469 childhood stroke survivors.</title>
       <link>https://doi.org/10.64898/2026.11.25.26368974</link>
       <guid isPermaLink="false">doi:10.64898/2026.11.25.26368974</guid>
-      <description>[预印本] medRxiv
+      <description>[预印本] medRxiv : the preprint server for health sciences
 
 The effects of stroke on the developing brain are thought to depend on age at stroke onset, but the nature of this relationship is unclear. While it has been suggested that younger age at stroke onset might facilitate recovery, there is also evidence that critical developmental periods in early childhood confer increased vulnerability to injury. Associations between age at stroke onset and childhood stroke outcomes are mixed and often inconsistent, and the roles of lesion factors such as size, laterality and location are poorly understood. We investigated how age and lesion factors relate to chronic (6+ months post-onset) sensorimotor, expressive language, receptive language, and cognitive/behavioral impairments in 469 childhood stroke survivors enrolled in the SCOUTS study (median age at stroke=9.3 years; 57% male). We used ordinal logistic regression models to characterize associations between outcomes and age at stroke onset, left and right hemispheric lesion volumes, and years to chronic assessment, and we used voxel-based lesion-symptom correlations to evaluate associations with lesion location. We also tested whether age at stroke onset moderates relationships between lesion factors and chronic outcomes. When considered in isolation, younger age at stroke onset was significantly associated with worse outcomes across all domains, but in multivariable models, statistically significant associations were observed only for language outcomes. Larger lesion volumes in each hemisphere were significantly associated with worse contralateral sensorimotor outcomes and with worse language and cognitive/behavioral outcomes. For language outcomes, associations with lesion volume were strongest for the left hemisphere, and older age at stroke onset amplified the detrimental effect of large left hemisphere lesions on expressive language outcomes. Lesion-symptom analyses mapped sensorimotor impairments to structures including the putamen, sensorimotor cortices, superior parietal cortex, and cortico-spinal projections. Expressive and receptive language impairments both mapped to mostly left-lateralized and partially overlapping frontal, temporal and parietal structures, with the strongest associations in the white matter underlying left posterior temporo-parietal areas. Cognitive/behavioral impairments mapped to bilateral regions associated with action mode and somato-cognitive action networks including right dorsolateral prefrontal cortex, left inferior frontal and supramarginal gyri, and inter-effector nodes of the right pre-central gyrus. These results provide novel insights into how age at stroke onset and lesion factors contribute to childhood stroke outcomes, map domain-level impairments to specific lesion locations, and indicate that the vulnerability of left hemisphere language networks to injury may increase as language becomes more left-lateralized during development.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
@@ -436,12 +467,12 @@ Reading disability (RD) is linked to altered white matter microstructure, but pr
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Nanofabricated ultraflexible electrodes for chronic, high-density neural recording and stimulation</title>
+      <title>Nanofabricated ultraflexible electrodes for chronic, high-density neural recording and stimulation.</title>
       <link>https://doi.org/10.64898/2026.11.23.768676</link>
       <guid isPermaLink="false">doi:10.64898/2026.11.23.768676</guid>
-      <description>[预印本] bioRxiv
+      <description>[预印本] bioRxiv : the preprint server for biology
 
-Flexible neural probes enable stable, long-term recording and stimulation with minimal tissue disruption, but their electrode density and channel count remain limited. Here, we report an electron-beam lithography (EBL) manufacturing strategy for ultraflexible polymer probes that increases channel density by over tenfold, accommodating up to 512 channels within a cross-sectional area of 240 µm 2 . These high-density probes improve single-unit isolation, resolve functional connectivity, and enable months-long tracking of neuronal ensembles. Combined intracortical microstimulation and simultaneous recordings further enable spatially selective modulation and mapping of local microcircuits. We demonstrate these capabilities across diverse chronic animal models and establish translational feasibility through stable intraoperative recordings of lexical-semantic representations in human temporal cortex. Together, nanofabricated ultraflexible probes provide a versatile platform for longitudinal circuit investigations and high-density bidirectional brain–computer interfaces integrating neural recording with spatially selective stimulation.</description>
+Flexible neural probes enable stable, long-term recording and stimulation with minimal tissue disruption, but their electrode density and channel count remain limited. Here, we report an electron-beam lithography (EBL) manufacturing strategy for ultraflexible polymer probes that increases channel density by over tenfold, accommodating up to 512 channels within a cross-sectional area of 240 µm 2 . These high-density probes improve single-unit isolation, resolve functional connectivity, and enable months-long tracking of neuronal ensembles. Combined intracortical microstimulation and simultaneous recordings further enable spatially selective modulation and mapping of local microcircuits. We demonstrate these capabilities across diverse chronic animal models and establish translational feasibility through stable intraoperative recordings of lexical-semantic representations in human temporal cortex. Together, nanofabricated ultraflexible probes provide a versatile platform for longitudinal circuit investigations and high-density bidirectional brain-computer interfaces integrating neural recording with spatially selective stimulation.</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
@@ -494,40 +525,6 @@ Introduction Understanding how abstract and concrete words are represented in th
       <description>Hearing research
 
 Speech-in-noise (SiN) perception remains a major challenge for hearing aid (HA) users and auditory training (AT) has been proposed as an adjunctive to amplification. Previous neuroimaging studies have shown that frontal regions supporting attention and cognitive control, including the cingulate and opercular cortices, are increasingly engaged as listening becomes more difficult. Whether AT after HA fitting changes this engagement is unclear. Using fMRI with a SiN task at individually adjusted difficulty levels, we examined fifteen first-time HA users with bilateral hearing loss, assigned to HA only (n = 8) or HA plus AT (HA+AT, n = 7), before and three months after fitting. In fifteen normal-hearing controls, activity in the paracingulate cortex and bilateral frontal operculum scaled with SiN difficulty; these regions were used as independent regions of interest. In-scanner SiN performance improved over time across patients; in exploratory within-group analyses, improvement was significant only in the HA+AT group. At baseline, neither patient group showed a difficulty-dependent paracingulate response. After training, compared with the HA group, the HA+AT group showed greater increases in the response slope across difficulty levels in the paracingulate cortex and bilateral frontal operculum defined in the controls and in the medial and lateral prefrontal regions at the whole-brain level, whereas condition-averaged activity did not differ between groups. These findings suggest that AT after HA fitting may increase the difficulty-dependent recruitment of cognitive control regions during SiN listening, supporting the inclusion of cognitively engaging training in hearing rehabilitation.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>A novel anatomo-functional aphasia screening (D-AFAS) for patients with left-hemispheric brain lesions.</title>
-      <link>https://doi.org/10.1016/j.bandl.2026.105864</link>
-      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105864</guid>
-      <description>Brain and language
-
-Language arises from distributed cortical regions interconnected by white-matter pathways. We aimed to develop an anatomo-functional language assessment for perioperative clinical evaluation. The Dresden Anatomo-Functional Aphasia Screening (D-AFAS) is a time-efficient language assessment comprising 43 subtests that was assessed in 79 patients with left-hemispheric lesions involving the language network. Subtest performance was analyzed in relation to cortical lobe involvement and disruption of major language-related white-matter tracts using diffusion tensor imaging tractography. Primarily expressive subtests such as phonemic fluency, tongue twisters, nonword spelling, and working memory sequences were most vulnerable, whereas predominantly receptive subtests such as phonological and semantic judgment, picture recognition, and word reading were relatively preserved. At the tract level, the lowest AFAS total scores were observed with involvement of the arcuate fasciculus and inferior fronto-occipital fasciculus. Inferior and middle longitudinal fasciculi showed intermediate effects with selective disorders in naming, semantic-driven tasks and reading. The uncinate fasciculus and frontal aslant tract were associated with more selective deficits like reduced performance in speech initiation and sentence construction in FAT- and unique-naming disorders in UF-involvement. Parietal and insular lesion involvement was linked to greater overall language impairment than frontal or temporal lesions. Comparing all multimodal subtests, linear regression analyses demonstrated strongest associations between AFAS total score and picture description and picture naming. Overall, these findings emphasize the dominant contribution of major white-matter pathways to language function and support the D-AFAS as a structured framework for perioperative network-level language assessment.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Multimodal signals of multiparty audience design in moderate-severe traumatic brain injury: Divergent patterns in spoken language, gesture, and eye gaze.</title>
-      <link>https://doi.org/10.1016/j.bandl.2026.105834</link>
-      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105834</guid>
-      <description>Brain and language
-
-Background Multiparty communication challenges speakers to adjust their messages for multiple addressees with varying knowledge levels. Such studies of multiparty audience design in both typical and clinical populations have narrowly focused on spoken language only. In the current study, we extend this analysis to examine how speakers with and without TBI adjust their gesture and eye gaze behaviors for multiparty audience design. Method 30 adults with moderate-severe TBI and 30 non-injured participants played a referential communication game with two Matchers. In the Sorting phase, they described abstract images repeatedly across four rounds. In a subsequent Test phase, participants described the images again to groups of two Matchers who were either both knowledgeable, both naïve, or mixed. We used video-based motion tracking to quantify adjustments in gesture form kinematics for groups of listeners with different levels of knowledge and manually annotated gaze events toward Matchers. Results Non-injured participants demonstrated a coordinated effort for multiparty audience design across modalities, maximizing the informativeness of their spoken and gestural descriptions and using gaze to monitor understanding in naïve and mixed group conditions. In contrast, despite showing reduced spoken language adjustment, participants with TBI showed preserved adjustment of kinematic features of gesture form and appropriately allocated gaze to naïve Matchers, signaling awareness of partner-specific knowledge representations. Participants with TBI produced gestures at significantly higher rates than non-injured peers. Conclusions The results highlight the importance of a multimodal approach to studying cognitive-communication disorders and new insights into cognitive mechanisms underlying disruptions to multiparty audience design.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Frequency-embedded sequence learning for multi-class EEG-to-text interface</title>
-      <link>https://europepmc.org/article/PMC/PMC13796307</link>
-      <guid isPermaLink="false">PMC:PMC13796307</guid>
-      <description>Frontiers in human neuroscience
-
-来源未提供摘要。</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>

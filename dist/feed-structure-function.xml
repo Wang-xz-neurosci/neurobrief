@@ -5,9 +5,59 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:05:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:59:22 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cumulative hippocampal network modulation and memory gains with accelerated, personalized theta‑burst stimulation in older adults.</title>
+      <link>https://doi.org/10.1007/s11357-026-02690-1</link>
+      <guid isPermaLink="false">doi:10.1007/s11357-026-02690-1</guid>
+      <description>GeroScience
+
+The hippocampus anchors distributed cortical networks that enable the formation and retrieval of episodic memories. Age-related disruption of these circuits contributes to cognitive decline and is associated with a heightened vulnerability to neurodegeneration. Here, we demonstrate that tractography-guided repetitive transcranial magnetic stimulation delivered in an accelerated, multi-session format produces cumulative modulation of hippocampal networks with additive benefits for associative memory in older adults. Using a randomized, crossover design, participants completed both a single-session and an accelerated intermittent theta-burst stimulation (iTBS) protocol delivered to individualized parietal targets defined by their structural connectivity with the hippocampus. Behaviorally, three iTBS sessions delivered within a single day yielded greater and more durable improvements in associative memory than a conventional single-session protocol. Multi-level functional MRI analyses characterized changes in hippocampal network connectivity that accompanied these behavioral effects. Accelerated iTBS progressively strengthened functional coupling between the parietal stimulation site and the hippocampus, with effects extending to medial temporal and midline cortical hubs implicated in memory. Network-level analyses further demonstrated selective enhancement of hippocampal integration within the medial temporal and posterior medial networks, with no effects in control networks. Greater increases in stimulation-site-hippocampus connectivity were associated with greater memory improvement at both assessments, and this association did not differ between protocols. Finally, between-participant differences in modeled electric field strength at the stimulation site were associated with the magnitude of memory improvement under both protocols, indicating that local stimulation intensity contributes to individual responsiveness; we did not detect evidence that field strength moderated the incremental benefit of repeated sessions, although the sample provides limited power for that test. These findings indicate that accelerated, individualized iTBS can modulate hippocampal network activity and associative memory in cognitively unimpaired older adults. They provide evidence for the modifiability of an aging-sensitive memory network; whether such effects are relevant to the prevention or treatment of neurodegenerative disease remains to be examined in biomarker-characterized and clinically defined populations.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Mismatch Between Atrophy and Hypometabolism in a Case of Posterior Cortical Atrophy as a Cause of Balint Syndrome</title>
+      <link>https://europepmc.org/article/PMC/PMC13832584</link>
+      <guid isPermaLink="false">PMC:PMC13832584</guid>
+      <description>Neuro-ophthalmology (Aeolus Press)
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>1,2,3-Triazole derivatives enable therapeutic and diagnostic strategies for neurodegenerative diseases</title>
+      <link>https://europepmc.org/article/PMC/PMC13831168</link>
+      <guid isPermaLink="false">PMC:PMC13831168</guid>
+      <description>Frontiers in pharmacology
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Association between white-matter lesion volume and heart-rate variability: a comparison of T1w, T1w + T2w and T1w + FLAIR-based segmentations using FreeSurfer SAMSEG</title>
+      <link>https://europepmc.org/article/PMC/PMC13830874</link>
+      <guid isPermaLink="false">PMC:PMC13830874</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Network associations and candidate epicenter mapping of gray matter volume differences in type 2 diabetes mellitus</title>
+      <link>https://europepmc.org/article/PMC/PMC13830646</link>
+      <guid isPermaLink="false">PMC:PMC13830646</guid>
+      <description>Frontiers in medicine
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>The geometry of the human structural connectome ages later than its magnitude</title>
       <link>https://doi.org/10.64898/2026.12.03.771033</link>
@@ -106,6 +156,16 @@ There is growing interest in thalamic sampling during epilepsy stereo-electroenc
       <description>[预印本] medRxiv
 
 Structural and diffusion MRI capture complementary information about the brain, yet their lifespan charts remain separate. Using 97,236 scans from 34,641 participants across 71 datasets spanning 19 gestational weeks to 100 years, we developed NeuroLS, a self-supervised multimodal foundation model for harmonized segmentation of T1-weighted, T2-weighted and diffusion-derived images. NeuroLS extends diffusion charting into fetal life, mapping regional volumes, fractional anisotropy (FA) and mean diffusivity (MD) onto comparable age- and sex-specific trajectories. Prenatally, the white matter volume (WMV) and MD landmarks were temporally indistinguishable and preceded the FA minimum by 3.3 weeks. Postnatally, a robust WMV-FA-MD sequence spanned 26.7 years. From fetal malformations to Alzheimer's disease, multimodal profiles varied by anatomy, direction and domain. Four of ten multimodal cohorts showed significant diffusion-derived deviation despite nonsignificant global volume deviation; combined structural-diffusion indices were significant in all ten. NeuroLS provides a fetal-to-aging reference revealing where and how brains diverge from expected trajectories.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Non-invasive prediction of conduction velocities in the human brain from MRI-derived microstructure features at 7 Tesla.</title>
+      <link>https://doi.org/10.1162/imag.a.1479</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1479</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+The conduction velocity of neuronal signals along axons is a key neurophysiological property that can be altered in various disease processes. While cortico-cortical evoked potentials (CCEPs) can be measured in presurgical assessment to provide information about conduction delay between a subset of brain regions, it is currently not possible to efficiently and systematically estimate conduction velocity in vivo across the whole brain. Given the established link between conduction velocity and axon morphology (most notably axon diameter but also myelination), mapping a reliable and quantitative metric linked to axon properties could fill the gap of inferring conduction velocity across the entire human brain. By integrating multiple MRI-derived microstructural measures from 20 healthy participants-including axon radius, axonal water fraction, extra-axonal perpendicular diffusivity, and longitudinal relaxation time-and conduction velocity estimates obtained from a large database of CCEPs, we developed a whole-brain prediction model for log-transformed conduction velocity. Our multivariate MRI-based model explained 29% of variance in neurophysiological velocity estimates, making it possible to partially predict whole-brain conduction velocity and delay matrices along connections for which no direct measurement is commonly available from epilepsy surgery investigations. This integrative MRI-based approach could provide a non-invasive framework for comprehensively characterising conduction delays in vivo across the human brain white matter.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -461,68 +521,6 @@ Infants born preterm (PT) and infants with complex congenital heart disease (CHD
 
 Purpose Focal cortical dysplasia (FCD) is a major structural cause of drug-resistant epilepsy. Bottom-of-sulcus dysplasia (BOSD) is a subtype centered at a sulcal fundus and is frequently missed on magnetic resonance imaging (MRI). We compared 18 F-DPA-714 positron emission tomography/magnetic resonance imaging (PET/MR) with 18 F-fluorodeoxyglucose (18 F-FDG) PET/MR and MRI for target-sulcus localization and tracer distribution. Methods We retrospectively analyzed prospectively enrolled patients with BOSD-related focal epilepsy who underwent both PET/MR examinations. Two blinded readers evaluated lesion detection and target-sulcus localization against a multidisciplinary reference standard. Visual scores, standardized uptake value ratios, and lesion-to-contralateral asymmetry indices were assessed from the sulcal bottom to the gyral crown. Localization rates and imaging metrics were compared using McNemar, Friedman, and Wilcoxon tests. Results Twenty-six participants (median age, 17.3 years [interquartile range (IQR), 10.5-27.6 years]; 17 male) were evaluated. Accurate target-sulcus localization was higher with 18 F-DPA-714 PET/MR than with 18 F-FDG PET/MR (22/26 [84.6%; 95% confidence interval (CI), 65.1%-95.6%] vs 12/26 [46.2%; 95% CI, 26.6%-66.6%]; adjusted P = 0.010) and MRI (22/26 [84.6%] vs 9/26 [34.6%; 95% CI, 17.2%-55.7%]; adjusted P &lt; 0.001). 18 F-DPA-714 uptake was greatest at the sulcal bottom and decreased toward the gyral crown. The 18 F-DPA-714 lesion asymmetry index was higher in FCD IIb (n = 4) than in FCD IIa (n = 7) (50.1% [IQR, 47.7%-56.5%] vs 23.2% [IQR, 12.9%-30.3%]; adjusted P = 0.048). Conclusion 18 F-DPA-714 PET/MR more accurately localized the responsible sulcus than 18 F-FDG PET/MR and MRI and showed fundus-centered uptake.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Gray-white matter coactivation patterns, cortical receptor correspondence and cross-tissue coordination in major depression</title>
-      <link>https://doi.org/10.64898/2026.11.27.26369119</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.27.26369119</guid>
-      <description>[预印本] medRxiv
-
-Brain function depends on coordinated activity across gray matter (GM) and white matter (WM), yet how this coordination varies with anatomical depth, how it relates to neurochemical architecture, and how it changes in depression remain incompletely understood. We analyzed resting-state fMRI from 2,551 participants at 22 DIRECT Phase II sites, including 1,417 with major depressive disorder (MDD) and 1,134 normal controls. Across 400 parcels, we sampled GM 1 mm outward and WM 1-7 mm inward from their boundary. Joint coactivation pattern (CAP) analysis identified seven shared configurations, including two nearly sign-inverted pairs. Meta-analytic decoding distinguished configurations associated with affective and executive functions, autobiographical memory, social cognition, and sensorimotor processing. Similarity across 19 normative cortical receptor and transporter maps explained variation in CAP depth-profile similarity beyond spatial distance in 3.8-49.0% of parcels, depending on the state. Receptor distributions also correlated with mean CAP configurations and their variation with depth. Separate GM and WM state sequences showed small, state-specific differences in co-occurrence and lagged coupling in MDD. Depth-integrated matching above chance was lower in MDD (Hedges' g = -0.21), and mismatch was higher at 1-5 mm. Normalized mutual information and the adjusted Rand index remained lower through 7 mm. MDD-related shifts in CAP expression corresponded to serotonergic and μ-opioid distributions in a tissue- and state-dependent manner. These findings relate cross-tissue states to normative cortical neurochemistry and identify reduced coordination in depression extending beyond the immediate cortical boundary.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Beyond an Initially Non-Diagnostic MRI: Electroclinical Evolution of HSV-1 Encephalitis: Case Report.</title>
-      <link>https://doi.org/10.1002/ccr3.74013</link>
-      <guid isPermaLink="false">doi:10.1002/ccr3.74013</guid>
-      <description>Clinical case reports
-
-Herpes simplex virus type 1 encephalitis (HSE) is a neurological emergency in which early recognition and antiviral therapy are essential, yet initial neuroimaging may be non-diagnostic. A 66-year-old woman presented with fever, headache, acute behavioral change, disorientation, memory impairment, and progressive language dysfunction. Initial cranial computed tomography showed no acute lesion, and brain magnetic resonance imaging (MRI) performed early in the course showed no acute encephalitic abnormality. Cerebrospinal fluid (CSF) demonstrated mild lymphocytic pleocytosis, and molecular testing detected HSV-1. Electroencephalography (EEG) showed diffuse delta-theta slowing, greater over the left hemisphere, with bilateral asymmetric lateralized periodic discharges (LPDs), left-predominant, without electrographic seizures. Repeat MRI 6 days after the initial study demonstrated right temporal and insular cortico-subcortical edema compatible with HSE. Intravenous acyclovir was continued, and levetiracetam was used during the acute neurological course. Treatment was complicated by acute kidney injury, which improved after hydration, renal monitoring, and antiviral dose adjustment. At discharge, mixed aphasia and other higher cortical deficits persisted. At follow-up, the family reported marked functional recovery and no recurrent involuntary movements, although slowed speech and intermittent word-finding difficulty remained. A follow-up EEG showed disappearance of LPDs and no epileptiform discharges or electrographic seizures, with residual left hemispheric theta slowing. This case illustrates the value of serial multimodal assessment in HSE when early structural imaging is unrevealing.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>From Disconnection to Desynchronization: A Myelin-Dependent Conduction-Fidelity Framework for Post-Stroke Cognitive Impairment.</title>
-      <link>https://doi.org/10.2147/ndt.s658522</link>
-      <guid isPermaLink="false">doi:10.2147/ndt.s658522</guid>
-      <description>Neuropsychiatric disease and treatment
-
-Post-stroke cognitive impairment (PSCI) is increasingly understood as a disorder of distributed brain networks, yet current network models largely emphasize whether structural connections are preserved or disrupted. This perspective may overlook an intermediate physiological problem: surviving white-matter pathways can remain anatomically connected while transmitting neural signals with abnormal latency, reliability, or temporal dispersion. Because distributed cognition depends on appropriately timed information exchange, such abnormalities could impair network coordination without complete disconnection. This review develops a myelin-dependent conduction-fidelity framework for PSCI. We examine how ischemic stroke disrupts the axon-myelin unit through axonal injury, oligodendrocyte dysfunction, demyelination, nodal and paranodal abnormalities, and incomplete remyelination, and we distinguish molecular myelin recovery, structural remyelination, electrophysiological conduction recovery, network resynchronization, and cognitive rescue as separate endpoints. Building on adaptive-myelin and systems-neuroscience evidence, we propose the Conduction-Fidelity Hypothesis of PSCI, in which heterogeneous axon-myelin injury may produce heterogeneous conduction delays and temporal jitter, leading to phase mismatch and impaired interregional coordination. We integrate this hypothesis into a Connect-Conduct-Synchronize model that separates anatomical connectivity, physiological propagation fidelity, and temporal network coordination as serial but partially dissociable requirements for cognition. We further propose a seven-level evidence hierarchy for white-matter recovery and identify precision temporal repair-including activity-informed rehabilitation and pathway-specific neuromodulation-as a potential future therapeutic direction that requires experimental and clinical validation. Future PSCI research should therefore progress from the structural connectome toward a temporal connectome capable of identifying physiologically mistimed surviving pathways and testing whether their timing can be selectively recalibrated.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Pubertal timing is associated with white matter microstructure and mental health during adolescence</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11806007/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11806007/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Background Puberty is a period of increased risk for mental health problems, particularly among early maturing youth. However, underlying neurobiological mechanisms remain unclear. This study examined longitudinal associations between pubertal timing, white matter (WM) microstructure and mental health. Methods The analytical samples between comprised 6,370 and 3,350 participants from the Adolescent Brain Cognitive Development Study. Pubertal timing was estimated by regressing chronological age from pubertal development scores. Mixed-effects models tested associations between pubertal timing and WM restriction spectrum imaging (RSI) metrics (hindered normalized total [HNT], restricted normalized isotropic [RNI], normalized directional [RND] diffusion), and mental health. Significant WM tracts were examined as potential mediators. Results Earlier pubertal timing was associated with lower HNT and higher RNI in both sexes, particularly within limbic and projection tracts, mediating higher depressive and somatic symptoms in females. In males alone, earlier timing was associated with lower RND in commissural and limbic tracts but higher RND in a projection tract. WM change analysis showed that earlier pubertal timing in males was associated with greater decreases in HNT and greater increases in RNI and RND over time across multiple tracts, mediating links to lower attention and social difficulties. In females, earlier timing was associated with greater increases in RNI and smaller increases in RND. Conclusion Earlier pubertal timing was associated with sex-specific alterations in WM microstructure that partially explained links to mental health. While WM alterations mediated risk for internalising symptoms in females, they mediated lower attention and social difficulties in males, highlighting divergent neurodevelopmental pathways.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Subcortical zone: A transient structure with lasting impact on evolution, circuit assembly and cognitive functions.</title>
-      <link>https://doi.org/10.1111/joa.70281</link>
-      <guid isPermaLink="false">doi:10.1111/joa.70281</guid>
-      <description>Journal of anatomy
-
-The cortical subplate (SP) is one of the first structures formed during mammalian cerebral cortical development. Our conceptualization of the SP has evolved from a transient developmental region to a multifunctional hub in which the remaining cells perform active functions related to arousal, attention, and brain-state regulation. During development, the SP provides a scaffold enabling thalamic projections to cross the pallial subpallial boundary, accumulate, indirectly and directly interact with intrinsic synaptic networks, and finally enter the cortical plate. Its rich extracellular matrix and dynamic circuitry facilitate rapid plasticity during critical developmental windows, providing a transient synaptic relay for thalamocortical and corticocortical axons while simultaneously supporting radial and tangential neuronal migration, lamination, and cortical arealization. Developmental molecular gradients within the SP align with prospective cortical territories, providing transient circuits that match spontaneous and sensory-driven activity during development, where intrinsic patterning is refined by thalamic input. While all mammals have SP-analogous cell populations, comparative neuroanatomy and cross-species volume, single-cell and spatial transcriptomics have revealed laminar and regional differences within the SP. In marsupials, while the SP is more continuous with the cortical plate, SP-analogous neurons are nevertheless present. In carnivores and in pigs, the SP is proportionally larger. In rodents, a subset of SP neurons persists into adulthood as a compact layer 6b at the base of the mature cortex; this layer is characterized by elaborate cortical and extracortical connectivity while exhibiting sensitivity to neuromodulators including orexin, dopamine, serotonin, and neurotensin. These properties similarly emerge in analogous white matter interstitial neurons in primates, thus implicating SP-derived neurons in the regulation of critical brain states such as attention, arousal, sleep-wake cycles, anxiety, and psychedelic-induced experiences. Furthermore, elaborated SP expansion in humans may lend itself to more protracted cortical development and support species-specific changes leading to higher cognitive capacities. The dual role of the SP as an early-maturing developmental scaffold and as an extensive neuromodulatory hub through adulthood confers a potential central role for remnant populations in the etiology of neuropsychiatric diseases, with conceivable origins including but not being limited to heightened vulnerability to hypoxia-ischemia and prematurity. Together, insights to date and ongoing research efforts implicate the SP as a crucial node in human brain development, evolution, and disease.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Gyral and sulcal morphological brain network alterations in adolescents with bipolar disorder, major depressive disorder, and schizophrenia.</title>
-      <link>https://doi.org/10.1016/j.jad.2026.122801</link>
-      <guid isPermaLink="false">doi:10.1016/j.jad.2026.122801</guid>
-      <description>Journal of affective disorders
-
-Background Bipolar disorder (BD), major depressive disorder (MDD), and schizophrenia (SCH) frequently emerge during adolescence, but gyral and sulcal morphological brain network alterations across these disorders remain unclear. Methods T1-weighted MRI data were acquired from 61 adolescents with BD, 73 with MDD, 55 with SCH, and 181 healthy controls (HCs). Single-subject morphological networks were constructed using cortical thickness, fractal dimension, gyrification index, and sulcal depth. Integrated gyral-sulcal (GS-GS), gyral-gyral (G-G), and sulcal-sulcal (S-S) networks were examined for interregional morphological similarity, global and nodal topology, and associations with clinical variables. Results All three disorders showed altered morphological similarity relative to HCs, with disorder- and network-specific patterns. BD and SCH were predominantly characterized by reduced similarity in the GS-GS and S-S networks, whereas MDD showed both increased and decreased similarity. Global topological alterations were observed in MDD and SCH across all three network types, indicating greater segregation and reduced integration, whereas no significant global alterations were detected in BD. Nodal alterations were relatively widespread in MDD and predominantly sulcal in BD, whereas no significant nodal alterations were detected in SCH. Additionally, altered S-S network measures were associated with attention/vigilance performance in SCH. Conclusion Adolescents with BD, MDD, and SCH exhibit distinct patterns of gyral and sulcal morphological network alterations. These findings highlight disorder- and network-specific morphological reorganization and suggest that sulcal network organization may be particularly relevant to cognitive dysfunction in SCH.</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
   </channel>

@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:05:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:59:22 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Large vessel occlusion incidence score (LVO-IS): the development and external validation of a model to estimate the proportion of large vessel occlusion among admitted ischemic stroke patients without CTA</title>
+      <link>https://europepmc.org/article/PMC/PMC13830059</link>
+      <guid isPermaLink="false">PMC:PMC13830059</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Spatial-Tactile lnterhemispheric Transfer and Task Complexity in Agenesis of the Corpus Callosum.</title>
       <link>https://doi.org/10.1016/j.neuropsychologia.2026.109631</link>
@@ -129,6 +139,28 @@ Purpose Functional MRI (fMRI) can characterize brain dysfunction in disorders of
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Dynamic Network Reconfigurations During Task Engagement Following Resting State in Adolescent Onset Schizophrenia.</title>
+      <link>https://doi.org/10.1002/hbm.70708</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70708</guid>
+      <description>Human brain mapping
+
+Understanding how the default mode network (DMN) reorganizes its activity states when the brain shifts from rest to cognitive task performance is critical to uncover the nature and mechanisms underlying network dysconnectivity in psychiatric disorders. We applied energy landscape analysis (ELA), a statistical physics-based computational approach, to the DMN built using fMRI data from 23 adolescent-onset schizophrenia (AOS) and 44 healthy controls (HC) subjects, at rest followed by executive function task. ELA maps brain activity into distinct network states and quantifies how the brain transitions among them, capturing differences in stability of network states and transition complexity across conditions. AOS and HC showed markedly different condition-dependent patterns of brain state organization and dynamics. AOS and HC showed opposing rest-to-task patterns in landscape organization; formal permutation testing demonstrated significantly greater landscape complexity in AOS during executive function task, whereas the resting-state group difference was not significant. These results suggest that cognitive demands unmask a task-induced fragmentation of energy landscape in AOS, characterized by a greater number of local minima and several low-occupancy basins. Basin occupancy analysis revealed a small number of dominant basins accounting for the majority of observations, with a pattern consistent with greater persistence of the fully active DMN state in AOS during task performance. These findings suggest that the rest-to-task transition features fundamentally different within-DMN dynamics in AOS compared to HC. These findings identify task-engaged DMN dynamics as a potential target for future biomarker development and further mechanistic studies in schizophrenia.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Compensatory Striatal Dopamine Release in Response to Set-Shift Relates to Abnormal Network Hemodynamics in Early Parkinson's Disease.</title>
+      <link>https://doi.org/10.1002/hbm.70700</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70700</guid>
+      <description>Human brain mapping
+
+Cortico-striatal circuits of the brain are dependent on the efficient release of dopamine within the striatum to assist with complex functions including motor performance, cognition, and reward processing. Diseases and disorders with alterations to striatal dopamine therefore exhibit symptoms related to downstream changes in cortical function. Focusing on early Parkinson's disease (PD), we examined alterations in striatal dopamine release using dynamic [11C]raclopride PET and corresponding alterations in whole-brain network hemodynamics using simultaneously acquired fMRI with Constrained Principal Component Analysis, while 13 PD subjects and 13 healthy controls performed the Wisconsin Card Sorting Test (WCST). Unimodal findings for dopamine release showed that PD subjects exhibited relatively elevated dopamine release in their less-affected putamen compared to healthy controls, interpreted as a compensatory response to loss of dopamine in their more-affected side. For fMRI, unimodal results showed alterations to hemodynamic responses of executive, motor, and external attention networks in PD, most notably reduced engagement of the re-evaluation network. We then assessed covariance among the PET, fMRI, and task performance metrics using multi-block partial least squares (PLS). Highly significant components were extracted for both the WCST "shift" condition ( p = 0.0011 ) and the WCST "solved" condition ( p &lt; 0.0001 ). In both conditions, the elevated dopamine release in the less-affected striatum in PD covaried strongly with abnormalities in network hemodynamics: for the cognitively demanding "shift" condition, executive networks showed weaker activations that negatively correlated with PD subject MoCA scores ( R 2 = 0.733 ), while in the "solved" condition, the executive network remained over-active and the motor network activated abnormally in PD, correlating with UPDRS III scores ( R 2 = 0.625 ). Interestingly, despite robust brain imaging abnormalities, 10 of 13 PD subjects performed similarly to healthy controls on WCST task metrics. This may indicate preserved outward cognitive function during task performance in early PD, possibly reflecting sufficient compensatory dopamine release in non-motor circuits.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
     </item>
     <item>
       <title>Mapping Amyloid Networks in Alzheimer's Disease: A High-Order Independent Component Analysis Approach to Gray and White Matter Pathology.</title>
@@ -528,36 +560,6 @@ Early life adversity (ELA) is a leading risk factor for the development of menta
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Motor system inefficiency as an activity-dependent amplifier of fatigue in multiple sclerosis.</title>
-      <link>https://doi.org/10.1093/brain/awag408</link>
-      <guid isPermaLink="false">doi:10.1093/brain/awag408</guid>
-      <description>Brain : a journal of neurology
-
-Multiple sclerosis (MS) fatigue is clinically obvious but mechanistically elusive. It can dominate daily life despite modest disability, stable structural MRI findings, or preserved strength on examination. This Update reviews evidence that an important component of MS fatigue may arise from increased motor-control cost and incomplete recovery after activity. Voluntary muscle activation studies show that some people with MS have incomplete central access to available force, particularly after exertion. Functional imaging studies indicate that apparently preserved movement often depends on expanded recruitment of premotor, cerebellar, striatal, prefrontal, and cingulo-insular systems involved in motor compensation, effort allocation, and body-state monitoring. Metabolic and pathological studies further indicate energetic vulnerability in demyelinated and chronically injured networks, providing biological plausibility for impaired restoration after repeated signalling demands. These findings support a systems framework in which expanded motor-control recruitment may be compensatory when it preserves performance and remains flexible and recoverable, but may amplify MS fatigue when ordinary activity begins from incompletely restored physiological reserve. We outline testable predictions for identifying a motor-cost fatigue phenotype and for designing repeated-measures studies of activity-related fatigue in MS.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Chronic and subacute phenylalanine effects on brain metabolism in adults with phenylketonuria.</title>
-      <link>https://doi.org/10.1093/brain/awag362</link>
-      <guid isPermaLink="false">doi:10.1093/brain/awag362</guid>
-      <description>Brain : a journal of neurology
-
-Phenylketonuria (PKU) leads to chronic cerebral exposure to elevated phenylalanine (Phe) despite lifelong dietary treatment, yet the neurometabolic consequences in adulthood remain incompletely understood. We investigated whether adults with early-treated PKU exhibit persistent alterations in brain metabolism and whether these metabolites respond dynamically to subacute Phe fluctuations. Adults with early-treated PKU (n=30) and healthy controls (n=59) underwent proton magnetic resonance spectroscopy (1H-MRS), structural and functional brain MRI to evaluate white matter lesion load (T2-weighted images) and cerebral blood flow (arterial spin labeling), as well as cognitive assessments. Patients additionally participated in a randomized, placebo-controlled crossover intervention with four weeks of oral Phe loading to evaluate subacute metabolic responsiveness. Absolute metabolite concentrations were quantified in predominantly white matter tissue, and associations between blood and brain Phe, white matter lesion load, cerebral blood flow, and cognitive performance were examined. At baseline, patients exhibited higher brain Phe and N-acetylaspartate (NAA) levels, alongside reduced myo-inositol, N-acetylaspartylglutamate (NAAG), and total creatine/phosphocreatine compared with controls. Patients with white matter lesions did not differ in blood and brain metabolites from those without. Four weeks of oral Phe loading increased brain Phe and produced a reversible decrease in myo-inositol, whereas NAA, NAAG, and creatine compounds remained unchanged. Blood and brain Phe concentrations were strongly correlated (r=0.83, p&lt;0.001), and their ratio was subject-dependent. No significant associations were observed between metabolite concentrations and regional cerebral blood flow or cognitive performance after correction for multiple comparisons. Adults with early-treated PKU exhibit persistent neurometabolic alterations involving neuronal-glial metabolism, energy buffering, and astrocytic osmolyte regulation. The findings support a trait-state framework, with stable alterations in NAA, NAAG, and creatine compounds reflecting long-standing metabolic changes, superimposed on a dynamically Phe-sensitive astrocytic response indexed by myo-inositol. The absence of strong associations with cerebral perfusion or cognition suggests that these alterations represent upstream biological processes not captured by macroscopic imaging or behavioral measures.</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Frequency-Specific Thalamocortical Network Dynamics During Focal Seizures in Humans.</title>
-      <link>https://doi.org/10.1212/wnl.0000000000218737</link>
-      <guid isPermaLink="false">doi:10.1212/wnl.0000000000218737</guid>
-      <description>Neurology
-
-Background and objectives The thalamus is an emerging neuromodulation target in drug-resistant focal epilepsy because of its frequent ictal involvement. However, frequency-specific and directional thalamocortical dynamics remain poorly understood. We sought to characterize thalamocortical network dynamics across seizure evolution using stereoelectroencephalography (SEEG). Methods We retrospectively analyzed SEEG recordings from patients with pediatric-onset drug-resistant focal epilepsy with simultaneous cortical and thalamic sampling focusing on the anterior nucleus (AN) and centromedian nucleus (CM). We applied visual analysis with quantitative measures of spectral power, imaginary coherence, and spectral Granger causality across slow (1-12 Hz), β (13-30 Hz), and γ (30-70 Hz) bands to quantify thalamocortical and cortico-cortical interactions from seizure onset to termination. Random forest models were trained to classify seizure state using thalamic EEG features as an exploratory analysis. Results The final cohort comprised 19 patients (median age, 16.9 years; 31.6% female), with 66 focal seizures analyzed. Thalamic ictal activity was present at seizure onset in 81% of sampled thalamic contacts and became nearly universal by seizure termination. Both the thalamus and seizure onset zone showed increased spectral power during seizures, with prominent slow-band augmentation at seizure termination in the thalamus. Similarly, thalamocortical imaginary coherence increased during seizures, with the largest changes near seizure termination in the slow band (AN-SOZ: 11% [IQR, 2 to 20], rank-biserial correlations (rrb) = 0.84; CM-SOZ: 12% [IQR, 3 to 23], rrb = 0.84) and β band (AN-SOZ: 5% [IQR, 0 to 12], rrb = 0.74; CM-SOZ: 8% [IQR, 2 to 15], rrb = 0.86). Directed connectivity analyses demonstrated bidirectional thalamocortical interactions, with large slow-frequency thalamus-to-SOZ outflow near seizure termination from both AN and CM, exceeding propagation-zone-to-SOZ cortico-cortical flow (both p &lt; 0.01). Seizure state was classified using thalamic EEG features, with area under the receiver operating characteristic curve values of 0.825 for AN and 0.839 for CM. Discussion Human focal seizures engage frequency-specific and bidirectional thalamocortical interactions that evolve from onset to termination. These findings support the thalamus as a source of clinically relevant seizure-state information and may inform thalamic biomarker development for neuromodulation in drug-resistant epilepsy.</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
     </item>
   </channel>
 </rss>
