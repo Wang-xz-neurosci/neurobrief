@@ -5,9 +5,170 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:26:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:05:23 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Entorhinal grid-like coding during auditory-only navigation in a pitch-duration space.</title>
+      <link>https://doi.org/10.1523/jneurosci.0960-25.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.0960-25.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Grid-like signals in human entorhinal cortex are well established during real-world navigation and have also been reported in several non-physical feature spaces. However, many previous paradigms used visual stimuli, audiovisual feature mappings, or trial-wise visual depictions of feature magnitude, leaving open whether such coding is recruited when a two-dimensional feature space is learned and navigated without visual scaffolding. Here we tested this question using an auditory-only pitch-duration space. In Experiment 1, participants of either sex trained for five days to transform tones within this space, then underwent fMRI on Day 6. We observed six-fold modulation of entorhinal BOLD signal aligned to each participant's trajectory angles, similar to grid-like signals reported in physical navigation. Stronger grid-like coding was associated with larger training-related gains. In Experiment 2, a new cohort of participants of either sex performed the same auditory task under either a High-Spatial or Low-Spatial interference load. The High-Spatial load condition selectively slowed performance on trials requiring mental movement through the pitch-duration space. These findings provide evidence that transformations within feature spaces learned without any visual input are associated with entorhinal grid-like computations and are susceptible to spatial interference.Significance statement Entorhinal grid-like signals are well established in physical navigation and have been reported in several non-physical spaces. The present study asks whether such coding is recruited when a two-dimensional feature space is learned and navigated through sound, without visual stimuli or visual magnitude displays. Participants trained to transform tones in a pitch-duration space showed six-fold entorhinal BOLD modulation during mental navigation, and stronger modulation was associated with training-related improvement. A separate behavioral experiment showed that a high-spatial load selectively slowed auditory transformations. These findings extend grid-like coding to an auditory feature space learned and navigated with no visual scaffolding. They suggest that navigation circuits may help organize continuous auditory features relevant to speech and music.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Spatial-Tactile lnterhemispheric Transfer and Task Complexity in Agenesis of the Corpus Callosum.</title>
+      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109631</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109631</guid>
+      <description>Neuropsychologia
+
+Severing the adult human corpus callosum results in a 'disconnection syndrome' in which sensory and motor information cannot transfer from one cortical hemisphere to the other. In contrast, case reports of complete agenesis of the corpus callosum (ACC) indicate that congenital absence of callosal connections limits, but does not eliminate, interhemispheric communication of sensory-motor information. In the largest study to date, we compared performance on two spatial-tactile inter-manual transfer tasks in 26 individuals with isolated ACC and full-scale IQ &gt;78 and 50 control participants. Interhemispheric information transfer was assessed using the Tactual Performance Test (TPT, dominant then nondominant hand attempts) and Finger Localization Task (FLT, same- vs. between-hand responding) at varied levels of task complexity (TPT: 6 and 10 blocks; FLT: 1, 2, and 4 fingers). Overall, performance in the ACC group was weaker than the control group - slower on TPT and less accurate on FLT - with evidence of less interhemispheric information transfer than the control group on both tasks. TPT findings at both levels of complexity revealed significant information transfer between hands in the control group but not in the ACC group. FLT results at lower levels of complexity (1 and 2-finger trials) revealed weaker between-hand accuracy in the ACC group than the control group, and the within-participant difference of same- versus between-hand performance indicated less efficient interhemispheric transfer in ACC. These findings support the conclusion that interhemispheric transfer of spatial-tactile information is reduced in ACC and offer new insights into how task demands shape expression of IHT limitations.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Association of depression and apathy with imaging biomarkers and cognitive function in patients with hypertension-associated cerebral small vessel disease</title>
+      <link>https://europepmc.org/article/PMC/PMC13823592</link>
+      <guid isPermaLink="false">PMC:PMC13823592</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>The time course of neural activity predictive of self-initiated movement.</title>
+      <link>https://doi.org/10.7554/elife.109913</link>
+      <guid isPermaLink="false">doi:10.7554/elife.109913</guid>
+      <description>eLife
+
+Decades of research have shown that early ramping activity is a very reliable antecedent of self-initiated movement. However, the dominant paradigm has been to only analyze data epochs culminating in movement, which discounts how often slow ramping might occur when no movement follows. To address this, we introduced a matched control condition that did not culminate in movement. We recorded electroencephalography data and compared these two conditions using a variety of powerful machine learning classifiers. Although early ramping activity was present, it was not useful in predicting movement. Instead, classification accuracy rose abruptly about 100 ms before movement. By contrast, the traditional approach reproduced the spurious impression of early predictability. Our results substantially constrain the interpretation that early electroencephalography (EEG) antecedents, including the readiness potential (RP), reflect a commitment to act, instead indicating that EEG-detectable evidence consistent with such a commitment emerges closer to movement onset, in line with the timing of conscious intention and the capacity for late movement inhibition. More broadly, our results show that a reliable antecedent is not necessarily a good predictor, underscoring the need for proper control conditions in time series analyses.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans.</title>
+      <link>https://doi.org/10.7554/elife.108043</link>
+      <guid isPermaLink="false">doi:10.7554/elife.108043</guid>
+      <description>eLife
+
+Understanding the neural mechanisms underlying associative threat learning is essential for advancing behavioral models of threat and adaptation. We investigated distinct activation patterns across thalamic pulvinar divisions, the lateral geniculate nucleus (LGN), and the mediodorsal thalamus (MD) during associative threat learning using fMRI. The anterior pulvinar and MD exhibited parallel activation patterns that may reflect distinct contributions to automatic and more deliberative learning processes. Additionally, our findings suggest a hierarchical functional organization of pulvinar activation during fear conditioning, in which coordinated activation among inferior, lateral, medial, and anterior divisions may support the integration of threat-related information. Pulvinar divisions and the MD showed activation during extinction learning and exhibited activation patterns consistent with salience processing during extinction recall and threat renewal. LGN activation patterns were consistent with feedforward visual processing. These findings extend current models of threat learning and memory by suggesting distinct patterns of thalamic involvement across associative threat learning and memory and providing a functional framework for investigating thalamic contributions to these processes.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Waking Slow Waves and Cortical State Instability: A Potential Mechanistic Basis for Attention and Vigilance Difficulties in Adult ADHD.</title>
+      <link>https://doi.org/10.1523/jneurosci.1033-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1033-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+来源未提供摘要。</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Pattern-level dissimilarity reveals a conserved scaffold and selective divergence of hemispheric functional organization.</title>
+      <link>https://doi.org/10.1523/jneurosci.0727-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.0727-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+The human cerebral hemispheres are neither mirror images nor independent systems, yet the organizational logic of their functional differences remains unclear. Using resting-state fMRI across large adult, developmental, and genetic cohorts, we asked whether hemispheric asymmetry reflects a coherent principle of bilateral brain organization. We analyzed four human datasets: the Human Connectome Project (REST1: n = 1,033; 470 males, 563 females; REST2: n = 968; 446 males, 522 females), an in-house Turner syndrome cohort (22 Turner syndrome, 18 controls; all female), the Developing Human Connectome Project (n = 430; 244 males, 186 females), and the developmental Chinese Color Nest Project (n = 196; 91 males, 105 females).We quantified the dissimilarity between left- and right-hemisphere functional connectivity architectures at the whole-pattern level and found that this measure was robust, individually specific, and developmentally dynamic. Across more than one thousand adults, network analyses showed that bilateral similarity is anchored primarily in conserved sensorimotor and subcortical systems, whereas higher-order systems contribute disproportionately to hemispheric divergence. Across development, hemispheric pattern dissimilarity declined sharply during late gestation and early infancy, then increased modestly from childhood to early adulthood. Twin and Turner syndrome analyses further indicated that this pattern-level asymmetry is moderately heritable and sensitive to X-chromosome dosage. Together, these findings identify a general principle of hemispheric functional organization: the two hemispheres are built on a shared lower-order scaffold while diverging selectively in higher-order systems.Significance statement The two cerebral hemispheres support many distinct functions, yet the large-scale principle governing their functional differences has remained unclear. Using resting-state fMRI across adult, developmental, and genetic cohorts, we quantified hemispheric differences at the level of whole-pattern functional connectivity architecture. We show that the hemispheres are organized according to a common principle: bilateral similarity is anchored in conserved sensorimotor and subcortical systems, whereas higher-order systems diverge more strongly. This organization is reproducible across analytic settings, changes systematically across different development stage, and is influenced by genetic factors. These findings provide a systems-level framework for understanding how hemispheric specialization is organized across individuals and biological contexts.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>High-frequency broadband activity in a distributed set of regions encodes subjective value and decision difficulty in the human brain.</title>
+      <link>https://doi.org/10.1371/journal.pbio.3004111</link>
+      <guid isPermaLink="false">doi:10.1371/journal.pbio.3004111</guid>
+      <description>PLoS biology
+
+Value-based decision-making requires the brain to integrate how desirable an option is and how difficult the choice is to resolve, yet how these variables are represented across space and time in the human brain remains unclear. Here, we combined computational modeling with intracranial recordings to characterize the spatiotemporal organization of subjective value and decision difficulty signals during human risk decision-making. We found that high-gamma activity in a distributed set of regions, including lateral prefrontal regions (lPFC), anterior insula (aINS), and middle temporal gyrus (MTG), encoded both variables, but with spatially and temporally dissociable profiles. Subjective value was preferentially represented in lPFC through more sustained encoding, whereas decision difficulty showed greater encoding magnitude in aINS and MTG. At the single channel-level, these signals were primarily carried by partially distinct recording sites within the same anatomical regions, while the direction of high-gamma encoding varied across regions. Together, these findings reveal a distributed, spatiotemporally differentiated neural architecture for representing subjective value and decision difficulty, providing electrophysiological evidence for how the human brain organizes multiple decision variables during risky choice.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Resting-state neural archetypes link specific cognitive strategies to chronic pain.</title>
+      <link>https://doi.org/10.1126/sciadv.aec7369</link>
+      <guid isPermaLink="false">doi:10.1126/sciadv.aec7369</guid>
+      <description>Science advances
+
+Chronic pain is a leading cause of disability, yet the neural-cognitive mechanisms underlying its persistence remain unclear. We hypothesized that chronic pain represents maladaptive anchoring to extreme neural configurations, or archetypes, optimized for specific cognitive strategies. Using a longitudinal sample from the general population (n = 892), we identified three functional resting-state archetypes. Longitudinal tracking suggested that these act as dynamic state attractors, allowing the adapted brain to maintain a dynamic equilibrium by navigating between them. We then projected cross-sectional data from individuals with subacute back pain (n = 76), chronic back pain (n = 30), and treatment-resistant depression (n = 24) into this space. The clinical pain samples mapped close to an archetype optimized for punishment learning and far from one optimized for conscientiousness and a third potentially linked to impulsivity. These archetypes were independently replicated within the pain samples. Our cross-sectional findings raise the hypothesis that pain persistence may represent a loss of systemic fluidity, potentially anchoring individuals in a state that promotes harm avoidance.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Unique neurochemical and electrophysiological correlates of visual working memory.</title>
+      <link>https://doi.org/10.1073/pnas.2622485123</link>
+      <guid isPermaLink="false">doi:10.1073/pnas.2622485123</guid>
+      <description>Proceedings of the National Academy of Sciences of the United States of America
+
+Visual working memory-critical for the maintenance and manipulation of fleeting perceptual information-is capacity limited, associated with numerous cognitive functions and, its impairment, with a range of neuropsychiatric conditions. Individual differences in working memory performance may be linked to concentrations of the inhibitory neurochemical γ-aminobutyric acid (GABA) in the human brain. However, definitive evidence for this, across the brain, is lacking. Here, we present a high-powered (N = 84), preregistered, 7 T magnetic resonance spectroscopy and electroencephalogram (EEG) study examining relationships between individual differences in working memory and intrinsic GABA+ levels across the brain in healthy young adults. GABA+ concentrations within the right intraparietal sulcus predicted working memory performance, near capacity, across multiple distinct tasks beyond that accounted for by the negative slow wave EEG correlate. These findings implicate parietal neural inhibition in working memory processes, demonstrating a unique association between regional GABA+ and working memory capacity in humans.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>The development of learning with others.</title>
+      <link>https://doi.org/10.1016/j.tics.2026.11.004</link>
+      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.004</guid>
+      <description>Trends in cognitive sciences
+
+Learning with others, defined as acquiring knowledge through contingent and reciprocal social interaction, relies on social attention, mentalising, turn-taking, and predicting others' behaviour. These processes, and their supporting brain systems, develop at different rates, yet how they collectively support learning across development remains unclear. Here, we synthesise experimental psychology and social neuroscience findings and propose a developmental framework in which learning with others is shaped by developmental changes within individuals and by the interactions individuals form with others. We identify major gaps and propose hypotheses for how behavioural coordination and interbrain synchrony may support learning at different ages. As artificial intelligence becomes an increasingly responsive learning tool, this framework may help clarify what is uniquely human about learning with others.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Shaping Vigilance and Sustained Attention Through Non-Invasive Brain Stimulation: A Systematic Scoping Review of Behavioral Outcomes.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107130</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107130</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Non-invasive brain stimulation (NIBS) has attracted growing interest as a means of modulating sustained attentional performance, yet the literature is characterized by substantial inconsistency: Improvements, null effects, and impairments have all been reported across methods, stimulation sites, and paradigms. This scoping review synthesizes evidence from 52 (N = 2,458) tDCS, tACS, TMS, and tRNS studies on sustained attention and vigilance in healthy adults, using a five-category task taxonomy and narrative synthesis. Null effects predominated across all stimulation modalities and sites, particularly for response time. When improvements were reported, they mostly concerned accuracy and perceptual sensitivity rather than reaction/response speed. Reported outcomes varied more consistently with the type of sustained attention demands under study than with stimulation modality, polarity, or intensity. Effects also differed in direction: Left prefrontal stimulation increased mind wandering under several protocols, implicating this region in the regulation of task-unrelated thought. These patterns suggest that NIBS does not act on sustained attention as a unitary capacity but rather engages distinct cognitive and neural systems differentially. Whereas attentional abilities thought to depend on subcortical structures appeared largely resistant to cortical stimulation, cortically supported attention appeared responsive mainly when stimulation target, timing, and dosage aligned with the neural demands of the task and the person's baseline state. Rather than delivering a verdict on NIBS efficacy, this review maps the conditions under which stimulation has and has not been found to modulate sustained attention and identifies the precise specification of those conditions as the priority for future research.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Ventral striatal dysfunction during reward processing in relation to apathy in Huntington's disease.</title>
+      <link>https://doi.org/10.1007/s00415-026-14258-2</link>
+      <guid isPermaLink="false">doi:10.1007/s00415-026-14258-2</guid>
+      <description>Journal of neurology
+
+Reward processing and motivation are significantly impacted in Huntington's Disease (HD). The ventral striatum (VS) plays a crucial role in these processes. However, the extent to which functional deficits in the VS are present and influence HD symptomatology remains unclear. We evaluated the role of the VS in the interplay between reward processing and motivational behavior in Huntington's disease gene expansion carriers (HDGECs) and whether amotivated behavior (i.e., apathy) influences neural responses associated with gain and loss valuation. Thirty-nine HDGECs (20 motor-manifest, 19 premanifest) and 26 non-apathetic control participants underwent functional magnetic resonance imaging (fMRI) during a gambling task targeting the VS. The short-Lille Apathy Rating Scale was used to assess apathy, characterizing its three subdomains: emotional, executive, and auto-activation. Whole-brain analysis during gain processing revealed significantly reduced left VS activity in HDGECs compared to controls. This effect was driven by lower levels of activation in the clinically apathetic subgroup. Furthermore, higher levels of global, emotional, and auto-activation apathy (but not executive apathy) were linked to decreased activity related to gain processing in the VS. These associations were independent of disease stage and cognitive performance. Our findings highlight the vulnerability of the left VS in HD and its association with the altered processing of gains, while no whole-brain differences emerged for losses. We propose reward insensitivity, underpinned by functional deficits in VS, as a potential mechanism of emotional and auto-activation apathy in HD. This could inform incentive-based behavioral strategies to address amotivation.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Mitochondrial Complex I in Schizophrenia.</title>
+      <link>https://doi.org/10.1001/jamapsychiatry.2026.4038</link>
+      <guid isPermaLink="false">doi:10.1001/jamapsychiatry.2026.4038</guid>
+      <description>JAMA psychiatry
+
+Cognitive impairment in schizophrenia has no licensed treatment. Mitochondrial complex I dysfunction is implicated in cognitive impairment in schizophrenia, but complex I levels have never been measured in the brain in vivo, and their relationship to altered neural responses in schizophrenia is unclear. To determine whether brain complex I levels are lower in schizophrenia, whether antipsychotic treatment affects complex I, and whether pharmacological bypass of complex I modulates task-related neural activity. This case-control study and 2 related studies were a case-control positron emission tomography (PET) study, a randomized preclinical study, and a placebo-controlled, double-blind, crossover, pharmacological functional magnetic resonance imaging study conducted from 2018 to 2026. The clinical studies enrolled people with schizophrenia, including patients who were antipsychotic free and those with early-course illness for the PET study (clinical study 1). Clinical study 1 compared schizophrenia with controls. Clinical study 2 compared intravenous methylene blue (0.5 mg/kg) with placebo in people with schizophrenia and controls. In the preclinical study, rats received olanzapine or vehicle for 28 days. Whole-gray-matter [18F]BCPP-EF volume of distribution (VT), complex I expression and activity, and task-related blood oxygen level-dependent signal. Clinical study 1 included 66 participants (mean [SD] age, 34.1 [11.9] years; 56 male [84.8%] and 10 female [15.2%]; 41 with schizophrenia and 25 controls). Clinical study 2 included 42 participants with usable paired data (21 per group; mean [SD] age, 30.9 [10.6] years; 27 male [67.5%] and 15 female [22.5%]), and the preclinical study included 15 male rats. In clinical study 1, the schizophrenia group had significantly lower VT values than control participants (mean VT, 21.929 vs 24.880 mL/cm3; mean difference, -2.951 mL/cm3; 95% CI, -4.987 to -0.915; Hedges g = -0.825; Welch t36.145 = -2.939; P = .006). VT was lower in both medicated and unmedicated subgroups and was not related to antipsychotic dose. Olanzapine did not significantly alter complex I expression or activity in the hippocampus and frontal cortex of rats. In clinical study 2, under placebo, when participants were performing a working memory task, schizophrenia was associated with hyperactivation during encoding and maintenance and hypoactivation during retrieval. Methylene blue had no significant effect in controls but reduced encoding-phase activity and increased retrieval-phase activity in schizophrenia (cluster-corrected P &lt; .05). This study showed that brain gray-matter complex I levels were lower in schizophrenia. Antipsychotic treatment did not alter complex I expression and activity in rats. Using methylene blue to bypass complex I normalized task-related neural activity in the randomized crossover study, supporting further investigation of complex I as a therapeutic target.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Impact of Fasting on Cortical Excitability and Affective Symptoms: A Randomized Clinical Trial.</title>
+      <link>https://doi.org/10.1001/jamapsychiatry.2026.4020</link>
+      <guid isPermaLink="false">doi:10.1001/jamapsychiatry.2026.4020</guid>
+      <description>JAMA psychiatry
+
+Mental disorders are highly disabling, yet pharmacological innovation remains limited, with existing drugs targeting excitation-inhibition (E/I) balance, a core feature of many psychiatric conditions, often being associated with serious adverse effects. To investigate whether metabolic modulation of the lysophosphatidylcholine-autotaxin-lysophosphatidic acid (LPC-ATX-LPA) axis, a promising alternative mechanism for regulating E/I balance at glutamatergic synapses, induces effects in humans comparable to those observed in mice. Elevated LPA is associated with mental disorder phenotypes, E/I balance shifts, and cortical network adaptions. In mice, these effects are linked to peripheral metabolism. This randomized clinical trial comprised 2 prospective studies conducted in Münster, Germany, using a counterbalanced, within-participant design with 48 or 72 hours of water-only fasting (data collection: November 2020-July 2024; data analysis: August 2024-April 2026). Eligible participants were healthy men of European descent aged 18 to 49 years with a body mass index (weight in kilograms divided by height in meters squared) of 20 to 30. The study comprised 2 counterbalanced experimental sessions conducted under either 48- or 72-hour water-only fasting or satiated conditions. Metabolic modulation of the LPC-ATX-LPA axis was hypothesized to (1) increase LPA levels and transient affective symptoms; (2) enhance cortical excitation, reflected by a reduced 1/f exponent in MEG power spectra; (3) engage astrocytic mechanisms, reflected by increased glial fibrillary acid protein (GFAP) and diffusion-based white matter alterations; and (4) preferentially affect glutamatergic brain regions, reflected by gray matter volume associations with receptor distributions. Among 60 male participants, mean (SD) ages were 24.67 (5.22) years and 24.77 (4.46) years in the 72- and 48-hour fasting groups, respectively. Fasting increased mental disorder symptoms (eg, mean [SD] Beck Depression Inventory scores: satiated [MS] = 1.81 [2.22]; fasting [MF] = 7.00 [4.75]; Bonferroni-adjusted P = 1.15e-5) and LPA18:1 levels (mean [SD], MS = 0.19 [0.09] µmol/L; MF = 0.27 [0.09] µmol/L; false discovery rate-corrected P = .02) in both groups. The 1/f exponent decreased (Monte Carlo-corrected P = .004), consistent with enhanced cortical excitation, and correlated with LPA18:1 after 72 hours (P = .045). GFAP increased (mean [SD]: MS = 36.80 [8.85]; MF = 42.6 [11.9]; Bonferroni-adjusted P = .008) whereas white matter integrity decreased (threshold-free cluster enhancement and familywise error [tfce-FWE]-corrected P = .002). Gray matter volume decreased across fronto-sensorimotor, temporal, and subcortical regions (tfce-FWE P = .01) and correlated positively with NMDA (Bonferroni-adjusted P = .003) and negatively with GABAA density (Bonferroni-adjusted P = .003). This randomized clinical trial provides multilevel human evidence that LPC-ATX-LPA signaling is associated with increased cortical excitability and astrocyte-related markers and preferential involvement of glutamatergic brain regions, resulting in transient affective symptoms. These findings highlight the LPC-ATX-LPA axis as a candidate pathway for future therapeutic investigation. DRKS00041607 (72 hours) and DRKS00041611 (48 hours).</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function.</title>
       <link>https://doi.org/10.7554/elife.110827</link>
@@ -179,7 +340,7 @@ Time is a critical component of memory, yet how the hippocampus incorporates tem
       <guid isPermaLink="false">doi:10.1016/j.brs.2026.103274</guid>
       <description>Brain stimulation
 
-BACKGROUND: Understanding the architecture of early vigilance states across ontogenetic development remains a central challenge in cognitive neuroscience. Thereby, the use of non-invasive advanced methodologies to investigate how these states develop in the early brain has become an increasingly urgent necessity. METHODS: We tackled this issue by adapting the Perturbational Complexity Index (PCI)-which reliably quantifies cortico-cortical effective connectivity across vigilance states in adults by analyzing EEG responses to brain stimulation-into a sensory (s)PCI suitable for infants, derived from EEG responses to tactile stimulation. After validating sPCI in adults, we applied it to newborns (&lt;4-day-olds) and infants (3/4-month-olds) during wakefulness and sleep. RESULTS: Infants displayed adult-like differentiation of brain complexity, with greater sPCI during wakefulness, reflecting the role of this vigilance state in fostering a widespread processing of exogenous stimuli. By contrast, newborns showed an opposite pattern, with a trend for higher complexity values during sleep. Importantly, when we isolated bursting activity, a peculiar feature of neonatal sleep reflecting an endogenous mechanism promoting thalamocortical connectivity, we found significantly greater sPCI during such sleep activity as compared to wakefulness and the background low-voltage sleep trace. CONCLUSIONS: In sum, in developmental samples, brain complexity may reflect not merely the state of vigilance itself, but rather its neurodevelopmental function across early life, shifting from an endogenous sleep-driven mode in newborns to an exogenous wakefulness-driven mode in infants. Ultimately, understanding how this neural mechanism evolves in typical development may inform the study of atypical developmental trajectories.</description>
+Background Understanding the architecture of early vigilance states across ontogenetic development remains a central challenge in cognitive neuroscience. Thereby, the use of non-invasive advanced methodologies to investigate how these states develop in the early brain has become an increasingly urgent necessity. Methods We tackled this issue by adapting the Perturbational Complexity Index (PCI)-which reliably quantifies cortico-cortical effective connectivity across vigilance states in adults by analyzing EEG responses to brain stimulation-into a sensory (s)PCI suitable for infants, derived from EEG responses to tactile stimulation. After validating sPCI in adults, we applied it to newborns (&lt;4-day-olds) and infants (3/4-month-olds) during wakefulness and sleep. Results Infants displayed adult-like differentiation of brain complexity, with greater sPCI during wakefulness, reflecting the role of this vigilance state in fostering a widespread processing of exogenous stimuli. By contrast, newborns showed an opposite pattern, with a trend for higher complexity values during sleep. Importantly, when we isolated bursting activity, a peculiar feature of neonatal sleep reflecting an endogenous mechanism promoting thalamocortical connectivity, we found significantly greater sPCI during such sleep activity as compared to wakefulness and the background low-voltage sleep trace. Conclusions In sum, in developmental samples, brain complexity may reflect not merely the state of vigilance itself, but rather its neurodevelopmental function across early life, shifting from an endogenous sleep-driven mode in newborns to an exogenous wakefulness-driven mode in infants. Ultimately, understanding how this neural mechanism evolves in typical development may inform the study of atypical developmental trajectories.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>静息态与自然刺激</category>
@@ -245,6 +406,36 @@ Motivational incentives play a central role in shaping how effortful cognitive c
       <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
 
 Brains construct not only "first-order" representations of the environment but also "higher-order" representations about those representations - including higher-order uncertainty estimates that guide learning and adaptive behavior. Higher-order expectations about representational uncertainty - i.e., learned through experience - may play a key role in guiding behavior and learning, but their characterization remains empirically and theoretically challenging. Here, we introduce the Noise Estimation through Reinforcement-based Diffusion (NERD) model, a novel computational framework that trains denoising diffusion models via reinforcement learning to infer distributions of noise in functional MRI data from a decoded neurofeedback task, where healthy human participants of either sex learn to achieve target neural states. We hypothesize that participants accomplish this task by learning about and then minimizing their own representational uncertainty. We test this hypothesis with NERD, which mirrors brain-like, reward-based learning. Our results show that NERD outperforms backpropagation-trained control models in capturing human performance. Importantly, our results also reveal individual differences in expected-uncertainty representations that predict task success, demonstrating NERD's utility as a powerful tool for probing higher-order neural representations.Significance Statement The human brain constantly estimates not only external world states, but also the uncertainty in these estimations. However, understanding how the brain represents its own uncertainty remains a challenging scientific question. We propose a novel generative artificial intelligence framework, the Noise Estimation through Reinforcement-based Diffusion (NERD) model, which simulates how the brain learns about its own noise through reinforcement learning. By applying NERD to human brain imaging data, we demonstrate that it successfully captures how subjects learn to self-regulate their brain activity through minimizing uncertainty. Furthermore, NERD achieves better performance than control models trained with traditional backpropagation. Our work provides a powerful new tool to reveal how the mind learns to represent the world and itself.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Resting-state and task-related neurometabolite levels relate to cortical excitability in the sensorimotor and prefrontal cortex.</title>
+      <link>https://doi.org/10.1162/imag.a.1475</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1475</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+The brain requires a dynamic balance between inhibition and excitation to function. Magnetic resonance spectroscopy (MRS) quantifies the chief inhibitory and excitatory neurometabolites, GABA and Glx: a combined measure of glutamate and glutamine. Transcranial magnetic stimulation combined with electroencephalography (TMS-EEG) provides a complementary measure of cortical inhibition-excitation dynamics via transcranial evoked potentials (TEPs). However, the relationship between neurometabolite concentrations and TEPs remains unclear. We explored their associations in the sensorimotor cortex (SM1) and dorsolateral prefrontal cortex (DLPFC) of 25 healthy young adults, who completed a 4-day protocol. Sessions 1 and 2 involved screening, and anatomical and functional MRI localization of DLPFC. In session 3, single- and paired-pulse TMS-EEG were applied over SM1 (n = 20) and DLPFC (n = 15). Session 4 included resting-state and motor-task-related MRS of SM1 and DLPFC. In SM1, early-to-mid-latency TEP components were best predicted by task-related GABA levels, although the GABA+/Glx ratio also showed predictive value, particularly for the earliest P30 peak albeit they were less robust to leave-one-subject-out sensitivity analyses. In DLPFC, local early to mid-latency TEPs were not related to neurometabolites, whereas late and global TEP outcomes revealed some links. Paired-pulse TMS only modulated the amplitude of the late N100 peak, showing limited added value for the other TEP components or in relation to neurometabolites. While task-related MRS measures were more predictive in SM1, significant associations in DLPFC were most often observed for resting-state measures. Given the modest sample sizes and exploratory analyses, these findings can tentatively be interpreted as preliminary support for the potential of single-pulse TMS-EEG as an accessible marker of inhibitory-related neurochemical state, particularly in SM1. Before biomarker development and individualized neuromodulation strategies are considered, replication in larger samples is warranted.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Motor imagery and execution activate similar finger representations that are spatially consistent over time in the primary somatosensory cortex.</title>
+      <link>https://doi.org/10.1162/imag.a.1472</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1472</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Finger representations in the sensorimotor cortex can be activated even in the absence of somatosensory input or motor output through mere top-down processes, such as motor imagery. While executed finger movements activate finger representations in the primary sensorimotor cortex that are spatially consistent over time within participants, the stability of top-down activated finger representations remains largely unexplored. Given the increasing use of top-down activated sensorimotor representations to both plan implantation of and control brain-computer interfaces, it is crucial to understand the stability of these representations. Here, we investigated the spatial consistency, and thereby reliability, of finger representations activated through motor imagery in the primary somatosensory cortex over time. To assess this, participants performed imagined and executed individual finger movements in two 3T functional magnetic resonance imaging (fMRI) sessions that were ~2 weeks apart. We observed highly consistent univariate finger-selective activity clusters and multivariate vertex-wise activity patterns within participants over time in both the motor imagery and motor execution task. Using a multivariate across-tasks decoding approach, we further found that motor execution and motor imagery activate similar finger representations in the primary somatosensory cortex. This demonstrates that motor imagery can be used to identify finger representations related to movement execution. Our findings not only validate the use of top-down processes for brain-computer interface planning and control, but also open up new opportunities for the development of sensorimotor training interventions that do not rely on overt movements.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Multivariate associations between structural brain networks, genetics, environments, and cognitive-psychopathological traits in children.</title>
+      <link>https://doi.org/10.1162/imag.a.1459</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1459</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Brain development in childhood is shaped by complex interactions between genetic predispositions, environmental influences, and neural connectivity, yet how these factors jointly contribute to cognitive and mental health outcomes remains unclear. Here, using sparse canonical correlation analysis (SCCA) on data from the Adolescent Brain Cognitive Development (ABCD) Study, the largest longitudinal study of child brain development in the United States (N = 10,246 for environmental and phenotypic analyses; n = 5,724 of European ancestry for polygenic score analyses), we identified robust multivariate associations linking structural brain network properties with polygenic scores (PGS), socioeconomic status (SES) indicators, and cognitive-psychopathological phenotypes. Across all three domains, a consistent topological signature emerged: favorable genetic, environmental, and phenotypic traits were associated with greater nodal efficiency and centrality in temporal-parietal cortical networks, while being inversely associated with nodal connectivity strength in subcortical-limbic regions. Notably, this pattern was observed at the regional rather than the global network level. Mediation analyses further indicated that structural brain network properties partially mediate the influence of genetic and environmental factors on cognitive-psychopathological outcomes, accounting for approximately 5.6% and 3.9% of the total effects within the genetic and environmental pathways, respectively. These findings, with the SCCA associations replicated across held-out test and site-based external validation sets, provide empirical support for a multivariate, systems-level perspective on neurodevelopment, highlighting structural brain network organization as a potential biological pathway through which genetic liability and modifiable environmental conditions relate to cognitive and mental health outcomes in late childhood.</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
@@ -344,200 +535,6 @@ The frequent co-occurrence of ADHD and Maladaptive Daydreaming (MD) presents a c
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The acute effects of decaffeinated coffee on cognitive function and brain activity: a single-center experience</title>
-      <link>https://europepmc.org/article/PMC/PMC13808915</link>
-      <guid isPermaLink="false">PMC:PMC13808915</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Hypoxic pockets in the brain.</title>
-      <link>https://doi.org/10.1016/j.tins.2026.11.001</link>
-      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.001</guid>
-      <description>Trends in neurosciences
-
-Brain oxygenation is commonly studied at the scale of global or regional perfusion, but oxygen reaches neural tissue through individual capillaries, whose flow is heterogeneous and intermittently interrupted. In this article, we propose that the architecture of the capillary network, together with local metabolic demand, leaves some microregions with little oxygen reserves. We argue that brief capillary stalls can push these territories below the threshold for tissue hypoxia, producing hypoxic pockets: transient, spatially restricted oxygen deficits that recur within the same tissue regions. Oxygen imaging and network modeling support elements of this framework, but the proposed causal sequence from a stall to local hypoxia remains to be tested directly. We further argue that aging and neurodegeneration erode vascular resilience and thereby increase the cumulative burden of such events, offering a link between microscale capillary instability and cognitive decline.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Primate area FST: a nexus for synthesizing a world in motion.</title>
-      <link>https://doi.org/10.1016/j.tins.2026.10.007</link>
-      <guid isPermaLink="false">doi:10.1016/j.tins.2026.10.007</guid>
-      <description>Trends in neurosciences
-
-Encoding the content of the dynamic, three-dimensional (3D) world is an overarching function of the visual system. Research on the middle temporal area (MT) has been instrumental in establishing the neural basis of two-dimensional velocity and depth computations in primates. In this review, we explore how the fundus of the superior temporal sulcus (FST), an area downstream of MT, may contribute to the construction of behaviorally relevant representations of where objects are headed, what shape they have, and why they move. We survey structural and functional evidence from macaques and humans that implicates FST in this complex synthesis. Based on the collective evidence, we propose that FST supports the perception of a cohesive 3D world by bridging the dorsal 'where', ventral 'what', and more recently posited lateral 'social' visual pathways.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Disrupted event segmentation in amnestic mild cognitive impairment: Everyday memory and entorhinal correlates.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109629</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109629</guid>
-      <description>Neuropsychologia
-
-Event segmentation-the parsing of continuous experience into meaningful temporal units-supports everyday memory. Although prior research has examined event segmentation and memory in healthy aging and very mild dementia, it remains unclear whether explicit segmentation performance in neuropsychologically characterized amnestic mild cognitive impairment (aMCI) is differentially related to distinct components of episodic memory, including immediate and delayed memory for event gist and specific details, and how it relates to broader cognitive abilities and medial temporal lobe integrity. Healthy older adults (HOA) and individuals with aMCI viewed a naturalistic video, completed immediate memory tests, and performed explicit event segmentation during a second viewing. Structural MRI was available for a subset of participants. Compared with HOA, individuals with aMCI identified fewer event boundaries and showed lower agreement with a young-adult normative pattern. Segmentation agreement was associated with memory and working memory/executive composites in pooled analyses; within-group models were nonsignificant, and pooled associations may reflect group differences. After correction for multiple comparisons, lower segmentation agreement was associated with poorer one-day delayed detail recall in the aMCI group. Both groups showed better recognition of non-boundary than boundary objects, and better temporal order memory for across-event than within-event pairs. In the MRI subset, greater left entorhinal cortical thickness was associated with higher segmentation agreement, whereas hippocampal volume and parahippocampal cortical thickness were not. These findings identify altered explicit segmentation performance in aMCI and associations with broader cognitive functioning, delayed memory for event details, and entorhinal cortical integrity, although their causal organization remains unresolved.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Encoding-related fMRI BOLD activity predicts subsequent memory for studied scenes, but not subsequent identification of perceptually similar lures.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109628</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109628</guid>
-      <description>Neuropsychologia
-
-Pattern separation is widely regarded as a hippocampally mediated process that reduces interference between memories of similar experiences. Performance on the Mnemonic Similarity Task (MST), where the requirement is to discriminate between studied items (targets) and perceptually similar lures, is commonly held to depend on pattern separation. Specifically, it has been proposed that similar lure identification is supported by a recall-to-reject strategy, whereby lures are identified as such as a result of the retrieval of the corresponding studied item. According to this proposal, therefore, the encoding operations that support successful target recollection and successful lure identification should be closely similar, since both mnemonic judgments depend upon subsequent recollection of the study item. Here, using fMRI, we examined this prediction. In samples of cognitively healthy young and older adults, we employed a three-choice MST (target/lure/new) with scene and object images as test items. Using ROI-based univariate analyses, we assessed whether encoding-related activity was predictive of the identification of target and similar lure items on the subsequent memory test. The activity elicited by scene images predicted memory performance for subsequently presented targets but not for corresponding similar lures, arguably contrary to the recall-to-reject hypothesis. No effects could be identified for either class of object test items. The magnitude of the encoding effects for the scene targets was age-invariant, and, moreover, the scene SMEs demonstrated an age-invariant association with the target-lure discriminability metric.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Differences in brain responses to letter-sound and animal-sound in Arabic-speaking children learning to read.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109626</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109626</guid>
-      <description>Neuropsychologia
-
-Audio-visual integration (AVI), the ability to combine auditory and visual information, is essential for language acquisition and reading. Research on Western languages has demonstrated that tasks such as letter-sound matching are essential for developing print-sound associations and improving reading fluency. This study examined the neurobiological correlates of AVI in Arabic, using two electroencephalography (EEG) tasks: letter-sound and animal-sound congruent vs. incongruent conditions, with 63 first-grade Arabic-speaking children. Latencies and amplitudes of the N200 and P300 components were compared using an RM-ANOVA across congruent and incongruent letter-sound and animal-sound conditions. Results demonstrated significantly larger N200 amplitudes during animal-sound integration, with no significant congruency effect. In contrast, the P300 showed a robust congruency effect across stimulus categories, with a larger P300 amplitude for the incongruent condition than for the congruent condition. Importantly, greater letter-animal congruency differences in N200 latency during letter-sound processing were associated with faster rapid automatized naming, stronger naming abilities, and better working memory performance. These findings suggest that letter-specific N200 latency differentiation during audiovisual integration is associated with early processing-efficiency markers that precede fluent reading development.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Superior frontal and precentral atlas label contact and naturalistic saccade amplitude across geometric estimators.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122371</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122371</guid>
-      <description>NeuroImage
-
-We explored whether MRI-derived geometry near the superior frontal-precentral sulcal junction differs between hemispheres and relates to naturalistic saccade amplitude. Structural MRI was available for 38 adults, and 37 had usable eye tracking during movie viewing. We compared two measurements of contact between atlas-defined sulcal regions: the length of their reconstructed shared border and the summed lengths of mesh edges that cross between them. The primary reconstructed-border measure did not provide statistically significant evidence of hemispheric asymmetry or an association with saccade amplitude after correction for the two principal tests. The amplitude estimate was negative (Spearman ρ = -.336; unadjusted bootstrap 95% confidence interval -.566 to -.045; Holm-adjusted P = .084). The crossing-edge measure showed a stronger association, but represents a different geometric quantity. Additional analyses examined mesh resolution, normalization, eye-tracking processing, movie segment, recording quality, anatomical comparison regions, and other saccade characteristics. The additional kinematic associations were nonsignificant after correction. Estimates depended on measurement choices, and regional specificity was not established. The primary analysis therefore did not establish an association between the reconstructed anatomical measure and naturalistic saccade amplitude. This exploratory study illustrates how the definition of an MRI-derived measure can affect brain-behavior results. A nonsignificant result does not demonstrate the absence of an association. Independent anatomical validation and replication with participant-specific functional localization are needed.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Whole-brain mapping of TMS-induced discomfort with large-scale concurrent TMS-fMRI.</title>
-      <link>https://doi.org/10.1016/j.brs.2026.103271</link>
-      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103271</guid>
-      <description>Brain stimulation
-
-Background Transcranial magnetic stimulation (TMS) is widely used for causal brain mapping and neuromodulation therapies, yet TMS-induced discomfort remains a prevalent and under-characterized confound that may influence measured neural responses. This study aimed to characterize the whole-brain neural signatures of TMS-induced discomfort and quantify its contribution to TMS-evoked neural activity. Methods A total of 165 participants, including healthy individuals (N = 80) and individuals with elevated depression and/or anxiety symptoms (N = 85), underwent concurrent TMS-fMRI across 11 cortical stimulation sites, yielding 1535 runs. Following each run, participants rated TMS-induced discomfort using the Subjective Units of Distress Scale (SUDS). Multivariate brain-discomfort associations were modeled using a principal component analysis and sparse canonical correlation analysis (PCA-sCCA) framework with cross-validation. Results TMS-induced discomfort varied systematically across stimulation sites, with greater discomfort reported for frontal and inferior regions. PCA-sCCA identified distributed neural signatures of TMS-induced discomfort spanning sensorimotor, attentional, limbic, and default mode networks, as well as subcortical regions. Neural signatures differed between healthy and symptomatic groups, demonstrating both shared and group-specific patterns. The discomfort-related activity comprised approximately 12% and 25% of TMS-evoked neural responses in healthy and symptomatic groups, respectively, with greater contributions observed at frontal stimulation sites. Accounting for the discomfort-related component altered estimates of TMS-evoked response magnitude and effect size. Conclusions TMS-induced discomfort engages distributed brain-wide networks and constitutes a substantial component of TMS-evoked neural responses. These findings identify discomfort-related activity as an important confounding factor in TMS studies and highlight the need to routinely assess TMS-induced discomfort and consider its potential influence when estimating TMS-evoked neural effects, thereby improving the interpretability and rigor of TMS research and therapeutic applications.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Multimodal signals of multiparty audience design in moderate-severe traumatic brain injury: Divergent patterns in spoken language, gesture, and eye gaze.</title>
-      <link>https://doi.org/10.1016/j.bandl.2026.105834</link>
-      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105834</guid>
-      <description>Brain and language
-
-Background Multiparty communication challenges speakers to adjust their messages for multiple addressees with varying knowledge levels. Such studies of multiparty audience design in both typical and clinical populations have narrowly focused on spoken language only. In the current study, we extend this analysis to examine how speakers with and without TBI adjust their gesture and eye gaze behaviors for multiparty audience design. Method 30 adults with moderate-severe TBI and 30 non-injured participants played a referential communication game with two Matchers. In the Sorting phase, they described abstract images repeatedly across four rounds. In a subsequent Test phase, participants described the images again to groups of two Matchers who were either both knowledgeable, both naïve, or mixed. We used video-based motion tracking to quantify adjustments in gesture form kinematics for groups of listeners with different levels of knowledge and manually annotated gaze events toward Matchers. Results Non-injured participants demonstrated a coordinated effort for multiparty audience design across modalities, maximizing the informativeness of their spoken and gestural descriptions and using gaze to monitor understanding in naïve and mixed group conditions. In contrast, despite showing reduced spoken language adjustment, participants with TBI showed preserved adjustment of kinematic features of gesture form and appropriately allocated gaze to naïve Matchers, signaling awareness of partner-specific knowledge representations. Participants with TBI produced gestures at significantly higher rates than non-injured peers. Conclusions The results highlight the importance of a multimodal approach to studying cognitive-communication disorders and new insights into cognitive mechanisms underlying disruptions to multiparty audience design.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Neurocognitive Characteristics of Perceptual Feedback Processing Differ in Autism.</title>
-      <link>https://doi.org/10.1523/jneurosci.0315-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0315-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Autistic individuals often show reduced adaptation to changing environmental demands, but the neurocognitive mechanisms underlying this difference remain unclear. We asked whether it may be explained by reduced sensitivity to external feedback and changes in task difficulty. Autistic and non-autistic adults of either sex, matched for cognitive ability, performed a pitch discrimination task in which their response was immediately followed by feedback. Accuracy was similar between the two groups, yet autistic participants exhibited a markedly reduced feedback-related negativity (FRN), an event-related EEG potential differentiating explicit negative versus positive feedback. They also showed weaker modulation of feedback-evoked EEG responses by perceptual difficulty. Lastly, they showed reduced trial-by-trial behavioral updating of perceptual bias following recent correct and easy trials. These effects were replicated in a follow-up experiment conducted 1-2 years later. When combined they classified autistic and non-autistic participants with ∼80% accuracy. Together, our findings indicate that multiple processes for evaluating perceptual decisions and adjusting subsequent behavior differ in autism and likely contribute to slow updating in changing contexts.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>How we remember depends on how we practice: The influence of practice history on memory retrieval.</title>
-      <link>https://doi.org/10.1162/imag.a.1470</link>
-      <guid isPermaLink="false">doi:10.1162/imag.a.1470</guid>
-      <description>Imaging neuroscience (Cambridge, Mass.)
-
-Individuals typically acquire knowledge through multiple exposures. While some information is accurately remembered after a single exposure, much of it requires correction through repeated practice and feedback. How distinct brain regions support memory retrieval with different practice histories of correctness is unclear. To this end, 31 participants learned 120 Swahili-Chinese word pairs, followed by 2 retrieval practice-answer feedback cycles and final cued-recall tests at 10 min and 24 h. Based on participants' performance during two practice cycles (correct or incorrect; C or I), correct responses during the final tests were categorized into three types (CCC, ICC, and IIC). The results showed that activation in the salience network and executive control network was significantly stronger for the pairs with more practice failures (i.e., IIC &gt; ICC/CCC trials). In contrast, regions in the default mode network (DMN), especially the angular gyrus (AG), exhibited linearly increased activation and distinct representations as a function of practice success. The hippocampus had comparable activation for different types, but the posterior hippocampus showed more distinct representations for CCC than IIC trials. Moreover, the distinct representations in the AG supported memory of CCC trials by the mediation of increased activity in the medial prefrontal cortex (mPFC) and the (posterior) hippocampus. These findings highlight the important role of practice history (i.e., repeated failures and success) in organizing and consolidating cortical regions and networks during memory retrieval.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Oscillatory activity in rostral middle frontal gyrus encodes proactive response restraint in cortico-subcortical motor control network.</title>
-      <link>https://doi.org/10.1162/imag.a.1451</link>
-      <guid isPermaLink="false">doi:10.1162/imag.a.1451</guid>
-      <description>Imaging neuroscience (Cambridge, Mass.)
-
-Proactive control refers to preparatory mechanisms that facilitate action inhibition (i.e., enables a person to act with restraint), while reactive response inhibition is a sudden stopping triggered by an external stimulus. Most research has focused on the reactive paradigm, with more limited investigation of proactive control mechanisms. We studied electrophysiologic activity in multiple cortical and subthalamic nucleus (STN) regions in 17 patients with Parkinson's disease using subdural electrocorticography and deep brain stimulation electrodes. Subjects performed a Go/NoGo task and a simpler Go task. Proactive control was assessed by contrasting Go trials in the context of two tasks. In the rostral middle frontal gyrus, we found increased beta oscillations during movement preparation in Go trials of the Go/NoGo task compared to the Go task. We interpret this activity as a reflection of the role of this region in proactively restraining anticipated responses. Conversely, inferior frontal gyrus and ventral STN were primarily engaged during post‑cue action control. Specifically, withholding of action after the NoGo signal was accompanied by increased theta activity in these regions (significant only before multiple comparison correction based on cluster size). Beta modulation within the STN mirrored those of the sensorimotor cortex during successful inhibition and movement execution. In both regions, beta activity decreased during movement and was higher when movement was withheld. Interestingly, beta activity in the middle frontal gyrus was modulated in the opposite direction compared to the STN and sensorimotor cortex. We conclude that communication within the motor control network is frequency dependent, with key nodes promoting specific functions.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Probabilistic neural code for subjective value and metacognition in human cortex.</title>
-      <link>https://doi.org/10.1126/sciadv.aej2870</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aej2870</guid>
-      <description>Science advances
-
-Subjective value underlies many everyday decisions, yet the neural representations supporting these valuations are inherently noisy and subject to uncertainty. Whether humans have metacognitive access to this uncertainty and how this access is supported neurally remain unclear. Here, we provide converging behavioral and neural evidence that subjective value is represented probabilistically in the human brain. Behaviorally, participants' uncertainty reports tracked trial-by-trial fluctuations in valuation. Neurally, we decoded probability distributions over value from functional magnetic resonance imaging activity in ventromedial prefrontal and orbitofrontal cortex, and superior parietal lobe and intraparietal sulcus. Decoded neural uncertainty predicted behaviorally reported uncertainty across trial, item, and individual levels. Moreover, predicting behavioral uncertainty required modeling the covariance structure of population noise. These findings indicate that neural populations jointly encode value and uncertainty, extending probabilistic population coding from perception, working memory to subjective value, and providing a neural basis for metacognitive access to uncertainty in value-based decisions.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Visual learning through auditory reactivation during wakefulness and sleep.</title>
-      <link>https://doi.org/10.1126/sciadv.aeh7643</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aeh7643</guid>
-      <description>Science advances
-
-Visual learning, like other kinds of learning, has classically been attributed to intensive, active training; however, whether it can be achieved via effortless, passive reactivation remains unresolved. Here, we triggered targeted reactivation using auditory tones that had acquired contextual meaning through preceding visual-auditory associative learning. Re-exposure to learned tones improved subsequent visual performance during both wakefulness and slow-wave sleep. Wake reactivation matched training in both improvement and improvement per trial, whereas sleep reactivation surpassed both wake reactivation and training. By contrast, re-exposure to unlearned tones impaired performance only during slow-wave sleep. Reactivation-induced improvement and impairment were strictly orientation- and location-specific and were associated with a convergent auditory-visual coupling pathway. Beyond this shared pathway, auditory reactivation during wakefulness and sleep unfolded through distinct coupling architectures linking sensory and higher-order cortical regions. Collectively, our findings establish auditory reactivation as a highly efficient route to visual learning, identify sleep as its most potent state, and reveal a double-edged, state-dependent neuroplastic architecture.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>The what, how and where of statistical learning: a neurocognitive synthesis.</title>
-      <link>https://doi.org/10.1038/s41583-026-01100-x</link>
-      <guid isPermaLink="false">doi:10.1038/s41583-026-01100-x</guid>
-      <description>Nature reviews. Neuroscience
-
-The ability to learn environmental regularities - statistical learning - is crucial for language, cognition and behaviour. Despite decades of research, fundamental questions remain about what statistical learning is, how the mind supports it and where in the brain it is implemented. We address these questions with a framework based on Marr's levels of analysis. At the 'what' level, we suggest that statistical learning is best defined in terms of its goal: to learn latent structure in the input across repeated exposures. We focus on three widely studied sequential statistical learning tasks that embody this definition: embedded pattern, artificial grammar and serial reaction time tasks. At the 'how' and 'where' levels, our comprehensive reviews reveal that sequential statistical learning depends on at least two cognitive learning processes (prediction-based learning and chunking) and two well-established neural learning circuits (rooted in the basal ganglia and the medial temporal lobe). We describe empirically motivated 'many-to-many' mappings between the tasks, learning processes and neural circuits that integrate the three levels. Further, we suggest that task, input and learner characteristics can shift the relative reliance on these processes and circuits. Overall, our synthesis elucidates the cognitive and neural substrates of sequential statistical learning and provides predictions to guide future research.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Biotin intake and mental health: findings from a large population-based cohort and biological insights from hippocampal and gut-brain pathways.</title>
-      <link>https://doi.org/10.1038/s41380-026-03968-8</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03968-8</guid>
-      <description>Molecular psychiatry
-
-The relationship between biotin and mental health remains largely unexplored. Leveraging data from the UK Biobank prospective cohort, we found that dietary biotin intake in the second quartile was associated with a 15% lower risk of major depressive disorder, while intake in the third quartile was associated with a 14% lower risk of anxiety disorder, compared with the lowest quartile. Furthermore, restricted cubic spline (RCS) analyses revealed nonlinear associations between dietary biotin intake and both outcomes, with the lowest risks of incidence observed at biotin intake levels of approximately 40-50 μg. Neuroimaging analyses further revealed positive associations between dietary biotin intake and fractional anisotropy in the cingulum-hippocampus tract, suggesting a potential link between biotin intake and white matter microstructure in a pathway involved in emotional regulation. We then examined the effects of a 9-week biotin intervention in mice and observed changes consistent with two potential pathways: a hippocampus-related pathway involving enhanced protein biotinylation, reduced neuronal nitric oxide synthase (nNOS) expression, and increased brain-derived neurotrophic factor (BDNF) expression, and a gut-brain axis pathway characterized by greater microbial diversity and an increased relative abundance of Akkermansia muciniphila, which was positively associated with brain 5-hydroxytryptamine (5-HT) levels. These findings provide complementary biological evidence that may help explain the observed association between dietary biotin intake and mental health.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Linking theory of mind and cardiac vagal regulation: the integrative role of the posterior cerebellum.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122367</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122367</guid>
-      <description>NeuroImage
-
-Interpersonal interactions are fundamentally regulated by Social Cognition, a multifaceted construct encompassing the cognitive and neural processes used to navigate the social environment. Within this overarching architecture, Theory of Mind (ToM), or mentalizing, provides a foundational dual-level framework of implicit and explicit systems. Although these functions traditionally rely on a cortical mentalizing network, recent findings support a cerebellar contribution to ToM processes. Given that the cerebellar computational architecture is suited for the rapid, automated processing of visual social cues, investigating lower-level social decoding offers a unique window into the cerebellar contribution to ToM. Building on this framework, the present research explored the relation between cerebellar morphometry and lower-level ToM in healthy subjects. Participants underwent MRI to assess cerebellar Gray Matter volumes and completed the computerized version of the Reading the Mind in the Eyes Test (RMET). Since the lower-level mentalizing is closely tied to complex interactions between the Central and Autonomic Nervous Systems (ANS), the present study also examined the relationships between cerebellar volumes and Heart Rate Variability, namely the variations of Root Mean Square of Successive Differences (RMSSD) values across the RMET procedure. Findings revealed that volumes of cerebellar lobules VI, VIIb, Crus II, and vermis IX predicted the RMET accuracy. Furthermore, the volume of vermis IX selectively predicted RMSSD variation during the rest-recovery transition, with smaller vermis IX volumes associated with a sharper, more progressive RMSSD decline. Overall, these data highlight that posterior cerebellar morphometry is associated with RMET performance and cardiac vagal regulation, thus supporting lower-level mentalizing.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Neurocomputational Mechanisms Underlying Differential Framing Effects on Generosity and Honesty.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122366</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122366</guid>
-      <description>NeuroImage
-
-The framing effect, a robust cognitive bias, demonstrates that human decision-making is influenced by whether outcomes are presented as gains or losses. Nevertheless, substantial debate remains regarding the extent to which loss frames facilitate or inhibit prosocial behaviors, and the neurocognitive processes through which frames drive these divergent effects remain poorly understood. We combined behavioral analyses, computational modeling, and brain imaging to dissect the neurocognitive substrates underpinning framing effects on two distinct forms of prosociality: generosity and honesty. Fifty-three healthy adult participants completed both the Dictator Game (DG), which primarily captures generosity-related considerations, and the Message Game (MG), which involves honesty-related considerations, allowing us to examine how gain versus loss frames affect choices across these two prosocial decision contexts. Behavioral analyses revealed a significant game type × frame interaction, while computational modeling further identified opposite frame-related changes in the generosity-related parameter β and the honesty-related parameter δ, together revealing differential framing effects across prosocial domains. At the neural level, activations in the amygdala and ventromedial prefrontal cortex (vmPFC) were modulated by frame and game type: both regions showed greater activation for DG in the gain frame and MG in the loss frame than for DG in the loss frame and MG in the gain frame. Moreover, functional coupling between the vmPFC and temporoparietal junction (TPJ) exhibited an interaction effect consistent with the regional activation pattern, while amygdala and TPJ coupling showed a similar interaction trend. Collectively, these findings suggest the involvement of an amygdala-TPJ-vmPFC circuit in framing-related decision-making, with the TPJ potentially participating in interactions between affective and value-related processes that may contribute to differential framing effects on generosity and honesty.</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
     </item>
   </channel>
 </rss>
