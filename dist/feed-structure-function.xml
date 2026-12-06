@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:52:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:48:54 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Altered Frontal Theta Activities are Linked to Impaired Verbal Retrieval Function and White Matter Integrity in Chronic Traumatic Brain Injury.</title>
+      <link>https://doi.org/10.1007/s10548-026-01279-3</link>
+      <guid isPermaLink="false">doi:10.1007/s10548-026-01279-3</guid>
+      <description>Brain topography
+
+We investigated EEG oscillatory responses associated with verbal retrieval (VR) impairment due to traumatic brain injury (TBI), cognitive performance, and integrity of white matter tracts central to language function. Sixty veterans with a history of TBI underwent an EEG Go-NoGo task. We examined differences in event-related spectral perturbation (ERSP) and inter-trial phase coherence (ITPC) between those with intact and impaired VR. Time-frequency EEG analyses focused on theta and alpha activity within predefined midline frontocentral and centroparietal regions from early and late time-windows. We further examined how fractional anisotropy (FA) of selected tracts, central to language function, predicted frontal theta oscillatory activity using hierarchical regression in 41 subjects with Diffusion Tensor Imaging. We found a significant reduction in late theta ERSP/ITPC in the impaired VR group compared with the intact VR group, but no significant group difference in alpha ERSP/ITPC. In the impaired VR group, greater theta ITPC was predicted by decreased FA in the bilateral frontal Aslant tracts and right superior longitudinal fasciculus, but by increased FA in the combined ventral tracts including the bilateral inferior longitudinal fasciculus and fronto-occipital fasciculus. These associations were not significant in the intact VR group. We concluded that altered frontal theta oscillations may underlie VR dysfunction and be associated with white matter integrity. This is the first study integrating EEG and DTI to understand neurophysiological changes associated with verbal retrieval dysfunction from TBI.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Alteration of hippocampal subregion in Alzheimer's disease with psychosis</title>
       <link>https://doi.org/10.21203/rs.3.rs-11573143/v1</link>
@@ -38,6 +49,17 @@ Abstract Objective To develop a brain age prediction model using multimodal MRI 
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Sex and brain function.</title>
+      <link>https://doi.org/10.1152/physrev.90062.2026</link>
+      <guid isPermaLink="false">doi:10.1152/physrev.90062.2026</guid>
+      <description>Physiological reviews
+
+Current knowledge of brain functions and mechanisms mainly stems from investigations in males, from cell lines to animal models to humans. However, there is strong evidence for sex differences in functional brain phenotypes due to molecular, cellular and structural differences. We provide an integrative account of sex differences in brain function and resulting behavioral phenotypes in four core domains that are essential for human existence and experience: cognition, emotion and stress, communication, and metabolism. Rather than favoring either sex, the evidence points to differences in how shared systems are used: cognitive sex differences are rarely global but concern strategies and circuit recruitment for navigation, memory, and decision-making. Emotional and stress circuits share a common architecture but differ in responsiveness and connectivity, in line with sex-biased vulnerability to affective disorders. Communication, from hearing to turn-taking, shows graded, context-dependent sex differences. Female and male bodies partition nutrients differently, and brain control of eating diverges, often subtly, at homeostatic, hedonic, and cognitive levels, presumably involving differences in neuroendocrine pathways. Many sex differences in brain function are dynamic, with estrogens acting as state-setting signals across the menstrual cycle. Brain function is moreover shaped not only by biological sex but also by sociocultural gender, resulting in a mosaic-like organization that suggests a non-dimorphic spectrum of brain phenotypes. Consequently, a comprehensive neuroscience framework needs to integrate both sex and gender as fundamental dimensions of brain function to arrive at new insights and to inform precision interventions to maintain and preserve brain health.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
     </item>
     <item>
       <title>Neuroimmune signatures linking inflammatory proteomics to temporal cortical structure in mothers who perpetrated child maltreatment.</title>
@@ -186,7 +208,7 @@ Purpose Tau pathology in Alzheimer's disease (AD) is heterogeneous, but the sign
       <guid isPermaLink="false">doi:10.64898/2026.12.02.26369278</guid>
       <description>[预印本] medRxiv
 
-Structural and diffusion MRI capture complementary information about the brain, yet their lifespan charts remain separate. Using 97,236 scans from 34,641 participants across 71 datasets spanning 19 gestational weeks to 100 years, we developed NeuroLS, a self-supervised multimodal foundation model for harmonized segmentation of T1-weighted, T2-weighted and diffusion-derived images. NeuroLS extends diffusion charting into fetal life, mapping regional volumes, fractional anisotropy (FA) and mean diffusivity (MD) onto comparable age- and sex-specific trajectories. Prenatally, the white matter volume (WMV) and MD landmarks were temporally indistinguishable and preceded the FA minimum by 3.3 weeks. Postnatally, a robust WMV-FA-MD sequence spanned 26.7 years. From fetal malformations to Alzheimer's disease, multimodal profiles varied by anatomy, direction and domain. Four of ten multimodal cohorts showed significant diffusion-derived deviation despite nonsignificant global volume deviation; combined structural-diffusion indices were significant in all ten. NeuroLS provides a fetal-to-aging reference revealing where and how brains diverge from expected trajectories.</description>
+Structural and diffusion MRI capture complementary information about the brain, yet their lifespan charts remain separate. Using 97,236 scans from 34,641 participants across 71 datasets spanning 19 gestational weeks to 100 years, we developed NeuroLS, a self-supervised multimodal foundation model for harmonized segmentation of T1-weighted, T2-weighted and diffusion-derived images. NeuroLS extends diffusion charting into fetal life, mapping regional volumes, fractional anisotropy (FA) and mean diffusivity (MD) onto comparable age- and sex-specific trajectories. Prenatally, the white matter volume (WMV) and MD landmarks were temporally indistinguishable and preceded the FA minimum by 3.3 weeks. Postnatally, a robust WMV-FA-MD sequence spanned 26.7 years. From fetal malformations to Alzheimer’s disease, multimodal profiles varied by anatomy, direction and domain. Four of ten multimodal cohorts showed significant diffusion-derived deviation despite nonsignificant global volume deviation; combined structural-diffusion indices were significant in all ten. NeuroLS provides a fetal-to-aging reference revealing where and how brains diverge from expected trajectories.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -356,6 +378,16 @@ Background Asymptomatic anterior circulation intracranial atherosclerotic stenos
       <category>结构与功能</category>
     </item>
     <item>
+      <title>White matter microstructure and self-perceived cognitive dysfunction in breast cancer survivors: A DTI study.</title>
+      <link>https://doi.org/10.1016/j.ctarc.2026.101567</link>
+      <guid isPermaLink="false">doi:10.1016/j.ctarc.2026.101567</guid>
+      <description>Cancer treatment and research communications
+
+Some breast cancer survivors experience persistent cognitive complaints after chemotherapy, despite relatively preserved performance on standard neuropsychological tests. Diffusion tensor imaging (DTI) may reveal accompanying white matter differences. To investigate white matter diffusion differences in breast cancer survivors with persistent cognitive complaints and examine their cognitive and clinical profiles. This cross-sectional study included 27 women with persistent cognitive complaints assessed approximately 35 months after chemotherapy and 21 healthy controls of similar age and education. Participants underwent neuropsychological testing, symptom questionnaires, and DTI. Whole-brain tract-based spatial statistics (TBSS) assessed diffusion differences. Exploratory brain-behavior correlations were evaluated using false discovery rate (FDR) correction. Both groups performed within normative ranges on neuropsychological tests, although patients showed lower scores on selected verbal learning and memory measures (RAVLT A3, Total A, and List B; p &lt; .05). Patients reported greater depressive symptoms (p &lt; .001) and poorer sleep quality (p = .003). TBSS identified lower axial diffusivity (AxD) across seven white matter clusters and lower mean diffusivity (MD) in a cluster peaking in the right anterior corona radiata. No significant group differences were detected for fractional anisotropy or radial diffusivity. No exploratory brain-behavior correlations remained significant after FDR correction. Survivors with persistent cognitive complaints several years after chemotherapy exhibited selective verbal learning differences, greater symptom burden, and white matter diffusion differences. These findings do not establish direct regional brain-behavior relationships and warrant longitudinal investigation.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>Comparison of Topological Organization of Structural Covariance Networks in Humans and Chimpanzees.</title>
       <link>https://doi.org/10.1007/s12264-026-01756-6</link>
       <guid isPermaLink="false">doi:10.1007/s12264-026-01756-6</guid>
@@ -488,36 +520,6 @@ Background The term Primary age-related tauopathy (PART) was proposed for cases 
       <description>Alzheimer's &amp; dementia : the journal of the Alzheimer's Association
 
 Background Large-scale analyses are needed to clarify how neuropathology relates to white matter (WM) microstructural alterations, a sensitive marker of brain degeneration. This study used diffusion MRI (dMRI) to examine associations among WM, post-mortem neuropathology, and cognitive decline in aging and Alzheimer's disease (AD). Methods This multicenter study included 612 participants (66.0% female) from four cohorts (MAP, MARS, NACC, ROS) with ante-mortem dMRI (83.5±8.0 years) and post-mortem data (88.8±7.9 years). Neuropathological assessments included AD and non-AD proteinopathies, mixed pathologies, cerebrovascular pathologies, and cerebrovascular damage. Free-water (FW) and FW-corrected fractional anisotropy FAFWcorr were quantified across 10 AD-relevant white matter tracts. Harmonized cognitive composites for memory, executive, and language function were used to assess cognitive decline. Linear regression tested associations between neuropathology and WM, followed by interaction analyses between AD and non-AD pathologies. Causal mediation analyses evaluated WM as a mediator between neuropathology and cognitive decline. All models adjusted for age at dMRI acquisition, imaging-to-death interval, post-mortem interval, self-identified race/ethnicity, sex, and education. Results We identified several significant associations (pFDR&lt;0.05), most of which were associated with cerebrovascular disease variables like the presence arteriolosclerosis and atherosclerosis (Figure 1). The most significant association was between inferior fronto-occipital fasciculus (IFOF) FW and arteriolosclerosis (F = 31.34, p = 8.34 × 10-6 ). Interaction analyses demonstrated that cerebrovascular pathology amplified the effects of AD pathology on FW, but not FAFWcorr, with the most significant interaction being between AD neuropathological change and arteriolosclerosis on IFOF FW. Mediation analysis leveraged 2,722 cognitive timepoints across the 612 participants, where we found that cingulum FW was a significant mediator between atherosclerosis and memory decline (Figure 2). Sensitivity analyses adjusting for diagnosis and APOE-ε4 yielded similar results, though mediation effects were no longer significant. Conclusion Ultimately, these findings suggest that cerebrovascular and AD pathologies interact to accelerate white matter microstructural degeneration, which in turn mediates associations with cognitive decline. These results suggest a critical role of cerebrovascular health in resilience to cognitive decline in aging and Alzheimer's disease.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Abstract Supplement: Basic Science and Pathogenesis.</title>
-      <link>https://doi.org/10.1002/alz71965_004439</link>
-      <guid isPermaLink="false">doi:10.1002/alz71965_004439</guid>
-      <description>Alzheimer's &amp; dementia : the journal of the Alzheimer's Association
-
-Background Axonal organization in the human brain remains incompletely characterized, particularly in the context of neurodegenerative diseases such as Alzheimer's disease (AD). This represents a critical gap, as accumulating evidence suggests that abnormalities in axonal structure (particularly the emergence of dystrophic axons) occur early in AD and may be linked to disruptions in the endo-lysosomal network (ELN). However, the mechanistic relationship between ELN dysfunction and axonal pathology remains poorly understood. Genetic studies have implicated ELN-related genes in AD risk, motivating the development of an endo-lysosomal polygenic risk score (ePRS) that aggregates GWAS-identified SNPs weighted by effect size, allele frequency, and dosage to quantify an individual's cumulative genetic risk related to the ELN. This project integrates postmortem brain tissue from an ePRS-stratified donor cohort with donor-matched human induced pluripotent stem cell (hiPSC)-derived neuron models to examine how genetic risk influences axonal structure and ELN function. Methods We are applying a hydrogel-based expansion and clearing pipeline optimized for large-scale (mm-cm) postmortem brain tissue to enable high-throughput, single-axon resolution imaging using light-sheet microscopy. White matter regions from AD and non-AD brains are sampled across areas spanning disease progression. In parallel, we use donor-matched hiPSC-derived neurons cultured in microfluidic chambers to isolate axons from somas and perform live-cell imaging of ELN dynamics using LysoTracker. Results We demonstrate that our histology and imaging pipeline reliably resolves region-specific patterns of axonal organization in non-AD brains, confirming the feasibility of high-resolution axonal mapping. Application of these methods to AD tissue is currently underway, with the aim of identifying disease-associated changes in axonal architecture. In parallel, we have successfully differentiated donor-matched hiPSC lines and established a robust workflow for axon isolation and live-cell imaging of lysosomal transport. These tools enable quantitative comparison of ELN dynamics across genetic risk strata. Conclusion This work establishes a dual-platform framework for investigating the relationship between axonal architecture and ELN function in AD. By integrating axonal imaging of post-mortem brain tissue from a cohort of genetically stratified donors with donor-matched live-cell models, we aim to elucidate the mechanistic link between ELN dysfunction and axonal pathology in Alzheimer's disease.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Abstract Supplement: Basic Science and Pathogenesis.</title>
-      <link>https://doi.org/10.1002/alz71965_000607</link>
-      <guid isPermaLink="false">doi:10.1002/alz71965_000607</guid>
-      <description>Alzheimer's &amp; dementia : the journal of the Alzheimer's Association
-
-Background Limbic-predominant age-related TDP-43 encephalopathy (LATE) commonly co-occurs with Alzheimer's disease (AD) and contributes to heterogeneity along the AD continuum. Amyloid-positive individuals with low hippocampal volume (HV) are enriched for LATE neuropathologic change, but macrostructural MRI measures may incompletely capture cellular-scale tissue injury associated with mixed AD+LATE. Diffusion MRI-based microstructural modeling may provide additional biological insight beyond cortical thinning. Methods Participants from the Penn ADRC cohort and ADNI, including cognitively unimpaired amyloid-negative individuals (CU Aβ-; n = 87) and Aβ+ individuals stratified by HV into AD without or with suspected (s) LATE (AD+sLATE-, HV&gt;50th percentile; n = 82; HV&lt;25th percentile; n = 39). T1-weighted structural and multi-shell diffusion MRI were acquired on a 3T scanner. Medial temporal lobe (MTL) subregions were labeled using ASHS-T1 pipeline. Neurite orientation dispersion and density imaging (NODDI) modeling was used to estimate free water fraction (FWF), neurite density index (NDI), and orientation dispersion index (ODI). Vertex-wise models tested group differences in microstructure while controlling for cortical thickness. Results Cortical thickness differences between CU Aβ- and AD+sLATE- were minimal, whereas AD+sLATE+ individuals showed greater thinning in anterior MTL regions, including entorhinal cortex (ERC) and Brodmann area 35 (BA35) (Figure 1A). Despite modest thickness differences, microstructural metrics showed spatially distinct group effects. After controlling for cortical thickness, group differences diverged spatially (Figure 1B): AD+sLATE- showed stronger residual effects of higher FWF, lower NDI, and lower ODI in mostly posterior MTL, though effects extended into anterior regions, whereas AD+sLATE+ exhibited differences in these microstructural metrics predominantly within anterior MTL regions, consistent with areas implicated in LATE pathology. Direct comparisons between AD+sLATE- and AD+sLATE+ revealed significantly higher FWF, lower NDI, and lower ODI in anterior hippocampus, ERC and BA35, even after controlling for tau burden. Overall, these findings suggest dissociable microstructural signatures of tissue loss and neurite degeneration in AD+LATE-like pathology. Conclusion Diffusion-derived microstructural measures reveal spatially selective MTL patterns of tissue injury in suspected AD+sLATE+, suggesting that mixed pathology is characterized not only by greater tissue loss but also by anterior-predominant neurite degeneration. These findings support the utility of microstructural imaging for probing biological differences between AD- and LATE-related neurodegeneration beyond macrostructural MRI alone.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>P-2149. Brain Microstructural Disorganization as a Potential Mechanism of post-COVID-19 Condition and the Onset-suppressive Effects of Ensitrelvir Revealed by Advanced Diffusion MRI–based Translational Research</title>
-      <link>https://europepmc.org/article/PMC/PMC13829893</link>
-      <guid isPermaLink="false">PMC:PMC13829893</guid>
-      <description>Open forum infectious diseases
-
-来源未提供摘要。</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>

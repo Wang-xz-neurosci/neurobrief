@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:52:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:48:54 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -20,6 +20,17 @@ The regulation of cravings for alcohol is a fundamental process employed by pers
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Similar Comprehension, Distinct Recall: Neural Dynamics of Fake- versus Fact-Labeled Narratives.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122388</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122388</guid>
+      <description>NeuroImage
+
+Narratives are powerful vehicles for misinformation, and pre-exposure warnings often fail. To examine the underlying mechanisms, we conducted an fMRI study in which 60 participants listened to a narrative labeled as factual or fake news, followed by covert recall. Although participants in the fake-labeled condition explicitly rejected the narrative, they showed comparable engagement and memory fidelity to those in the fact-labeled condition. Neural results revealed similar brain state dynamics during comprehension but distinct patterns during covert recall, and state features predicted memory fidelity differently across conditions. A follow-up experiment showed that adding a fake-news label immediately before covert recall improved memory fidelity. These findings suggest a dual-phase model of narrative processing, in which early comprehension may unfold in a manner consistent with a truth bias, potentially fostering immersive engagement, whereas later memory processes involve reconstructions that initiate re-evaluation. Together, the two experiments suggest that the post-encoding phase may represent an important window for fake news intervention.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>Volitional control of neural dynamics supported by brain state-informed task initiation.</title>
       <link>https://doi.org/10.1523/jneurosci.1440-26.2026</link>
       <guid isPermaLink="false">doi:10.1523/jneurosci.1440-26.2026</guid>
@@ -27,6 +38,17 @@ The regulation of cravings for alcohol is a fundamental process employed by pers
 
 Neural oscillations fluctuate before task onset, but whether these spontaneous pre-task states shape the volitional controllability of the subsequent dynamics remains unclear. Here, in human participants of both sexes, we tested whether spontaneous fluctuations in pre-task sensorimotor alpha activity constrain the magnitude of subsequent volitional alpha desynchronization, and whether aligning cue onset to high-alpha states enhances this controllability. In a retrospective analysis of a publicly available high-density electroencephalography dataset acquired during closed-loop neurofeedback training, trial-by-trial pre-task amplitude of alpha oscillations in primary sensorimotor cortex predicted subsequent desynchronization magnitude. A data-driven neural dynamics analysis further showed that occupancy of a recurrent high-alpha latent state at cue onset differed between trials with high and low resting-state sensorimotor rhythm amplitude. In the prospective experiment, twenty-eight right-handed adults performed closed-loop neurofeedback training with alpha-contingent cue timing (triggered group) or a previously stored cue-timing schedule (open-loop group). State-dependent cueing produced significantly larger modulation during the feedback period than open-loop cueing. Together, these results identify pre-task sensorimotor oscillatory state as a trial-by-trial predictor of subsequent volitional control of population activity and demonstrate that state-contingent cue delivery is sufficient to enhance volitional neural state transitions.Significance Statement Humans can volitionally control the oscillatory dynamics of their own sensorimotor cortex, yet this ability varies markedly across individuals and from trial to trial, and the origin of this variability is unknown. We show that the variability is structured: spontaneous sensorimotor alpha activity is organized into recurrent latent states, and the state the cortex occupies at the moment of the cue predicts how strongly subsequent motor imagery desynchronizes sensorimotor rhythms. In a prospective controlled experiment, triggering cues to coincide with this permissive state was sufficient to enhance volitional control. These findings identify the ongoing cortical state as a gate on the volitional control of population dynamics, with direct implications for neurofeedback-based training in motor learning and stroke rehabilitation.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Semantic Distance Differently Modulates FPVS-EEG Responses to Words and Pictures.</title>
+      <link>https://doi.org/10.1162/nol.a.315</link>
+      <guid isPermaLink="false">doi:10.1162/nol.a.315</guid>
+      <description>Neurobiology of language (Cambridge, Mass.)
+
+The organization of semantic knowledge within the brain has long been studied through various theoretical frameworks and is still a matter of debate. Many studies that have helped advancing our knowledge about this topic have approached it in the context of its deterioration, notably in patients with semantic dementia. In healthy subjects, the question whether and how semantic distance between concepts represented by picture or word stimuli influences brain responses remains understudied. In this study with 24 healthy subjects, we used EEG recordings coupled with a fast periodic visual stimulation (FPVS) approach, for the first time, to assess the semantic distance effect with different stimulus modalities. Picture or word stimuli from a reference category (birds) appeared every fourth item among a 4-Hz stream of either man-made objects (forming the high distance [HD] condition) or other animals (low distance [LD] condition). Within a few minutes of recording, EEG responses were observed at the predetermined frequency of the reference category presentation (at 1 Hz), suggesting its exemplars were activated at least sufficiently to be automatically discriminated from different superordinate (HD) and basic (LD) categories, for both pictures and words. Pictures and words elicited a different pattern of response to semantic distance, with larger amplitudes in the HD than in the LD condition for pictures but a reversed pattern of somewhat greater amplitudes in the LD than in the HD condition for words. Our findings support a similarity-based structure of semantic representations and provide evidence for a differential mapping between semantic and picture/word surface representations.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
       <category>其他认知与脑</category>
     </item>
     <item>
@@ -70,6 +92,28 @@ Grid-like signals in human entorhinal cortex are well established during real-wo
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Beyond shared input: Verbal communication transmits partner-specific perceptual representations across brains.</title>
+      <link>https://doi.org/10.1162/imag.a.1482</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1482</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Language allows us to communicate what we perceive, but the degree to which such exchanges produce shared perceptual representations between interlocutors is unclear. In particular, whether verbal communication gives rise to interaction-specific neural alignment that reflects the speaker's perceptual experience remains untested. Here we combined fMRI hyperscanning with inter-brain spatial pattern similarity analyses to address this question. Senders viewed face images and described them to receivers via a real-time audio link while both underwent fMRI. Each trial comprised an utter-listen period, in which the sender described a face while the receiver listened, followed by a silent view-imagery period, in which the sender re-viewed the face while the receiver imagined it. Sender-receiver neural similarity was assessed by comparing true communicative dyads with pseudo pairs matched for stimulus content and timing. True pairs exhibited greater describe-to-imagery spatial pattern similarity than pseudo pairs across a left-lateralized frontoparietal network, indicating that the receiver's neural representation partially reflected the sender's verbal encoding in a pair-specific manner (describe-to-imagery similarity). Pair-specific similarity was also observed between patterns from the post-description view-imagery period (view-to-imagery similarity). Across both analyses, effects were concentrated in higher-order integrative and semantic regions, with limited evidence in early visual and face-selective cortex. Furthermore, sender-receiver similarity increased more steeply over the course of each description in true than in pseudo pairs (within-trial temporal accumulation). These findings provide neural evidence that verbal communication is associated with partner-specific representational alignment in the receiver's brain, emerging at an integrated, conceptual level and building over the course of each communicative exchange.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Toward a composite framework of consciousness: Integrating brain-body interactions, sentience, and neuroimaging in disorders of consciousness.</title>
+      <link>https://doi.org/10.1162/imag.a.1477</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1477</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+The accurate assessment of consciousness in non-communicative patients remains a major challenge for neuroscience and clinical care. While behavioral scales such as the Coma Recovery Scale-Revised (CRS-R) provide standardized tools for diagnosis, they are limited by patients' motor impairments and the absence of subjective report. Neuroimaging and electrophysiological methods, including EEG, fMRI, and PET, have transformed this landscape, revealing covert consciousness in up to 40% of patients previously judged unresponsive. However, these approaches primarily target cognitive aspects of awareness (sapience) and largely overlook sentience, the capacity for feeling and affective experience. Recent evidence indicates that brain-body interactions, including heart-brain, breath-brain, and gut-brain dynamics, carry clinically relevant information about consciousness and emotion, often in a dynamic and state-dependent manner. These autonomic and interoceptive measures may provide additional diagnostic and prognostic value, reflecting embodied and affective dimensions of conscious experience. Integrating such measures with established neuroimaging correlates could yield a more comprehensive, individualized profile of consciousness-one that bridges neural, behavioral, and emotional domains by providing insights into dimensions of consciousness that typically rely on subjective report. Rather than seeking a single "gold standard," this perspective proposes a composite framework for consciousness assessment that unites behavioral observation, neural imaging, and bodily physiology. Such a multidimensional approach could enhance diagnostic precision, guide personalized treatment, and deepen understanding of sentience in patients with prolonged disorders of consciousness.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
     </item>
     <item>
       <title>Rhythmic brain-behavior coupling in the visuo-motor system: theta-band coherence links saccades and oculomotor brain regions.</title>
@@ -428,6 +472,17 @@ Theoretical and empirical studies suggest that episodic future thinking (EFT) ab
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Human brains implicitly and rapidly distinguish AI from human voices.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122377</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122377</guid>
+      <description>NeuroImage
+
+People frequently encounter AI-synthesised voices from everyday sources such as smartphone assistants, yet little is known about how rapidly the human brain distinguishes such voices from human voices. We recorded electroencephalography (EEG) from 40 listeners while they were memorising speakers' names, hearing Mandarin sentences produced by 12 human speakers and by AI clones of the same speakers. As a robustness check, all utterances were in a confident or doubtful tone. Multivariate pattern analysis (MVPA) revealed that neural discrimination of AI vs. human voices emerged rapidly (confident: 92 ms; doubtful: 136 ms) and persisted, whereas confident-doubtful decoding became sustained only later (AI voices: 408 ms; human voices: 1304 ms). Representational similarity analysis (RSA) showed that the neural human-AI separation did not depend on pitch but largely depended on the energy above 8 kHz, which our cloning system did not reproduce, and on the long-term average spectrum. Our study suggests that everyday AI voices that are not engineered to maximise humanlikeness (like deepfakes) deviate subtly from human voices, and that the brain distinguishes them rapidly even when attention is on speaker identity. Whether these findings extend to other cloning systems and languages remains to be tested.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>Goals, routes, and strategies: neural mechanisms of value coding in goal-directed navigation across species.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107131</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107131</guid>
@@ -480,59 +535,6 @@ The white matter (WM) of the brain is organised into axonal bundles that support
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Data-Driven EEG-fMRI Fusion: From Multimodal Integration to Latent Neural Inference.</title>
-      <link>https://doi.org/10.1002/hbm.70696</link>
-      <guid isPermaLink="false">doi:10.1002/hbm.70696</guid>
-      <description>Human brain mapping
-
-Simultaneous electroencephalography (EEG) and functional magnetic resonance imaging (fMRI) capture neural dynamics across complementary temporal and spatial scales, but analyzing them jointly is difficult: the two modalities differ in measurement mechanisms, temporal resolution, and neurovascular coupling. EEG-fMRI fusion can be framed as an inverse problem, where the goal is to recover latent neural processes only partially observed through electrophysiological and hemodynamic signals. Here, we review data-driven fusion methods published between 2000 and 2025, focusing on techniques that identify shared neural representations across modalities. We organize methods by fusion strategies (symmetric vs. asymmetric), methodological objectives (factorization vs. translation), and modeling assumptions (linear vs. nonlinear), and discuss evaluation metrics and visualization strategies in current use. A recurring finding is the absence of a universal validation standard and the difficulty of interpreting latent multimodal components. Across neurological, psychiatric, and cognitive applications, EEG-fMRI fusion has revealed distributed network dynamics not accessible through unimodal analyses, though temporal misalignment, noise-induced coupling, and model-dependent interpretation remain persistent challenges. We close by discussing directions including nonlinear modeling, flexible coupling frameworks, and large-scale group-level fusion, and situate the field within a broader view of EEG-fMRI fusion as a problem of latent neural inference.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect.</title>
-      <link>https://doi.org/10.7554/elife.107993</link>
-      <guid isPermaLink="false">doi:10.7554/elife.107993</guid>
-      <description>eLife
-
-Unilateral spatial neglect (USN) is a common consequence of right-hemisphere stroke, traditionally attributed to structural lesions and dysfunctional attention networks. However, the brain is fundamentally a rhythmic and dynamical system, and how disrupted neural synchronization underlies USN remains unknown. We recorded steady-state visual evoked potentials (3-30 Hz flicker) in human stroke patients with USN, without USN, and healthy controls. Only the USN group exhibited significant hemispheric asymmetry at 9 Hz, driven by exaggerated responses in the intact hemisphere rather than suppression in the lesioned hemisphere. This effect appeared only during stimulation, not at rest, indicating its specificity to sensory processing. The enhanced 9 Hz entrainment in the intact hemisphere was accompanied by increased phase-amplitude coupling between alpha phase and gamma amplitude, reflecting systematic coordination of high-frequency activity. Transfer entropy analysis further revealed increased feedforward information flow from the right visual to the left frontal cortex, highlighting large-scale asymmetry. To explore the mechanism underlying this frequency-specific bias, we implemented a coupled-oscillator model. The model showed that the hemispheric asymmetry arises from resonance between intrinsic alpha rhythms and external input, amplified by asymmetric right-to-left interhemispheric coupling. These findings suggest that USN arises from a selective impairment of alpha-band synchrony capacity. This study offers a novel framework conceptualizing USN as a disorder of disrupted oscillatory dynamics underlying spatial attention and points toward frequency-specific neuromodulatory intervention as a potential therapeutic approach.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Direct human thalamic recordings reveal a low-dimensional structure of thalamocortical brain-state coupling.</title>
-      <link>https://doi.org/10.1523/jneurosci.1179-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.1179-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-The thalamus is thought to regulate cortical activity according to behavioral state, but direct electrophysiological evidence across unconstrained human behavior remains limited. We analyzed stereoelectroencephalography (SEEG) recordings from 27 pediatric and young-adult patients (12 female, 15 male; ages 5-23 y) undergoing presurgical epilepsy monitoring and quantified thalamocortical imaginary coherence between 161 thalamic and 1,138 cortical contacts across 524 recordings spanning nine behavioral states. Principal component analysis revealed a low-dimensional organization in which two components explained 86.7% of the variance, significantly exceeding a permutation null model (both p &lt; 0.001). The first component (53.0%) indexed broadband coupling magnitude and ordered states from passive conditions, including rapid eye movement (REM) sleep and television watching, to cognitively engaged conditions and non-REM sleep. The second component (33.7%) captured spectral composition and separated sleep from wake by contrasting slow-frequency with fast-frequency coupling independently of coupling magnitude. Thalamic nuclei occupied dissociable positions within the state space. The structure was robust to leave-one-subject-out validation, exclusion of the most-sampled nucleus, restriction to fully sampled states, and grey-matter-only cortical contact selection. Thalamocortical coupling across these states is therefore captured by two dimensions: one largely shared with corticocortical coupling, the other specific to the thalamus and expressed in nucleus-level differences and in the frequency composition of coupling.Significance Statement How thalamocortical coupling changes across everyday behavioral states has not been well characterized in humans. Using direct intracranial recordings from 27 patients across sleep, passive waking, and cognitively or emotionally engaged states, we identify a compact two-dimensional coordinate system in which thalamocortical coupling captures 86.7% of state-related variance: one axis reflecting coupling magnitude and one separating sleep from wake by spectral composition. Nuclei occupy distinct positions along these axes. Much of the signal mirrored global corticocortical state, but a thalamus-specific component remained, largest at slow frequencies and evident in nucleus-level differences and sleep spindle dynamics. These dimensions provide a way to compare thalamocortical coupling across behavioral states.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Phase-Specific Frontocingulate Theta Stimulation Changes Motivated Cognition.</title>
-      <link>https://doi.org/10.1523/jneurosci.0921-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0921-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Motivational incentives play a central role in shaping how effortful cognitive control is allocated. Theoretical accounts propose that this process depends on interactions between the brain's valuation and control systems, particularly dorsomedial prefrontal cortex (dmPFC)/ dorsal anterior cingulate cortex (dACC) - which is thought to trade-off the value against the costs of mental work - and the dorsolateral prefrontal cortex (dlPFC) as neural substrate of cognitive control. However, evidence for a causal influence of dmPFC/dACC-dlPFC interactions on motivated cognition is lacking so far. Here, in 41 healthy human participants (28 females and 13 males), we employ phase-specific bifocal transcranial alternating current stimulation (tACS) over dmPFC/dACC and dlPFC to test whether the phase relationship of theta-frequency stimulation changes the impact of motivation on control allocation. Reward-related differentiation in working-memory performance was stronger under in-phase compared with anti-phase tACS (though not compared to sham). Notably, the reduced reward sensitivity under anti-phase tACS was driven by enhanced performance in the absence of reward, suggesting reduced adjustment of cognitive control to motivational context. In contrast to this stimulation effect on control allocation, there was no evidence that dmPFC/dACC-dlPFC stimulation changed the valuation of rewards and effort costs during effort-based decisions. Together, our findings suggest that phase-specific tACS targeting dmPFC/dACC and dlPFC modulates the influence of motivational incentives on cognitive control, with anti-phase stimulation reducing performance differences between rewarded and non-rewarded contexts.Significance Statement Rewards can improve performance on demanding mental tasks, but the brain mechanisms that translate motivation into cognitive effort remain unclear. Using phase-specific bifocal transcranial alternating current stimulation (tACS), we manipulated the relative phase of theta-frequency stimulation applied over dorsomedial prefrontal cortex (dmPFC) and dorsolateral prefrontal cortex (dlPFC), two regions thought to link motivation and cognitive control. Phase-specific stimulation targeting the dmPFC-dlPFC circuit altered the motivational adjustment of cognitive control, with anti-phase stimulation reducing performance differences between rewarded and non-rewarded contexts. No corresponding phase-specific effect was observed for the valuation of rewards and effort costs. These findings show that phase-specific tACS targeting the dmPFC-dlPFC circuit modulates the influence of motivational incentives on cognitive performance.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Characterizing higher-order representations through generative diffusion models explains human decoded neurofeedback performance.</title>
-      <link>https://doi.org/10.1523/jneurosci.0603-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0603-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Brains construct not only "first-order" representations of the environment but also "higher-order" representations about those representations - including higher-order uncertainty estimates that guide learning and adaptive behavior. Higher-order expectations about representational uncertainty - i.e., learned through experience - may play a key role in guiding behavior and learning, but their characterization remains empirically and theoretically challenging. Here, we introduce the Noise Estimation through Reinforcement-based Diffusion (NERD) model, a novel computational framework that trains denoising diffusion models via reinforcement learning to infer distributions of noise in functional MRI data from a decoded neurofeedback task, where healthy human participants of either sex learn to achieve target neural states. We hypothesize that participants accomplish this task by learning about and then minimizing their own representational uncertainty. We test this hypothesis with NERD, which mirrors brain-like, reward-based learning. Our results show that NERD outperforms backpropagation-trained control models in capturing human performance. Importantly, our results also reveal individual differences in expected-uncertainty representations that predict task success, demonstrating NERD's utility as a powerful tool for probing higher-order neural representations.Significance Statement The human brain constantly estimates not only external world states, but also the uncertainty in these estimations. However, understanding how the brain represents its own uncertainty remains a challenging scientific question. We propose a novel generative artificial intelligence framework, the Noise Estimation through Reinforcement-based Diffusion (NERD) model, which simulates how the brain learns about its own noise through reinforcement learning. By applying NERD to human brain imaging data, we demonstrate that it successfully captures how subjects learn to self-regulate their brain activity through minimizing uncertainty. Furthermore, NERD achieves better performance than control models trained with traditional backpropagation. Our work provides a powerful new tool to reveal how the mind learns to represent the world and itself.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
     </item>
   </channel>
 </rss>

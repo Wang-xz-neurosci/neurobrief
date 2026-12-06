@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/</link>
     <description>语言与大脑、结构与功能、脑疾病机理、静息态与自然刺激的文献观察</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:52:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:48:54 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -18,6 +18,58 @@ The regulation of cravings for alcohol is a fundamental process employed by pers
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Similar Comprehension, Distinct Recall: Neural Dynamics of Fake- versus Fact-Labeled Narratives.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122388</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122388</guid>
+      <description>NeuroImage
+
+Narratives are powerful vehicles for misinformation, and pre-exposure warnings often fail. To examine the underlying mechanisms, we conducted an fMRI study in which 60 participants listened to a narrative labeled as factual or fake news, followed by covert recall. Although participants in the fake-labeled condition explicitly rejected the narrative, they showed comparable engagement and memory fidelity to those in the fact-labeled condition. Neural results revealed similar brain state dynamics during comprehension but distinct patterns during covert recall, and state features predicted memory fidelity differently across conditions. A follow-up experiment showed that adding a fake-news label immediately before covert recall improved memory fidelity. These findings suggest a dual-phase model of narrative processing, in which early comprehension may unfold in a manner consistent with a truth bias, potentially fostering immersive engagement, whereas later memory processes involve reconstructions that initiate re-evaluation. Together, the two experiments suggest that the post-encoding phase may represent an important window for fake news intervention.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Altered Frontal Theta Activities are Linked to Impaired Verbal Retrieval Function and White Matter Integrity in Chronic Traumatic Brain Injury.</title>
+      <link>https://doi.org/10.1007/s10548-026-01279-3</link>
+      <guid isPermaLink="false">doi:10.1007/s10548-026-01279-3</guid>
+      <description>Brain topography
+
+We investigated EEG oscillatory responses associated with verbal retrieval (VR) impairment due to traumatic brain injury (TBI), cognitive performance, and integrity of white matter tracts central to language function. Sixty veterans with a history of TBI underwent an EEG Go-NoGo task. We examined differences in event-related spectral perturbation (ERSP) and inter-trial phase coherence (ITPC) between those with intact and impaired VR. Time-frequency EEG analyses focused on theta and alpha activity within predefined midline frontocentral and centroparietal regions from early and late time-windows. We further examined how fractional anisotropy (FA) of selected tracts, central to language function, predicted frontal theta oscillatory activity using hierarchical regression in 41 subjects with Diffusion Tensor Imaging. We found a significant reduction in late theta ERSP/ITPC in the impaired VR group compared with the intact VR group, but no significant group difference in alpha ERSP/ITPC. In the impaired VR group, greater theta ITPC was predicted by decreased FA in the bilateral frontal Aslant tracts and right superior longitudinal fasciculus, but by increased FA in the combined ventral tracts including the bilateral inferior longitudinal fasciculus and fronto-occipital fasciculus. These associations were not significant in the intact VR group. We concluded that altered frontal theta oscillations may underlie VR dysfunction and be associated with white matter integrity. This is the first study integrating EEG and DTI to understand neurophysiological changes associated with verbal retrieval dysfunction from TBI.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Longitudinal Changes in Resting-State EEG Microstate Dynamics Across Cognitive Frailty Phenotypes.</title>
+      <link>https://doi.org/10.1007/s10548-026-01277-5</link>
+      <guid isPermaLink="false">doi:10.1007/s10548-026-01277-5</guid>
+      <description>Brain topography
+
+Cognitive frailty encompasses physical vulnerability accompanied by subjective cognitive decline or cognitive impairment, but longitudinal changes in resting-state electroencephalographic (EEG) microstates across its phenotypes remain unclear. In this 9-month longitudinal study, 107 nursing-home residents were classified at baseline as healthy controls (HC; n = 39), reversible cognitive frailty (RCF; n = 30), or potentially reversible cognitive frailty (PRCF; n = 38); 76 completed clinical follow-up. A common, phenotype-blind, visit-balanced four-class template was applied to 181 eyes-closed EEG recordings. Covariate-adjusted linear mixed-effects models examined phenotype × visit interactions across 12 microstate duration, occurrence, and coverage outcomes, with false discovery rate (FDR) correction. Significant interactions were observed for microstate D duration (FDR-adjusted p = 0.034) and microstate C occurrence (FDR-adjusted p = 0.029). Compared with RCF, PRCF showed a more positive change in D duration (difference in change, 10.71 ms; 95% CI 4.27-17.15; FDR-adjusted p = 0.031) and a more negative change in C occurrence (- 0.472 s⁻¹; 95% CI - 0.761 to - 0.182; FDR-adjusted p = 0.031). Adjusted D-duration estimates converged between RCF and PRCF, whereas C occurrence became more separated at follow-up. Both interactions remained FDR significant in sample-quality sensitivity analyses but were attenuated after adjustment for relative frequency-band power (both FDR-adjusted p = 0.127). These findings identify phenotype-related longitudinal differences in resting-state EEG microstate timing.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>High-Order Triadic Functional Connectivity in the Brain and Beyond.</title>
+      <link>https://doi.org/10.1007/s10548-026-01266-8</link>
+      <guid isPermaLink="false">doi:10.1007/s10548-026-01266-8</guid>
+      <description>Brain topography
+
+Here, we reported high-order functional network connectivity as a promising way for studying the brain connectome. Traditional functional connectivity approaches capture only pairwise relationships between brain regions, overlooking complex multivariate dependencies that underlie cognition and behavior. First, we demonstrated that high-order interactions capture more information and can distinguish between resting-state and task-state brain activity. Second, our results suggested that either total correlation or dual total correlation was sufficient to characterize higher-order interactions during the resting state, where the two metrics provided highly similar or overlapping information. In contrast, under task-based conditions, both metrics were needed to capture complementary aspects of higher-order interactions, including redundancy and synergy. Third, we introduced a matrix-based entropy-functional method for estimating triadic interactions, which were statistical dependencies among triplets of brain regions, and applied it to large-scale functional brain networks. The resulting triadic networks revealed distinct community patterns that complement those observed in traditional pairwise functional connectivity analyses and simultaneously capture additional connection information. Despite the potential combinatorial explosion of triadic configurations, the networks exhibited constrained and hierarchical structures that allowed computation and interpretation. These findings position triadic connectivity as a promising next-step functional connectivity framework for probing brain network organization and high-order neural interactions, while also highlighting key biological and technical challenges that require careful consideration.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Longitudinal alterations in resting-state functional connectivity in trauma-exposed individuals and their associations with PTSD and depressive symptoms: A prospective cohort study.</title>
+      <link>https://doi.org/10.1002/gps3.70078</link>
+      <guid isPermaLink="false">doi:10.1002/gps3.70078</guid>
+      <description>General psychiatry
+
+Trauma exposure has been linked to functional alterations in the brain and an increased risk of psychiatric symptoms. However, long-term functional brain changes in trauma-exposed individuals and their links to psychiatric symptoms remain insufficiently understood. To characterise longitudinal alterations in whole-brain resting-state functional connectivity among individuals reporting trauma exposure and to examine whether these alterations are associated with post-traumatic stress symptoms (PTSS) and depressive symptom severity. We analysed longitudinal resting-state functional magnetic resonance imaging (fMRI) data from 1231 UK Biobank participants, with two imaging sessions conducted in 2014 (T1) and 2019 (T2). Trauma exposure, PTSS and depressive symptoms were assessed by questionnaire in 2016. Based on the trauma questionnaire, 725 participants were classified into the trauma-exposed group and 506 into the control group. (1) In trauma-exposed individuals, a within-default mode network connection linking the medial frontal gyrus and posterior cingulate cortex (MFG-PCC) decreased significantly from T1 to T2 (estimated difference = 0.149, pbonferroni-corrected &lt; 0.001), whereas visual-sensorimotor connectivity increased over time (estimated difference = -0.227, pbonferroni-corrected &lt; 0.001). No corresponding longitudinal changes were observed in controls (MFG-PCC: pbonferroni-corrected = 1; parietal-occipital: pbonferroni-corrected = 0.445). (2) Greater longitudinal decreases in MFG-PCC connectivity were modestly but significantly associated with more severe PTSS (B = -0.355, Wald χ2 = 6.742, p = 0.009) and depressive symptoms (B = -0.467, Wald χ2 = 7.802, p = 0.005) in the trauma-exposed group, but not in controls (PTSS: p = 0.518; depressive symptoms: p = 0.505). (3) Network analysis further indicated that MFG-PCC connectivity was primarily linked to irritability and suicidal ideation. This study identified long-term brain network alterations associated with reported trauma exposure, highlighting reduced MFG-PCC functional connectivity as a potential shared neural correlate of PTSS and depressive symptoms. Symptom-level analyses further offered preliminary insight into trauma-related psychopathology.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Single‑cell RNA sequencing reveals microglial remodelling associated with the GLP‑1 receptor agonist exendin‑4 in noise‑induced tinnitus.</title>
@@ -81,6 +133,17 @@ ObjectiveType 1 diabetes mellitus (T1DM) affects brain functional connectivity (
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Semantic Distance Differently Modulates FPVS-EEG Responses to Words and Pictures.</title>
+      <link>https://doi.org/10.1162/nol.a.315</link>
+      <guid isPermaLink="false">doi:10.1162/nol.a.315</guid>
+      <description>Neurobiology of language (Cambridge, Mass.)
+
+The organization of semantic knowledge within the brain has long been studied through various theoretical frameworks and is still a matter of debate. Many studies that have helped advancing our knowledge about this topic have approached it in the context of its deterioration, notably in patients with semantic dementia. In healthy subjects, the question whether and how semantic distance between concepts represented by picture or word stimuli influences brain responses remains understudied. In this study with 24 healthy subjects, we used EEG recordings coupled with a fast periodic visual stimulation (FPVS) approach, for the first time, to assess the semantic distance effect with different stimulus modalities. Picture or word stimuli from a reference category (birds) appeared every fourth item among a 4-Hz stream of either man-made objects (forming the high distance [HD] condition) or other animals (low distance [LD] condition). Within a few minutes of recording, EEG responses were observed at the predetermined frequency of the reference category presentation (at 1 Hz), suggesting its exemplars were activated at least sufficiently to be automatically discriminated from different superordinate (HD) and basic (LD) categories, for both pictures and words. Pictures and words elicited a different pattern of response to semantic distance, with larger amplitudes in the HD than in the LD condition for pictures but a reversed pattern of somewhat greater amplitudes in the LD than in the HD condition for words. Our findings support a similarity-based structure of semantic representations and provide evidence for a differential mapping between semantic and picture/word surface representations.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>Sex and brain function.</title>
       <link>https://doi.org/10.1152/physrev.90062.2026</link>
       <guid isPermaLink="false">doi:10.1152/physrev.90062.2026</guid>
@@ -89,6 +152,7 @@ ObjectiveType 1 diabetes mellitus (T1DM) affects brain functional connectivity (
 Current knowledge of brain functions and mechanisms mainly stems from investigations in males, from cell lines to animal models to humans. However, there is strong evidence for sex differences in functional brain phenotypes due to molecular, cellular and structural differences. We provide an integrative account of sex differences in brain function and resulting behavioral phenotypes in four core domains that are essential for human existence and experience: cognition, emotion and stress, communication, and metabolism. Rather than favoring either sex, the evidence points to differences in how shared systems are used: cognitive sex differences are rarely global but concern strategies and circuit recruitment for navigation, memory, and decision-making. Emotional and stress circuits share a common architecture but differ in responsiveness and connectivity, in line with sex-biased vulnerability to affective disorders. Communication, from hearing to turn-taking, shows graded, context-dependent sex differences. Female and male bodies partition nutrients differently, and brain control of eating diverges, often subtly, at homeostatic, hedonic, and cognitive levels, presumably involving differences in neuroendocrine pathways. Many sex differences in brain function are dynamic, with estrogens acting as state-setting signals across the menstrual cycle. Brain function is moreover shaped not only by biological sex but also by sociocultural gender, resulting in a mosaic-like organization that suggests a non-dimorphic spectrum of brain phenotypes. Consequently, a comprehensive neuroscience framework needs to integrate both sex and gender as fundamental dimensions of brain function to arrive at new insights and to inform precision interventions to maintain and preserve brain health.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+      <category>结构与功能</category>
     </item>
     <item>
       <title>Decoding music-brain interaction during sleep via tensor component analysis.</title>
@@ -96,17 +160,7 @@ Current knowledge of brain functions and mechanisms mainly stems from investigat
       <guid isPermaLink="false">doi:10.1088/1741-2552/aeca76</guid>
       <description>Journal of neural engineering
 
-Music-aided sleep modulation is an emerging non-pharmacological intervention; however, the precise neurophysiological mechanisms underlying brain -music entrainment during sleep remain poorly understood. This study aimed to decode and quantify the spatio-temporal dynamics of how the sleeping brain tracks naturalistic auditory stimuli to objectively evaluate the efficacy of music-based interventions. Using a within-subject crossover design, we acquired full-night polysomnography recordings while participants were exposed to classical and ambient music. We employed tensor decomposition to isolate latent neural components associated with specific acoustic features from multi-channel sleep EEG data. Based on these components, we proposed the Cumulative Neural Tracking Strength (CNTS) metric to quantitatively characterize the fidelity of brain -music entrainment across various sleep stages and genres. Music-related neural tracking varied across music genres and sleep stages. Ambient music exhibited higher overall CNTS than classical music, with tracking strength decreasing by 56.9% from wakefulness to N3 sleep. In contrast, classical music was associated with reduced wake after sleep onset and a higher proportion of N2 sleep compared with ambient music. Exploratory analyses suggested potential genre-dependent relationships between CNTS and sleep continuity or N3 sleep percentage. These findings suggest that the magnitude of music-related neural tracking does not necessarily correspond to more favorable sleep outcomes, although the underlying relationships require further validation. This study presents a tensor decomposition-based framework for characterizing temporal associations between continuous musical features and sleep EEG dynamics. The proposed CNTS metric provides a quantitative approach to examining music-related neural tracking across sleep stages and music genres. Although preliminary associations with sleep outcomes require validation in larger, independent cohorts, this framework may contribute to future investigations of personalized music-based sleep modulation.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Non-linear trajectories of intrinsic brain activity during levodopa challenge test in Parkinson's disease: a multi-time point fMRI study.</title>
-      <link>https://doi.org/10.1016/j.pnpbp.2026.112037</link>
-      <guid isPermaLink="false">doi:10.1016/j.pnpbp.2026.112037</guid>
-      <description>Progress in neuro-psychopharmacology &amp; biological psychiatry
-
-Levodopa is a standard treatment for Parkinson's disease (PD). This study characterized intrinsic brain activity across three medication states during an acute levodopa challenge test. Thirty-three PD patients underwent resting-state functional magnetic resonance imaging in the OFF, intermediate (approximately 30 min post-dose), and ON states; 37 healthy controls underwent one reference scan. Whole-brain z-score standardized amplitude of low-frequency fluctuation (zALFF) maps were analyzed using repeated-measures analysis of covariance, adjusting for mean framewise displacement. Exploratory region-of-interest (ROI) analyses characterized three-state trajectories. Multiple linear regression examined associations between individual trajectory metrics and ON-state Unified Parkinson's Disease Rating Scale Part III (UPDRS-III) scores, adjusting for OFF-state scores. Whole-brain analysis identified medication-state effects in the bilateral precentral gyri, right cuneus, and left inferior parietal lobule. Exploratory ROI analyses showed positive intermediate zALFF deviations relative to the average of the OFF and ON states in these regions, with no significant net OFF-to-ON differences. Exploratory leave-one-subject-out (LOSO) analysis indicated greater consistency in the left precentral gyrus and left inferior parietal lobule, with less stable findings in the right cuneus. Greater intermediate deviation in the left precentral gyrus was nominally associated with lower ON-state UPDRS-III scores, although this association did not survive Holm correction and was not reproduced in the LOSO analysis. Multi-time-point assessment revealed non-linear changes in regional intrinsic brain activity during an acute levodopa challenge test beyond conventional OFF-ON comparisons, highlighting the value of intermediate-state imaging in characterizing the temporal dynamics of motor and posterior cortical activity.</description>
+Objective Music-aided sleep modulation is an emerging non-pharmacological intervention; however, the precise neurophysiological mechanisms underlying brain -music entrainment during sleep remain poorly understood. This study aimed to decode and quantify the spatio-temporal dynamics of how the sleeping brain tracks naturalistic auditory stimuli to objectively evaluate the efficacy of music-based interventions. Approach Using a within-subject crossover design, we acquired full-night polysomnography recordings while participants were exposed to classical and ambient music. We employed tensor decomposition to isolate latent neural components associated with specific acoustic features from multi-channel sleep EEG data. Based on these components, we proposed the Cumulative Neural Tracking Strength (CNTS) metric to quantitatively characterize the fidelity of brain -music entrainment across various sleep stages and genres. Main results Music-related neural tracking varied across music genres and sleep stages. Ambient music exhibited higher overall CNTS than classical music, with tracking strength decreasing by 56.9% from wakefulness to N3 sleep. In contrast, classical music was associated with reduced wake after sleep onset and a higher proportion of N2 sleep compared with ambient music. Exploratory analyses suggested potential genre-dependent relationships between CNTS and sleep continuity or N3 sleep percentage. These findings suggest that the magnitude of music-related neural tracking does not necessarily correspond to more favorable sleep outcomes, although the underlying relationships require further validation. Significance This study presents a tensor decomposition-based framework for characterizing temporal associations between continuous musical features and sleep EEG dynamics. The proposed CNTS metric provides a quantitative approach to examining music-related neural tracking across sleep stages and music genres. Although preliminary associations with sleep outcomes require validation in larger, independent cohorts, this framework may contribute to future investigations of personalized music-based sleep modulation.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
     </item>
@@ -385,6 +439,39 @@ Background The mechanisms underlying functional brain reorganization in pediatri
       <category>语言与脑</category>
     </item>
     <item>
+      <title>Beyond shared input: Verbal communication transmits partner-specific perceptual representations across brains.</title>
+      <link>https://doi.org/10.1162/imag.a.1482</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1482</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Language allows us to communicate what we perceive, but the degree to which such exchanges produce shared perceptual representations between interlocutors is unclear. In particular, whether verbal communication gives rise to interaction-specific neural alignment that reflects the speaker's perceptual experience remains untested. Here we combined fMRI hyperscanning with inter-brain spatial pattern similarity analyses to address this question. Senders viewed face images and described them to receivers via a real-time audio link while both underwent fMRI. Each trial comprised an utter-listen period, in which the sender described a face while the receiver listened, followed by a silent view-imagery period, in which the sender re-viewed the face while the receiver imagined it. Sender-receiver neural similarity was assessed by comparing true communicative dyads with pseudo pairs matched for stimulus content and timing. True pairs exhibited greater describe-to-imagery spatial pattern similarity than pseudo pairs across a left-lateralized frontoparietal network, indicating that the receiver's neural representation partially reflected the sender's verbal encoding in a pair-specific manner (describe-to-imagery similarity). Pair-specific similarity was also observed between patterns from the post-description view-imagery period (view-to-imagery similarity). Across both analyses, effects were concentrated in higher-order integrative and semantic regions, with limited evidence in early visual and face-selective cortex. Furthermore, sender-receiver similarity increased more steeply over the course of each description in true than in pseudo pairs (within-trial temporal accumulation). These findings provide neural evidence that verbal communication is associated with partner-specific representational alignment in the receiver's brain, emerging at an integrated, conceptual level and building over the course of each communicative exchange.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Toward a composite framework of consciousness: Integrating brain-body interactions, sentience, and neuroimaging in disorders of consciousness.</title>
+      <link>https://doi.org/10.1162/imag.a.1477</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1477</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+The accurate assessment of consciousness in non-communicative patients remains a major challenge for neuroscience and clinical care. While behavioral scales such as the Coma Recovery Scale-Revised (CRS-R) provide standardized tools for diagnosis, they are limited by patients' motor impairments and the absence of subjective report. Neuroimaging and electrophysiological methods, including EEG, fMRI, and PET, have transformed this landscape, revealing covert consciousness in up to 40% of patients previously judged unresponsive. However, these approaches primarily target cognitive aspects of awareness (sapience) and largely overlook sentience, the capacity for feeling and affective experience. Recent evidence indicates that brain-body interactions, including heart-brain, breath-brain, and gut-brain dynamics, carry clinically relevant information about consciousness and emotion, often in a dynamic and state-dependent manner. These autonomic and interoceptive measures may provide additional diagnostic and prognostic value, reflecting embodied and affective dimensions of conscious experience. Integrating such measures with established neuroimaging correlates could yield a more comprehensive, individualized profile of consciousness-one that bridges neural, behavioral, and emotional domains by providing insights into dimensions of consciousness that typically rely on subjective report. Rather than seeking a single "gold standard," this perspective proposes a composite framework for consciousness assessment that unites behavioral observation, neural imaging, and bodily physiology. Such a multidimensional approach could enhance diagnostic precision, guide personalized treatment, and deepen understanding of sentience in patients with prolonged disorders of consciousness.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>What drives intersubject correlation of EEG during auditory narratives?</title>
+      <link>https://doi.org/10.1162/imag.a.1468</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1468</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+When participants are engaged with auditory narratives, physiological and neural signals exhibit temporal correlations between subjects. The intersubject correlation (ISC) increases when attention is directed to the stories, suggesting that shared neural and bodily dynamics arise from a similar processing of the narratives. In this study, we investigated whether the ISC of the EEG elicited by auditory narratives is driven by low-level acoustic (envelope, spectrogram) and/or higher-level linguistic information (word onset, word surprisal) in two groups of healthy participants during passive, attentive, and distracted listening. We use temporal response functions (TRFs) for acoustic and linguistic features to assess the contribution of each feature to the ISC, measured using correlated component analysis (CorrCA). TRFs derived for acoustic features explained a larger fraction of variance in the EEG than linguistic features and were the main contributors to the ISC. The attention-related increase in ISC was driven by all features. Importantly, word surprisal had an effect on ISC only during active story engagement, with timing and scalp distribution consistent with language processing. Notably, the linear responses captured by TRFs only explained a small amount of the overall ISC, suggesting that ISC is largely driven by nonlinear responses to the narratives. Identifying the factors that drive these common neural responses is clinically relevant for interpreting EEG ISC exhibited in unresponsive patients. We propose that the combined use of ISC and TRFs has the potential to provide meaningful markers of language processing in patients with disorders of consciousness, and we suggest practical recommendations for implementing these approaches in clinical settings.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Altered resting-state EEG microstate dynamics in menstrually-related and non-menstrual migraine without aura.</title>
       <link>https://doi.org/10.1111/head.70243</link>
       <guid isPermaLink="false">doi:10.1111/head.70243</guid>
@@ -433,88 +520,6 @@ Background Opioid use disorder (OUD) is associated with a range of neurocognitiv
 Objective To investigate molecular pathological mechanisms of temporal lobe epilepsy (TLE) by integrating Morphometric Inverse Divergence (MIND) network with transcriptomics. Methods We included 182 lateralized TLE patients (119 left TLE [LTLE], 63 right TLE [RTLE]) and 182 age- and gender-matched healthy controls (HCs). MIND networks were constructed via the k-nearest-neighbor density algorithm using five morphological metrics: cortical thickness, gray matter volume, surface area, mean curvature, and sulcal depth. Group, regional, and network MIND differences were assessed by GLM. Spearman's correlation assessed links between MIND values within inter-group differential regions and clinical variables. Using Allen Human Brain Atlas data, partial least squares (PLS) regression uncovered transcriptional profiles related to MIND alterations. The primary PLS component (PLS1) was validated via permutation, bootstrap resampling, and spin test. PLS1+ and PLS1- genes analyzed for enrichment of pathways, biological processes, and protein networks. Results Relative to HCs, TLE patients showed increased MIND similarity across networks like Sensorimotor, Dorsal Attention, Ventral Attention, Default Mode, and Fronto-Parietal Network (p &lt; 0.05, FDR correction). Compared with LTLE, RTLE exhibited more extensive MIND alterations, especially in the right visual network (p &lt; 0.05, FDR correction). In addition, MIND values within the visual network showed a significant positive correlation with age. PLS1+ genes linked to MIND differences between TLE and HCs were enriched for mitochondrial and neurodegenerative pathways, whereas PLS1- genes were associated with gene regulation and mRNA metabolism. Conclusion TLE-related MIND alterations are linked to mitochondrial function, neurodegenerative pathways, gene regulation, and mRNA metabolism.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Spatial-Tactile lnterhemispheric Transfer and Task Complexity in Agenesis of the Corpus Callosum.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109631</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109631</guid>
-      <description>Neuropsychologia
-
-Severing the adult human corpus callosum results in a 'disconnection syndrome' in which sensory and motor information cannot transfer from one cortical hemisphere to the other. In contrast, case reports of complete agenesis of the corpus callosum (ACC) indicate that congenital absence of callosal connections limits, but does not eliminate, interhemispheric communication of sensory-motor information. In the largest study to date, we compared performance on two spatial-tactile inter-manual transfer tasks in 26 individuals with isolated ACC and full-scale IQ &gt;78 and 50 control participants. Interhemispheric information transfer was assessed using the Tactual Performance Test (TPT, dominant then nondominant hand attempts) and Finger Localization Task (FLT, same- vs. between-hand responding) at varied levels of task complexity (TPT: 6 and 10 blocks; FLT: 1, 2, and 4 fingers). Overall, performance in the ACC group was weaker than the control group - slower on TPT and less accurate on FLT - with evidence of less interhemispheric information transfer than the control group on both tasks. TPT findings at both levels of complexity revealed significant information transfer between hands in the control group but not in the ACC group. FLT results at lower levels of complexity (1 and 2-finger trials) revealed weaker between-hand accuracy in the ACC group than the control group, and the within-participant difference of same- versus between-hand performance indicated less efficient interhemispheric transfer in ACC. These findings support the conclusion that interhemispheric transfer of spatial-tactile information is reduced in ACC and offer new insights into how task demands shape expression of IHT limitations.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>A precise atlas of the human subcortex.</title>
-      <link>https://doi.org/10.1016/j.neuron.2026.11.003</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuron.2026.11.003</guid>
-      <description>Neuron
-
-Clinical interventions and neuroimaging in the subcortex require anatomical definitions that exceed the resolution and anatomical detail of currently available deformable brain atlases. Here, we introduce a high-resolution human brain atlas comprising 85 bilateral and 10 midline manually segmented gray and white matter structures, corresponding to 180 anatomical segmentations in total, as well as 77 white matter tracts, compiled from a multitude of resources including ex vivo MRI, histology, fiber dissections, and neuroanatomy textbooks. The atlas is defined at an isotropic resolution of 100 μm and can be precisely deformed to individual subject brain anatomy. By providing precise definitions of both gray and white matter structures within and around the basal ganglia, thalamus, subthalamus, midbrain, and cerebellum, the atlas provides a foundational resource for stereotactic surgery and subcortical brain imaging research, as well as for the development of next-generation neuromodulation strategies.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>A hierarchy of dynamic neural codes supports successive linguistic neural representations and coordinates language production in the human brain.</title>
-      <link>https://doi.org/10.1016/j.celrep.2026.118426</link>
-      <guid isPermaLink="false">doi:10.1016/j.celrep.2026.118426</guid>
-      <description>Cell reports
-
-Humans communicate their thoughts through sequences of motor actions. Yet, the neural processes that coordinate language production remain largely unknown, in part because speech artifacts limit the use of neuroimaging. To elucidate the unfolding of language production, we investigate with magnetoencephalography (MEG) and electroencephalography (EEG) the neurophysiological activity of 35 skilled typists while they typed sentences on a keyboard. This approach confirms the hierarchical predictions of linguistic theories: the neural activity preceding the production of each word is marked by the sequential rise and fall of context-, word-, syllable-, and letter-level representations. Remarkably, each of these neural representations is maintained over long time periods within levels of the language hierarchy. This phenomenon results in a superposition of successive representations that is supported by a hierarchy of dynamic neural codes. These findings provide a precise computational breakdown of the neural dynamics that coordinate the production of language in the human brain.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Dysfunctional resting state network connectivity predicts postoperative delirium after major surgery: considerations in interpreting classification accuracy. Comment on Br J Anaesth 2026; 136: 1509-17.</title>
-      <link>https://doi.org/10.1016/j.bja.2026.11.006</link>
-      <guid isPermaLink="false">doi:10.1016/j.bja.2026.11.006</guid>
-      <description>British journal of anaesthesia
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Hemispheric tau asymmetry in Alzheimer's disease and its associations with accelerated clinical progression and tau accumulation.</title>
-      <link>https://doi.org/10.1007/s00259-026-08318-y</link>
-      <guid isPermaLink="false">doi:10.1007/s00259-026-08318-y</guid>
-      <description>European journal of nuclear medicine and molecular imaging
-
-Purpose Tau pathology in Alzheimer's disease (AD) is heterogeneous, but the significance of hemispheric tau asymmetry remains unclear. We aimed to identify tau laterality phenotypes and assess associations with cognitive decline, tau accumulation, amyloid-β (Aβ), and cortical thickness. Methods We included 393 Aβ-positive and tau-positive participants from the Shanghai Memory Study (SMS; discovery, n = 212) and Alzheimer's Disease Neuroimaging Initiative (ADNI; validation, n = 181). Participants underwent Aβ PET, tau PET, T1-weighted MRI, and neuropsychological assessment. Laterality indices for tau, Aβ, and cortical thickness were calculated. Tau laterality phenotypes were identified using unsupervised k-means consensus clustering. Linear mixed-effects models assessed cognitive trajectories adjusted for age, sex, education, and baseline tau burden. Follow-up tau PET assessed longitudinal tau accumulation. Propensity score matching further accounted for baseline tau burden. Results In SMS, clustering identified tau-symmetric (72.2%) and tau-asymmetric (27.8%) phenotypes. The asymmetric phenotype showed faster MoCA decline (β = - 1.286, p &lt; 0.001), with greater deterioration in executive, language, and visuospatial domains. Among participants with longitudinal tau PET, the tau-asymmetric phenotype showed faster global and temporal tau accumulation (β = 0.073, p = 0.006; β = 0.103, p = 0.014, respectively). No significant longitudinal change in global absolute tau laterality index was observed in either phenotype (asymmetric: β = - 0.170, p = 0.394; symmetric: β = 0.218, p = 0.129). Global tau laterality was positively associated with Aβ laterality (β = 0.676, p &lt; 0.001) and inversely associated with cortical thickness laterality (β =- 2.020, p &lt; 0.001). Findings were replicated in ADNI and remained robust after matching. Conclusion Hemispheric tau asymmetry is a common feature of AD heterogeneity, associated with faster tau accumulation and accelerated cognitive decline beyond baseline tau burden. Asymmetric tau distribution may have potential value for prognostic stratification and individualized management.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Conversational AI and Psychosis: A Proposed Neurocognitive Framework Involving Anthropomorphism, Predictive Coding, and Delusional Reinforcement</title>
-      <link>https://europepmc.org/article/PMC/PMC13826953</link>
-      <guid isPermaLink="false">PMC:PMC13826953</guid>
-      <description>Cureus
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Association of depression and apathy with imaging biomarkers and cognitive function in patients with hypertension-associated cerebral small vessel disease</title>
-      <link>https://europepmc.org/article/PMC/PMC13823592</link>
-      <guid isPermaLink="false">PMC:PMC13823592</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The time course of neural activity predictive of self-initiated movement.</title>
-      <link>https://doi.org/10.7554/elife.109913</link>
-      <guid isPermaLink="false">doi:10.7554/elife.109913</guid>
-      <description>eLife
-
-Decades of research have shown that early ramping activity is a very reliable antecedent of self-initiated movement. However, the dominant paradigm has been to only analyze data epochs culminating in movement, which discounts how often slow ramping might occur when no movement follows. To address this, we introduced a matched control condition that did not culminate in movement. We recorded electroencephalography data and compared these two conditions using a variety of powerful machine learning classifiers. Although early ramping activity was present, it was not useful in predicting movement. Instead, classification accuracy rose abruptly about 100 ms before movement. By contrast, the traditional approach reproduced the spurious impression of early predictability. Our results substantially constrain the interpretation that early electroencephalography (EEG) antecedents, including the readiness potential (RP), reflect a commitment to act, instead indicating that EEG-detectable evidence consistent with such a commitment emerges closer to movement onset, in line with the timing of conscious intention and the capacity for late movement inhibition. More broadly, our results show that a reliable antecedent is not necessarily a good predictor, underscoring the need for proper control conditions in time series analyses.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
     </item>
   </channel>
 </rss>

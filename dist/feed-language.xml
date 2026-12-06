@@ -5,9 +5,31 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:52:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:48:54 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Similar Comprehension, Distinct Recall: Neural Dynamics of Fake- versus Fact-Labeled Narratives.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122388</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122388</guid>
+      <description>NeuroImage
+
+Narratives are powerful vehicles for misinformation, and pre-exposure warnings often fail. To examine the underlying mechanisms, we conducted an fMRI study in which 60 participants listened to a narrative labeled as factual or fake news, followed by covert recall. Although participants in the fake-labeled condition explicitly rejected the narrative, they showed comparable engagement and memory fidelity to those in the fact-labeled condition. Neural results revealed similar brain state dynamics during comprehension but distinct patterns during covert recall, and state features predicted memory fidelity differently across conditions. A follow-up experiment showed that adding a fake-news label immediately before covert recall improved memory fidelity. These findings suggest a dual-phase model of narrative processing, in which early comprehension may unfold in a manner consistent with a truth bias, potentially fostering immersive engagement, whereas later memory processes involve reconstructions that initiate re-evaluation. Together, the two experiments suggest that the post-encoding phase may represent an important window for fake news intervention.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Altered Frontal Theta Activities are Linked to Impaired Verbal Retrieval Function and White Matter Integrity in Chronic Traumatic Brain Injury.</title>
+      <link>https://doi.org/10.1007/s10548-026-01279-3</link>
+      <guid isPermaLink="false">doi:10.1007/s10548-026-01279-3</guid>
+      <description>Brain topography
+
+We investigated EEG oscillatory responses associated with verbal retrieval (VR) impairment due to traumatic brain injury (TBI), cognitive performance, and integrity of white matter tracts central to language function. Sixty veterans with a history of TBI underwent an EEG Go-NoGo task. We examined differences in event-related spectral perturbation (ERSP) and inter-trial phase coherence (ITPC) between those with intact and impaired VR. Time-frequency EEG analyses focused on theta and alpha activity within predefined midline frontocentral and centroparietal regions from early and late time-windows. We further examined how fractional anisotropy (FA) of selected tracts, central to language function, predicted frontal theta oscillatory activity using hierarchical regression in 41 subjects with Diffusion Tensor Imaging. We found a significant reduction in late theta ERSP/ITPC in the impaired VR group compared with the intact VR group, but no significant group difference in alpha ERSP/ITPC. In the impaired VR group, greater theta ITPC was predicted by decreased FA in the bilateral frontal Aslant tracts and right superior longitudinal fasciculus, but by increased FA in the combined ventral tracts including the bilateral inferior longitudinal fasciculus and fronto-occipital fasciculus. These associations were not significant in the intact VR group. We concluded that altered frontal theta oscillations may underlie VR dysfunction and be associated with white matter integrity. This is the first study integrating EEG and DTI to understand neurophysiological changes associated with verbal retrieval dysfunction from TBI.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Single‑cell RNA sequencing reveals microglial remodelling associated with the GLP‑1 receptor agonist exendin‑4 in noise‑induced tinnitus.</title>
       <link>https://doi.org/10.3892/ijmm.2026.6069</link>
@@ -19,6 +41,17 @@ Glucagon‑like peptide‑1 receptor (GLP‑1R) agonists have emerged as potenti
       <category>语言与脑</category>
     </item>
     <item>
+      <title>Semantic Distance Differently Modulates FPVS-EEG Responses to Words and Pictures.</title>
+      <link>https://doi.org/10.1162/nol.a.315</link>
+      <guid isPermaLink="false">doi:10.1162/nol.a.315</guid>
+      <description>Neurobiology of language (Cambridge, Mass.)
+
+The organization of semantic knowledge within the brain has long been studied through various theoretical frameworks and is still a matter of debate. Many studies that have helped advancing our knowledge about this topic have approached it in the context of its deterioration, notably in patients with semantic dementia. In healthy subjects, the question whether and how semantic distance between concepts represented by picture or word stimuli influences brain responses remains understudied. In this study with 24 healthy subjects, we used EEG recordings coupled with a fast periodic visual stimulation (FPVS) approach, for the first time, to assess the semantic distance effect with different stimulus modalities. Picture or word stimuli from a reference category (birds) appeared every fourth item among a 4-Hz stream of either man-made objects (forming the high distance [HD] condition) or other animals (low distance [LD] condition). Within a few minutes of recording, EEG responses were observed at the predetermined frequency of the reference category presentation (at 1 Hz), suggesting its exemplars were activated at least sufficiently to be automatically discriminated from different superordinate (HD) and basic (LD) categories, for both pictures and words. Pictures and words elicited a different pattern of response to semantic distance, with larger amplitudes in the HD than in the LD condition for pictures but a reversed pattern of somewhat greater amplitudes in the LD than in the HD condition for words. Our findings support a similarity-based structure of semantic representations and provide evidence for a differential mapping between semantic and picture/word surface representations.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>Sex and brain function.</title>
       <link>https://doi.org/10.1152/physrev.90062.2026</link>
       <guid isPermaLink="false">doi:10.1152/physrev.90062.2026</guid>
@@ -27,6 +60,7 @@ Glucagon‑like peptide‑1 receptor (GLP‑1R) agonists have emerged as potenti
 Current knowledge of brain functions and mechanisms mainly stems from investigations in males, from cell lines to animal models to humans. However, there is strong evidence for sex differences in functional brain phenotypes due to molecular, cellular and structural differences. We provide an integrative account of sex differences in brain function and resulting behavioral phenotypes in four core domains that are essential for human existence and experience: cognition, emotion and stress, communication, and metabolism. Rather than favoring either sex, the evidence points to differences in how shared systems are used: cognitive sex differences are rarely global but concern strategies and circuit recruitment for navigation, memory, and decision-making. Emotional and stress circuits share a common architecture but differ in responsiveness and connectivity, in line with sex-biased vulnerability to affective disorders. Communication, from hearing to turn-taking, shows graded, context-dependent sex differences. Female and male bodies partition nutrients differently, and brain control of eating diverges, often subtly, at homeostatic, hedonic, and cognitive levels, presumably involving differences in neuroendocrine pathways. Many sex differences in brain function are dynamic, with estrogens acting as state-setting signals across the menstrual cycle. Brain function is moreover shaped not only by biological sex but also by sociocultural gender, resulting in a mosaic-like organization that suggests a non-dimorphic spectrum of brain phenotypes. Consequently, a comprehensive neuroscience framework needs to integrate both sex and gender as fundamental dimensions of brain function to arrive at new insights and to inform precision interventions to maintain and preserve brain health.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+      <category>结构与功能</category>
     </item>
     <item>
       <title>Neural adaptation to cross-linguistic syntax in Chinese-Japanese bilingual sentence production.</title>
@@ -76,6 +110,38 @@ Emotional experience unfolds continuously in naturalistic environments, yet how 
       <description>Multiple sclerosis (Houndmills, Basingstoke, England)
 
 Background The mechanisms underlying functional brain reorganization in pediatric multiple sclerosis remain poorly understood. Objectives To explore time-varying functional connectivity in pediatric multiple sclerosis patients and its association with clinical disability, cognitive impairment, and structural brain damage. Methods Ninety-five pediatric multiple sclerosis patients and 24 healthy controls underwent neurological, neuropsychological, and 3.0 T brain magnetic resonance imaging assessments. Sliding-window estimated time-varying functional connectivity within the basal ganglia network, default-mode network, sensorimotor network, and executive and language networks, using seed-voxel correlation. Results Twenty-three patients were cognitively impaired, defined by impairment on at least two tests assessing different cognitive domains. Compared with healthy controls, patients showed Bonferroni-corrected reduced time-varying functional connectivity in the basal ganglia network, executive, and language networks. Reduced frontal time-varying functional connectivity within the basal ganglia network was associated with higher T2-hyperintense white matter lesion volume (r = -0.36, corrected p = 0.001), while reduced fusiform time-varying functional connectivity within the executive network was associated with longer disease duration (r = -0.33, corrected p = 0.005). Compared with cognitively preserved patients and healthy control, cognitively impaired patients showed Bonferroni-corrected time-varying functional connectivity reduction in frontal/postcentral regions of the sensorimotor network and additional time-varying functional connectivity reduction (conjunction analysis, p &lt; 0.001) in basal ganglia network, default-mode network, and the language network. Conclusions Reduced brain network dynamics may reflect decreased temporal flexibility and more rigid functional connectivity patterns, contributing to clinical disability and cognitive impairment in pediatric multiple sclerosis.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Beyond shared input: Verbal communication transmits partner-specific perceptual representations across brains.</title>
+      <link>https://doi.org/10.1162/imag.a.1482</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1482</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Language allows us to communicate what we perceive, but the degree to which such exchanges produce shared perceptual representations between interlocutors is unclear. In particular, whether verbal communication gives rise to interaction-specific neural alignment that reflects the speaker's perceptual experience remains untested. Here we combined fMRI hyperscanning with inter-brain spatial pattern similarity analyses to address this question. Senders viewed face images and described them to receivers via a real-time audio link while both underwent fMRI. Each trial comprised an utter-listen period, in which the sender described a face while the receiver listened, followed by a silent view-imagery period, in which the sender re-viewed the face while the receiver imagined it. Sender-receiver neural similarity was assessed by comparing true communicative dyads with pseudo pairs matched for stimulus content and timing. True pairs exhibited greater describe-to-imagery spatial pattern similarity than pseudo pairs across a left-lateralized frontoparietal network, indicating that the receiver's neural representation partially reflected the sender's verbal encoding in a pair-specific manner (describe-to-imagery similarity). Pair-specific similarity was also observed between patterns from the post-description view-imagery period (view-to-imagery similarity). Across both analyses, effects were concentrated in higher-order integrative and semantic regions, with limited evidence in early visual and face-selective cortex. Furthermore, sender-receiver similarity increased more steeply over the course of each description in true than in pseudo pairs (within-trial temporal accumulation). These findings provide neural evidence that verbal communication is associated with partner-specific representational alignment in the receiver's brain, emerging at an integrated, conceptual level and building over the course of each communicative exchange.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>What drives intersubject correlation of EEG during auditory narratives?</title>
+      <link>https://doi.org/10.1162/imag.a.1468</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1468</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+When participants are engaged with auditory narratives, physiological and neural signals exhibit temporal correlations between subjects. The intersubject correlation (ISC) increases when attention is directed to the stories, suggesting that shared neural and bodily dynamics arise from a similar processing of the narratives. In this study, we investigated whether the ISC of the EEG elicited by auditory narratives is driven by low-level acoustic (envelope, spectrogram) and/or higher-level linguistic information (word onset, word surprisal) in two groups of healthy participants during passive, attentive, and distracted listening. We use temporal response functions (TRFs) for acoustic and linguistic features to assess the contribution of each feature to the ISC, measured using correlated component analysis (CorrCA). TRFs derived for acoustic features explained a larger fraction of variance in the EEG than linguistic features and were the main contributors to the ISC. The attention-related increase in ISC was driven by all features. Importantly, word surprisal had an effect on ISC only during active story engagement, with timing and scalp distribution consistent with language processing. Notably, the linear responses captured by TRFs only explained a small amount of the overall ISC, suggesting that ISC is largely driven by nonlinear responses to the narratives. Identifying the factors that drive these common neural responses is clinically relevant for interpreting EEG ISC exhibited in unresponsive patients. We propose that the combined use of ISC and TRFs has the potential to provide meaningful markers of language processing in patients with disorders of consciousness, and we suggest practical recommendations for implementing these approaches in clinical settings.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Perceptual consistency in phoneme categorization relates to neural consistency and predicts improved speech-in-noise performance.</title>
+      <link>https://doi.org/10.1016/j.heares.2026.109894</link>
+      <guid isPermaLink="false">doi:10.1016/j.heares.2026.109894</guid>
+      <description>Hearing research
+
+Listeners discretize the speech signal by assigning sounds to phonetic categories, though there is variability in how individuals accomplish categorization. Having more consistent categorization of sounds may be advantageous for understanding speech-in-noise (SIN). Though, it is unclear how different levels of neural processing in the auditory system reflect categorization gradience and consistency. We recorded brainstem frequency-following responses (FFRs) and cortical event-related potentials (ERPs) while listeners actively labeled vowels along an acoustic-phonetic continuum using a visual analog scale and two-alternative forced choice task. We computed intertrial consistency of neural responses to index the stability of listeners' neural speech representations across stimulus presentations. We also assessed how faithfully midbrain and cortical responses represented stimulus acoustics using representational dissimilarity matrices (RDMs) computed across all token pairs. Neural RDMs were then compared with acoustic and phonetic category RDMs to assess whether FFRs and ERPs carried gradient vs. categorical information of the speech signal. We found greater behavioral consistency during phoneme labeling was correlated with improved SIN scores. Neurally, we found cortical and subcortical consistency interacted to predict behavioral consistency. This interaction was driven by within-listener variability across tokens rather than variability across listeners. When cortical consistency was high, there was a stronger positive relationship between subcortical consistency and behavioral labeling consistency, suggesting more benefit of consistent subcortical speech coding to behavior when cortical speech coding is consistent within listeners. RDMs revealed subcortical responses faithfully represented stimulus acoustics and steeper psychometric slopes were associated with greater cortical categorical representations. Our findings reveal important benefits of perceptual consistency to other domains of speech perception. More consistent sensory processing could provide a more stable readout of the speech signal to higher cortical brain areas which could confer advantages to later perceptual processes downstream.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
@@ -188,7 +254,7 @@ There are several plausible algorithms for cortical function that are specific e
       <guid isPermaLink="false">doi:10.64898/2026.11.29.769991</guid>
       <description>[预印本] bioRxiv
 
-Understanding language involves predicting upcoming words and updating expectations as new information arrives. Although regional brain responses to linguistic prediction are well established, whether they adequately characterize prediction-related activity across distributed brain networks remains unknown. Here, we examined whether interregional cofluctuations, the moment-to-moment joint fluctuations of activity between brain regions, provide additional information about linguistic prediction. Using a large language model, we quantified two complementary aspects of prediction: surprisal, the unexpectedness of an incoming word, and entropy reduction, the decrease in uncertainty about upcoming words. Using naturalistic story-listening fMRI, we found that pairwise neural activity features captured variation in both predictive measures that was not explained by regional linear models. This finding was reproduced in two additional datasets spanning Chinese and English narratives. Regional responses to linguistic prediction primarily involved auditory and language networks, whereas prediction-related cofluctuations extended to broader networks, including connections involving the default mode network and auditory network. Specifically, cofluctuations between the auditory and default mode networks decreased when incoming words were more unexpected given the preceding context. Together, these findings extend regional accounts of predictive processing and highlight the importance of joint neural dynamics for understanding how distributed brain systems represent information during naturalistic cognition.</description>
+Understanding language involves predicting upcoming words and updating expectations as new information arrives. Although regional brain responses to linguistic prediction are well established, whether they adequately characterize prediction-related activity across distributed brain networks remains unknown. Here, we examined whether interregional cofluctuations—the moment-to-moment joint fluctuations of activity between brain regions—provide additional information about linguistic prediction. Using a large language model, we quantified two complementary aspects of prediction: surprisal, the unexpectedness of an incoming word, and entropy reduction, the decrease in uncertainty about upcoming words. Using naturalistic story-listening fMRI, we found that pairwise neural activity features captured variation in both predictive measures that was not explained by regional linear models. This finding was reproduced in two additional datasets spanning Chinese and English narratives. Regional responses to linguistic prediction primarily involved auditory and language networks, whereas prediction-related cofluctuations extended to broader networks, including connections involving the default mode network and auditory network. Specifically, cofluctuations between the auditory and default mode networks decreased when incoming words were more unexpected given the preceding context. Together, these findings extend regional accounts of predictive processing and highlight the importance of joint neural dynamics for understanding how distributed brain systems represent information during naturalistic cognition.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>静息态与自然刺激</category>
@@ -199,7 +265,7 @@ Understanding language involves predicting upcoming words and updating expectati
       <guid isPermaLink="false">doi:10.64898/2026.11.29.769986</guid>
       <description>[预印本] bioRxiv
 
-Seeing a talker's mouth strengthens neural tracking of the speech envelope and enhances the representation of articulatory features. How these sensory and phonetic benefits extend to the representation of word meaning in context, however, has not been established. We tested two pathways linking lip movements to lexical representations during continuous speech. One draws on the timing of mouth movements to track the target voice. The other draws on the shape of the mouth at speech onset to refine predictions about upcoming words. We analyzed magnetoencephalography from 29 listeners who heard Mandarin stories with or without a view of the target talker's mouth, alone or with a competing voice. Both pathways were tested against a common measure of lexical-semantic representation, the decodability of contextual word embeddings. In the envelope-tracking pathway, early decoding of the target speech envelope linked lip-contour decoding to word-embedding decoding in both audiovisual conditions. To test the prediction-refinement pathway, we developed viseme-based surprisal reduction (VBSR), which quantifies the gain in the target character's log probability when contextual predictions are weighted by compatibility with its initial articulation. In single-speaker audiovisual speech, VBSR decoding linked articulatory-feature decoding to word-embedding decoding, even when the articulatory decoder used first phonemes alone. Seeing the talker also advanced the latency of VBSR decoding by 39.5 ms in single-speaker speech. Together, these findings support a dual-pathway account in which tracking the target voice and narrowing contextually predicted candidates both link visible articulation to lexical representations.</description>
+Seeing a talker’s mouth strengthens neural tracking of the speech envelope and enhances the representation of articulatory features. How these sensory and phonetic benefits extend to the representation of word meaning in context, however, has not been established. We tested two pathways linking lip movements to lexical representations during continuous speech. One draws on the timing of mouth movements to track the target voice. The other draws on the shape of the mouth at speech onset to refine predictions about upcoming words. We analyzed magnetoencephalography from 29 listeners who heard Mandarin stories with or without a view of the target talker’s mouth, alone or with a competing voice. Both pathways were tested against a common measure of lexical-semantic representation, the decodability of contextual word embeddings. In the envelope-tracking pathway, early decoding of the target speech envelope linked lip-contour decoding to word-embedding decoding in both audiovisual conditions. To test the prediction-refinement pathway, we developed viseme-based surprisal reduction (VBSR), which quantifies the gain in the target character’s log probability when contextual predictions are weighted by compatibility with its initial articulation. In single-speaker audiovisual speech, VBSR decoding linked articulatory-feature decoding to word-embedding decoding, even when the articulatory decoder used first phonemes alone. Seeing the talker also advanced the latency of VBSR decoding by 39.5 ms in single-speaker speech. Together, these findings support a dual-pathway account in which tracking the target voice and narrowing contextually predicted candidates both link visible articulation to lexical representations.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
@@ -286,6 +352,17 @@ The human brain encodes spoken and abstract language features at distinct hierar
       <category>语言与脑</category>
     </item>
     <item>
+      <title>Human brains implicitly and rapidly distinguish AI from human voices.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122377</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122377</guid>
+      <description>NeuroImage
+
+People frequently encounter AI-synthesised voices from everyday sources such as smartphone assistants, yet little is known about how rapidly the human brain distinguishes such voices from human voices. We recorded electroencephalography (EEG) from 40 listeners while they were memorising speakers' names, hearing Mandarin sentences produced by 12 human speakers and by AI clones of the same speakers. As a robustness check, all utterances were in a confident or doubtful tone. Multivariate pattern analysis (MVPA) revealed that neural discrimination of AI vs. human voices emerged rapidly (confident: 92 ms; doubtful: 136 ms) and persisted, whereas confident-doubtful decoding became sustained only later (AI voices: 408 ms; human voices: 1304 ms). Representational similarity analysis (RSA) showed that the neural human-AI separation did not depend on pitch but largely depended on the energy above 8 kHz, which our cloning system did not reproduce, and on the long-term average spectrum. Our study suggests that everyday AI voices that are not engineered to maximise humanlikeness (like deepfakes) deviate subtly from human voices, and that the brain distinguishes them rapidly even when attention is on speaker identity. Whether these findings extend to other cloning systems and languages remains to be tested.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>Abstract Supplement: Basic Science and Pathogenesis.</title>
       <link>https://doi.org/10.1002/alz71965_007413</link>
       <guid isPermaLink="false">doi:10.1002/alz71965_007413</guid>
@@ -367,17 +444,6 @@ Jules Falret, better known for his work on the shared delusional disorder "folie
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Human brains implicitly and rapidly distinguish AI from human voices.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122377</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122377</guid>
-      <description>NeuroImage
-
-People frequently encounter AI-synthesised voices from everyday sources such as smartphone assistants, yet little is known about how rapidly the human brain distinguishes such voices from human voices. We recorded electroencephalography (EEG) from 40 listeners while they learned to recognise speakers, hearing Mandarin sentences produced by 12 human speakers and by AI clones of the same speakers. As a robustness check, all utterances were in a confident or doubtful tone. Multivariate pattern analysis (MVPA) revealed that neural discrimination of AI vs. human voices emerged rapidly (confident: 92 ms; doubtful: 136 ms) and persisted, whereas confident-doubtful decoding became sustained only later (AI voices: 408 ms; human voices: 1304 ms). Representational similarity analysis (RSA) showed that the neural human-AI separation did not depend on pitch but largely depended on the energy above 8 kHz, which our cloning system did not reproduce, and on the long-term average spectrum. Our study suggests that everyday AI voices that are not engineered to maximise humanlikeness (like deepfakes) deviate subtly from human voices, and that the brain distinguishes them rapidly even when attention is on speaker identity. Whether these findings extend to other cloning systems and languages remains to be tested.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
     </item>
     <item>
       <title>A Case of an 82-Year-Old Male With Memory Loss.</title>
@@ -462,67 +528,6 @@ The roles of non-callosal interhemispheric tracts remain poorly understood. This
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>KDM1A-associated tumor–myeloid communication and extracellular vesicle-mediated microglia-like responses in lung cancer brain metastasis</title>
-      <link>https://europepmc.org/article/PMC/PMC13812306</link>
-      <guid isPermaLink="false">PMC:PMC13812306</guid>
-      <description>Frontiers in pharmacology
-
-来源未提供摘要。</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Exposure-driven modulation of neural response to novel word forms in toddlers</title>
-      <link>https://doi.org/10.64898/2026.11.25.769138</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.25.769138</guid>
-      <description>[预印本] bioRxiv
-
-An enhancement of an early brain signal in response to novel word forms has been associated with lexical learning in adults. Here, we measured neural responses to novel pseudowords in 24-month-olds to investigate whether a similar early modulation occurs in young children. Participants were presented with familiar French words (e.g., bateau , “boat”) and novel pseudowords (e.g., bamon ). Event-related potentials were time-locked to the word disambiguation point (i.e., the onset of the second syllable) and analyzed across three time bins (∼ 4 minutes each) during the experiment. We observed an early positive response, P100, occurring around 100 ms after the word disambiguation point, which decreased for pseudowords over the course of repeated exposure. No such amplitude change was observed for familiar words. These results demonstrate an early reduction in neural responses to novel word forms, suggesting rapid and dynamic changes in brain activity associated with the familiarization of novel lexical items.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Predicting pediatric stroke outcomes using adult lesion-symptom models.</title>
-      <link>https://doi.org/10.64898/2026.11.25.26368989</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.25.26368989</guid>
-      <description>[预印本] medRxiv : the preprint server for health sciences
-
-Lesion location is a key predictor of post-stroke outcomes in adults, but its relevance for predicting childhood stroke outcomes is unclear. Recent developmental neuroscience work suggests that the gross spatial organization of large-scale brain systems may be generally conserved across development, raising the possibility that damage to common anatomical substrates might underlie chronic domain-level impairments after both adult-onset and childhood stroke. If so, then it should be possible to leverage adult lesion-symptom relationships to predict chronic childhood stroke outcomes. We tested the hypothesis that lesion-symptom models trained to predict sensorimotor and language impairments in patients with adult-onset brain lesions can be translated to predict chronic sensorimotor and language outcomes after childhood stroke. We trained multivariate lesion-symptom models to predict sensorimotor (Grooved Peg-Board Test: N =463; median age=53.6, IQR=17.9 years) and language (Token Test: N =379; median age=53.2, IQR=19.4 years) impairments in patients with adult-onset brain lesions. We applied the trained models to lesion segmentations from childhood stroke survivors enrolled in the SCOUTS Study ( N =469; median age=9.3, IQR=11.0 years), resulting in outcome predictions that we compared against chronic (6+ month) measures of sensorimotor and language impairment derived from the Pediatric Stroke Outcome Measure and the Recurrence and Recovery Questionnaire. The adult lesion-symptom models generated outcome predictions that robustly correlated with pediatric impairment scores (sensorimotor: rho=0.43; language: rho=0.42; P FWE &lt;0.001), enabled classification of pediatric impairment status (both AUC=0.76; P FWE =0.004), and afforded unique predictive power in multivariable pediatric outcome models (sensorimotor: adjusted OR=3.6, 95% CI=2.4-5.2; language: adjusted OR=3.0, 95% CI=1.67-5.30). Lesion-symptom models trained using pediatric lesion and outcome data captured robust lesion-symptom relationships (both rho cv =0.40, P &lt;0.001), but yielded no advantage over the adult model predictions when compared directly via cross-validation in the pediatric cohort. Further, the adult and pediatric models made similar predictions when applied to the same lesion data even after adjusting for common effects of lesion size and laterality, suggesting a general convergence towards common anatomical signals present in both children and adults. Lesion-symptom models trained in patients with adult-onset brain lesions can be translated across outcome measures and developmental stages to predict chronic sensorimotor and language impairments after childhood stroke. These results establish lesion location as an important predictor of childhood stroke outcomes, demonstrate the feasibility of translating adult lesion-symptom models for chronic outcome prediction in children, and support the broader conclusion that the critical anatomy underlying post-stroke sensorimotor and language impairments may be generally conserved across development.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Effects of age and lesion characteristics on chronic outcomes after childhood stroke: a large-scale study of 469 childhood stroke survivors.</title>
-      <link>https://doi.org/10.64898/2026.11.25.26368974</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.25.26368974</guid>
-      <description>[预印本] medRxiv : the preprint server for health sciences
-
-The effects of stroke on the developing brain are thought to depend on age at stroke onset, but the nature of this relationship is unclear. While it has been suggested that younger age at stroke onset might facilitate recovery, there is also evidence that critical developmental periods in early childhood confer increased vulnerability to injury. Associations between age at stroke onset and childhood stroke outcomes are mixed and often inconsistent, and the roles of lesion factors such as size, laterality and location are poorly understood. We investigated how age and lesion factors relate to chronic (6+ months post-onset) sensorimotor, expressive language, receptive language, and cognitive/behavioral impairments in 469 childhood stroke survivors enrolled in the SCOUTS study (median age at stroke=9.3 years; 57% male). We used ordinal logistic regression models to characterize associations between outcomes and age at stroke onset, left and right hemispheric lesion volumes, and years to chronic assessment, and we used voxel-based lesion-symptom correlations to evaluate associations with lesion location. We also tested whether age at stroke onset moderates relationships between lesion factors and chronic outcomes. When considered in isolation, younger age at stroke onset was significantly associated with worse outcomes across all domains, but in multivariable models, statistically significant associations were observed only for language outcomes. Larger lesion volumes in each hemisphere were significantly associated with worse contralateral sensorimotor outcomes and with worse language and cognitive/behavioral outcomes. For language outcomes, associations with lesion volume were strongest for the left hemisphere, and older age at stroke onset amplified the detrimental effect of large left hemisphere lesions on expressive language outcomes. Lesion-symptom analyses mapped sensorimotor impairments to structures including the putamen, sensorimotor cortices, superior parietal cortex, and cortico-spinal projections. Expressive and receptive language impairments both mapped to mostly left-lateralized and partially overlapping frontal, temporal and parietal structures, with the strongest associations in the white matter underlying left posterior temporo-parietal areas. Cognitive/behavioral impairments mapped to bilateral regions associated with action mode and somato-cognitive action networks including right dorsolateral prefrontal cortex, left inferior frontal and supramarginal gyri, and inter-effector nodes of the right pre-central gyrus. These results provide novel insights into how age at stroke onset and lesion factors contribute to childhood stroke outcomes, map domain-level impairments to specific lesion locations, and indicate that the vulnerability of left hemisphere language networks to injury may increase as language becomes more left-lateralized during development.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Arnold Pick's cases of circumscribed brain atrophy and further studies.</title>
-      <link>https://doi.org/10.1590/1980-5764-dn-2025-0414</link>
-      <guid isPermaLink="false">doi:10.1590/1980-5764-dn-2025-0414</guid>
-      <description>Dementia &amp; neuropsychologia
-
-The foundation for the Frontotemporal Dementia (FTD)/Frontotemporal Lobar Degeneration (FTLD) concept was laid by Arnold Pick's study of cases of demented patients who had behavioral disorders and aphasia, and evolved to death. The post-mortem gross pathology revealed brain atrophy, mostly of the frontal and/or temporal lobes. Early followers identified the pivotal histopathology of the cerebral cortex of cases similar to those of Pick, recognized the condition as a new disease entity, provided a diagnosis protocol, and an eponymic designation: 'Pick's disease'. Later followers expanded the condition, renamed it as FTD/FTLD, and introduced histochemical and immunohistochemical techniques that revealed its underlying extent and complexity. Unintentionally, given the main interest was studying language and its disorders, Pick described a new disease entity, initially seen as rare. However, from the new perspective, interest in this condition grew, and it became one of the most studied group of neurodegenerative diseases.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Beyond classical aphasia: Exploring language performance patterns in tumor-related language disorders.</title>
-      <link>https://doi.org/10.1080/23279095.2026.2769938</link>
-      <guid isPermaLink="false">doi:10.1080/23279095.2026.2769938</guid>
-      <description>Applied neuropsychology. Adult
-
-Tumor-related language disorders are heterogeneous and often do not correspond to classical vascular aphasia syndromes. The primary aim of this cross-sectional observational study was to explore patterns of preoperative language-task performance in adults with glioma, using hierarchical clustering within a componential cognitive neuropsychological framework. Of 45 consecutively assessed patients, 18 adults with glioma met the inclusion criteria and underwent the Greek Linguistic Assessment for Awake Brain Surgery (GLAABS). Test scores were aggregated into theoretically defined task-family composites for Ward's hierarchical clustering. Error patterns and timed versus untimed performance were examined. Performance in the patient sample and each exploratory group was compared with matched neurotypical controls using Hedges' g . Clustering yielded four exploratory groups (n = 4, 2, 5, and 7), showing descriptive differences in relative performance across phonological, semantic, morphosyntactic, repetition-motor planning, lexical retrieval, and fluency tasks. Error distributions also varied across groups. Timed-untimed comparisons did not reveal a generalized timing effect. Patient-control comparisons revealed generally large differences across task families (Hedges' g = -0.84 to -1.54 for the overall patient sample), with variation across exploratory groups. Given the small sample, unequal cluster sizes, and lack of independent validation, these groups do not establish clinical subtypes or differences independent of overall impairment severity. The findings highlight heterogeneity in preoperative language-task performance and suggest that multidimensional assessment may complement syndrome-based approaches. Larger independent studies are needed to assess the reproducibility and clinical utility of these exploratory patterns.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
     </item>
   </channel>
 </rss>
