@@ -5,9 +5,40 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:48:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:30:28 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neural mechanisms of willed attention control.</title>
+      <link>https://doi.org/10.7554/elife.110199</link>
+      <guid isPermaLink="false">doi:10.7554/elife.110199</guid>
+      <description>eLife
+
+Cueing paradigms are commonly used to study the neural mechanisms of visual spatial attention control. In these paradigms, each trial starts with an external cue, which instructs the subject to pay covert attention to a spatial location in anticipation of an impending stimulus (instructed attention). Recent work has introduced a new type of cue, which prompts the subject to spontaneously decide which spatial location to attend (willed attention). We studied the neural mechanisms of willed attention control by analyzing fMRI and EEG data recorded at two institutions (UF and UC Davis) using the same willed attention paradigm. The findings include (1) both instructional cues and the choice cue activated the dorsal attention network; (2) the choice cue additionally activated a frontoparietal decision network consisting of dorsal anterior cingulate cortex, anterior insula, anterior prefrontal cortex, dorsal lateral prefrontal cortex, and inferior parietal lobule; (3) the decision about where to attend can be decoded in the frontoparietal decision network in choice trials but not in instructional trials; and (4) EEG alpha oscillation patterns immediately preceding the choice cue, but not the instructional cues, predicted the postcue direction of attention and the frontoparietal decision network activity. Based on these findings, we propose a model of willed attention control for how the focus of visual spatial attention is decided upon in the absence of external instructions.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Bottom-up and generative computations uniquely explain neural responses across distinct social brain regions.</title>
+      <link>https://doi.org/10.1073/pnas.2538046123</link>
+      <guid isPermaLink="false">doi:10.1073/pnas.2538046123</guid>
+      <description>Proceedings of the National Academy of Sciences of the United States of America
+
+Making social evaluations from visual input is a core human ability that engages brain regions involved in social perception, as well as higher-order mentalizing regions. One common hypothesis proposes that these regions operate hierarchically: social perception regions like posterior superior temporal sulcus (pSTS) implement bottom-up computations to generate fast, stimulus-derived representations of social interactions, while mentalizing regions like the temporoparietal junction (TPJ) perform top-down computations to infer the underlying goals and motivations driving interactions. However, this computational-neural mapping has never been formally tested, largely due to the lack of successful computational models of social processing. We developed models aligned with both frameworks: a graph-neural-network (GNN) model that recognizes social interactions by relying on relational visual information, and a generative inverse-planning model that does so by inverting a model of agents' goals and the physical world. In this preregistered study, we collected fMRI responses while participants watched videos of animated shapes depicting social interactions and compared neural responses to both models. Surprisingly, we found that both the GNN and inverse-planning model explained neural responses in pSTS and TPJ, even after controlling for variance explained by the other model. Exploratory analyses, however, revealed a shift from early perceptual processing toward later higher-order reasoning in both regions, suggesting a temporal rather than spatial hierarchy. Overall, this study provides evidence that both social perception and mentalizing regions carry out a combination of relational bottom-up and higher-order inferential computations, and demonstrates that theory-driven cognitive models can successfully predict fMRI responses to social scenes.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>The Cerebellum in Late-Life Depression: An Overlooked Node in Cognitive-Affective Networks. A Scoping Review.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107138</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107138</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Late-life depression (LLD) combines affective symptoms with cognitive impairment, psychomotor slowing, apathy and vascular brain changes, yet its neurobiological models remain largely supratentorial. This scoping review maps the neuroimaging evidence on the cerebellum in LLD and appraises its adequacy for cerebellar inference. Following PRISMA-ScR, four databases were searched from inception to 9 October 2026 for in vivo neuroimaging studies reporting cerebellar results in major depression in adults aged 60 years or older, late-onset depression, or community samples with depressive symptoms. Cerebellum-specific methodological features were charted, and reported coordinates were relabelled on a probabilistic cerebellar atlas. Twenty-one reports from approximately fifteen independent cohorts were included, predominantly resting-state fMRI studies, alongside task fMRI, PET, SPECT and arterial spin labelling studies. Patient samples ranged from 9 to 64, and none of the studies measured cerebellar volume or white matter. Findings were bidirectional, most often involved Crus I/II and their coupling with prefrontal, cingulate, parietal and temporal regions, and repeatedly involved the anterior cerebellum. Cerebellar alterations were also reported after treatment and in remission. Associations with mood and cognition were inconsistent and largely uncorrected for multiple testing, and several published cerebellar labels did not match their coordinates. Meta-analyses showed no robust cerebellar convergence, and no functional study used cerebellum-optimised pipelines. Current evidence does not support a cerebellar signature of LLD and has no direct clinical application, but it justifies hypothesis-driven, cerebellum-optimised, multimodal and longitudinal studies, including diffusion imaging of cerebellar pathways within the vascular depression framework.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective.</title>
       <link>https://doi.org/10.1038/s41380-026-03994-6</link>
@@ -62,7 +93,7 @@ Visual spatial attention deployed in advance of sensory stimulation enhances the
       <category>其他认知与脑</category>
     </item>
     <item>
-      <title>The Suppression Effect of Prefrontal Activation on Objective Attention in ADHD Children with Varying Intelligence Levels: An fNIRS Study.</title>
+      <title>The suppression effect of prefrontal activation on objective attention in ADHD children with varying intelligence levels: An fNIRS study.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122385</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122385</guid>
       <description>NeuroImage
@@ -275,6 +306,17 @@ Learning with others, defined as acquiring knowledge through contingent and reci
       <category>其他认知与脑</category>
     </item>
     <item>
+      <title>Goals, routes, and strategies: Neural mechanisms of value coding in goal-directed navigation across species.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107131</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107131</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Decades of neuroscience research have made substantial progress in uncovering the fundamental coding schemes that the mammalian brain uses to represent spatial information (e.g., location; heading direction). Embedded within this literature are key datapoints highlighting complex influences of the brain's motivational systems; e.g., place cells and grid cells can influence reward and emotional signaling in other circuits, and motivationally-relevant signals can influence the qualities and precision of such spatial codes. Here, we synthesize cross-species findings from animal electrophysiology, circuit perturbations, and human neuroimaging on how the brain dynamically assigns value to spatial goals, routes, and overarching navigational strategies. Our synthesis highlights three main themes: (1) the hippocampus and entorhinal cortex generate context-dependent maps and prospective sequences of candidate trajectories, while the ventral striatum, orbitofrontal cortex, and dopaminergic midbrain may be needed to assign, update, and retroactively consolidate the reward value of goal locations and paths; (2) executing goal-directed navigation depends on allocentric-egocentric coordination across a hippocampal-retrosplenial-anterior thalamic-parietal network, although how valuation circuits modify this coordination remains unclear; and (3) strategy-level valuation recruits dorsomedial and lateral prefrontal cortices when weighing spatial metrics risk and uncertainty, whereas superior medial parietal cortex may help evaluation of purely distance-based route/strategy alternatives. Finally, we pinpoint several knowledge gaps-including distinguishing causal mechanisms from correlational activity, addressing cross-species prefrontal analogies, a need for more human studies examining how reward and spatial information precision interact along the hippocampal longitudinal axis, and defining how aversive valence and curiosity-based motivation shape spatial valuation.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Shaping Vigilance and Sustained Attention Through Non-Invasive Brain Stimulation: A Systematic Scoping Review of Behavioral Outcomes.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107130</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107130</guid>
@@ -483,17 +525,6 @@ People frequently encounter AI-synthesised voices from everyday sources such as 
       <category>其他认知与脑</category>
     </item>
     <item>
-      <title>Goals, routes, and strategies: neural mechanisms of value coding in goal-directed navigation across species.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107131</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107131</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Decades of neuroscience research have made substantial progress in uncovering the fundamental coding schemes that the mammalian brain uses to represent spatial information (e.g., location; heading direction). Embedded within this literature are key datapoints highlighting complex influences of the brain's motivational systems; e.g., place cells and grid cells can influence reward and emotional signaling in other circuits, and motivationally-relevant signals can influence the qualities and precision of such spatial codes. Here, we synthesize cross-species findings from animal electrophysiology, circuit perturbations, and human neuroimaging on how the brain dynamically assigns value to spatial goals, routes, and overarching navigational strategies. Our synthesis highlights three main themes: (1) the hippocampus and entorhinal cortex generate context-dependent maps and prospective sequences of candidate trajectories, while the ventral striatum, orbitofrontal cortex, and dopaminergic midbrain may be needed to assign, update, and retroactively consolidate the reward value of goal locations and paths; (2) executing goal-directed navigation depends on allocentric-egocentric coordination across a hippocampal-retrosplenial-anterior thalamic-parietal network, although how valuation circuits modify this coordination remains unclear; and (3) strategy-level valuation recruits dorsomedial and lateral prefrontal cortices when weighing spatial metrics risk and uncertainty, whereas superior medial parietal cortex may help evaluation of purely distance-based route/strategy alternatives. Finally, we pinpoint several knowledge gaps-including distinguishing causal mechanisms from correlational activity, addressing cross-species prefrontal analogies, a need for more human studies examining how reward and spatial information precision interact along the hippocampal longitudinal axis, and defining how aversive valence and curiosity-based motivation shape spatial valuation.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
       <title>Learning of visual sequences by neurons in the human hippocampus.</title>
       <link>https://doi.org/10.1016/j.cub.2026.11.006</link>
       <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.006</guid>
@@ -502,39 +533,6 @@ Decades of neuroscience research have made substantial progress in uncovering th
 Time is a critical component of memory, yet how the hippocampus incorporates temporal information with the sensory contents of memories remains unclear. We hypothesized that the hippocampus can learn arbitrary sequences through rapid changes in the tuning and population geometry of individual neurons to mirror the sequence structure. We recorded single-unit activity from 134 neurons in the hippocampus of 17 patients with epilepsy while they viewed sequences of visual scenes that were presented repeatedly in the same order by looping from the end to start. As the sequence repeated, hippocampal neurons that were initially responsive to one scene in the sequence began responding to the other scenes proportional to their temporal proximity. The population vectors of spiking activity across recorded hippocampal neurons for each scene came to form a high-dimensional ring topology that encoded the circular structure of the sequence in a manner that preserved the serial order of the scenes. These effects were not observed when sequences were scrambled upon each repetition to destroy temporal structure nor were they observed in brain regions outside of the hippocampus for both structured and random sequences. These findings suggest that temporal structure governs the representation of sensory stimuli in human hippocampal neurons.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Brain complexity reverses across sleep and wakefulness in early human development.</title>
-      <link>https://doi.org/10.1016/j.brs.2026.103274</link>
-      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103274</guid>
-      <description>Brain stimulation
-
-Background Understanding the architecture of early vigilance states across ontogenetic development remains a central challenge in cognitive neuroscience. Thereby, the use of non-invasive advanced methodologies to investigate how these states develop in the early brain has become an increasingly urgent necessity. Methods We tackled this issue by adapting the Perturbational Complexity Index (PCI)-which reliably quantifies cortico-cortical effective connectivity across vigilance states in adults by analyzing EEG responses to brain stimulation-into a sensory (s)PCI suitable for infants, derived from EEG responses to tactile stimulation. After validating sPCI in adults, we applied it to newborns (&lt;4-day-olds) and infants (3/4-month-olds) during wakefulness and sleep. Results Infants displayed adult-like differentiation of brain complexity, with greater sPCI during wakefulness, reflecting the role of this vigilance state in fostering a widespread processing of exogenous stimuli. By contrast, newborns showed an opposite pattern, with a trend for higher complexity values during sleep. Importantly, when we isolated bursting activity, a peculiar feature of neonatal sleep reflecting an endogenous mechanism promoting thalamocortical connectivity, we found significantly greater sPCI during such sleep activity as compared to wakefulness and the background low-voltage sleep trace. Conclusions In sum, in developmental samples, brain complexity may reflect not merely the state of vigilance itself, but rather its neurodevelopmental function across early life, shifting from an endogenous sleep-driven mode in newborns to an exogenous wakefulness-driven mode in infants. Ultimately, understanding how this neural mechanism evolves in typical development may inform the study of atypical developmental trajectories.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Compensatory Striatal Dopamine Release in Response to Set-Shift Relates to Abnormal Network Hemodynamics in Early Parkinson's Disease.</title>
-      <link>https://doi.org/10.1002/hbm.70700</link>
-      <guid isPermaLink="false">doi:10.1002/hbm.70700</guid>
-      <description>Human brain mapping
-
-Cortico-striatal circuits of the brain are dependent on the efficient release of dopamine within the striatum to assist with complex functions including motor performance, cognition, and reward processing. Diseases and disorders with alterations to striatal dopamine therefore exhibit symptoms related to downstream changes in cortical function. Focusing on early Parkinson's disease (PD), we examined alterations in striatal dopamine release using dynamic [11 C]raclopride PET and corresponding alterations in whole-brain network hemodynamics using simultaneously acquired fMRI with Constrained Principal Component Analysis, while 13 PD subjects and 13 healthy controls performed the Wisconsin Card Sorting Test (WCST). Unimodal findings for dopamine release showed that PD subjects exhibited relatively elevated dopamine release in their less-affected putamen compared to healthy controls, interpreted as a compensatory response to loss of dopamine in their more-affected side. For fMRI, unimodal results showed alterations to hemodynamic responses of executive, motor, and external attention networks in PD, most notably reduced engagement of the re-evaluation network. We then assessed covariance among the PET, fMRI, and task performance metrics using multi-block partial least squares (PLS). Highly significant components were extracted for both the WCST "shift" condition ( p=0.0011 ) and the WCST "solved" condition ( p&lt;0.0001 ). In both conditions, the elevated dopamine release in the less-affected striatum in PD covaried strongly with abnormalities in network hemodynamics: for the cognitively demanding "shift" condition, executive networks showed weaker activations that negatively correlated with PD subject MoCA scores ( R2=0.733 ), while in the "solved" condition, the executive network remained over-active and the motor network activated abnormally in PD, correlating with UPDRS III scores ( R2=0.625 ). Interestingly, despite robust brain imaging abnormalities, 10 of 13 PD subjects performed similarly to healthy controls on WCST task metrics. This may indicate preserved outward cognitive function during task performance in early PD, possibly reflecting sufficient compensatory dopamine release in non-motor circuits.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>A Data-Driven Method to Map the Functional Organisation of Human Brain White Matter.</title>
-      <link>https://doi.org/10.1002/hbm.70697</link>
-      <guid isPermaLink="false">doi:10.1002/hbm.70697</guid>
-      <description>Human brain mapping
-
-The white matter (WM) of the brain is organised into axonal bundles that support long-range neural communication. Although diffusion MRI (dMRI) enables detailed mapping of these pathways through tractography, how WM pathways directly facilitate large-scale neural synchronisation remains poorly understood. We developed a data-driven framework that integrates dMRI and functional MRI (fMRI) to model the dynamic coupling supported by WM tracks. Specifically, we employed track dynamic functional connectivity (Track-DFC) to characterise functional coupling of remote grey matter connected by individual WM tracks. Using independent component analysis as a Track-DFC feature-extraction step followed by k-medoids clustering, we derived functionally coherent clusters of WM tracks from the Human Connectome Project young adult cohort. When applied to the HCP ageing cohort, these clusters exhibited widespread age-related declines in both functional coupling strength and temporal variability. Importantly, specific clusters encompassing pathways linking control, default mode, attention and visual systems significantly mediated the relationship between age and cognitive performance. Together, these findings depict the whole-brain track-level functional organisation of WM tracks and provide a powerful tool to study brain ageing and cognitive decline.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
     </item>
   </channel>
 </rss>
