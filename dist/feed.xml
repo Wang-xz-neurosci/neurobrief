@@ -5,9 +5,30 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/</link>
     <description>语言与大脑、结构与功能、脑疾病机理、静息态与自然刺激的文献观察</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:30:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:40:01 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Progressive multifocal leukoencephalopathy-immune reconstitution inflammatory syndrome in an apparently immunocompetent man.</title>
+      <link>https://doi.org/10.1007/s13365-026-01357-z</link>
+      <guid isPermaLink="false">doi:10.1007/s13365-026-01357-z</guid>
+      <description>Journal of neurovirology
+
+A 74-year-old apparently immunocompetent man presented with a 1-month history of dyscalculia, left-right disorientation, and gait disturbance. Brain magnetic resonance imaging (MRI) demonstrated progression of a widespread confluent white matter lesion over 2 weeks with punctate enhancement. Cerebrospinal fluid (CSF) analysis revealed positive John Cunningham virus (JCV) PCR at 900 copies/mL. Brain biopsy demonstrated myelin loss and marked inflammation. JCV VP1 staining showed no positive oligodendroglial nuclei and only weak staining in astrocyte-like cells; the biopsy was nonconfirmatory. Progressive multifocal leukoencephalopathy-immune reconstitution inflammatory syndrome (PML-IRIS) was diagnosed using the compatible clinical and MRI findings and positive CSF JCV PCR for PML, with inflammatory pathology and punctate enhancement supporting IRIS. Intravenous methylprednisolone was initiated, followed by oral prednisolone and mirtazapine. Neurological symptoms gradually improved, with resolution of the enhancing lesions on MRI. The patient was discharged home 1 month later. At 18 months, neurological status and residual white matter lesions were largely unchanged compared with 6 months, and CSF JCV DNA was below 200 copies/mL. PML-IRIS should be considered when punctate enhancement is observed on MRI, even without overt immunodeficiency.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Subcortical network alterations in de novo Parkinson's disease with and without premotor REM sleep behavior disorder.</title>
+      <link>https://doi.org/10.1007/s00415-026-14313-y</link>
+      <guid isPermaLink="false">doi:10.1007/s00415-026-14313-y</guid>
+      <description>Journal of neurology
+
+Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by motor and non-motor manifestations, with the latter often preceding the onset of motor symptoms. Among these, rapid eye movement sleep behavior disorder (RBD) has been associated with a more severe clinical course and an increased risk of cognitive decline.We investigated whether early functional alterations within subcortical and limbic networks differentiate the premotor PD with RBD and PD without RBD. Sixty-seven de novo, drug-naïve patients with PD and forty-one age- and sex-matched healthy subjects (HS) were included in the study. Patients were classified as PDpremRBD + if RBD symptoms were present and as PDRBD - if RBD symptoms were not reported. Global gray matter volume and the volumes of anatomically defined subcortical regions of interest (ROIs) were compared across groups. These ROIs were subsequently used as seeds for resting-state functional connectivity (FC) analyses. Twenty-six patients were classified as PDpremRBD + and forty-one as PDRBD-. No significant group differences were detected in global gray matter volume or subcortical ROI volumes. Seed-based FC analyses revealed reduced bilateral thalamic connectivity in PDpremRBD + patients compared with both HS and PDRBD - patients, involving posterior associative, sensorimotor, occipital, and supplementary motor regions. Compared with PDRBD - patients, the PDpremRBD + group also showed reduced connectivity between the left amygdala and posterior cortical regions. Within the PDpremRBD + group, reduced connectivity between the right thalamus and parieto-occipital regions was associated with poorer cognitive performance.These findings demonstrate that early thalamic and amygdala functional connectivity abnormalities characterize the premotor RBD subtype of PD and underlie the increased cognitive vulnerability associated with this phenotype.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Neural mechanisms of willed attention control.</title>
       <link>https://doi.org/10.7554/elife.110199</link>
@@ -19,15 +40,36 @@ Cueing paradigms are commonly used to study the neural mechanisms of visual spat
       <category>其他认知与脑</category>
     </item>
     <item>
+      <title>Spoken language comprehension relies on context-dependent neural weighting of syntax and prosody.</title>
+      <link>https://doi.org/10.1523/jneurosci.1148-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1148-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Comprehending spoken language requires extracting syntactic structure and meaning from a continuous acoustic signal. Psycholinguistic evidence points to a key role for prosody in this process. However, because interactions between prosody and syntax are typically demonstrated using carefully controlled sentence constructions, it remains unclear whether such interactions constitute a general, default property of spoken language processing. Addressing this question requires naturalistic, broad-coverage data. Here, we combined experimental psycholinguistics with naturalistic neuroscience to investigate the joint neural encoding of syntax and prosody in MEG recordings of 26 participants (19 female) listening to narrative speech. Linguistic annotations revealed that strong prosodic boundaries tend to coincide with syntactic phrase closures, and that the strength of prosodic boundaries scales with the number of phrases closed. Using time-resolved regression with temporal response functions, we modeled how these features relate to delta-band neural activity during continuous speech processing. Our results reveal a bidirectional interaction between syntax and prosody. Prosodic marking modulates the neural processing of syntax, with phrase closures being encoded more strongly when accompanied by strong prosodic boundaries. Conversely, syntactic structure shapes prosodic encoding, such that boundary strength is neurally encoded primarily at points of syntactic phrase closure. These findings demonstrate that syntax and prosody are encoded not independently, but in a context-dependent and mutually constraining manner, highlighting their joint role in guiding structure building during naturalistic spoken language comprehension.Significance statement How the brain transforms continuous sensory stimulation into structured representations is a central question in cognitive neuroscience. Spoken language comprehension provides a particularly compelling case: as the acoustic signal alone underdetermines linguistic meaning, the brain must integrate bottom-up sensory information with top-down linguistic knowledge, such as syntax. Here, we recorded brain activity during audiobook listening to examine how syntax and prosody jointly shape neural responses to narrative speech. We find evidence for a bidirectional neural interaction: prosody modulates the neural encoding of syntax, and syntactic context shapes the neural encoding of prosody. These findings suggest that the brain flexibly integrates bottom-up and top-down information depending on how informative each cue is for extracting structured meaning from naturalistic speech.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.</title>
       <link>https://doi.org/10.1212/wnl.0000000000218896</link>
       <guid isPermaLink="false">doi:10.1212/wnl.0000000000218896</guid>
       <description>Neurology
 
-BACKGROUND AND OBJECTIVES: Older adults with epilepsy are at increased risk of Alzheimer disease (AD) and related dementias, yet the mechanisms underlying this association remain unclear. We applied a validated AD neuroimaging signature to older adults with epilepsy to examine whether they mirror AD-related changes and evaluated associations between the AD signature and clinical, biomarker, and cognitive outcomes. METHODS: Participants with focal epilepsy were recruited from the Brain Aging and Cognition in Epilepsy (BrACE) cohort, a multicenter study of older adults with early-onset epilepsy (EOE; &lt;55 years at seizure onset) and late-onset unexplained epilepsy (LOUE; ≥55 years at seizure onset). Cognitively unimpaired (CU) controls and individuals with mild cognitive impairment (MCI) or AD dementia from the Alzheimer's Disease Neuroimaging Initiative (ADNI) were included for comparison. An AD signature was derived from regional cortical thickness and hippocampal volume weighted by their sensitivity to AD-related neurodegeneration. Associations between the AD signature, epilepsy characteristics, plasma biomarkers (β-amyloid 42/40, phosphorylated tau [pTau217, pTau181], neurofilament light chain [NfL]), and cognition were evaluated in BrACE. RESULTS: The sample included 449 older adults: 87 with focal epilepsy from BrACE (age 66.10 [SD 6.86], 56.3% female) and 362 from ADNI (age 72.21 [SD 7.41], 51.9% female). Participants with epilepsy demonstrated more AD-like signatures compared with ADNI CU controls (β = -0.43 [95% CI -0.66 to -0.19], padj &lt; 0.001), reflecting reduced thickness/volume in AD-vulnerable regions. This effect was stronger among adults with EOE (β = -0.57 [95% CI -0.85 to -0.28]) vs LOUE (β = -0.26 [95% CI -0.56 to 0.05]). In BrACE, a more AD-like signature was associated with higher NfL (β = -0.30 [95% CI -0.54 to -0.07], padj = 0.050) and lower memory performance (β = 0.30 [95% CI 0.12-0.49], padj = 0.006). Furthermore, the AD signature was associated with greater odds of cognitive impairment, specifically among those with EOE but not LOUE (interaction odds ratio 1.85 [95% CI 1.14-3.48], padj = 0.031). DISCUSSION: AD neuroimaging signatures were associated with cognitive impairment, specifically among those with EOE, which may reflect longstanding structural pathology, neurodegeneration, or interrelated processes in older adults with epilepsy. Current results are cross-sectional, and predictive utility of AD signatures in this population should be further examined in future longitudinal work. Overall, findings support a multimodal framework for assessing AD-related markers in epilepsy.</description>
+Background and objectives Older adults with epilepsy are at increased risk of Alzheimer disease (AD) and related dementias, yet the mechanisms underlying this association remain unclear. We applied a validated AD neuroimaging signature to older adults with epilepsy to examine whether they mirror AD-related changes and evaluated associations between the AD signature and clinical, biomarker, and cognitive outcomes. Methods Participants with focal epilepsy were recruited from the Brain Aging and Cognition in Epilepsy (BrACE) cohort, a multicenter study of older adults with early-onset epilepsy (EOE; &lt;55 years at seizure onset) and late-onset unexplained epilepsy (LOUE; ≥55 years at seizure onset). Cognitively unimpaired (CU) controls and individuals with mild cognitive impairment (MCI) or AD dementia from the Alzheimer's Disease Neuroimaging Initiative (ADNI) were included for comparison. An AD signature was derived from regional cortical thickness and hippocampal volume weighted by their sensitivity to AD-related neurodegeneration. Associations between the AD signature, epilepsy characteristics, plasma biomarkers (β-amyloid 42/40, phosphorylated tau [pTau217, pTau181], neurofilament light chain [NfL]), and cognition were evaluated in BrACE. Results The sample included 449 older adults: 87 with focal epilepsy from BrACE (age 66.10 [SD 6.86], 56.3% female) and 362 from ADNI (age 72.21 [SD 7.41], 51.9% female). Participants with epilepsy demonstrated more AD-like signatures compared with ADNI CU controls (β = -0.43 [95% CI -0.66 to -0.19], p adj &lt; 0.001), reflecting reduced thickness/volume in AD-vulnerable regions. This effect was stronger among adults with EOE (β = -0.57 [95% CI -0.85 to -0.28]) vs LOUE (β = -0.26 [95% CI -0.56 to 0.05]). In BrACE, a more AD-like signature was associated with higher NfL (β = -0.30 [95% CI -0.54 to -0.07], p adj = 0.050) and lower memory performance (β = 0.30 [95% CI 0.12-0.49], p adj = 0.006). Furthermore, the AD signature was associated with greater odds of cognitive impairment, specifically among those with EOE but not LOUE (interaction odds ratio 1.85 [95% CI 1.14-3.48], p adj = 0.031). Discussion AD neuroimaging signatures were associated with cognitive impairment, specifically among those with EOE, which may reflect longstanding structural pathology, neurodegeneration, or interrelated processes in older adults with epilepsy. Current results are cross-sectional, and predictive utility of AD signatures in this population should be further examined in future longitudinal work. Overall, findings support a multimodal framework for assessing AD-related markers in epilepsy.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Glioma characterization via radiomics analysis: a two-center brain MRI intensity harmonization through generative U-Net.</title>
+      <link>https://doi.org/10.1186/s41747-026-00853-5</link>
+      <guid isPermaLink="false">doi:10.1186/s41747-026-00853-5</guid>
+      <description>European radiology experimental
+
+Objective Glioma diagnosis and follow-up rely on magnetic resonance imaging (MRI), while the World Health Organization classification relies on both histology and genetic mutations, such as isocitrate dehydrogenase (IDH). Variability in MRI protocols limits the generalizability of machine learning (ML) models. We aimed to develop a generative model for cross-scanner harmonization and evaluate its reliability through radiomics-based IDH prediction. Materials and methods This retrospective study included glioma patients from two university hospitals, considering four MRI sequences: T1-weighted, T2-weighted, contrast-enhanced (CE) T1-weighted, and fluid-attenuated inversion recovery (FLAIR). A three-dimensional U-Net-based generative model was trained on the BraTS 2024 dataset and evaluated at both centers. Tumor volumes of interest were segmented using a three-dimensional nnU-Net model and refined by neuroradiologists. Radiomics features were extracted using PyRadiomics, and ML models trained on the Center 1 dataset were validated on the Center 2 dataset. Performance between original and generated images was compared. Results The model was able to harmonize signal profiles while preserving anatomical structures. The mean structural similarity index measure-SSIM was: 0.808 (T1-weighted), 0.968 (T2-weighted), 0.939 (CE T1-weighted), and 0.935 (FLAIR) for Center 1; 0.981, 0.942, 0.788, and 0.778 for Center 2, respectively. Radiomics derived from the harmonized images showed sequence-dependent area under the receiver operating characteristic curve changes: +0.122 (FLAIR), +0.060 (T2-weighted), +0.032 (T1-weighted), and +0.022 CE T1-weighted for Center 1; +0.135 (CE T1-weighted), +0.102 (FLAIR), +0.031 (T2-weighted), -0.013 (T1-weighted). Conclusion The proposed generative ML model improved MRI harmonization across the two institutions and enhanced radiomics-based IDH classification, highlighting its potential translational value for multicentric glioma studies. Key points Question Can generative MRI harmonization reduce inter-scanner variability in multicenter glioma imaging and improve the robustness of radiomics-based IDH mutation prediction across institutions? Findings Three-dimensional dynamic U-Net preserved anatomical fidelity and improved external radiomics-based IDH-prediction performance after harmonization, with sequence-dependent benefits across centers. Relevance statement This study demonstrates that generative ML-based MRI harmonization improves the robustness of radiomics-driven IDH prediction across centers, supporting more reliable noninvasive tumor characterization and facilitating the clinical translation of radiomics and AI tools in multicenter neuro-oncology practice.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
     </item>
     <item>
       <title>Microstructural Maturation of the Splenium of the Corpus Callosum at Term-Equivalent Age Is Associated with Visual Cognitive Functioning at Five Years in Very Preterm Children.</title>
@@ -38,6 +80,16 @@ BACKGROUND AND OBJECTIVES: Older adults with epilepsy are at increased risk of A
 Introduction Alterations in the microstructural brain maturation have been associated with prematurity and subsequent neurodevelopmental outcomes. Methods This study aimed to investigate a possible correlation between microstructural maturation of the splenium of the corpus callosum and cognitive outcome in preterm infants born &lt; 32 gestational weeks between 2013 and 2018 at Innsbruck Medical University Hospital. Fractional anisotropy (FA) and apparent diffusion coefficient (ADC) derived from diffusion tensor imaging were used to quantify the splenial microstructure at term equivalent age (TEA). At five years, cognitive assessment was conducted using the Kaufman Assessment Battery for Children II, Fluid-Crystallized Index, providing a global score and four subscales. Associations between FA/ADC and cognitive scores were tested by Spearman rank´s correlations. Results Outcome parameters were available from 203 infants. FA/ADC at TEA correlated significantly with the global score (ADC: r = -0.20, p = 0.027) and the subscale assessing visual processing (FA: r = 0.20, p = 0.022; ADC: r = -0.23, p = 0.005) at five years. After adjustment for infant and parental variables, relationship remained significant for ADC (global score: β -23.57, 95% Cl -41.72 --5.43, p = 0.011; visual processing: β -18.20, 95% Cl -34.74 --1.66; p = 0.031; multivariate regression analysis). Conclusion These findings emphasize an association between splenial microstructure at TEA and later visual cognitive functioning, highlighting its relevance following very preterm birth. Further studies are needed to determine whether splenial microstructure may identify infants who could benefit from closer monitoring and targeted support of visual cognitive development.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Changes in Cortical Activity During Awakening From Slow-Wave Sleep: Evidence From Intracranial Recordings in Humans.</title>
+      <link>https://doi.org/10.1111/jsr.70518</link>
+      <guid isPermaLink="false">doi:10.1111/jsr.70518</guid>
+      <description>Journal of sleep research
+
+The transition between sleep and wakefulness does not occur simultaneously in all areas of the cortex. The present study investigated the time course of cortical activation during awakening from deep, slow-wave sleep (SWS). This was a retrospective, multicentric, observational study of seven patients with drug-resistant epilepsy who underwent stereo-electroencephalography at Amiens University Medical Center (Amiens, France) and Lille University Medical Center (Lille, France). We extracted 114 awakenings that occurred during slow-wave sleep and selected data from healthy areas. Time-frequency maps were generated for each awakening and each subject. We then compared the changes in electrical activity during awakenings to a reference period of deep SWS. We observed three significant, sequential changes in electrical activity: (i) pre-awakening delta activity (&lt; 1.5 Hz) before awakening, (ii) an alpha-beta burst (7-30 Hz), and (iii) a decrease in delta-theta power in the seconds after awakening. These changes occurred earlier in the insula, hippocampus, and some frontal areas (the inferior frontal gyrus). Concurrently, high gamma activity (80-100 Hz) was identified in five subjects within a few seconds after awakening, predominantly in the frontal and temporal regions. The time course of cortical activation during awakening from SWS was reproducible and underscored the critical roles of the insula, hippocampus, and frontal cortex. These results enhance our understanding of physiological awakening, with implications for parasomnias and sleep-wake disorders.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Gene-Modulated Network Diffusion for Improved Modeling of Amyloid-$\beta$ Spread in Alzheimer's Disease.</title>
@@ -58,6 +110,103 @@ Understanding the pathogenesis of amyloid-$\beta$ pathology in Alzheimer's Disea
 Making social evaluations from visual input is a core human ability that engages brain regions involved in social perception, as well as higher-order mentalizing regions. One common hypothesis proposes that these regions operate hierarchically: social perception regions like posterior superior temporal sulcus (pSTS) implement bottom-up computations to generate fast, stimulus-derived representations of social interactions, while mentalizing regions like the temporoparietal junction (TPJ) perform top-down computations to infer the underlying goals and motivations driving interactions. However, this computational-neural mapping has never been formally tested, largely due to the lack of successful computational models of social processing. We developed models aligned with both frameworks: a graph-neural-network (GNN) model that recognizes social interactions by relying on relational visual information, and a generative inverse-planning model that does so by inverting a model of agents' goals and the physical world. In this preregistered study, we collected fMRI responses while participants watched videos of animated shapes depicting social interactions and compared neural responses to both models. Surprisingly, we found that both the GNN and inverse-planning model explained neural responses in pSTS and TPJ, even after controlling for variance explained by the other model. Exploratory analyses, however, revealed a shift from early perceptual processing toward later higher-order reasoning in both regions, suggesting a temporal rather than spatial hierarchy. Overall, this study provides evidence that both social perception and mentalizing regions carry out a combination of relational bottom-up and higher-order inferential computations, and demonstrates that theory-driven cognitive models can successfully predict fMRI responses to social scenes.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Longitudinal cortical plasticity during gender-affirming hormone therapy: structural remodeling aligns with sex steroid-related gene expression.</title>
+      <link>https://doi.org/10.1038/s42003-026-11309-2</link>
+      <guid isPermaLink="false">doi:10.1038/s42003-026-11309-2</guid>
+      <description>Communications biology
+
+Many transgender individuals seek gender-affirming hormone therapy, involving potent neuroactive sex hormones, whose effects on adult cortical architecture remain poorly understood. Here we show that six months of gender-affirming hormone therapy produced changes in cortical morphology in transgender men (n = 21; testosterone) and transgender women (n = 43; estradiol-based treatment), compared with cisgender controls (n = 57). Cortical thickness changes were divergent, with posterior thickening in transgender men and widespread thinning in transgender women, while both groups showed spatially divergent reductions in gyrification and sulcus depth. Spatial regression analyses showed that the regional distribution of these changes covaried with cortical mRNA expression of androgen, estrogen, and progesterone receptors and sex hormone-binding globulin genes, suggesting that hormone-driven change is patterned along cortical steroid signaling landscapes. Concurrently, both groups reported increased gender identity acceptance and appearance congruence. Transgender women additionally reported reduced psychological distress. These findings characterize cortical changes during gender-affirming hormone therapy and offer a framework for studying hormone-driven plasticity in the adult brain.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Perceptual regulation of food intake and dietary preference formation.</title>
+      <link>https://doi.org/10.1016/j.tins.2026.11.006</link>
+      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.006</guid>
+      <description>Trends in neurosciences
+
+Sensory cues signal food availability and serve as key triggers for ingestive behaviour. Despite the central role of food cue percepts in eating, traditional models assume they are processed in parallel to metabolic and motivational states. In this review, we synthesise literature from human neuroimaging alongside insights from non-human primate and rodent models to challenge this assumption. Recent findings indicate a shared neural circuitry for food-related exteroceptive sensory inputs and metabolic feedback that assigns subjective reward value to food percepts. Evidence suggests that the anterior insula likely functions as an integrative node for exteroceptive and interoceptive cues. We propose reframing food cue perception as an allostatic process weighing sensory rewards by their predicted effects on internal states via a distributed cortical network.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Sensory cortex participation in human motor learning and memory.</title>
+      <link>https://doi.org/10.1016/j.tins.2026.11.003</link>
+      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.003</guid>
+      <description>Trends in neurosciences
+
+Research on motor learning has documented plasticity in frontal motor areas and subcortical motor structures. In the present Opinion article, we summarize a growing body of evidence that sensory cortex plasticity is likewise necessary for motor learning and memory and that aspects of the motor memory itself are encoded in sensory brain regions. The key evidence for sensory encoding of learning is that disruption of sensory cortex following learning impairs the retention of newly learned movements. Plasticity in sensory cortex may be a general feature of motor learning, as retention is impaired following somatosensory disruption in upper-limb tasks and also following somatosensory or auditory disruption in speech. Collectively, these findings suggest a reformulation that includes sensory cortex in the causal neural substrates subserving motor learning and memory.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Stages of human development through the lens of neuroplasticity.</title>
+      <link>https://doi.org/10.1016/j.tics.2026.11.003</link>
+      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.003</guid>
+      <description>Trends in cognitive sciences
+
+Humans undergo prolonged postnatal development, with each stage marked by distinct experiences and social demands. Here, we revisit human development through the lens of neuroscience. We review in vivo imaging markers of four neurobiological mechanisms that regulate brain plasticity and their developmental trajectories: synaptogenesis peaks in infancy, neural inhibition plateaus in childhood, dopamine signaling peaks in adolescence, and myelination continues through adulthood. We frame development as the construction of efficient brain networks, linking these neurobiological processes to characteristic behaviors and functional demands: infancy as model building, childhood as model training, adolescence as model testing, and adulthood as fine-tuning. This framework may offer insights into how social and educational environments provide experiences that support the distinct demands of each developmental stage.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Widespread Morphological-Functional Decoupling in High-Functioning Autism Spectrum Disorder and Its Association with Serotonergic System.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122391</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122391</guid>
+      <description>NeuroImage
+
+Individuals with autism spectrum disorder (ASD) showed impairments in both structural and functional connectivity (FC); however, whether morphological-functional coupling (MFC) is disrupted in ASD and the mechanisms underlying such disruption, remains unclear. T1-weighted and resting-state fMRI data from 84 high-functioning ASD (HF-ASD) individuals and 129 typically developing controls (TDCs) were obtained from the Autism Brain Imaging Data Exchange (ABIDE) I. Morphological structural covariance (SC) and FC were calculated to derive individual MFC profiles. Group differences in MFC were assessed using two-sample t-tests. Correlation analyses were used to assess associations between MFC and clinical symptoms as well as neurotransmitter distributions. Compared to TDCs, HF-ASD individuals exhibited reduced MFC in the frontoparietal cortex, lingual gyrus, middle temporal gyrus, fusiform gyrus, and amygdala. Notably, reduced MFC in the left inferior parietal lobe was significantly negatively correlated with impaired communication performance. Moreover, group-level MFC differences showed significant negative spatial associations with serotonin receptor distributions (5-HT1A, 5-HT1B, and 5-HT2A). These receptor maps also exhibited significant modulation on the relationship between SC and FC alterations in HF-ASD. Collectively, our findings link morphological-functional decoupling in HF-ASD to communication difficulties and the spatial distribution of serotonin receptors, providing a basis for further investigation of their potential neurochemical relevance.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Disrupted individualized structural covariance network architecture in medication-naïve and medicated major depressive disorder.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122389</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122389</guid>
+      <description>NeuroImage
+
+Major depressive disorder (MDD) is associated with widespread brain structural abnormalities. Delineating the coordinated brain structural changes may shed new light on the neuropathology of MDD and inform biomarkers for precision diagnosis. In this study, we used a single-subject structural covariance network (SCN) to investigate abnormal brain topological architecture in a large-sample of medication and medication-naïve MDD patients. Both MDD groups exhibited disrupted global network topology including small-worldness, shortest path length and clustering coefficients compared with healthy controls (HCs), indicating impaired balance between network integration and segregation. For network nodal properties, the most pronounced effect emerged in emotion regulation network and thalamus. Specifically, the inferior temporal gyrus, amygdala and left thalamus showed altered nodal network parameters only in mediation-naïve MDD, with thalamic alterations additionally correlating with depressive symptom severity. Furthermore, both MDD groups exhibited structural alterations in the inferior frontal gyrus, lateral orbitofrontal gyrus (OrG) and posterior superior temporal sulcus, regions involved in social processing and affective-cognitive control, suggesting that these differences may reflect illness-related rather than medication-related features. In contrast, medication-related alterations were primarily localized to the anterior cingulate gyrus, bilateral medial OrG, and middle frontal gyrus, regions embedded within fronto-limbic regulatory circuits. Taken together, our results indicate that MDD patients showed disrupted personalized structural network topological architecture and that medication may contribute to additional network reorganization. These findings highlight the utility of individualized SCNs for distinguishing illness-related from medication-related patterns and may help guide future longitudinal studies and contribute to more individualized diagnostic and treatment strategies.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Band-specific network disruption and topological reorganization of EEG functional connectivity in severe asymptomatic carotid artery stenosis.</title>
+      <link>https://doi.org/10.1016/j.neunet.2026.109980</link>
+      <guid isPermaLink="false">doi:10.1016/j.neunet.2026.109980</guid>
+      <description>Neural networks : the official journal of the International Neural Network Society
+
+Elucidating the neurophysiological mechanisms of cognitive decline and identifying specific biomarkers is essential for managing asymptomatic carotid artery stenosis (aCAS). Although functional connectivity is pivotal for investigating cognitive impairment, findings based on functional magnetic resonance imaging (fMRI) may be confounded by the neurovascular uncoupling inherent to vascular disease. Electroencephalography (EEG) directly captures neuronal electrical activity free from such confounds, yet remains largely unexplored in aCAS. We recorded resting-state EEG from 23 patients with severe aCAS and 23 matched healthy controls. Following source-space reconstruction, spectral coherence-based connectivity matrices were computed across the δ, θ, α and β bands. Network-based statistics identified band-specific alterations, and graph-theoretical analysis characterized topological reorganization at both nodal and global levels. Hypo-connected subnetworks emerged across all four bands, with the α band exhibiting the most robust and extensive disruptions. The representative altered network (RAN) within the α band was dominated by impaired inter-hemispheric connections spanning the Default Mode, Sensorimotor, and Frontoparietal Networks. Within the α band, hub analysis revealed loss of hub status in four regions alongside the emergence of five compensatory hubs predominantly localized to the ipsilateral hemisphere. The α-band network retained a small-world topology but shifted toward a randomized architecture. Connectivity within the RAN was negatively correlated with Trail Making Test (parts A and B) completion time, and machine learning classification achieved a mean F1-score of 76.2% ± 10.0%. These findings delineate the functional network mechanisms underlying cognitive impairment in aCAS and propose a panel of electrophysiological biomarkers that may facilitate precision medicine interventions.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions.</title>
+      <link>https://doi.org/10.1016/j.biopsych.2026.11.014</link>
+      <guid isPermaLink="false">doi:10.1016/j.biopsych.2026.11.014</guid>
+      <description>Biological psychiatry
+
+Background Cortical thickness (CT) alterations are frequently observed across neuropsychiatric disorders and often show similar spatial patterns, suggesting shared structural vulnerability. How these alteration patterns are organized across disorders remains incompletely characterized. Methods We performed a vertex-wise mega-analysis of CT in 7,366 patients and 7,338 healthy controls across ten neuropsychiatric disorders: attention-deficit/hyperactivity disorder (ADHD), anxiety disorders (ANX), autism spectrum disorder (ASD), bipolar disorder (BD), major depressive disorder (MDD), insomnia (INS), obsessive-compulsive disorder (OCD), schizoaffective disorder (SCA), schizophrenia (SCZ), and substance use disorder (SUD). Pairwise spatial correlations between disorder-specific effect-size maps quantified cross-disorder CT similarity. Cross-disorder cortical alterations were quantified and compared with normative receptor-density and task-fMRI maps. Cross-disorder similarity was further compared across CT, surface area, and cortical volume. Results All disorders showed significant CT alterations (vertex-wise Cohen's d=-0.62 to 0.40, pcluster &lt;0.05, multiple-comparison corrected). CT alteration patterns converged across BD, MDD, SCA, SCZ, and SUD (mean r=0.36). Alterations across these five disorders mainly reflected cortical thinning, with greatest cross-disorder involvement in the frontal pole, superior frontal cortex, and pars opercularis, and within the salience ventral attention and default-mode networks. The cross-disorder involvement map corresponded with several normative receptor-density maps, including mu-opioid and GABAA α5, and with task-fMRI maps related to social function, executive/cognitive control, and emotion. Cross-disorder similarity patterns were correlated between CT and cortical volume (r=0.53, p=0.006). Conclusion These findings characterize the organization of shared cortical alterations across neuropsychiatric conditions and provide insight into their molecular and cognitive spatial associations.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Cortical surface area in developmental language disorder and relation to vocabulary knowledge and word learning.</title>
+      <link>https://doi.org/10.1016/j.bandl.2026.105878</link>
+      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105878</guid>
+      <description>Brain and language
+
+Word learning difficulties in children with developmental language disorder (DLD) have been consistently reported in past research. However, the neural correlates underlying these word learning difficulties remain less clear. The present study investigates how cortical surface area structure is associated with overall language and vocabulary skills, as well as auditory verbal learning and novel verb learning performance, and whether this relation differs between children with DLD and typically developing children. Twenty-one Dutch-speaking children with DLD and 20 typically developing children aged 8-12 years were assessed in a range of language and word learning tasks. Regions of interest that differed in surface area structure between participant groups were identified in an exploratory, data-driven approach based on random forest analyses. Subsequent linear models revealed that in typically developing children, smaller cortical surface area in the right ventromedial prefrontal region and, preliminarily, in the left inferior frontal gyrus (orbital part) was associated with better performance in vocabulary tasks. In contrast, children with DLD showed distinct patterns while consistently performing worse than the typically developing peers in behavioural tasks. It is argued that the group differences in the found brain-behaviour relations may be due to differences in brain maturation in children with DLD compared to typically developing peers. However, further research involving a longitudinal investigation of neural development in DLD is required to confirm this hypothesis.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
     </item>
     <item>
       <title>EEG Network Reorganization in Spinocerebellar Ataxia Type 2: Insights into Cognitive-Affective Symptoms.</title>
@@ -171,6 +320,16 @@ Narratives are powerful vehicles for misinformation, and pre-exposure warnings o
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Context-sensitive EEG microstate dynamics reveal rapid neural reorganization during naturalistic MOBA gameplay.</title>
+      <link>https://doi.org/10.1016/j.addbeh.2026.108927</link>
+      <guid isPermaLink="false">doi:10.1016/j.addbeh.2026.108927</guid>
+      <description>Addictive behaviors
+
+Background Multiplayer online battle arena (MOBA) games involve sustained visuomotor control, rapid strategic updating, and frequent reward and punishment events, making them a useful naturalistic model for studying neural dynamics during highly engaging gameplay. However, most neurocognitive studies of gaming-related behaviors have relied on simplified laboratory paradigms that do not capture the continuous and interactive demands of real gameplay. Methods We analyzed EEG data from 23 experienced MOBA players during six naturalistic Honor of Kings matches and resting-state conditions (eyes closed/eyes open) using a public OpenNeuro dataset (ds005520). EEG microstates were identified using group-level clustering into four microstate classes (A-D). Temporal parameters and transition profiles were compared across resting state, gameplay, combat versus non-combat segments, and kill- versus death-related contexts. Transition probabilities were analyzed using a composition-aware framework based on isometric log-ratio transformation, with statistical inference performed at the row-wise outgoing-profile level using subject-restricted permutation tests. Results Compared with resting state, gameplay showed increased microstate A coverage and occurrence and increased microstate B occurrence, accompanied by reduced microstate C duration, coverage, and occurrence. Microstate D also showed reduced temporal expression during gameplay. Transition-profile analyses revealed significant reorganization of switching structure during gameplay, particularly involving transitions into microstate A and away from microstate C. Within gameplay, combat versus non-combat segments and kill- versus death-related contexts differed in transition profiles rather than in occupancy-related microstate measures. Exploratory analyses showed no significant associations between IGD-20 scores and EEG microstate indices after correction for multiple comparisons. Conclusions Naturalistic MOBA gameplay is associated with systematic reorganization of EEG microstate dynamics, particularly in transition structure. Because resting state was the only comparison condition, these differences may partly reflect general task engagement rather than MOBA-specific processes, and the within-game effects reflect whole gameplay periods in which sensory, motor, and reward-related processes cannot be separated. These findings extend EEG microstate research into ecologically valid gaming contexts and provide a preliminary framework for future studies examining neural dynamics associated with gaming-related traits in high-risk or clinical populations.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Altered Frontal Theta Activities are Linked to Impaired Verbal Retrieval Function and White Matter Integrity in Chronic Traumatic Brain Injury.</title>
@@ -328,6 +487,16 @@ Objective Music-aided sleep modulation is an emerging non-pharmacological interv
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>The hippocampus supports interpolation into new states during category abstraction.</title>
+      <link>https://doi.org/10.1038/s41467-026-78950-7</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-78950-7</guid>
+      <description>Nature communications
+
+The hippocampus forms concepts by integrating multi-feature relations into a unified representation. An open question is whether such cognitive maps afford interpolations to never-experienced states. We addressed this by using a category-learning problem in which prototypes are omitted from training but guide category-based decisions in a subsequent feature-inference task. Consistent with behavior, inferred stimulus features were represented at prototypical values in visual cortex. This cortical completion effect correlated with responses in the hippocampus, which in turn encoded the distance between imagined prototypes and experienced exemplars. Our results suggest that abstracted prototypes correspond to central states within a cognitive map that guide cortical pattern completion during category-based decisions.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>From Attention Control to Stimulus Selection: Neural Mechanisms Revealed by Multivariate Decoding and Functional Connectivity Analyses.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122386</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122386</guid>
@@ -357,166 +526,6 @@ This study investigated the associations among Full Scale Intelligence Quotient 
 Neurobiological mechanisms underlying child maltreatment perpetration remain poorly understood, and the role of immune dysregulation has rarely been examined. Here, we tested whether peripheral inflammatory signatures are linked to brain structural alterations in mothers who have perpetrated maltreatment, and whether such alterations mediate this link to perpetration. In this cross-sectional study integrating structural MRI and inflammatory proteomics, 16 mothers with histories of maltreatment perpetration and 145 control mothers underwent brain imaging, and a subgroup (n = 52; 11 maltreatment, 41 control) also completed plasma proteomic profiling using the Olink Target 96 Inflammation panel. Whole-brain voxel-based morphometry revealed significantly reduced gray matter volume (GMV) in the maltreatment group in the right middle/inferior temporal gyri, a region implicated in social cognition and contextual interpretation. This difference was maintained after adjustment for socioeconomic, clinical, and psychological covariates. Proteomic analysis identified 16 immune-related proteins differentially expressed between groups, of which ten were significantly associated with GMV in this temporal region. Lower GMV was associated with higher levels of two upregulated immune-related proteins (CCL20, IL-17C) and with lower levels of eight downregulated immune-related proteins (CXCL1, CXCL6, SIRT2, STAMBP, MCP-2, MCP-4, 4E-BP1, and TWEAK). Mediation analyses indicated that both protein sets were indirectly associated with perpetration through this regional GMV. These findings suggest that alterations across peripheral immune-related pathways are associated with structural variation in a temporal cortical region involved in social cognition in perpetrating mothers, and point to immune-brain associations as a potential biological correlate of caregiving difficulties.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Individualized neural interplay between impulsivity (urgency) and depression (somatic complaints) unveils two profiles differentially associated with adolescent major depressive disorder.</title>
-      <link>https://doi.org/10.1016/j.jad.2026.122821</link>
-      <guid isPermaLink="false">doi:10.1016/j.jad.2026.122821</guid>
-      <description>Journal of affective disorders
-
-Adolescent major depressive disorder (MDD) is often accompanied by elevated impulsivity, yet the neural mechanisms linking impulsivity and depressive symptoms remain unclear. We investigated this relationship in 349 adolescents (256 healthy controls and 93 MDD patients) using the Short UPPS-P Impulsive Behavior Scale and the Center for Epidemiologic Studies Depression Scale (CESD). Resting-state functional magnetic resonance imaging data were collected from a subsample (n = 262, 188 healthy controls and 74 MDD patients). Behavioral network analysis identified key bridge nodes linking impulsivity and depression. Predictive modeling identified brain regions whose functional connectivity (FC) patterns predicted these bridge nodes, and agglomerative hierarchical clustering based on FC coupling between these regions identified neural subtypes. Behavioral network analysis identified urgency (Ur, a dimension of impulsivity from the UPPS-P) and somatic complaints (SC, a dimension of depression from the CESD) as key bridge nodes connecting impulsivity and depression. Neural predictive modeling mapped Ur and SC onto largely distinct topographic maps (33 and 11 regions, respectively), with two overlapping regions in the visual network (VN). Subtype 1, characterized by higher connectivity involving the thalamus (a core SC-region), included a significantly higher proportion of participants with MDD (36.7% vs. 20.1%) than Subtype 2, characterized by higher connectivity involving VN (a key Ur-region). These findings provide an exploratory brain-based framework for understanding the impulsivity-depression link in adolescents and suggest that FC coupling between Ur- and SC-related regions may characterize neural profiles associated with MDD diagnostic status.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Neural adaptation to cross-linguistic syntax in Chinese-Japanese bilingual sentence production.</title>
-      <link>https://doi.org/10.1016/j.bandl.2026.105880</link>
-      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105880</guid>
-      <description>Brain and language
-
-A central question in bilingual sentence production is whether syntactic representations are shared across typologically distant languages and whether limited surface-linear overlap alone is sufficient to elicit cross-linguistic neural adaptation when a direct constructional counterpart is absent. We used fMRI adaptation to examine these questions in advanced Chinese-Japanese bilinguals. Participants read Mandarin Chinese active, passive, or ba prime sentences aloud and then produced Japanese active or passive target sentences cued by a stoplight paradigm. Verb repetition between prime and target was avoided, and articulation-related variance was modeled using a speech nuisance regressor. Repeated active/passive structures across Mandarin Chinese and Japanese elicited reduced activation in left temporal regions, including a left anterior middle temporal gyrus effect under small-volume correction and a left posterior middle temporal gyrus effect in an independently defined, literature-based ROI analysis. No reliable adaptation effect was observed in the left inferior frontal gyrus. In follow-up analyses, the adaptation effect was significant for passive targets but not for active targets; however, the interaction between target structure and repetition was not significant. To examine the role of limited surface-linear overlap, we tested the Mandarin ba construction, which shares verb-final order with Japanese but lacks a direct constructional counterpart. Ba-prime conditions did not show reliable reduction relative to non-repeated active/passive conditions, but elicited greater left temporal activation than the active/passive repetition conditions. These findings provide neural evidence consistent with cross-linguistic syntactic adaptation in left temporal regions and suggest that limited surface-linear overlap alone may be insufficient to elicit repetition-like adaptation.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Resting-state fractal complexity reveals network-specific age associations and sex differences in healthy brain aging.</title>
-      <link>https://doi.org/10.1007/s11357-026-02699-6</link>
-      <guid isPermaLink="false">doi:10.1007/s11357-026-02699-6</guid>
-      <description>GeroScience
-
-Quantifying neurobiological vulnerability prior to overt cognitive decline remains a critical challenge in aging research. We investigated whether resting-state fractal signal complexity serves as a candidate measure of age- and sex-related differences in functional brain organization. We analyzed functional MRI data from a lifespan cohort of 647 healthy adults (aged 18-88 years) from the Cambridge Centre for Ageing and Neuroscience (CamCAN). Using a multimodal information-fusion framework, we computed Higuchi's Fractal Dimension (HFD) of independent resting-state networks and integrated these measures with graph-theoretical topology, exploratory directed statistical dependency modeling (LiNGAM), penalized machine learning (LASSO), and cognitive performance data. We found that age-related differences in HFD follow a spatial hierarchy without establishing a temporal or causal sequence. Specifically, age-related differences in signal complexity aligned with a subcortical-to-cortical gradient, with prominent associations in specific hubs like the dorsal default mode network (dDMN) and visuospatial network, regions known to be highly vulnerable in early neurodegeneration. Crucially, the association between age and HFD differed between sexes in dDMN as supported by a significant interaction term in a continuous-age model. Elevated HFD was robustly associated with network segregation, reduced functional integration, and poorer visual short-term memory in the reported analyses. Ultimately, resting-state fractal dimension captures spatial patterns of BOLD temporal complexity associated with age and, in specific networks, sex. This metric offers a scalable, non-invasive approach to characterizing functional brain aging, motivating longitudinal and clinical studies to assess its potential relevance to cognitive decline and neurodegenerative disease.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Cumulative hippocampal network modulation and memory gains with accelerated, personalized theta‑burst stimulation in older adults.</title>
-      <link>https://doi.org/10.1007/s11357-026-02690-1</link>
-      <guid isPermaLink="false">doi:10.1007/s11357-026-02690-1</guid>
-      <description>GeroScience
-
-The hippocampus anchors distributed cortical networks that enable the formation and retrieval of episodic memories. Age-related disruption of these circuits contributes to cognitive decline and is associated with a heightened vulnerability to neurodegeneration. Here, we demonstrate that tractography-guided repetitive transcranial magnetic stimulation delivered in an accelerated, multi-session format produces cumulative modulation of hippocampal networks with additive benefits for associative memory in older adults. Using a randomized, crossover design, participants completed both a single-session and an accelerated intermittent theta-burst stimulation (iTBS) protocol delivered to individualized parietal targets defined by their structural connectivity with the hippocampus. Behaviorally, three iTBS sessions delivered within a single day yielded greater and more durable improvements in associative memory than a conventional single-session protocol. Multi-level functional MRI analyses characterized changes in hippocampal network connectivity that accompanied these behavioral effects. Accelerated iTBS progressively strengthened functional coupling between the parietal stimulation site and the hippocampus, with effects extending to medial temporal and midline cortical hubs implicated in memory. Network-level analyses further demonstrated selective enhancement of hippocampal integration within the medial temporal and posterior medial networks, with no effects in control networks. Greater increases in stimulation-site-hippocampus connectivity were associated with greater memory improvement at both assessments, and this association did not differ between protocols. Finally, between-participant differences in modeled electric field strength at the stimulation site were associated with the magnitude of memory improvement under both protocols, indicating that local stimulation intensity contributes to individual responsiveness; we did not detect evidence that field strength moderated the incremental benefit of repeated sessions, although the sample provides limited power for that test. These findings indicate that accelerated, individualized iTBS can modulate hippocampal network activity and associative memory in cognitively unimpaired older adults. They provide evidence for the modifiability of an aging-sensitive memory network; whether such effects are relevant to the prevention or treatment of neurodegenerative disease remains to be examined in biomarker-characterized and clinically defined populations.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Mismatch Between Atrophy and Hypometabolism in a Case of Posterior Cortical Atrophy as a Cause of Balint Syndrome</title>
-      <link>https://europepmc.org/article/PMC/PMC13832584</link>
-      <guid isPermaLink="false">PMC:PMC13832584</guid>
-      <description>Neuro-ophthalmology (Aeolus Press)
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>1,2,3-Triazole derivatives enable therapeutic and diagnostic strategies for neurodegenerative diseases</title>
-      <link>https://europepmc.org/article/PMC/PMC13831168</link>
-      <guid isPermaLink="false">PMC:PMC13831168</guid>
-      <description>Frontiers in pharmacology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Association between white-matter lesion volume and heart-rate variability: a comparison of T1w, T1w + T2w and T1w + FLAIR-based segmentations using FreeSurfer SAMSEG</title>
-      <link>https://europepmc.org/article/PMC/PMC13830874</link>
-      <guid isPermaLink="false">PMC:PMC13830874</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Dual Transition Organization of EEG Microstate Dynamics During Naturalistic Emotion Processing</title>
-      <link>https://europepmc.org/article/PMC/PMC13830810</link>
-      <guid isPermaLink="false">PMC:PMC13830810</guid>
-      <description>Cyborg and bionic systems (Washington, D.C.)
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Network associations and candidate epicenter mapping of gray matter volume differences in type 2 diabetes mellitus</title>
-      <link>https://europepmc.org/article/PMC/PMC13830646</link>
-      <guid isPermaLink="false">PMC:PMC13830646</guid>
-      <description>Frontiers in medicine
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Assessing the relative impact of grasp type and object properties on activity in the inferior frontal gyrus during a grasping task</title>
-      <link>https://europepmc.org/article/PMC/PMC13830615</link>
-      <guid isPermaLink="false">PMC:PMC13830615</guid>
-      <description>Frontiers in neuroscience
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Large vessel occlusion incidence score (LVO-IS): the development and external validation of a model to estimate the proportion of large vessel occlusion among admitted ischemic stroke patients without CTA</title>
-      <link>https://europepmc.org/article/PMC/PMC13830059</link>
-      <guid isPermaLink="false">PMC:PMC13830059</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Efficacy of BCI-based interventions for post-stroke cognitive impairment: a systematic review with quantitative synthesis of recent randomized controlled trials (2021–2026)</title>
-      <link>https://europepmc.org/article/PMC/PMC13830046</link>
-      <guid isPermaLink="false">PMC:PMC13830046</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>System-specific effective connectivity in human cortico-habenular-monoaminergic circuits at rest</title>
-      <link>https://doi.org/10.64898/2026.12.03.771046</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.03.771046</guid>
-      <description>[预印本] bioRxiv
-
-Sitting at the interface between forebrain and brainstem circuits, the habenula is strategically positioned to regulate motivated and adaptive behavior. Anatomical tracing studies in rodents and task-based neuroimaging studies in humans support a top-down, possibly sex-dependent organization of habenular circuits, in which the habenula relays cortical influence to regulate monoaminergic nuclei, including the locus coeruleus (LC), dorsal raphe, ventral tegmental area and substantia nigra. We hypothesized that this organization is maintained at rest, with differences across monoaminergic systems. The anterior cingulate cortex (ACC), a major cortical input to the habenula, is implicated in reward processing and mood disorders. Using spectral dynamic causal modeling of resting-state fMRI from healthy men and women in 7T discovery and 3T replication cohorts (n = 50 each), we examined effective connectivity in a priori circuits linking the ACC and habenula with each monoaminergic nucleus, and in exploratory circuits with cortical nodes identified by whole-brain moderation analysis. Here we show that relative strengths of circuit connections differed across monoaminergic systems and that habenular influences on most monoaminergic nuclei were weak, reproducibly across cohorts. Comparing alternative circuit pathways did not favor the habenula as a relay of cortical influence. Preliminary sex-related effects emerged primarily in habenula–LC interactions. These findings reveal a monoaminergic system-dependent organization of cortico-habenular-monoaminergic circuits at rest, suggest that habenular regulation of monoaminergic output may be mainly recruited by behavioral demands, and provide a reference for investigating circuit alterations in clinical populations and their modulation by treatments such as ketamine. Significance Statement The habenula is a small brain structure that regulates monoaminergic nuclei and is implicated in depression. Animal models and human task-based studies suggest that the habenula relays cortical signals to regulate these nuclei, but whether this organization holds at rest is unknown. Using effective connectivity modeling of resting-state ultra-high-field fMRI, replicated in an independent cohort, we show that cortico-habenular-monoaminergic circuits differ across monoaminergic systems, that the habenula is not favored as a relay of cortical signals, and that its influence on most monoaminergic nuclei is weak. Habenular control of monoaminergic output may therefore be engaged mainly by behavioral demands. These findings provide a reference for studying these circuits in psychiatric disorders and mechanisms of action of antidepressant drugs like ketamine.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>The geometry of the human structural connectome ages later than its magnitude</title>
-      <link>https://doi.org/10.64898/2026.12.03.771033</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.03.771033</guid>
-      <description>[预印本] bioRxiv
-
-White matter declines across adult life, and the structural connectome becomes less connected and less integrated. Because most network measures depend on how much connection there is, it remains unclear whether the organisation of the connectome changes beyond the loss of white matter itself. Ollivier-Ricci curvature, which compares the neighbourhoods of two regions by optimal transport and is unchanged when all connection weights are scaled, offers a way to separate the two. In 607 adults aged 19 to 88 years from the Cam-CAN cohort, we split each tractogram edge by edge into two disjoint halves, estimated fibre bundle capacity from one half and curvature from the other on a fixed, age-balanced set of region pairs, and modelled age effects with Bayesian penalised splines. Mean curvature was stable until about 60 years and declined thereafter (-0.71 SD between 25 and 80 years, 95% HDI -.97 to -0.45; Hedges g between the oldest and youngest deciles -1.00). Most of the decline passed through shorter mean fibre length, a proxy for the reach of the tractogram (-0.92 SD), whereas lower fibre bundle capacity and white-matter volume partly offset it; a direct component remained (-0.28 SD) and was concentrated after 65 years. Curvature reached the midpoint of its change 16.5 years (8.2 to 24.0) after fibre bundle capacity, and its trajectory was not a rescaled copy of that of magnitude. Pairs connected in nearly every participant kept their curvature, and the decline concentrated on salience-network, visual and limbic relations. The local geometry of the structural connectome thus appears to change later than its magnitude, largely as direct connections are lost.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>One lesion, two geographies: thinning and loss of folding map different subfields in hippocampal sclerosis</title>
-      <link>https://doi.org/10.64898/2026.12.03.770997</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.03.770997</guid>
-      <description>[预印本] bioRxiv
-
-Hippocampal sclerosis (HS) is usually identi ed and lateralized on MRI by volume loss, whereas its histopathology is described by sub eld. We asked whether hippocampal surface features capture partly distinct aspects of HS, and whether HS-related asymmetry can be distinguished from physiological left-right asymmetry. In 121 adults with unilateral mesial temporal lobe epilepsy and HS, thickness, gyri cation and curvature of the sclerotic and contralateral hippocampus were com- pared at 8,192 vertices of HippUnfold surfaces. A within-subject asymmetry index was compared with that of 124 age- and sex-matched healthy adults. Thinning and reduced gyri cation overlapped less than expected by chance, although their e ect maps showed only a weak negative correlation that was not signi cant against a spatial null. Thinning was largest in CA4 (d = −0.92) and reduced gyri cation in CA1 (d = −1.01). Curvature increased most in CA1, not in CA4 as predicted. Healthy adults had a thinner left CA3 and CA4, and accounting for this changed the reading of CA3 according to the side of HS. Sub eld-averaged surface features lateralized HS narrowly within a pre-speci ed non-inferiority margin of FreeSurfer sub eld volumetry (AUC 0.95 versus 0.97), whereas vertex-wise features did not. Surface morphometry o ers a complementary, sub eld-resolved description of HS.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Resting-state functional connectivity in naturalistic psychedelic users</title>
-      <link>https://doi.org/10.64898/2026.12.02.770749</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.02.770749</guid>
-      <description>[预印本] bioRxiv
-
-ABSTRACT Classic psychedelics acutely alter functional connectivity across large-scale brain networks. It is largely unknown whether people with a history of psychedelic use differ from non-users once the immediate effects have subsided. In a resting-state fMRI study, we compared 32 naturalistic users, who had taken classic psychedelics outside clinical or research settings at least ten times and had been asked to abstain for at least 30 days, with 32 nonusers. In this preregistered analysis, we tested functional connectivity within and between large-scale networks, between five emotional-processing regions and their cortical and limbic targets, and between subcortical and sensorimotor regions. Three of these regions, the amygdala, medial prefrontal cortex and posterior cingulate cortex, showed moderately stronger connectivity with their targets in users. Differences in connectivity within and between large-scale networks did not reach significance, and Bayes factors were mostly inconclusive. For subcortical–sensorimotor connectivity, they gave moderate evidence against the increase seen in the acute state. Exploratory analyses found no significant differences in whole-brain topology and no association with lifetime psychedelic experience. Naturalistic psychedelic use may thus be associated with stronger connectivity of emotion-related regions rather than with the network-level changes of the acute state. The cross-sectional design cannot show whether this difference predates psychedelic use or results from it.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>

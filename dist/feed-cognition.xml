@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:30:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:40:01 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -25,6 +25,36 @@ Cueing paradigms are commonly used to study the neural mechanisms of visual spat
       <description>Proceedings of the National Academy of Sciences of the United States of America
 
 Making social evaluations from visual input is a core human ability that engages brain regions involved in social perception, as well as higher-order mentalizing regions. One common hypothesis proposes that these regions operate hierarchically: social perception regions like posterior superior temporal sulcus (pSTS) implement bottom-up computations to generate fast, stimulus-derived representations of social interactions, while mentalizing regions like the temporoparietal junction (TPJ) perform top-down computations to infer the underlying goals and motivations driving interactions. However, this computational-neural mapping has never been formally tested, largely due to the lack of successful computational models of social processing. We developed models aligned with both frameworks: a graph-neural-network (GNN) model that recognizes social interactions by relying on relational visual information, and a generative inverse-planning model that does so by inverting a model of agents' goals and the physical world. In this preregistered study, we collected fMRI responses while participants watched videos of animated shapes depicting social interactions and compared neural responses to both models. Surprisingly, we found that both the GNN and inverse-planning model explained neural responses in pSTS and TPJ, even after controlling for variance explained by the other model. Exploratory analyses, however, revealed a shift from early perceptual processing toward later higher-order reasoning in both regions, suggesting a temporal rather than spatial hierarchy. Overall, this study provides evidence that both social perception and mentalizing regions carry out a combination of relational bottom-up and higher-order inferential computations, and demonstrates that theory-driven cognitive models can successfully predict fMRI responses to social scenes.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Perceptual regulation of food intake and dietary preference formation.</title>
+      <link>https://doi.org/10.1016/j.tins.2026.11.006</link>
+      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.006</guid>
+      <description>Trends in neurosciences
+
+Sensory cues signal food availability and serve as key triggers for ingestive behaviour. Despite the central role of food cue percepts in eating, traditional models assume they are processed in parallel to metabolic and motivational states. In this review, we synthesise literature from human neuroimaging alongside insights from non-human primate and rodent models to challenge this assumption. Recent findings indicate a shared neural circuitry for food-related exteroceptive sensory inputs and metabolic feedback that assigns subjective reward value to food percepts. Evidence suggests that the anterior insula likely functions as an integrative node for exteroceptive and interoceptive cues. We propose reframing food cue perception as an allostatic process weighing sensory rewards by their predicted effects on internal states via a distributed cortical network.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Sensory cortex participation in human motor learning and memory.</title>
+      <link>https://doi.org/10.1016/j.tins.2026.11.003</link>
+      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.003</guid>
+      <description>Trends in neurosciences
+
+Research on motor learning has documented plasticity in frontal motor areas and subcortical motor structures. In the present Opinion article, we summarize a growing body of evidence that sensory cortex plasticity is likewise necessary for motor learning and memory and that aspects of the motor memory itself are encoded in sensory brain regions. The key evidence for sensory encoding of learning is that disruption of sensory cortex following learning impairs the retention of newly learned movements. Plasticity in sensory cortex may be a general feature of motor learning, as retention is impaired following somatosensory disruption in upper-limb tasks and also following somatosensory or auditory disruption in speech. Collectively, these findings suggest a reformulation that includes sensory cortex in the causal neural substrates subserving motor learning and memory.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Stages of human development through the lens of neuroplasticity.</title>
+      <link>https://doi.org/10.1016/j.tics.2026.11.003</link>
+      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.003</guid>
+      <description>Trends in cognitive sciences
+
+Humans undergo prolonged postnatal development, with each stage marked by distinct experiences and social demands. Here, we revisit human development through the lens of neuroscience. We review in vivo imaging markers of four neurobiological mechanisms that regulate brain plasticity and their developmental trajectories: synaptogenesis peaks in infancy, neural inhibition plateaus in childhood, dopamine signaling peaks in adolescence, and myelination continues through adulthood. We frame development as the construction of efficient brain networks, linking these neurobiological processes to characteristic behaviors and functional demands: infancy as model building, childhood as model training, adolescence as model testing, and adulthood as fine-tuning. This framework may offer insights into how social and educational environments provide experiences that support the distinct demands of each developmental stage.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
@@ -80,6 +110,16 @@ Neural oscillations fluctuate before task onset, but whether these spontaneous p
 The organization of semantic knowledge within the brain has long been studied through various theoretical frameworks and is still a matter of debate. Many studies that have helped advancing our knowledge about this topic have approached it in the context of its deterioration, notably in patients with semantic dementia. In healthy subjects, the question whether and how semantic distance between concepts represented by picture or word stimuli influences brain responses remains understudied. In this study with 24 healthy subjects, we used EEG recordings coupled with a fast periodic visual stimulation (FPVS) approach, for the first time, to assess the semantic distance effect with different stimulus modalities. Picture or word stimuli from a reference category (birds) appeared every fourth item among a 4-Hz stream of either man-made objects (forming the high distance [HD] condition) or other animals (low distance [LD] condition). Within a few minutes of recording, EEG responses were observed at the predetermined frequency of the reference category presentation (at 1 Hz), suggesting its exemplars were activated at least sufficiently to be automatically discriminated from different superordinate (HD) and basic (LD) categories, for both pictures and words. Pictures and words elicited a different pattern of response to semantic distance, with larger amplitudes in the HD than in the LD condition for pictures but a reversed pattern of somewhat greater amplitudes in the LD than in the HD condition for words. Our findings support a similarity-based structure of semantic representations and provide evidence for a differential mapping between semantic and picture/word surface representations.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>The hippocampus supports interpolation into new states during category abstraction.</title>
+      <link>https://doi.org/10.1038/s41467-026-78950-7</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-78950-7</guid>
+      <description>Nature communications
+
+The hippocampus forms concepts by integrating multi-feature relations into a unified representation. An open question is whether such cognitive maps afford interpolations to never-experienced states. We addressed this by using a category-learning problem in which prototypes are omitted from training but guide category-based decisions in a subsequent feature-inference task. Consistent with behavior, inferred stimulus features were represented at prototypical values in visual cortex. This cortical completion effect correlated with responses in the hippocampus, which in turn encoded the distance between imagined prototypes and experienced exemplars. Our results suggest that abstracted prototypes correspond to central states within a cognitive map that guide cortical pattern completion during category-based decisions.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
     <item>
@@ -174,6 +214,18 @@ Connectivity hubs of the human brain are largely concentrated within the transmo
 
 Severing the adult human corpus callosum results in a 'disconnection syndrome' in which sensory and motor information cannot transfer from one cortical hemisphere to the other. In contrast, case reports of complete agenesis of the corpus callosum (ACC) indicate that congenital absence of callosal connections limits, but does not eliminate, interhemispheric communication of sensory-motor information. In the largest study to date, we compared performance on two spatial-tactile inter-manual transfer tasks in 26 individuals with isolated ACC and full-scale IQ &gt;78 and 50 control participants. Interhemispheric information transfer was assessed using the Tactual Performance Test (TPT, dominant then nondominant hand attempts) and Finger Localization Task (FLT, same- vs. between-hand responding) at varied levels of task complexity (TPT: 6 and 10 blocks; FLT: 1, 2, and 4 fingers). Overall, performance in the ACC group was weaker than the control group - slower on TPT and less accurate on FLT - with evidence of less interhemispheric information transfer than the control group on both tasks. TPT findings at both levels of complexity revealed significant information transfer between hands in the control group but not in the ACC group. FLT results at lower levels of complexity (1 and 2-finger trials) revealed weaker between-hand accuracy in the ACC group than the control group, and the within-participant difference of same- versus between-hand performance indicated less efficient interhemispheric transfer in ACC. These findings support the conclusion that interhemispheric transfer of spatial-tactile information is reduced in ACC and offer new insights into how task demands shape expression of IHT limitations.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Functional connectivity patterns of reading and writing abilities in children with typical development, reading difficulties, writing difficulties, and comorbid difficulties.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101862</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101862</guid>
+      <description>Developmental cognitive neuroscience
+
+Reading and writing are foundational skills for academic development. Resting-state functional connectivity (rs-FC) may provide neural patterns of reading and writing abilities, but whether patterns identified in typically developing (TD) individuals can generalize to individuals with reading difficulties (RD), writing difficulties (WD), or comorbid difficulties (CD) remains unclear. We applied connectome-based predictive modeling (CPM) to rs-FC data from 1158 children and adolescents in the Chinese Child Brain Development cohort (815 TD, 135 RD, 104 WD, and 104 CD) to identify connectivity patterns predicting reading and writing in the TD group and to test their generalization to atypical groups. In the TD group, rs-FC significantly predicted reading and writing abilities through distinct connectivity patterns. The TD-derived reading network significantly predicted reading ability in the CD group, showed a trend toward predicting reading ability in the RD group, but not in the WD group. In contrast, the TD-derived writing model significantly predicted writing ability in all three atypical groups. Furthermore, intersubject representational similarity analysis (IS-RSA) was used to examine how connectivity patterns within CPM-defined networks varied with reading and writing abilities. IS-RSA revealed convergence and nearest-neighbor patterns in writing-related connectivity in the TD group and a divergence pattern in reading-related connectivity in the RD group, suggesting distinct patterns of brain-behavior similarity associated with reading and writing abilities. These findings highlight the potential of connectivity patterns for characterizing individual differences in literacy abilities and providing neural markers for identifying literacy-related difficulties.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
@@ -478,59 +530,6 @@ The amygdala is considered crucial to the formation of emotional episodic memori
       <description>Journal of cognitive neuroscience
 
 Serial order processing is a core component of verbal working memory (WM), yet its neural mechanisms remain incompletely understood. Here, we examined how order information is instantiated in the brain during an order comparison task that temporally dissociated item/serial position retrieval from comparison processes. To this end, we acquired fMRI data while participants accessed a WM item and its serial position and subsequently performed order judgments. Univariate analyses revealed engagement of a frontoparietal WM network during WM item/serial position access. Decoding analyses within a set of functional and a priori ROIs showed that a subset of these regions, including left middle frontal gyrus and superior frontal gyrus, bilateral posterior intraparietal sulcus (IPS), left SMA, and left supramarginal gyrus, exhibited position-sensitive coding independent of item identity, consistent with recent proposals of distributed positional representations. Behavioral performance showed a reverse distance effect during order judgment, with slower responses for Distance 2 than Distance 1. Univariate fMRI analyses revealed a neural reverse distance effect in the left posterior IPS and right posterior hippocampus. Notably, the left posterior IPS showed both positional coding during WM access and distance-sensitive activity during order judgments, supporting positional coding models and suggesting that the brain serially scans positional representations in verbal WM.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Theories of the canonical circuits of the cerebral cortex.</title>
-      <link>https://doi.org/10.1093/cercor/bhag194</link>
-      <guid isPermaLink="false">doi:10.1093/cercor/bhag194</guid>
-      <description>Cerebral cortex (New York, N.Y. : 1991)
-
-Understanding of the canonical circuitry of the hippocampus is developed by showing that if the attractor network in CA3 to associate episodic memory components is followed by a feedforward competitive network in CA1 to produce a single category, then this categorical output can be easily read by biologically plausible pattern association networks for recall to the neocortex and behavioral output to the basal ganglia. Application of this rule for the utility of an attractor network followed by a competitive network leads to a theory of the neocortex in which the superficial layer 2/3 pyramidal cells operate as an attractor network, and the deep layer 5 pyramidal cells act in part as a competitive network to recode the signals for use as backprojections for memory recall and for behavioral output to the striatum. Application to olfactory pyriform cortex leads to a theory that the anterior pyriform cortex operates as an attractor network to associate olfactory receptor-encoded components, and the posterior pyriform cortex operates as a competitive network to produce categorized outputs for behavioral output via the striatum. Predictions of these unifying theories of the cerebral cortex are made and are supported by experimental evidence.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Brain signal variability reflects functional network integration across state-dependent reconfiguration in middle-aged and older adults.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122381</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122381</guid>
-      <description>NeuroImage
-
-Moment-to-moment brain signal variability has emerged as a biologically meaningful feature of neural adaptability across the human lifespan. However, how these local temporal fluctuations are organized and constrained by large-scale functional network architecture remains poorly understood. Using whole-head functional near-infrared spectroscopy (fNIRS), we monitored cortical hemodynamic dynamics in healthy middle-aged and older adults during rest and an n-back working memory task to evaluate how regional signal variability relates to functional network organization. At the whole-network level, greater regional signal variability was consistently accompanied by higher functional integration across both resting and task states, and additionally by higher global network efficiency specifically during task. At the regional level, channels with larger signal variability exhibited both stronger nodal functional connectivity strength and higher nodal efficiency across both states. Such signal variability-network associations were spatially distributed across multiple cortical networks and adapted flexibly to cognitive state, with working memory eliciting broader recruitment particularly within the frontoparietal and sensorimotor systems, alongside a notable engagement of attention networks. These findings suggest that regional fNIRS signal variability represents the macroscopic signature of integrated and efficient network communication, and tracks state-dependent network reconfiguration in the aging brain.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Neural correlates of the association between negative bias in episodic future thinking and procrastination: evidence from connectome-based predictive modeling in two independent datasets.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122379</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122379</guid>
-      <description>NeuroImage
-
-Theoretical and empirical studies suggest that episodic future thinking (EFT) ability, the capacity to imagine or simulate personal future events, is an important factor influencing procrastination. Beyond EFT ability, individuals may also differ in negative bias in EFT (EFT-NB)-the tendency to generate a greater proportion of negative than positive thoughts when freely imagining or simulating personal future events. However, it remains unclear whether EFT-NB is associated with procrastination and what neural correlates underlie this association. To address these questions, the present study recruited two independent samples (Discovery dataset: N = 182; Validation dataset: N = 152). Participants underwent resting-state functional magnetic resonance imaging scanning and completed a free construction paradigm used to quantify EFT-NB, together with questionnaires assessing procrastination and subjective EFT ability in both datasets. Anxiety symptoms, depressive symptoms, and pessimism were also assessed in the discovery dataset. In the discovery dataset, hierarchical regression analyses showed that EFT-NB positively predicted procrastination and accounted for incremental variance beyond subjective EFT ability, anxiety symptoms, depressive symptoms, and pessimism. Connectome-based predictive modeling (CPM) identified a negative network that predicted EFT-NB and was characterized by functional connectivity among the default mode, medial frontal, and subcortical/basal ganglia networks. In the validation dataset, this network strength was negatively associated with EFT-NB. Crucially, mediation analyses further found that this network statistically mediated the association between EFT-NB and procrastination after controlling for subjective EFT ability. Together, these findings suggest a positive association between EFT-NB and procrastination and identify a neural network that may underlie this association.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Human brains implicitly and rapidly distinguish AI from human voices.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122377</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122377</guid>
-      <description>NeuroImage
-
-People frequently encounter AI-synthesised voices from everyday sources such as smartphone assistants, yet little is known about how rapidly the human brain distinguishes such voices from human voices. We recorded electroencephalography (EEG) from 40 listeners while they were memorising speakers' names, hearing Mandarin sentences produced by 12 human speakers and by AI clones of the same speakers. As a robustness check, all utterances were in a confident or doubtful tone. Multivariate pattern analysis (MVPA) revealed that neural discrimination of AI vs. human voices emerged rapidly (confident: 92 ms; doubtful: 136 ms) and persisted, whereas confident-doubtful decoding became sustained only later (AI voices: 408 ms; human voices: 1304 ms). Representational similarity analysis (RSA) showed that the neural human-AI separation did not depend on pitch but largely depended on the energy above 8 kHz, which our cloning system did not reproduce, and on the long-term average spectrum. Our study suggests that everyday AI voices that are not engineered to maximise humanlikeness (like deepfakes) deviate subtly from human voices, and that the brain distinguishes them rapidly even when attention is on speaker identity. Whether these findings extend to other cloning systems and languages remains to be tested.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Learning of visual sequences by neurons in the human hippocampus.</title>
-      <link>https://doi.org/10.1016/j.cub.2026.11.006</link>
-      <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.006</guid>
-      <description>Current biology : CB
-
-Time is a critical component of memory, yet how the hippocampus incorporates temporal information with the sensory contents of memories remains unclear. We hypothesized that the hippocampus can learn arbitrary sequences through rapid changes in the tuning and population geometry of individual neurons to mirror the sequence structure. We recorded single-unit activity from 134 neurons in the hippocampus of 17 patients with epilepsy while they viewed sequences of visual scenes that were presented repeatedly in the same order by looping from the end to start. As the sequence repeated, hippocampal neurons that were initially responsive to one scene in the sequence began responding to the other scenes proportional to their temporal proximity. The population vectors of spiking activity across recorded hippocampal neurons for each scene came to form a high-dimensional ring topology that encoded the circular structure of the sequence in a manner that preserved the serial order of the scenes. These effects were not observed when sequences were scrambled upon each repetition to destroy temporal structure nor were they observed in brain regions outside of the hippocampus for both structured and random sequences. These findings suggest that temporal structure governs the representation of sensory stimuli in human hippocampal neurons.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
