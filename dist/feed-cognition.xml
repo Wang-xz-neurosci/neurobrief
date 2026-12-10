@@ -5,9 +5,124 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:40:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:04:57 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pathogenesis, biomarkers, imaging, and pharmacological intervention of repeated low-level blast-induced traumatic brain injury</title>
+      <link>https://europepmc.org/article/PMC/PMC13845724</link>
+      <guid isPermaLink="false">PMC:PMC13845724</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study</title>
+      <link>https://europepmc.org/article/PMC/PMC13845646</link>
+      <guid isPermaLink="false">PMC:PMC13845646</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Beta Frequency Shifts in Decision-Making: Spectral Fingerprints or Communication Channels?</title>
+      <link>https://doi.org/10.1523/jneurosci.0126-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.0126-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Recent evidence suggests that beta-band activity plays a key role in decision-making. Here we review recent work in humans and nonhuman primates showing that beta-band frequency shifts in frontal cortex signal categorical decision outcomes. We revisit our previous proposal suggesting that content-specific beta reflects the flexible recruiting of transient neural ensembles and update it to emphasize frequency as the relevant parameter. We argue that beta frequency shifts arise from changes in connectivity between weakly coupled oscillators and that, more than a spectral fingerprint, they reflect an active mechanism to (re-)activate behaviorally relevant communication channels in the brain.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Faces and bodies are increasingly integrated along the visual hierarchy in humans and deep neural networks.</title>
+      <link>https://doi.org/10.1126/sciadv.aej4230</link>
+      <guid isPermaLink="false">doi:10.1126/sciadv.aej4230</guid>
+      <description>Science advances
+
+The human visual cortex contains regions specialized for faces and bodies, yet we perceive people as a whole. How functionally segregated or integrated are faces and bodies in the visual cortex? To address this question, we combined deep neural network models and functional magnetic resonance imaging analyses. Using a functional localizer with controlled images, we identified face-, body-, and mixed-selective units in models and voxels in the visual cortex. We then fit voxel-wise encoding models using natural images to test their functional alignment. Category-selective and mixed-selective populations emerged in both models and the visual cortex but differed in their prevalence and distribution along the visual hierarchy. Face- and body-selective units explained unique and shared variance in their corresponding voxels. Moreover, shared face-body variance and unique mixed variance increased along the ventral visual pathway. Together, our results show that both models and the visual cortex develop a partly integrated organization that may balance specialization and flexibility in person perception.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Conditioned pain modulation recruits the descending pain modulatory system to inhibit spinal activity.</title>
+      <link>https://doi.org/10.1126/sciadv.aeh0608</link>
+      <guid isPermaLink="false">doi:10.1126/sciadv.aeh0608</guid>
+      <description>Science advances
+
+Conditioned pain modulation (CPM) is a phenomenon where the perception of pain is reduced in the presence of a second painful stimulus. In rodents, a similar phenomenon involves descending control pathways that rely on the brainstem to modulate spinal cord activity, while in humans, descending mechanisms including the spinal cord remain elusive. In this study, we applied functional MRI to simultaneously record brain and spinal cord responses during CPM in healthy participants. CPM developed over time and was associated with reduced activity in key pain-related brain regions and the spinal cord dorsal horn. Conversely, regions involved in descending pain modulation showed increased activity during CPM. Functional connectivity analyses revealed reduced coupling during CPM between spinal and descending control regions. Our findings demonstrate that CPM involves both the descending pain control system to inhibit spinal activity and bottom-up pain signaling of attenuated spinal responses.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Intermittent theta burst stimulation modulates working memory-related theta-gamma coupling in adolescents with ADHD.</title>
+      <link>https://doi.org/10.1016/j.brs.2026.103276</link>
+      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103276</guid>
+      <description>Brain stimulation
+
+OBJECTIVE: Working memory (WM) deficits are a co-occurring feature to numerous neuropsychiatric disorders, particularly attention-deficit/hyperactivity disorder (ADHD), and there remain no treatments that directly target WM. The coupling between the phase of theta band activity and amplitude of gamma band activity (i.e., TGC) is an established neural correlate of WM. However, no studies have examined WM-related TGC in ADHD or whether neuromodulation can modulate these oscillatory dynamics in youth. This set of studies examined the effects of intermittent theta burst stimulation (iTBS) to the left dorsolateral prefrontal cortex (DLPFC) and left posterior parietal cortex (PPC) on TGC in youth with ADHD. METHODS: In two randomized, double-blind, sham-controlled crossover trials, adolescents with ADHD and clinically significant parent-reported WM symptoms first completed a single-session study comparing DLPFC versus PPC iTBS targeting (n = 47) and then a multi-session clinical trial comparing 10 sessions of active versus sham left DLPFC iTBS (n = 29). Participants completed a computerized visuospatial Sternberg WM task with concurrent electroencephalography (EEG) before and after the single sessions, as well as at baseline, midway through treatment, and approximately 24 hours after the final session within the multi-session trial. Phase-amplitude coupling between theta phase and gamma amplitude was quantified using the Kullback-Leibler modulation index at frontoparietal electrodes. Linear mixed-effects models examined treatment effects and associations between change in TGC and WM status (including accuracy, reaction time, and clinical symptoms). This manuscript reports the prespecified primary EEG analyses from these two studies of iTBS in adolescents with ADHD. RESULTS: Across participants, lower TGC was associated with lower symptoms and better WM performance, including higher accuracy, faster and more consistent RT. Active iTBS increased frontoparietal TGC relative to sham stimulation, with effects observed both acutely after a single session and ∼24 hours after multiple sessions. DLPFC-targeted iTBS increased TGC, whereas PPC-iTBS had no measurable effect. Change in TGC was associated with change in WM, such that a decrease in TGC was associated with faster RT and decreased RT variability. Higher baseline TGC was associated with greater improvement in WM. Active iTBS decoupled the TGC-WM association observed during sham iTBS, and greater electric field intensity of iTBS was associated with greater improvement in WM accuracy and greater decrease in TGC. CONCLUSIONS: Active iTBS to the left DLPFC modulated WM-related TGC in youth with ADHD. These findings provide preliminary evidence that iTBS modulates oscillatory dynamics within frontoparietal networks and that individual differences in this modulation are related to WM outcomes. Larger clinical trials with higher stimulation doses are needed to determine whether targeting oscillatory coupling represents a potential therapeutic strategy for WM deficits.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Low-frequency phase temporally coordinates multiple working memory operations.</title>
+      <link>https://doi.org/10.1523/jneurosci.1385-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1385-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Working memory unfolds over time, yet how different working memory operations are temporally coordinated remains unclear. Building on prior links between low-frequency neural oscillations and working memory maintenance and retrieval, as well as evidence that low-frequency oscillations help coordinate cognitive functions, we tested whether low-frequency neural oscillations bridge and/or differentiate distinct working memory operations. Specifically, we tested whether low-frequency phase was linked to memory accuracy and event-related neural responses across three operations: (i) encoding, (ii) retrieval, and (iii) distractor processing during maintenance. Using electroencephalography (EEG) in male and female humans, we found that encoding and retrieval were most strongly linked to memory accuracy through theta phase (∼4-7 Hz), measured just prior to each task event. Pre-encoding theta phase also modulated the neural response to memory item onset, suggesting that theta phase influences encoding strength. Critically, the theta phase associated with better memory accuracy differed significantly between encoding and retrieval, consistent with temporally distinct and functionally specific states supporting each working memory operation. In contrast, the influence of distractors on memory accuracy was linked to alpha phase (∼8-10 Hz), with distractor occurrence also appearing to re-engage theta-dependent processes associated with encoding and retrieval. Together, these findings suggest that low-frequency neural oscillations provide a temporal framework that bridges multiple operations of working memory.Significance Statement Working memory (WM) relies on multiple operations that must be coordinated over time, yet how these processes are temporally organized remains unclear. Neural oscillations have been proposed as a timing mechanism for cognition, yet evidence linking distinct oscillatory phases to distinct WM operations remains limited. Here, we used electroencephalography (EEG) in humans to show that memory accuracy depends on the phase of low-frequency neural activity, with encoding and retrieval linked to opposing theta phases (∼4-7 Hz), and distractor interference during maintenance linked to alpha phase (∼8-10 Hz). These findings indicate that distinct WM operations are temporally coordinated within oscillatory cycles, providing evidence that low-frequency neural activity both coordinates and segregates cognitive processes over time.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Gradients of function between sensory drive and working memory in human frontal cortex.</title>
+      <link>https://doi.org/10.1523/jneurosci.1346-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1346-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+The coordination of sensory processing and working memory (WM) is fundamental to cognition. Spatial organization of sensory processing and WM is known to be broadly distributed across the cortex, but finer-scale organization at their interfaces remains understudied. Although the notion of sharp parcellations of cortex into distinct functional modules dominates the field, a growing body of works support graded changes in function and anatomy in some areas. Based on this and potential advantages of gradient organizational structure in frontal cortex, we hypothesized that sensory-WM interfaces in frontal cortex are gradient-like, not boundary-like. We examined twenty bilateral cortical regions that participate in visual/auditory WM tasks. In five frontal cortical regions, group-level WM activation overlapped with sensory drive, but was spatially shifted. We compared subject-level (N=20, _ female, _ male) boundary and gradient models of change in function. Strong individual-level evidence for sensory-WM gradients was observed in pre-supplementary motor area, ventral premotor cortex, and anterior insula in both modalities and in dorsal premotor cortex for visual WM. Conversely, dorsolateral pre-frontal cortex yielded mixed results, favored distinct WM and sensory regions in the left hemisphere, and gave some evidence for gradients in the right hemisphere. These results provide evidence that sensory and WM regions in frontal cortex are largely not distinct with sharp boundaries at their interfaces but instead bleed into each other to form local rostral-caudal sensory-WM gradients. We speculate these gradients may allow efficient interfacing between sensory and WM representations, and/or fine-grained, task-dependent shifting between bottom-up sensory and top-down influences.Significance Statement Cognitive neuroscience strongly adheres to the notion that the cerebral cortex is functionally parcellated into distinct regions with sharp anatomical boundaries. In contrast, modern neuroanatomical analysis indicates that, across cortex, boundaries vary from abrupt to gradual. Here, we examine the interface between sensory drive and working memory representations and observe meso-scale gradients (∼ 1 cm) in multiple regions of human frontal cortex. The observed functional gradients span regions previously defined as having sharp boundaries. Gradients offer potential benefits for working memory to balance faithful encoding of stimulus information with cognitive priorities necessary to support behavioral goals. The findings have important implications for understanding the neural architecture of working memory and more broadly for the functional parcellation of the cerebral cortex.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Development of cognitive-linguistic abilities and links to neural speech processing during the preschool-to-primary school transition.</title>
+      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109641</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109641</guid>
+      <description>Neuropsychologia
+
+The transition from preschool to formal schooling is a crucial period for children's developmental and academic trajectories. Yet, longitudinal evidence on how foundational cognitive-linguistic skills mature during this age range, and how this development relates to neural speech processing, remains limited. To address this gap, the present study followed approximately 80 typically developing children over a 20-month period, collecting behavioral and neural data at four time points between the ages of five and six years. We examined the development of phonological awareness, auditory closure, serial naming, vocabulary, inhibitory control, and nonverbal intelligence, and assessed how these skills related to mismatch negativity (MMN) and late discriminative negativity (LDN) elicited by five phonemic changes. The results revealed that while most behavioral domains exhibited steady linear improvement, phonological awareness displayed an accelerating pattern of growth, suggesting a specific sensitivity to the onset of formal pre-primary instruction. Neural findings showed that larger MMN amplitudes were associated with better inhibitory control, whereas smaller LDN amplitudes-indicative of a more mature auditory system-predicted stronger auditory closure and nonverbal intelligence. Crucially, these brain-behavior associations were strongest at the start of pre-primary education and attenuated over time. This attenuation suggests that shared learning environments and structured language exposure may help mitigate initial disparities linked to auditory processing efficiency. Overall, this study identifies MMN and LDN as dynamic neural markers of individual differences during this critical developmental window, highlighting the complex interplay between sensory processing and higher-order cognitive maturation.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Sensorimotor interactions in the human brain: prediction, reweighting and the path to precision neuromodulation.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122392</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122392</guid>
+      <description>NeuroImage
+
+Sensorimotor function is increasingly understood as emerging from distributed, context-dependent interactions rather than from a serial transformation of sensory inputs into motor outputs. The thirty-one contributions collected here move from prediction about one's own body to the interpretation and coordination of others' actions; from learning and plasticity to reorganization under altered constraints; and from the architecture of sensorimotor networks to intervention upon it, combining brain imaging, electrophysiology and noninvasive brain stimulation. Across these studies, the recurring organizing principle is reweighting: the relative contributions of sensory information and action representations change with experience, behavioral context, physiological state, and the individual in whom they are measured. Individual differences condition what a given manipulation produces, and stimulation studies show that its effects can depend on the timing and direction of the sensorimotor pathway engaged. Together these contributions support a shift from localization toward accounts of dynamically configured networks, and toward precision neuromodulation, in which stimulation both probes and modifies the sensorimotor interactions it targets.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Perineuronal net alterations in psychiatric disorders and in response to psychotropic medication.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107141</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107141</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Perineuronal nets (PNNs) are condensed forms of extracellular matrix predominantly found around parvalbumin interneurons. PNNs regulate synaptic stabilization, plasticity, inhibitory neurotransmission and protection from oxidative stress. These processes are implicated in multiple psychiatric disorders and are influenced by psychotropic medication. So far, reviews on PNN alterations in psychiatric disorders and in response to psychotropic medication are scarce. This review starts with the description of the structure and functions of PNNs and discusses the factors that affect their maturation or abundance. Next, we provide an overview of PNN abnormalities in postmortem brain tissue of donors with various psychiatric disorders, including schizophrenia, bipolar disorder, major depressive disorder, autism spectrum disorder and substance use disorder. Subsequently, the effects of psychotropic drugs prescribed for these disorders on PNN abundance and composition in non-human brains are reviewed. Potential links between PNN changes and symptoms of psychiatric disorders are discussed, together with possible confounders and mechanisms through which psychotropic drugs may exert their therapeutic effects via PNNs. Finally, limitations are considered and directions for future research are proposed. Understanding the role of PNNs in psychiatric illnesses could advance the identification of novel therapeutic targets to treat these disorders.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Neural mechanisms of willed attention control.</title>
       <link>https://doi.org/10.7554/elife.110199</link>
@@ -17,6 +132,17 @@
 Cueing paradigms are commonly used to study the neural mechanisms of visual spatial attention control. In these paradigms, each trial starts with an external cue, which instructs the subject to pay covert attention to a spatial location in anticipation of an impending stimulus (instructed attention). Recent work has introduced a new type of cue, which prompts the subject to spontaneously decide which spatial location to attend (willed attention). We studied the neural mechanisms of willed attention control by analyzing fMRI and EEG data recorded at two institutions (UF and UC Davis) using the same willed attention paradigm. The findings include (1) both instructional cues and the choice cue activated the dorsal attention network; (2) the choice cue additionally activated a frontoparietal decision network consisting of dorsal anterior cingulate cortex, anterior insula, anterior prefrontal cortex, dorsal lateral prefrontal cortex, and inferior parietal lobule; (3) the decision about where to attend can be decoded in the frontoparietal decision network in choice trials but not in instructional trials; and (4) EEG alpha oscillation patterns immediately preceding the choice cue, but not the instructional cues, predicted the postcue direction of attention and the frontoparietal decision network activity. Based on these findings, we propose a model of willed attention control for how the focus of visual spatial attention is decided upon in the absence of external instructions.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Connectome similarity varies with global metastability in naturalistic fMRI.</title>
+      <link>https://doi.org/10.1162/imag.a.1481</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1481</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Recent evidence supports that non-linear segments of brain activity carries most of the individual-specific information which allows unique identification based on functional connectomes (e.g. connectome fingerprints ) in MEG. In fMRI, metastability has emerged as a reliable and robust summary measure of brain dynamics. Here, we set out to test the hypothesis that metastability is associated with connectome fingerprinting in naturalistic fMRI. We further examined whether this putative association varies with time scales, across brain functional networks, and across different movies datasets. We analyzed fMRI data from 86 participants of the Naturalistic Neuroimaging Database . Data were collected during movie-watching of 10 entire movies of different genres. Global and network-level metastability were calculated using an fMRI-appropriate proxy measure based on the variability of spatial dispersion of BOLD activity across regions. The stability within-subject (Iself ) and between-subjects similarity (Iothers ) of individual functional connectomes were also calculated. Linear mixed-effects models and appropriate contrasts were used to test associations between metastability and fingerprinting indices. At the whole-brain level and considering data from all movies, an association across windows was found between metastability, Iself , and Iothers , with stronger effects and FDR-corrected significance observed for larger windows, such as the 600-second window (Iself : b = -0.13, SE = 0.032, p = 0.0015; I others: b = -0.23, SE = 0.028, p = 0.0015). Associations were also observed with distinct magnitudes within the eight large-scale functional networks, with particularly strong effects in the Motor Network (I self: b = -0.34, SE = 0.027, p = 0.0013; I others: b = -0.27, SE = 0.021, p = 0.0013). Although no whole-brain differences were observed, movie content exhibited distinct association patterns within networks, notably for the prediction of Iself in the Visual Network for 500 Days of Summer (Δ = -0.22, SE = 0.11, p = 0.044). For Iothers , significant between-movie differences were found in the AMN (Δ = -0.25, SE = 0.062, p = 0.004), Dorsal Attention (Δ = 0.16, SE = 0.08, p = 0.038), Ventral Attention (Δ = 0.14, SE = 0.060, p = 0.034), and Visual Networks (Δ = -0.17, SE = 0.081, p = 0.038). Metastability is systematically related to functional connectome fingerprints. This relationship is time-scale dependent and varies across functional networks. Our findings bridge nonlinear brain dynamics and connectome identifiability, highlighting naturalistic paradigms as a powerful framework for individualized precision neuroimaging.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Bottom-up and generative computations uniquely explain neural responses across distinct social brain regions.</title>
@@ -59,7 +185,7 @@ Humans undergo prolonged postnatal development, with each stage marked by distin
       <category>其他认知与脑</category>
     </item>
     <item>
-      <title>The Cerebellum in Late-Life Depression: An Overlooked Node in Cognitive-Affective Networks. A Scoping Review.</title>
+      <title>The cerebellum in late-life depression: An overlooked node in cognitive-affective networks. A scoping review.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107138</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107138</guid>
       <description>Neuroscience and biobehavioral reviews
@@ -81,7 +207,7 @@ The regulation of cravings for alcohol is a fundamental process employed by pers
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Similar Comprehension, Distinct Recall: Neural Dynamics of Fake- versus Fact-Labeled Narratives.</title>
+      <title>Similar comprehension, distinct recall: neural dynamics of fake- versus fact-labeled narratives.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122388</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122388</guid>
       <description>NeuroImage
@@ -123,7 +249,7 @@ The hippocampus forms concepts by integrating multi-feature relations into a uni
       <category>其他认知与脑</category>
     </item>
     <item>
-      <title>From Attention Control to Stimulus Selection: Neural Mechanisms Revealed by Multivariate Decoding and Functional Connectivity Analyses.</title>
+      <title>From attention control to stimulus selection: Neural mechanisms revealed by multivariate decoding and functional connectivity analyses.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122386</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122386</guid>
       <description>NeuroImage
@@ -410,128 +536,6 @@ Importance Mental disorders are highly disabling, yet pharmacological innovation
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function.</title>
-      <link>https://doi.org/10.7554/elife.110827</link>
-      <guid isPermaLink="false">doi:10.7554/elife.110827</guid>
-      <description>eLife
-
-There are several plausible algorithms for cortical function that are specific enough to make testable predictions of the interactions between functionally identified cell types. Many of these algorithms are based on some variant of predictive processing. Here, we set out to experimentally distinguish between two such predictive processing variants. A central point of variability between them lies in the proposed vertical communication between layer 2/3 and layer 5, which stems from the diverging assumptions about the computational role of layer 5. One assumes a hierarchically organized architecture and proposes that, within a given node of the network, layer 5 conveys unexplained bottom-up input to prediction error neurons of layer 2/3. The other proposes a non-hierarchical architecture in which internal representation neurons of layer 5 provide predictions for the local prediction error neurons of layer 2/3. We show that the functional influence of layer 2/3 cell types on layer 5 is incompatible with the hierarchical variant, while the functional influence of layer 5 cell types on prediction error neurons of layer 2/3 is incompatible with the non-hierarchical variant. Given these data, we can constrain the space of plausible algorithms of cortical function. We propose a model for cortical function based on a combination of a joint embedding predictive architecture (JEPA) and predictive processing that makes experimentally testable predictions.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Age-related differences in the compression of functional gradients from rest to naturalistic processing.</title>
-      <link>https://doi.org/10.1523/jneurosci.0605-25.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0605-25.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-The functional cortical hierarchy of the human brain, a fundamental principle of brain organization, has been extensively characterized during the resting state for healthy younger adults. However, functional re-organization during naturalistic settings, such as movie-watching, and its alterations across the adult lifespan remain poorly understood. Using resting-state and movie fMRI data from two large datasets, Cam-CAN (416 participants, 208 females) and DyNAMiC (156 participants, 82 females), this study conducted a comprehensive comparison of brain organization across two states. We identified a robust reorganization with compression of functional gradients from rest to movie-watching. Notably, this effect was observed both when gradients were aligned to a rest-derived template and when they were aligned to a hybrid template derived from both rest and movie data, indicating that the findings were not driven by the choice of reference space. Moreover, the extent of compression from rest to movie was significantly greater in older adults and was associated with poorer cognitive performance among the elderly population. Our findings provide novel insights into how macroscale brain hierarchy is reorganized during naturalistic processing, and how this reorganization during aging impacts cognitive processes, offering a deeper understanding of the neural basis of aging and cognition.Significance Statement The functional cortical hierarchies that underlie resting-state and naturalistic processing remain insufficiently understood, particularly in terms of how they vary across the lifespan and relate to cognitive function. Using two independent fMRI datasets spanning adulthood and including both resting-state and movie-watching sessions, we identified three key findings regarding the reorganization of cortical hierarchy. First, the functional hierarchy becomes compressed from rest to movie watching. Second, aging amplifies this state-dependent compression, particularly along the sensory-association (S-A) axis. Third, greater compression predicts age-related declines in cognitive performance. Together, these findings refine our understanding of how dynamic reorganization of cortical hierarchy across brain states relates to cognition in aging.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Top-down feedback can explain the existence of working memory traces in early visual cortex.</title>
-      <link>https://doi.org/10.1371/journal.pcbi.1014982</link>
-      <guid isPermaLink="false">doi:10.1371/journal.pcbi.1014982</guid>
-      <description>PLoS computational biology
-
-The temporary storage of visual memories is known to engage early visual cortex (EVC), where mnemonic content is presumed to be stored in weak or latent states. Two mechanisms have been suggested to underlie this storage: Top-down feedback from anterior cortical sites, and short-term synaptic plasticity (STSP) traces laid down by previous sensory inputs. Here, we tested if these mechanisms can account for two hallmarks of working memory, namely, the flexible selection of information from working memory, and the robustness of working memory against distraction. Simulating firing rates in a neural network model of working memory, we show that STSP cannot easily account for selection of information from within the working memory store, and is not robust to visual distraction. Rather, any input that passes through the visual system is briefly remembered, irrespective of its relevance. In contrast, top-down feedback can establish durable mnemonic signals in EVC that reflect currently task-relevant working memory contents and are robust to distraction. We argue that feedback is a parsimonious explanation for the existence of mnemonic signals in EVC, given that the storage of working memories is distributed across a hierarchy of cortical sites, which are known to have widespread feedback projections to visual cortex.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Neural Reinstatement of Features in Audiovisual Working Memory Indicates Object-based Retrieval.</title>
-      <link>https://doi.org/10.1162/jocn.a.2722</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2722</guid>
-      <description>Journal of cognitive neuroscience
-
-Selective attention allows us to prioritize or retrieve task-relevant features and items from working memory. However, previous work has largely relied on unisensory paradigms, leaving open the question of how attentional mechanisms act on audiovisual working memory representations. Here, using an EEG-based audiovisual delayed-match-to-sample task, we investigate whether attention to audiovisual working memory contents operates on the level of individual unisensory features or bound cross-modal objects. On each trial, participants memorized an audiovisual item. At test, they were randomly presented with either an auditory, visual, or audiovisual probe stimulus and indicated whether the latter matched their working memory content. Compared with recalling the entire audiovisual object, recall of unisensory visual or auditory features resulted in poorer behavioral performance and elevated midfrontal theta power. Multivariate pattern analyses showed that task-irrelevant feature representations were retrieved in both auditory and visual probe trials, consistent with object-based retrieval. Moreover, these results shed light on the representational structure underlying cross-modal feature storage in working memory, suggesting that audiovisual features are stored as bound objects and that attentional selection of individual object features in one modality spreads to cross-modal object features in another modality. In task conditions where such incidental recall of task-irrelevant features is detrimental to task performance, this places greater demands on cognitive control mechanisms.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Animate-Inanimate Object Categorization from Minimal Visual Information in the Human Brain, Human Behavior, and Deep Neural Networks.</title>
-      <link>https://doi.org/10.1162/jocn.a.2721</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2721</guid>
-      <description>Journal of cognitive neuroscience
-
-The distinction between animate and inanimate things is a main organizing principle of information in perception and cognition. Yet, animacy, as a visual property, has so far eluded operationalization. Which visual features are necessary and sufficient to discriminate between animate and inanimate objects? At which level of the visual hierarchy does the animate-inanimate distinction emerge? Here, we show that the categorical boundary between animate and inanimate objects is preserved even among images of objects that are made unrecognizable and only retain the low- and mid-level visual features of their natural version. In three experiments, healthy human adults viewed rapid sequences of images (6 Hz), in which an exemplar from another category (e.g., animate) was presented after every five exemplars from a given category (i.e., inanimate), at a rate of 1.2 Hz. Using frequency-tagging electroencephalography, we found significant neural responses at 1.2 Hz, indicating rapid and automatic detection of the periodic categorical change. Moreover, such effect was found-although increasingly weaker-for "impoverished" stimulus sets that retained only certain (high-, mid-, or low-level) features of the original colorful images (i.e., grayscale, texform, and phase-scramble images), and even if the images were unrecognizable, as tested with an object recognition task. Similar effects were found with deep neural networks presented with the same stimulus sets. Reliable categorization effects for dramatically impoverished and unrecognizable images, in humans' EEG and deep neural network data, demonstrate that the animate-inanimate distinction emerges early in the visual hierarchy and is remarkably resilient to the loss of visual information.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Abstract Property-selective Clusters Link Continuous Property Representations to Discrete Category-selective Regions in Human Higher Visual Cortex.</title>
-      <link>https://doi.org/10.1162/jocn.a.2720</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2720</guid>
-      <description>Journal of cognitive neuroscience
-
-Object representations in the human higher visual cortex (HVC) support complex recognition behaviors early in development, yet the principles linking continuous dimensional representations and discrete category-selective areas in the HVC remain incompletely understood. Here, we propose a "property-cluster-category" organization that bridges object conceptual dimensions and discrete category areas in the HVC. Using a large-scale naturalistic stimulus data set and voxel-wise encoding methods, we analyzed the encoding patterns of a low-dimensional abstract property space and identified distinct brain clusters with shared cortical property profiles. These clusters broadly aligned with category-selective areas, suggesting that category regions can be understood as local peaks within a continuous property topology. We further tested whether this visual organization could emerge in a visual-only Topographic Deep Artificial Neural Network trained without semantic supervision. The model recapitulated property tuning for physical and biological dimensions but showed weaker affective tuning, suggesting that affective dimensions may require embodied or nonvisual experience. Finally, model-based lesion and stimulation analyses showed that Topographic Deep Artificial Neural Network units aligned with brain clusters contributed selectively to object classification. Together, these results provide a framework for understanding how the continuous property topology and discrete category selectivity are jointly organized in the human HVC, and suggest that abstract visual properties-which shape this topological organization-can be learned in part from statistical regularities in visual input.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Task Relevance Modulates Early Threat and Prediction Signals in Face Processing: An Event-related Potential Study.</title>
-      <link>https://doi.org/10.1162/jocn.a.2692</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2692</guid>
-      <description>Journal of cognitive neuroscience
-
-Threat and prediction signals are proposed to influence perceptual processing automatically. Here, we examine how the pre-allocation of spatial attention and the task relevance of the stimulus modulate early neural responses to likely and unlikely facial expressions. Thirty participants viewed pairs of bilaterally presented stimuli consisting of either faces (one emotional, one neutral) or Gabor patches (one tilted, one vertical). Electroencephalography was recorded, and early ERPs associated with visual processing (P1 and N170) were analyzed. Participants were explicitly informed of the probabilities with which each facial expression would appear, and then engaged in one of three tasks: judging the emotion of facial expressions, the orientation of Gabor patches, or the location of missing pixels at a central fixation cross. We observed that event probabilities modulated P1 amplitudes and that facial threat modulated N170 amplitudes. Critically, these modulations were reliable only when facial expressions were task relevant. They were absent when faces were task irrelevant, including when spatial attention remained pre-allocated to the face locations. Together, these findings suggest that early neural responses to threat and prediction signals depend on task-relevant engagement with the stimulus rather than on the pre-allocation of spatial attention alone, constraining accounts that characterize these effects as automatic.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Subjective Visibility Enhances Early Posterior Electroencephalography Decoding of Stimulus Location across Report and No-report Tasks.</title>
-      <link>https://doi.org/10.1162/jocn.a.2691</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2691</guid>
-      <description>Journal of cognitive neuroscience
-
-A central question in consciousness research is whether perceptual awareness is primarily reflected in early posterior sensory activity or in later frontal processes associated with access and report. Empirical tests of these alternatives are challenging because most paradigms rely on explicit perceptual reports, introducing motor and decisional confounds. Here, we used an electroencephalography design combining two independent tasks to decode stimulus location across report and no-report conditions and to examine how these task-general stimulus-location signals vary with subjective visibility. Participants viewed lateralized gratings in a backward-masking task and rated their subjective visibility, whereas in a separate no-report task, they viewed unmasked gratings without reporting. Classifiers were trained on stimulus location in the no-report task and tested on masked trials sorted by subjective visibility in the masking task. This cross-decoding approach identifies stimulus-location signals that generalize across tasks and vary with subjective visibility, making them less likely to reflect reporting or decision-related processes. Decoding revealed stronger stimulus-location signals for subjectively visible than invisible stimuli in an early time window from 130 to 170 msec, most prominently over posterior occipital, temporal, and parietal electrode groups. These results indicate that subjective visibility enhances early posterior EEG decoding of stimulus location across report contexts.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Attention and Explicit Knowledge Drive Predictive Sharpening in Early Visual Cortex.</title>
-      <link>https://doi.org/10.1162/jocn.a.2689</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2689</guid>
-      <description>Journal of cognitive neuroscience
-
-Perception is increasingly understood as an inferential process in which sensory input is interpreted in light of prior knowledge. Although predictive effects are widely documented in sensory cortices and interact with higher cognitive functions such as attention, predictive processes are generally assumed to unfold implicitly. Consequently, research often overlooks the possibility that participants may possess explicit knowledge of task structures, which they might use to guide their predictive processing. In this study, we investigated how the attentional relevance of predicted stimuli and explicit knowledge of predictive associations interact to shape the sensory encoding of visual stimuli. Using a multisensory fMRI paradigm with concurrent but independent visual and auditory probabilistic associations (75% validity), we manipulated endogenous attention across sensory modalities. Consistent with prior work, expected, relative to unexpected, visual stimuli elicited an overall reduction in BOLD activity. Critically, however, representational sharpening-an enhanced encoding fidelity of neural representations for expected inputs-occurred exclusively when visual inputs were attended and concurrently presented auditory inputs were expected. Furthermore, the magnitude of this visual representational sharpening correlated positively with participants' retained explicit knowledge of the predictive associations. These findings highlight the key roles of attention and explicit knowledge in promoting predictive sharpening and underscore the need to study predictive processing in multisensory contexts.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Neural Organization of Episodic Memory and Navigation in Children and Adults.</title>
-      <link>https://doi.org/10.1162/jocn.a.2688</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2688</guid>
-      <description>Journal of cognitive neuroscience
-
-Episodic memory and spatial navigation are often viewed as interlinked, in part due to their shared reliance on medial-temporal lobe (MTL) structures. At the same time, there are important differences, for example, natural spatial navigation requires moving one's body through space while episodic memory does not. We investigated whether naturalistically encoded memories that were either episodic or additionally embedded in a navigational experience relied on overlapping or distinct neural networks. Children ages 8-13 years old and young adults viewed pictures of objects that they had previously encountered in real-world experiences, either on a tour of a new environment or seated in a room, along with foil objects. Univariate fMRI analyses revealed tour-related activity in entorhinal (ERC) and perirhinal (PRC) cortices that differed between early adolescents and adults. Functional connectivity between ERC and PRC for episodic memory decreased with age. Exploratory findings suggested behavior-driven connectivity among the hippocampus, ERC, and lateral occipital cortex to support reconstruction of the spatial context. Naturalistic episodic and spatial contexts are processed in the MTL, but these regions may interact somewhat differently in episodic and navigational contexts, and in late childhood and early adolescence versus early adulthood.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Enhanced Episodic Memory Encoding Following Modulation of the Amygdala via Transcranial Low-intensity Focused Ultrasound.</title>
-      <link>https://doi.org/10.1162/jocn.a.2687</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2687</guid>
-      <description>Journal of cognitive neuroscience
-
-The amygdala is considered crucial to the formation of emotional episodic memories, yet causal evidence in humans is limited due to challenges in noninvasive neuromodulation of deep brain structures. In a double-blind, sham-controlled, repeated-measures study, we tested whether transcranial low-intensity focused ultrasound (tFUS) targeting the left amygdala before encoding emotional and neutral pictures impacted memory for these pictures 24 hr later (n = 23). Using a putative inhibitory tFUS protocol previously shown to attenuate amygdala BOLD-dependent signal, we hypothesized that preencoding amygdala inhibition would impair emotional memory. Contrary to this hypothesis, active (vs. sham) sonication enhanced-or tended to enhance-memory for both neutral and emotional memory across two memory tests. As a secondary measure of amygdala modulation, participants completed a dynamic emotional facial recognition task (n = 20). Active tFUS selectively enhanced recognition of subtle fearful expressions. Computational modeling further supported tFUS-mediated memory and emotion recognition enhancements. Assuming that this tFUS protocol did indeed inhibit amygdala function, these findings suggest that rather than solely amplifying emotional salience, the amygdala may act as a filter that suppresses weaker, ambiguous signals. Inhibiting the amygdala may thus attenuate this gating function, thereby unmasking subtle affective cues and enhancing their processing into memory. Nevertheless, the purported inhibitory nature of this tFUS protocol requires further investigation. Should these findings replicate, they highlight the potential for tFUS as a translational tool to modulate affective processes for disorders such as depression and posttraumatic disorder characterized by impairments in emotional processing and memory.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Neural Basis of Serial Scanning across Position Codes in Verbal Working Memory.</title>
-      <link>https://doi.org/10.1162/jocn.a.2686</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2686</guid>
-      <description>Journal of cognitive neuroscience
-
-Serial order processing is a core component of verbal working memory (WM), yet its neural mechanisms remain incompletely understood. Here, we examined how order information is instantiated in the brain during an order comparison task that temporally dissociated item/serial position retrieval from comparison processes. To this end, we acquired fMRI data while participants accessed a WM item and its serial position and subsequently performed order judgments. Univariate analyses revealed engagement of a frontoparietal WM network during WM item/serial position access. Decoding analyses within a set of functional and a priori ROIs showed that a subset of these regions, including left middle frontal gyrus and superior frontal gyrus, bilateral posterior intraparietal sulcus (IPS), left SMA, and left supramarginal gyrus, exhibited position-sensitive coding independent of item identity, consistent with recent proposals of distributed positional representations. Behavioral performance showed a reverse distance effect during order judgment, with slower responses for Distance 2 than Distance 1. Univariate fMRI analyses revealed a neural reverse distance effect in the left posterior IPS and right posterior hippocampus. Notably, the left posterior IPS showed both positional coding during WM access and distance-sensitive activity during order judgments, supporting positional coding models and suggesting that the brain serially scans positional representations in verbal WM.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
     </item>
   </channel>
 </rss>

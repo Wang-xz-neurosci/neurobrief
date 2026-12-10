@@ -5,9 +5,121 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:40:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:04:57 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Making multi-clinician emergency EEG reports machine-readable through local LLM-based semantic normalization</title>
+      <link>https://europepmc.org/article/PMC/PMC13844629</link>
+      <guid isPermaLink="false">PMC:PMC13844629</guid>
+      <description>Frontiers in artificial intelligence
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Cortical functional hierarchy constrains developmental outcome after sensory restoration</title>
+      <link>https://doi.org/10.64898/2026.12.08.772192</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.08.772192</guid>
+      <description>[预印本] bioRxiv
+
+Early sensory experience shapes the emergence of large-scale cortical organization during childhood, yet how the subsequent restoration of these sensory losses alters this organization, and whether such alterations carry functional significance, remains unclear. We studied children with congenital severe-to-profound hearing loss whose hearing was restored with cochlear implants as a model of sensory restoration. Cortical gradients were derived from fNIRS-based functional connectivity during naturalistic movie viewing in 74 children: 49 with cochlear implants (CI) and 25 typically hearing (TH) peers. To test whether organizational differences relate to developmental outcome, the CI cohort was stratified by language competence into high-language (CI-H) and low-language (CI-L) groups. In TH children, the principal gradient ran from dorsal attention at one end to visual and language systems at the other whereas in both CI groups, the same end was occupied by ventral attention and language. Network dispersion, a measure of internal functional differentiation, was reduced in CI children within the transmodal (default mode) and visual system, whereas dispersion within the language network did not differ significantly from typically hearing peers. Despite similar reorganization of the principal gradient, CI-H and CI-L children differed in frontoparietal control network dispersion along the third gradient, with CI-H resembling TH children. These findings suggest that restored hearing is accommodated by a reorganized cortical hierarchy rather than a return to typical organization, and that developmental outcomes after sensory restoration are constrained by the degree of functional differentiation maintained within this hierarchy.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Fast and Slow Routes to Meaning: Reading Speed Reconfigures Neural Dynamics of Orthographic, Lexical, and Semantic Processing</title>
+      <link>https://doi.org/10.64898/2026.12.06.771776</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.06.771776</guid>
+      <description>[预印本] bioRxiv
+
+Reading demands rapid integration of orthographic, lexical, and semantic information, yet how reading speed shapes neural dynamics remains unclear. We recorded magnetoencephalogram (MEG) in 31 adults reading narrative texts in a rapid serial visual presentation (RSVP) paradigm at fast (150 ms/word) and slow (500 ms/word) rates. Temporal Response Functions (TRFs) were estimated for word length, word frequency and semantic dissimilarity while controlling for word onset. Fast reading enhanced early occipito-parietal tracking of word length (70-206 ms) while slow reading recruited later right fronto-temporal clusters (146–206, 198-290, 396-500 ms). Frequency effects were stronger in the fast condition over temporal regions (190-428 ms). Semantic dissimilarity showed two components: an early mechanism (54–126 ms) present in both conditions but most robust in fast reading and a late mechanism (146–482 ms) selectively recruited during slow reading over bilateral temporal regions. Notably, comprehension was higher in slow reading (89.7 vs 73.3%) suggesting that the late integrative mechanism supports deeper understanding. These results demonstrate that reading speed reconfigures the orthographic–lexical–semantic cascade and informs reading disorders and speed-reading practices.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Adaptive cortical encoding of degraded naturalistic speech under simulated hearing loss</title>
+      <link>https://doi.org/10.64898/2026.12.06.771707</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.06.771707</guid>
+      <description>[预印本] bioRxiv
+
+Little is known about how the auditory cortex (AC) dynamically adapts to frequency-specific acoustic degradation during naturalistic listening. Although previous research has manipulated speech intelligibility via background noise or broad filtering, the representation of frequency-specific gain changes associated with realistic hearing-loss profiles in the human AC remains poorly understood. In this fMRI study, we used voxel-wise spectrotemporal receptive field (VWSTRF) estimation to characterize AC responses and sensitivity to acoustic features (Mel-frequency spectrogram [MFS]) across AC areas during continuous listening to the German audio-described movie 'Forrest Gump' under clear conditions and two levels of simulated hearing loss (SHL) with distinct loss profiles. VWSTRF models successfully predicted BOLD responses in the AC, especially in Heschl's gyrus and the planum temporale. We observed that spectrotemporal sensitivities changed in a complex way with SHL. In Heschl's gyrus, voxel-wise encoding model prediction accuracy (r) increased by +23% during severe degradation, driven by a compensatory gain increase (+0.18) at low frequencies (100-1000 Hz), where acoustic attenuation was milder. This indicates a compensatory increase in sensitivity below 1 kHz, which is important for speech comprehension. Conversely, encoding weight decreased at high frequencies (4-8 kHz), where degradation was severe, supporting the notion that the neuronal population acts more like passive filters in this range, which is less relevant for speech comprehension. In conclusion, the present study shows that the spectrotemporal sensitivities of neural ensembles undergo rapid, adaptive changes that reflect compensatory neural mechanisms as participants listen to continuous speech in natural environments with varying SHL profiles.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Neural mechanisms of cortical predictive processing: A collaborative community experiment through the OpenScope program.</title>
+      <link>https://doi.org/10.1152/physrev.90063.2026</link>
+      <guid isPermaLink="false">doi:10.1152/physrev.90063.2026</guid>
+      <description>Physiological reviews
+
+This review synthesizes advances in predictive processing within the sensory cortex. Predictive processing theories propose the brain continuously predicts sensory inputs by using prediction errors to update neuronal representations. We identify key computational primitives, such as stimulus adaptation, dendritic computation, excitatory/inhibitory balance and hierarchical processing, as central to this framework. Our review delves into each topic, highlighting convergences across computational models and experimental research, but also divergences, including species-specific hierarchies and modality-dependent layer roles. We identify several areas of uncertainty in the field and propose a series of multi-modal and multi-species experiments, collected and shared via the OpenScope program, to address the key question of whether temporal, motor, and omission mismatch stimuli engage shared or distinct mechanisms. Through this empirical-minded, community-driven effort, we hope to accelerate progress toward consolidating and testing predictive processing as a theory of sensory processing in the brain.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Decoding Speech From Neural Signals: A Methodological Review.</title>
+      <link>https://doi.org/10.1109/rbme.2026.3757445</link>
+      <guid isPermaLink="false">doi:10.1109/rbme.2026.3757445</guid>
+      <description>IEEE reviews in biomedical engineering
+
+Decoding speech from neural signals advances the neurophysiological study of human speech and provides a technological route for restoring communication in individuals with speech loss. Despite the rapid growth of research in this area, the methodological landscape remains insufficiently characterized. In this review, we organize existing work into three categories based on the target output form: discrete identification, sequence decoding, and continuous reconstruction. For each category, we examine practical scenarios, decoding targets, core technical approaches, and evaluation protocols. Representative quantitative results are synthesized to assess decoding performance and discuss advantages and limitations. Beyond the methodological taxonomy, we survey accessible neural speech datasets, examine potential confounds and experimental pitfalls, and identify open challenges on the path toward clinical translation. By providing a unified methodological framework, this review aims to facilitate understanding across decoding approaches and support the practical deployment of neural speech decoding systems for communication restoration.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Beyond anomaly and familiarity: hybrid visual metaphor processing.</title>
+      <link>https://doi.org/10.1016/j.bandc.2026.106502</link>
+      <guid isPermaLink="false">doi:10.1016/j.bandc.2026.106502</guid>
+      <description>Brain and cognition
+
+Visual metaphors require viewers to access visual features, integrate conflicting elements, and output a coherent figurative interpretation. Yet, little is known about how and when this process unfolds in the brain. Using electroencephalography (EEG) and event-related potentials (ERPs), we examined the neural processing of visual metaphors. Twenty-five undergraduates viewed metaphoric, literal, and anomalous images, judged whether each contained a metaphor, and typed a brief interpretation. Behaviorally, participants showed a conservative "not-a-metaphor" bias. EEG/ERP data were analyzed two ways. First, in a familiarity-matched subset, an earlier negativity (200-800 ms) was larger for anomalous than for literal and metaphor images, reflecting semantic conflict. A later positivity (800-1500 ms) was larger for metaphor than for literal and anomalous images, reflecting metaphor-specific integration. Second, when including all stimuli with varying familiarity ratings, while familiarity modulated both earlier negativity and later positivity, the later metaphor effect persisted when familiarity was controlled. Overall, visual metaphors are not processed as anomalies, and metaphor-specific interpretation emerges late and is modulated by familiarity.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Mapping the Gut-Liver-Brain Axis in Alcohol Misuse.</title>
+      <link>https://doi.org/10.1016/j.alcohol.2026.107513</link>
+      <guid isPermaLink="false">doi:10.1016/j.alcohol.2026.107513</guid>
+      <description>Alcohol (Fayetteville, N.Y.)
+
+来源未提供摘要。</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Enhanced Frontotemporal Connectivity During Anomalous Sentence Processing Is Associated with Lower Cognitive Performance in Cochlear Implant Users</title>
+      <link>https://doi.org/10.64898/2026.12.04.771513</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.04.771513</guid>
+      <description>[预印本] bioRxiv
+
+Objective: Cochlear implant (CI) users rely on semantic context to compensate for degraded auditory input, yet the neural mechanisms underlying semantic processing remain poorly understood. This study investigated task-related functional connectivity during meaningful and anomalous sentence processing using functional near-infrared spectroscopy (fNIRS), focusing on its association with cognitive performance. Methods: Sixteen adult CI users completed an auditory language task comprising semantically meaningful, semantically anomalous, and silence conditions. Functional connectivity matrices were constructed using Pearson correlations between fNIRS channels. Network-Based Statistics (NBS) identified condition-related connectivity differences. Mean connectivity within the detected subnetwork was compared across conditions and correlated with speech-recognition and cognitive scores. Node strength and clustering coefficient were also evaluated. Results: NBS identified a significant, distributed frontotemporal subnetwork comprising 27 nodes and 42 edges with increased connectivity during anomalous sentence processing relative to silence, whereas no significant subnetwork was detected for meaningful sentences. Mean connectivity within this subnetwork increased consistently across all participants during anomalous processing. Importantly, greater connectivity enhancement was strongly associated with poorer cognitive performance in the domain of working memory. Conclusion: Anomalous sentence processing was associated with enhanced connectivity within a distributed frontotemporal subnetwork, with greater connectivity changes linked to poorer working-memory performance. This association may reflect increased reliance on working-memory processes when incoherent semantic cues limit automatic speech processing. These findings highlight the potential of task-based fNIRS connectivity analysis for characterizing individual differences in language-related brain network responses in CI users.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Glyph Discrimination and Keyword Ranking for Chinese Reading EEG under Controlled Linguistic Priors</title>
+      <link>https://doi.org/10.64898/2026.12.02.770430</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.02.770430</guid>
+      <description>[预印本] bioRxiv
+
+Electroencephalography (EEG) decoding during naturalistic Chinese reading is easily inflated by character frequency, word frequency, contextual and book-style priors, so apparent performance need not reflect the contribution of the current EEG-text correspondence. This study presents a dual-granularity evaluation framework for glyph discrimination and keyword ranking that separates random reference, linguistic-prior reference and genuine EEG increment through frequency matching, subject-by-book stratification, real-versus-mismatched EEG contrasts and cross-book testing. Experiments show that full-vocabulary glyph classification is driven mainly by high-frequency character priors; once character frequency is controlled, stable nonlinear glyph signals remain and generalize across subjects. For keyword ranking, binary cross-entropy with a pairwise margin loss raises ranking scores without producing consistent row-level EEG evidence, whereas a multi-positive InfoNCE objective with dynamic hard negatives improves ranking metrics and the real-EEG increment in the same direction. Under cross-book conditions, the proposed method remains above the random reference but below frequency and context baselines. Stratified analysis locates the disadvantage in high-frequency labels, while the fused score is significantly better than the frequency baseline in the low- and middle-frequency strata, which cover 67.4% of evaluable rows. Expanding the training-only keyword vocabulary from 485 to 1,477 words raises test coverage from 23.32% to 36.49% and preserves significant real-versus-mismatched contrasts across all three seeds, although the fused score remains below the frequency baseline. The contribution is therefore a framework for organizing evidence under prior control and a ranking objective that makes EEG evidence visible, rather than automatic transfer of glyph information to keyword tasks.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Development of cognitive-linguistic abilities and links to neural speech processing during the preschool-to-primary school transition.</title>
+      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109641</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109641</guid>
+      <description>Neuropsychologia
+
+The transition from preschool to formal schooling is a crucial period for children's developmental and academic trajectories. Yet, longitudinal evidence on how foundational cognitive-linguistic skills mature during this age range, and how this development relates to neural speech processing, remains limited. To address this gap, the present study followed approximately 80 typically developing children over a 20-month period, collecting behavioral and neural data at four time points between the ages of five and six years. We examined the development of phonological awareness, auditory closure, serial naming, vocabulary, inhibitory control, and nonverbal intelligence, and assessed how these skills related to mismatch negativity (MMN) and late discriminative negativity (LDN) elicited by five phonemic changes. The results revealed that while most behavioral domains exhibited steady linear improvement, phonological awareness displayed an accelerating pattern of growth, suggesting a specific sensitivity to the onset of formal pre-primary instruction. Neural findings showed that larger MMN amplitudes were associated with better inhibitory control, whereas smaller LDN amplitudes-indicative of a more mature auditory system-predicted stronger auditory closure and nonverbal intelligence. Crucially, these brain-behavior associations were strongest at the start of pre-primary education and attenuated over time. This attenuation suggests that shared learning environments and structured language exposure may help mitigate initial disparities linked to auditory processing efficiency. Overall, this study identifies MMN and LDN as dynamic neural markers of individual differences during this critical developmental window, highlighting the complex interplay between sensory processing and higher-order cognitive maturation.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
     <item>
       <title>Spoken language comprehension relies on context-dependent neural weighting of syntax and prosody.</title>
       <link>https://doi.org/10.1523/jneurosci.1148-26.2026</link>
@@ -55,7 +167,7 @@ Understanding the neural mechanisms of agreement and disagreement is relevant to
       <category>语言与脑</category>
     </item>
     <item>
-      <title>Similar Comprehension, Distinct Recall: Neural Dynamics of Fake- versus Fact-Labeled Narratives.</title>
+      <title>Similar comprehension, distinct recall: neural dynamics of fake- versus fact-labeled narratives.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122388</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122388</guid>
       <description>NeuroImage
@@ -145,9 +257,10 @@ A central question in bilingual sentence production is whether syntactic represe
       <guid isPermaLink="false">doi:10.64898/2026.12.02.770002</guid>
       <description>[预印本] bioRxiv
 
-In the present study, we investigated neural entrainment to continuous French Sign Language (LSF) using EEG, testing whether neural tracking reflects linguistic processing beyond visual motion. Deaf signers and hearing non-signers viewed forward and backward LSF videos. We extracted global motion features based on luminance changes across video frames, as well as linguistic annotations (sign onsets), and modelled neural responses using Temporal Response Functions. The full model including visual and linguistic features revealed a main effect of condition and a group by video interaction, with higher prediction accuracy for forward videos in signers only. Crucially, adding linguistic features significantly improved model performance: correlation gain was greater for deaf signers in the forward video condition than for all other conditions, especially in frontal regions. Finally, feature weights in the TRF model allowed characterization of the temporal dynamics for each feature. No group differences emerged in the temporal profiles of the visual features alone. Analysis of sign onsets, however, showed enhanced neural responses in signers, with greater negativity between 66-500 ms, mirroring previous findings in the ERP sign language literature. These findings indicate that neural tracking of sign language is dependent on knowledge of the language and driven by linguistic structure above and beyond low-level visual dynamics.</description>
+In the present study, we investigated neural entrainment to continuous French Sign Language (LSF) using EEG, testing whether neural tracking reflects linguistic processing beyond visual motion. Deaf signers and hearing non-signers viewed forward and backward LSF videos. We extracted global motion features based on luminance changes across video frames, as well as linguistic annotations (sign onsets), and modelled neural responses using Temporal Response Functions. The full model including visual and linguistic features revealed a main effect of condition and a group by video interaction, with higher prediction accuracy for forward videos in signers only. Crucially, adding linguistic features significantly improved model performance: correlation gain was greater for deaf signers in the forward video condition than for all other conditions, especially in frontal regions. Finally, feature weights in the TRF model allowed characterization of the temporal dynamics for each feature. No group differences emerged in the temporal profiles of the visual features alone. Analysis of sign onsets, however, showed enhanced neural responses in signers, with greater negativity between 66-500 ms, mirroring previous findings in the ERP sign language literature. These findings indicate that neural tracking of sign language is dependent on knowledge of the language and driven by linguistic structure above and beyond low-level visual dynamics. Significance Statement The brain tracks visual features of sign language in a similar manner to acoustic properties of spoken language. Here we demonstrate for the first time that the brain also encodes linguistic properties of sign. Using the Temporal Response Function framework, we isolated the neural signature of sign onset processing in deaf signers above and beyond visual properties of the signal. Our findings validate earlier coherence-based results, establish an explicit coupling between the cortical areas implicated in those studies and linguistic representations, and characterize their temporal dynamics during continuous, naturalistic sign language perception. The methods employed here open the door to a new generation of studies probing the neural bases of visual language processing at multiple levels of linguistic representation.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Dual Transition Organization of EEG Microstate Dynamics During Naturalistic Emotion Processing.</title>
@@ -381,6 +494,16 @@ The use of natural and naturalistic speech, including continuous narratives, is 
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Shared Time: Energetic Constraint and Evolution of the Human Brain.</title>
+      <link>https://doi.org/10.1111/nyas.70466</link>
+      <guid isPermaLink="false">doi:10.1111/nyas.70466</guid>
+      <description>Annals of the New York Academy of Sciences
+
+Modern human cognition is distinguished not only by representational richness but by the capacity to align internal predictive models across individuals over extended timescales-termed "shared time". We propose that this capacity is constrained by the developmental feasibility of reliably constructing and sustaining a metabolically demanding association cortex. Much hominin encephalization and many human-specific developmental innovations preceded the Late Pleistocene, although modern cortical organization continued to evolve thereafter. We propose that subsequent climatic and demographic instability increased selection for developmental energetic robustness in small, structured populations. The fixed modern human substitution ADSL A429V provides a candidate test case for metabolic adaptation favoring developmental reliability rather than maximal anabolic throughput, within a broader landscape of temporally layered cortical and metabolic evolution. An expanded association cortex also requires continuous matching of ATP production to neuronal demand. Conserved IP3 receptor-mediated endoplasmic reticulum-mitochondrial Ca2 + transfer provides a physiological mechanism for this dynamic coupling. Once reliably constructed and sustained, association networks support temporally extended cognition and interpersonal coordination through rhythm, gaze, theory of mind, and language. This developmental-feasibility framework integrates paleoclimate, evolutionary genetics, developmental neurobiology, and cellular energetics while generating testable predictions for human cognitive evolution and association-network vulnerability in autism spectrum disorder.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
       <title>Effects of Bimodal Divided Attention on Cortical Representations of Linguistic Context During Continuous Speech Perception in Noise.</title>
       <link>https://doi.org/10.1111/ejn.70764</link>
       <guid isPermaLink="false">doi:10.1111/ejn.70764</guid>
@@ -408,130 +531,6 @@ Learning disorders (SLDs) and developmental language disorders (DLDs) are conven
 
 As artificial intelligence (AI) companions become capable of human-like communication, including telling jokes, understanding how people cognitively and affectively respond to AI-attributed humor becomes increasingly important. This study used electroencephalography to compare how people process culturally embedded puns versus controls attributed to either an AI agent or a human. In an interaction task, participants guessed punchlines based on joke setups before they were disclosed by the interlocutor. Behavioral analysis revealed that participants rated AI- and human-attributed humor as comparably funny. However, neurophysiological data showed that AI-attributed humor elicited a reduced and sustained N400 effect compared to human-attributed humor, suggesting reduced cognitive effort in semantic conflict detection and resolution, or attenuated feedback-related processing. This was also accompanied by a larger late positive potential (LPP), reflecting intensified late-stage affective and evaluative processing. This likely reflects a process where the brain reconciles AI's delivery of culturally embedded puns with prior low expectations, leading to intensified affective engagement and interlocutor model updating. Individual differences in social perceptions further influenced neural responses. Higher perceived AI sincerity and trustworthiness were associated with a globally reduced N400, facilitating semantic integration for both humorous and nonhumorous AI language. Additionally, increased AI trustworthiness predicted an enhanced LPP, indicating more intensified updating of the interlocutor model during humor comprehension. These findings indicate that the brain's neural sensitivity to AI-attributed humor bypasses biases like algorithm aversion. This highlights the brain's adaptation to humor from a novel source and underscores humor's potential for fostering genuine engagement in human-AI social interaction.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Communicating thoughts via machines: Towards developing a general-purpose language brain-computer interface.</title>
-      <link>https://doi.org/10.1088/1741-2552/aec8af</link>
-      <guid isPermaLink="false">doi:10.1088/1741-2552/aec8af</guid>
-      <description>Journal of neural engineering
-
-The human brain encodes spoken and abstract language features at distinct hierarchies and timescales. Remarkable recent progress has occurred in the restoration of communication, by decoding articulatory and phonological representations in individuals with motor disorders, but efforts towards decoding conceptual representations of language have been more gradual. We critically evaluate the state of the art of the field in restoring human language using intracranial brain-computer interfaces (iBCIs), along with the latest in hardware and deep learning algorithms. Additionally, we outline prospects for future iBCIs that may leverage broader representations within the extended language network to support semantic decoding for communication. Constraining this enterprise, we assess gaps in conceptual understanding of iBCIs for aphasia, hardware designs, current concerns over regulatory protocols, and ethical considerations. By delineating aspects of a generalizable language decoder which could expand the clinical population beyond dysarthria to include populations experiencing aphasia and apraxia, we outline a neurobiologically plausible framework for how future interventions can mature from basic speech reproduction to semantically rich, naturalistic communication.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Brain area's mysterious role in speech decoded at last.</title>
-      <link>https://doi.org/10.1038/d41586-026-03800-x</link>
-      <guid isPermaLink="false">doi:10.1038/d41586-026-03800-x</guid>
-      <description>Nature
-
-来源未提供摘要。</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Human brains implicitly and rapidly distinguish AI from human voices.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122377</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122377</guid>
-      <description>NeuroImage
-
-People frequently encounter AI-synthesised voices from everyday sources such as smartphone assistants, yet little is known about how rapidly the human brain distinguishes such voices from human voices. We recorded electroencephalography (EEG) from 40 listeners while they were memorising speakers' names, hearing Mandarin sentences produced by 12 human speakers and by AI clones of the same speakers. As a robustness check, all utterances were in a confident or doubtful tone. Multivariate pattern analysis (MVPA) revealed that neural discrimination of AI vs. human voices emerged rapidly (confident: 92 ms; doubtful: 136 ms) and persisted, whereas confident-doubtful decoding became sustained only later (AI voices: 408 ms; human voices: 1304 ms). Representational similarity analysis (RSA) showed that the neural human-AI separation did not depend on pitch but largely depended on the energy above 8 kHz, which our cloning system did not reproduce, and on the long-term average spectrum. Our study suggests that everyday AI voices that are not engineered to maximise humanlikeness (like deepfakes) deviate subtly from human voices, and that the brain distinguishes them rapidly even when attention is on speaker identity. Whether these findings extend to other cloning systems and languages remains to be tested.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Abstract Supplement: Basic Science and Pathogenesis.</title>
-      <link>https://doi.org/10.1002/alz71965_007413</link>
-      <guid isPermaLink="false">doi:10.1002/alz71965_007413</guid>
-      <description>Alzheimer's &amp; dementia : the journal of the Alzheimer's Association
-
-Atypical forms of Alzheimer's disease are recognized including logopenic variant of primary progressive aphasia, posterior cortical atrophy and others. One illustrative case is a 71 year old woman who presented with a three year history of cognitive difficulties. Initial symptoms were most notable for difficulties in communication with word finding difficulties. Although her speech was grammatical and clear, she often talked around a word and had difficulties completing a sentence. While she sometimes forgot new information and had some difficulties with orientation to date, she was otherwise fully oriented. Behavioral signs or symptoms were absent. There were no changes in personality, odd behaviors, delusions, hallucinations, euphoria, disinhibition, or agitation. MRI showed periventricular white matter hyperintensities thought to be appropriate for age. PET scan showed decrease activity in temporal and parietal lobes, left greater than right. Formal neuropsychology testing showed deficits in language and verbal memory with less significant deficits in visual memory. MMSE score was 16. With a diagnosis of primary progressive aphasia, cognitive symptoms progressed over time eventually requiring assistance for most of her activities of daily living. She came to autopsy seven years after symptom onset. The brain weighed 1045 grams and gross examination was notable for diffuse cerebral volume loss and ex-vacuo hydrocephalus including atrophy of the temporal lobe. Complete neuropathological diagnosis will be revealed after audience discussion.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Abstract Supplement: Basic Science and Pathogenesis.</title>
-      <link>https://doi.org/10.1002/alz71965_004762</link>
-      <guid isPermaLink="false">doi:10.1002/alz71965_004762</guid>
-      <description>Alzheimer's &amp; dementia : the journal of the Alzheimer's Association
-
-Background Semantic dementia (SD), the semantic variant of primary progressive aphasia, is a major subtype of frontotemporal dementia characterized by progressive semantic memory loss and selective anterior temporal lobe (ATL) degeneration. SD serves as a unique model of hemisphere-selective neurodegeneration, most SD patients exhibit left-predominant ATL atrophy with language impairment, whereas a minority show right-dominant involvement associated with socio-emotional deficits. Despite its stable lateralization, the multilevel mechanisms underlying this asymmetry remain poorly understood. Methods We performed a systematic review by searching five major databases including. PubMed, Web of Science, Embase, Scopus, and the Cochrane Library from inception to January 2026 following PRISMA 2020 guidelines. Search terms included semantic dementia, svPPA, asymmetry, lateralization, TDP-43, FTLD-TDP, network, and gene expression. Studies examining hemispheric differences in SD across neuroimaging, neuropathology, molecular mechanisms, neural networks, or genetics were synthesized to identify convergent mechanisms of lateralization. Data were synthesized using descriptive statistics. Results Of 642 records, 38 studies (N = 3,482 patients) were included. Across 3,482 patients, left-sided onset accounted for 72.4%, TDP-43 type C pathology was identified in &gt;90% of autopsy-confirmed cases. The pooled ATL asymmetry index was 0.38 ± 0.12, favoring the left hemisphere. At the cellular level, selective vulnerability was mapped to layer II-III glutamatergic neurons, accompanied by focal microglial activation and synaptic loss. Molecularly, this vulnerability linked to TDP-43-mediated missplicing of synaptic genes (e.g., UNC13A, STMN2). Genetically, TMEM106B risk alleles were associated with left-sided onset (OR = 1.47), and vulnerable regions showed enrichment for human-accelerated regulatory elements. Network analysis confirmed that this focal molecular pathology selectively propagates through language-semantic circuits in left-SD versus socio-emotional networks in right-SD. Conclusion Asymmetric degeneration in SD emerges from convergent disturbances in protein homeostasis, selective neuronal vulnerability, immune microenvironment, network topology, and human-specific developmental genetic programs. SD therefore offers a powerful framework for understanding hemispheric selectivity in neurodegeneration and for developing lateralization-sensitive biomarkers and targeted interventions.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Speech Heterogeneity and Functional Connectivity in Individuals at Clinical High Risk of Psychosis.</title>
-      <link>https://doi.org/10.1001/jamanetworkopen.2026.45529</link>
-      <guid isPermaLink="false">doi:10.1001/jamanetworkopen.2026.45529</guid>
-      <description>JAMA network open
-
-Importance Although the heterogeneity of individuals at clinical high risk for psychosis presents challenges for understanding the underlying mechanisms, it also offers an opportunity for improved risk stratification. Objectives To examine the heterogeneity of clinical high risk for psychosis through linguistic variability and characterize associated functional connectivity changes. Design, setting, and participants This multisite cohort study analyzed baseline data from the Accelerating Medicines Partnership Schizophrenia Program. Data used in this study were collected across 24 sites in North America, Europe, Asia, and Australia from June 1, 2022, to October 31, 2024. Participants aged 12 to 30 years had to meet risk status determined by the Positive Symptoms and Diagnostic Criteria for the CAARMS (Comprehensive Assessment of At-Risk Mental States) Harmonized with the SIPS (Structured Interview for Psychosis-risk Syndromes) (PSYCHS). Statistical analyses were conducted between May 2025 and January 2026. Exposure Participants were assessed using multiple modalities, including clinical ratings on the PSYCHS and Negative Symptom Inventory-Psychosis Risk, cognitive performance on the Penn Computerized Neurocognitive Battery, language samples collected by open-ended interviews, and resting-state functional magnetic resonance imaging. Main outcomes and measures A consensus clustering approach was applied on linguistic features derived from open-ended interviews of individuals at clinical high risk and controls. Subgroups were characterized in terms of their symptoms, cognitive performance, and neurofunctional organization of the brain using graph-theoretical analysis and network-based statistics. Results This study included 425 English-speaking participants (mean [SD] age, 21.3 [4.0] years; 247 female [58.1%]), comprising 343 individuals at clinical high risk for psychosis and 82 controls. A 2-cluster solution showed highest stability. The identified subgroups showed lexical-syntactic and semantic differences that were linked with negative symptom severity and cognitive performance. The subgroup characterized by less complex language (n = 179) reported higher levels of negative symptoms (t = -3.11423; P = .002; Cohen d = -0.31; 95% CI, -0.50 to -0.11) and performed less efficiently in multiple cognitive tasks. Although subgroups contained equal ratios of individuals at clinical high risk and controls, the linguistic and clinical differences were more pronounced among individuals at clinical high risk within the subgroup showing less complex language (linguistic differences: estimate [SE] = -0.12 [0.05]; false discovery rate [FDR]-corrected P = .02; clinical differences: estimate [SE] = 0.28 [0.07]; FDR-corrected P &lt; .001). At the neural level, an altered functional connectivity was observed within a brain-wide subnetwork within this subgroup (threshold = 3.5; P &lt; .001; permutations = 1000). Conclusions and relevance In this cohort study of individuals at clinical high risk for psychosis, language-based subgrouping captured clinical and biological heterogeneity. Linguistic features may offer a valuable approach for parsing the heterogeneity of individuals at risk for psychosis.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>From Context to Prediction to Perception: Predictive Processing in Language Comprehension Occurs in Distinct, Functionally Linked Steps</title>
-      <link>https://doi.org/10.64898/2026.11.30.770114</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.30.770114</guid>
-      <description>[预印本] bioRxiv
-
-Prediction in language comprehension is often characterized as anticipation of the next word, yet it remains unclear how predictive representations emerge from context and how precision shape subsequent processing. Using EEG, we manipulated predictive content and precision by presenting pictures that predicted the exact upcoming word, its initial word-form information, its semantic category, or provided no predictive information. Although the same pictures appeared across conditions, picture-evoked responses differed according to how they could constrain the upcoming word and were selectively modulated by prediction-relevant semantic and phonological information. This was followed by an anticipatory Prediction Potential (PP) emerging only in the final several hundred milliseconds before word onset and varying with predictive content and precision. Across participants, PP magnitude was related to the preceding picture-evoked response at most electrodes. When the word appeared, precise lexical predictions and lower-precision predictions of initial word form reduced the N400, whereas semantic-category predictions produced no comparable reduction. Moreover, PP magnitude negatively correlated with the subsequent N400 only in conditions showing reliable facilitation. These findings reveal a temporally organized sequence in which contextual information is selectively processed according to its future relevance, transformed into a content-specific anticipatory state, and linked to altered processing of the incoming word. Language prediction therefore appears to involve distinct but functionally connected stages rather than a single unitary predictive process. Significance Statement When we understand language, the brain often anticipates the next word. How context is turned into a prediction, how prediction is shaped by the expected information, and how precisely prediction shapes input processing, has been unclear. Using EEG, we show these are separate but linked steps. The same picture is processed differently depending only on what it will later be used to predict. A distinct anticipatory signal then emerges only in the final moments before the word, shaped by how precisely it constrains what comes next. The word-evoked brain response is reduced only when the prediction was specific enough. Because these stages were linked within each participant, prediction emerges as a staged transformation from context to perception, relevant beyond language.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Longitudinal fixel-based analysis reveals degeneration of speech motor white matter networks in nonfluent primary progressive aphasia</title>
-      <link>https://doi.org/10.64898/2026.11.29.26369220</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.29.26369220</guid>
-      <description>[预印本] medRxiv
-
-Speech production depends on distributed white matter networks. How degeneration of these networks, however, relates to progressive motor speech impairment in primary progressive aphasia (PPA) remains unclear. Previous characterisations of white matter integrity in PPAs have largely used diffusion tensor imaging analyses. Single-orientation tensor metrics, however, cannot accurately model crossing fibres and offer limited biological specificity. Fixel-based analysis (FBA) addresses these limitations by resolving individual fibre populations within each voxel. We applied whole-brain FBA, with a two-stage longitudinal slope approach, to characterise fibre-specific degeneration in the nonfluent (nfvPPA) and logopenic (lvPPA) variants of PPA, and the relationship with acoustic measures of motor speech over time. One hundred and eight people (36 nfvPPA, 36 lvPPA, and 36 healthy controls) participated. People with PPA were followed annually. Longitudinal diffusion MRI scans were available for 41 people with PPA (19 nfvPPA, 22 lvPPA; 104 scans in total), and speech assessments(64 nfvPPA, 78 lvPPA; 142 assessments in total) were followed for up to 3.3 years. Word duration and the pairwise variability index (PVI), a measure of stress contrast, were derived from a word repetition task. Speech timing deteriorated in nfvPPA only. At baseline, fibre density and cross-section (FDC) was reduced in callosal and left fronto-subcortical motor pathways in nfvPPA and in left temporoparietal pathways in lvPPA. Over time, more extensive white matter degeneration was observed than previously reported. In nfvPPA, the pattern of decline followed association, commissural, and subcortical-cortical pathways bilaterally. Whereas, in lvPPA, the pattern of decline was extensive and spread from temporoparietal pathways to include association, commissural, limbic, projection, subcortical, and cerebellar pathways bilaterally. In nfvPPA only, speech timing measures at baseline was associated with FDC of corticospinal, cortico-pontine, cerebellar, and thalamo- and striato-cortical projections. Significant associations between FDC and speech measures over time were observed, with right-lateralised striato-cortical regions associated with worse PVI, in line with disease progression in nfvPPA. Together, acoustic speech measures and fixel-based metrics of speech-motor pathways represent promising, clinically feasible markers for tracking disease progression in nfvPPA. This work advances the development of diffusion MRI biomarkers for disease monitoring and therapeutic trials in PPA and may be applied to other neurodegenerative diseases.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Neuro-Immunometabolic Noise: A Signal-Fidelity Model of Interoceptive Recalibration and Behavioral Dysregulation</title>
-      <link>https://doi.org/10.20944/preprints202611.3039.v1</link>
-      <guid isPermaLink="false">doi:10.20944/preprints202611.3039.v1</guid>
-      <description>[预印本] Preprints.org
-
-The co-occurrence of obesity with affective and cognitive disturbance exposes the limits of models treating metabolism and behavior as independent. We propose a framework in which chronic stress signaling and metabolic inflammation converge to generate neuro-immunometabolic noise, a systems-level state defined by reduced fidelity of body–brain communication. The framework rests on two claims. First, chronically activated metabolic, inflammatory and hormonal signals do not merely degrade an accurate message but actively misinform the circuits they reach: reward, limbic and prefrontal systems retain their computational logic while operating on systematically biased premises, so that behavior is fitted to a misinformed model rather than reflecting failed self-control. Second, correcting these signals may be insufficient on its own. Chronic exposure degrades interoceptive inference in two stages — drift of the interoceptive prior toward biased evidence, then recalibration of the estimating circuitry itself — shifting the locus of failure from the peripheral signal (a signal-driven disturbance) to the central estimator (a substrate-bound one). Position relative to this threshold, set by cumulative exposure and constitutional susceptibility, shapes whether restoring fidelity normalizes behavior. The resulting phenotypes — food noise, emotional eating, impulsivity, anhedonia and cognitive rigidity — are outputs of this state. The model is falsifiable: it commits to classifying signal-driven and substrate-bound patients prospectively, predicting that where the estimating circuitry has been recalibrated, incretin-based treatment substitutes for a signal the system can no longer read rather than restoring it. The model reframes behavior as an emergent property of a misinformed neuro-immunometabolic system.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Neural ramping dynamics scale with relative progress in sentences, not elapsed time.</title>
-      <link>https://doi.org/10.1523/jneurosci.0949-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0949-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Sentence comprehension unfolds over variable timescales. It is unclear whether sentence-level neural dynamics track elapsed time or the relative progress of sentential structure building. Prior work reported ramping activity during sentence processing, but most studies relied on a fixed sentence length or presentation time, which does not allow distinguishing between absolute and relative temporal coding. Here, we analysed MEG recordings from 71 participants (38 females) listening to natural Dutch sentences and wordlists (MOUS dataset; Schoffelen et al., 2019). Using a data-driven encoding approach, we isolated sustained and transient components spanning the full trial. We then tested whether sentence-long dynamics were better explained by absolute duration or by relative sentence progress. A dominant sustained component showed logarithmic ramping throughout sentences, was absent in wordlists, and reached a similar maximum amplitude regardless of sentence length, suggesting that it scales with relative progress through the sentence rather than with elapsed time. Model comparison further confirmed that a relative-time account explained the MEG data better than an absolute-time account throughout the language network. Besides this, the ramp was not monotonic: it contained cycles of ramping and resetting aligned to linguistic structure, such as the opening and closing of syntactic nodes. Other sentence-long components responded more strongly to lexical features than to relative position, indicating a functional dissociation between components. These findings indicate that sentence comprehension is organized by a temporally scaled neural trajectory that tracks progress toward sentence completion rather than elapsed time.Significance Statement Sentences vary widely in duration, and it remains unclear how the brain tracks them as they unfold. Using naturally spoken sentences and wordlists in MEG, we showed that a sentence-long neural ramp scales with relative sentence progress rather than elapsed time. This indicates a temporally scaled neural trajectory and suggests that the brain dynamically organizes sentence processing towards sentence completion.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Inner Speech, Emotions, and Musical Skills in Aphasia: The Precursor Studies of Jules "the Little" Falret.</title>
-      <link>https://doi.org/10.1212/wnl.0000000000218875</link>
-      <guid isPermaLink="false">doi:10.1212/wnl.0000000000218875</guid>
-      <description>Neurology
-
-Jules Falret, better known for his work on the shared delusional disorder "folie à deux,"introduced the first critical review of language disorders and aphasia in 1864. Drawing on existing literature, observations, and case reports, he organized aphasic symptoms clinically and broadened the concept of aphasia beyond speech (articulate language) to include writing and reading, as well as drawing, music, and arithmetic as language-related functions. Falret also described in aphasia the phenomenon of speech in song, that is, words that could be sung but were otherwise unavailable to be spoken voluntarily, as well as speech elicited by strong emotions such as anger or fear. These observations of emotionally evoked involuntary speech, which he meticulously highlighted, were congruent with subsequent ones by Baillarger and Hughlings Jackson, the latter of whom recognized Falret's contribution. Debate over the terms aphasia (Trousseau), aphemia (Broca), and alalia (Lordat) culminated in the 1865 discussions at the Academy of Medicine in Paris, as ideas about aphasia, language localization, and functional cerebral asymmetry took shape. Along with a review of language disorders, Falret provided an exposition of 19th-century views of aphasia that dominated academic debate. In his critical review of aphasia, Falret innovatively linked emotions and music (song) to speech facilitation in aphasia, adding to the clinical semiology. He also provided an impressively rich historical overview. His fundamental contributions to the study of aphasia are highlighted, giving Jules Falret the recognition he deserves in the history of aphasia and language disorders.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>A Case of an 82-Year-Old Male With Memory Loss.</title>
-      <link>https://doi.org/10.1002/acn3.70586</link>
-      <guid isPermaLink="false">doi:10.1002/acn3.70586</guid>
-      <description>Annals of clinical and translational neurology
-
-An 82-year-old male presented to the memory clinic for evaluation of 3 years of gradually progressive short-term memory loss. He and his family described difficulty with verbal recall, leading to perseveration and forgetting to pay bills and refill prescriptions. Notetaking and other reminders helped but did not eliminate the functional problems. Cognitive testing showed a deficit in delayed verbal recall. Measures of language, executive function, and orientation were normal. Elemental exam was unremarkable. Serum ptau217 biomarkers for Alzheimer's disease were negative. Brain MRI revealed hippocampal atrophy out of proportion to global atrophy. The differential diagnosis of isolated memory loss was discussed.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
   </channel>

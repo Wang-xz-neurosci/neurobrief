@@ -5,9 +5,64 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:40:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:04:57 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pathogenesis, biomarkers, imaging, and pharmacological intervention of repeated low-level blast-induced traumatic brain injury</title>
+      <link>https://europepmc.org/article/PMC/PMC13845724</link>
+      <guid isPermaLink="false">PMC:PMC13845724</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study</title>
+      <link>https://europepmc.org/article/PMC/PMC13845646</link>
+      <guid isPermaLink="false">PMC:PMC13845646</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Intermittent theta burst stimulation modulates working memory-related theta-gamma coupling in adolescents with ADHD.</title>
+      <link>https://doi.org/10.1016/j.brs.2026.103276</link>
+      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103276</guid>
+      <description>Brain stimulation
+
+OBJECTIVE: Working memory (WM) deficits are a co-occurring feature to numerous neuropsychiatric disorders, particularly attention-deficit/hyperactivity disorder (ADHD), and there remain no treatments that directly target WM. The coupling between the phase of theta band activity and amplitude of gamma band activity (i.e., TGC) is an established neural correlate of WM. However, no studies have examined WM-related TGC in ADHD or whether neuromodulation can modulate these oscillatory dynamics in youth. This set of studies examined the effects of intermittent theta burst stimulation (iTBS) to the left dorsolateral prefrontal cortex (DLPFC) and left posterior parietal cortex (PPC) on TGC in youth with ADHD. METHODS: In two randomized, double-blind, sham-controlled crossover trials, adolescents with ADHD and clinically significant parent-reported WM symptoms first completed a single-session study comparing DLPFC versus PPC iTBS targeting (n = 47) and then a multi-session clinical trial comparing 10 sessions of active versus sham left DLPFC iTBS (n = 29). Participants completed a computerized visuospatial Sternberg WM task with concurrent electroencephalography (EEG) before and after the single sessions, as well as at baseline, midway through treatment, and approximately 24 hours after the final session within the multi-session trial. Phase-amplitude coupling between theta phase and gamma amplitude was quantified using the Kullback-Leibler modulation index at frontoparietal electrodes. Linear mixed-effects models examined treatment effects and associations between change in TGC and WM status (including accuracy, reaction time, and clinical symptoms). This manuscript reports the prespecified primary EEG analyses from these two studies of iTBS in adolescents with ADHD. RESULTS: Across participants, lower TGC was associated with lower symptoms and better WM performance, including higher accuracy, faster and more consistent RT. Active iTBS increased frontoparietal TGC relative to sham stimulation, with effects observed both acutely after a single session and ∼24 hours after multiple sessions. DLPFC-targeted iTBS increased TGC, whereas PPC-iTBS had no measurable effect. Change in TGC was associated with change in WM, such that a decrease in TGC was associated with faster RT and decreased RT variability. Higher baseline TGC was associated with greater improvement in WM. Active iTBS decoupled the TGC-WM association observed during sham iTBS, and greater electric field intensity of iTBS was associated with greater improvement in WM accuracy and greater decrease in TGC. CONCLUSIONS: Active iTBS to the left DLPFC modulated WM-related TGC in youth with ADHD. These findings provide preliminary evidence that iTBS modulates oscillatory dynamics within frontoparietal networks and that individual differences in this modulation are related to WM outcomes. Larger clinical trials with higher stimulation doses are needed to determine whether targeting oscillatory coupling represents a potential therapeutic strategy for WM deficits.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Mapping peripheral inflammation to brain structure and function in depression: a systematic review of MRI evidence.</title>
+      <link>https://doi.org/10.1038/s41380-026-03981-x</link>
+      <guid isPermaLink="false">doi:10.1038/s41380-026-03981-x</guid>
+      <description>Molecular psychiatry
+
+Background A substantial number of individuals with depression have evidence of low-grade peripheral inflammation. A comprehensive understanding of how this inflammatory burden relates to in vivo brain structure and function is lacking. Methods Following PRISMA guidelines and a pre-registered protocol (PROSPERO: CRD420251180655), we systematically searched PubMed, EMBASE, and Web of Science to 30 July 2025 for studies examining associations between peripheral inflammatory markers (CRP, IL-6, TNF-α, IL-1β) and MRI-based brain measures in clinically diagnosed depression. Because of methodological heterogeneity, findings were synthesized qualitatively. Results Of 1911 identified records, 40 studies met the inclusion criteria. Across imaging modalities, higher peripheral inflammation was most consistently associated with three patterns: 1) lower white matter integrity in the corpus callosum and limbic tracts; 2) lower gray matter volume/thickness in prefrontal and hippocampal regions; and 3) reduced functional connectivity within cortico-striatal-limbic reward circuitry and between default mode and ventral attention networks. Inflammation-related alterations were also observed in sensorimotor and visual networks. While negative associations predominated, occasional positive findings (e.g., within-default-mode connectivity) were better explained by maladaptive hypersynchrony than compensation. Distinct inflammatory markers showed overlapping yet partially divergent imaging correlates, though marker-specific mechanisms remain speculative. Conclusions This systematic review synthesizes evidence linking peripheral inflammation to distributed multi-system brain alterations in depression, with consistent involvement of emotion-regulation, reward, and cognitive circuits. These findings provide a neurobiological framework for understanding inflammation-related pathophysiology and suggest potential avenues for biomarker-informed treatment stratification.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Perineuronal net alterations in psychiatric disorders and in response to psychotropic medication.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107141</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107141</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Perineuronal nets (PNNs) are condensed forms of extracellular matrix predominantly found around parvalbumin interneurons. PNNs regulate synaptic stabilization, plasticity, inhibitory neurotransmission and protection from oxidative stress. These processes are implicated in multiple psychiatric disorders and are influenced by psychotropic medication. So far, reviews on PNN alterations in psychiatric disorders and in response to psychotropic medication are scarce. This review starts with the description of the structure and functions of PNNs and discusses the factors that affect their maturation or abundance. Next, we provide an overview of PNN abnormalities in postmortem brain tissue of donors with various psychiatric disorders, including schizophrenia, bipolar disorder, major depressive disorder, autism spectrum disorder and substance use disorder. Subsequently, the effects of psychotropic drugs prescribed for these disorders on PNN abundance and composition in non-human brains are reviewed. Potential links between PNN changes and symptoms of psychiatric disorders are discussed, together with possible confounders and mechanisms through which psychotropic drugs may exert their therapeutic effects via PNNs. Finally, limitations are considered and directions for future research are proposed. Understanding the role of PNNs in psychiatric illnesses could advance the identification of novel therapeutic targets to treat these disorders.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Subcortical network alterations in de novo Parkinson's disease with and without premotor REM sleep behavior disorder.</title>
       <link>https://doi.org/10.1007/s00415-026-14313-y</link>
@@ -26,6 +81,17 @@ Parkinson's disease (PD) is a progressive neurodegenerative disorder characteriz
       <description>Neurology
 
 Background and objectives Older adults with epilepsy are at increased risk of Alzheimer disease (AD) and related dementias, yet the mechanisms underlying this association remain unclear. We applied a validated AD neuroimaging signature to older adults with epilepsy to examine whether they mirror AD-related changes and evaluated associations between the AD signature and clinical, biomarker, and cognitive outcomes. Methods Participants with focal epilepsy were recruited from the Brain Aging and Cognition in Epilepsy (BrACE) cohort, a multicenter study of older adults with early-onset epilepsy (EOE; &lt;55 years at seizure onset) and late-onset unexplained epilepsy (LOUE; ≥55 years at seizure onset). Cognitively unimpaired (CU) controls and individuals with mild cognitive impairment (MCI) or AD dementia from the Alzheimer's Disease Neuroimaging Initiative (ADNI) were included for comparison. An AD signature was derived from regional cortical thickness and hippocampal volume weighted by their sensitivity to AD-related neurodegeneration. Associations between the AD signature, epilepsy characteristics, plasma biomarkers (β-amyloid 42/40, phosphorylated tau [pTau217, pTau181], neurofilament light chain [NfL]), and cognition were evaluated in BrACE. Results The sample included 449 older adults: 87 with focal epilepsy from BrACE (age 66.10 [SD 6.86], 56.3% female) and 362 from ADNI (age 72.21 [SD 7.41], 51.9% female). Participants with epilepsy demonstrated more AD-like signatures compared with ADNI CU controls (β = -0.43 [95% CI -0.66 to -0.19], p adj &lt; 0.001), reflecting reduced thickness/volume in AD-vulnerable regions. This effect was stronger among adults with EOE (β = -0.57 [95% CI -0.85 to -0.28]) vs LOUE (β = -0.26 [95% CI -0.56 to 0.05]). In BrACE, a more AD-like signature was associated with higher NfL (β = -0.30 [95% CI -0.54 to -0.07], p adj = 0.050) and lower memory performance (β = 0.30 [95% CI 0.12-0.49], p adj = 0.006). Furthermore, the AD signature was associated with greater odds of cognitive impairment, specifically among those with EOE but not LOUE (interaction odds ratio 1.85 [95% CI 1.14-3.48], p adj = 0.031). Discussion AD neuroimaging signatures were associated with cognitive impairment, specifically among those with EOE, which may reflect longstanding structural pathology, neurodegeneration, or interrelated processes in older adults with epilepsy. Current results are cross-sectional, and predictive utility of AD signatures in this population should be further examined in future longitudinal work. Overall, findings support a multimodal framework for assessing AD-related markers in epilepsy.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Characterizing white matter microstructure in acute concussion with tensor-valued diffusion encoding.</title>
+      <link>https://doi.org/10.1162/imag.a.1483</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1483</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Concussion causes a cascade of potentially damaging neural effects. Biomarkers obtained through diffusion tensor imaging (DTI), such as fractional anisotropy (FA) and mean diffusivity (MD), are commonly employed to capture these effects in white matter (WM) tissue. Despite their common usage, findings in the literature are mixed, potentially due to the inability of these biomarkers to disentangle WM microstructural properties from fiber orientation effects. This limitation highlights the need for alternative imaging biomarkers. To address this, we employed MRI with tensor-valued diffusion encoding in 30 young individuals recently diagnosed with concussion (within 5 days of injury) and 32 healthy controls. This novel imaging technique estimates two sources of diffusional variance not available via conventional DTI: microscopic anisotropy (µFA), a measure of WM microstructure robust to fiber orientation coherence effects, and normalized isotropic diffusivity variance ( V^ (D iso )), which accounts for the variability of isotropic diffusivity within a voxel. Decreased µFA was credibly associated with concussion diagnosis across multiple WM tracts, while FA's relationship directionality varied by WM tract type, potentially due to influence from fiber orientation effects. Increased V^ (D iso ) was credibly associated with concussion diagnosis across WM tracts; furthermore, V^ (D iso ) was more strongly linked to concussion diagnosis than MD and outperformed both FA and MD at group classification. Our results suggest that microscopic (µFA) vs. macroscopic (FA) anisotropy parameters reflect different aspects of WM structural differences, while normalized isotropic diffusivity variance ( V^ (D iso )) may be a more sensitive measure of WM injury than mean isotropic diffusivity magnitude (MD). Parameters derived from tensor-valued diffusion encoding hold promise as biomarkers of concussion-induced WM injury.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
@@ -78,7 +144,7 @@ Word learning difficulties in children with developmental language disorder (DLD
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>The Cerebellum in Late-Life Depression: An Overlooked Node in Cognitive-Affective Networks. A Scoping Review.</title>
+      <title>The cerebellum in late-life depression: An overlooked node in cognitive-affective networks. A scoping review.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107138</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107138</guid>
       <description>Neuroscience and biobehavioral reviews
@@ -341,6 +407,17 @@ Purpose Functional MRI (fMRI) can characterize brain dysfunction in disorders of
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Processing Biases in Major Depressive Disorder: Evidence From Subjective Ratings, Behavioral and Neural Measures.</title>
+      <link>https://doi.org/10.1002/hbm.70715</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70715</guid>
+      <description>Human brain mapping
+
+Biases in information processing have been ascribed a prominent role in major depressive disorder. Evident in subjective, behavioral, and neural measures, it is not yet clear how these biases interact. Here, we assessed processing biases in depression using neural, behavioral, and self-report measures in a single clinical sample. We also evaluated the efficacy of the face-morph task, a face judgment task which indexes interpretation biases in healthy control samples (Junghofer et al. (2017). Cerebral Cortex, 27(6): 3449-3456; Winker et al. (2019), Frontiers in Behavioral Neuroscience, 13: 1-16; Winker et al. (2018), NeuroImage, 175: 388-401). Thirty-five patients undergoing in-patient treatment for depression and 35 matched healthy controls performed dot-probe, face-morph, and subjective ratings tasks, and underwent MEG recording during pleasant and unpleasant emotional scene viewing. Patients, relative to controls, revealed an attentional bias towards emotional faces (irrespective of valence) in the dot-probe task, an interpretation bias in favor of negative emotionality in the face-morph task, and blunted subjective hedonic valence and emotional arousal ratings. In the patient group, a linear, though non-significant relationship emerged between indicators of interpretation in the face-morph task and severity of psychopathology. Additionally, relative to the control group, the patient group showed reduced recruitment of right temporo-parietal cortex to emotional stimuli in general, as well as increased activation of prefrontal regions to unpleasant stimuli. Our results support current models of emotional dysfunction in depression positing hypoarousal, reduced appetitive/enhanced aversive emotion reactivity, and indicate simultaneous applicability during a depressive episode.</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>Altered Cortico-Striatal Edge-Community Organization in Patients With Obsessive-Compulsive Disorder and Their Unaffected First-Degree Relatives.</title>
       <link>https://doi.org/10.1002/hbm.70711</link>
       <guid isPermaLink="false">doi:10.1002/hbm.70711</guid>
@@ -484,84 +561,6 @@ Reading disability (RD) is linked to altered white matter microstructure, but pr
       <category>语言与脑</category>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Hierarchical structure-function decoupling in primary open-angle glaucoma reveals sensorimotor and frontoparietal network coupling abnormalities: A multimodal imaging and transcriptomic study.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122368</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122368</guid>
-      <description>NeuroImage
-
-Primary open-angle glaucoma (POAG) is increasingly recognized as a neurodegenerative disease involving widespread brain alterations beyond the visual system. We used the structural decoupling index (SDI) to characterize structure-function coupling abnormalities in POAG and investigated their spatial associations with neurotransmitter systems and transcriptomic profiles. We recruited 70 POAG patients and 44 matched healthy controls. All underwent diffusion tensor imaging (DTI) and resting-state functional MRI (rs-fMRI). SDI quantifies the dependence of regional activity on white matter structure. After identifying group differences in SDI, we examined their spatial associations with normative neurotransmitter distributions and cortical gene expression profiles using partial least squares (PLS) regression. Compared with controls, POAG patients exhibited significantly increased SDI in 30 regions spanning unimodal, transmodal and subcortical areas. These alterations were predominantly distributed within the sensorimotor network (SMN) and frontoparietal network (FPN). The most significant associations were observed for NAT and 5-HT1a. SDI alterations were associated with cortical gene expression patterns and showed overlap with previously reported POAG-associated genes. Enrichment analyses revealed distinct molecular signatures, with PLS1+ genes enriched in mitochondrial-related processes and MAPK signaling, whereas PLS1- genes were associated with neuronal and synaptic processes. This study provides evidence for hierarchical alterations in structure-function coupling in POAG and their molecular associations. The SDI elevations in SMN and FPN may reflect broader alterations in large-scale brain organization associated with POAG. These findings suggest that SDI may be sensitive to POAG-related brain alterations and may provide a framework for investigating the neural mechanisms underlying POAG.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>A dual-engine model of maladaptive daydreaming in ADHD: A convergent dopaminergic and attentional co-regulation loop.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107120</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107120</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-The frequent co-occurrence of ADHD and Maladaptive Daydreaming (MD) presents a clinical paradox. Current frameworks treat them as distinct comorbid entities or assume linear causality, leaving the overlap unexplained. We introduce the Dual-Engine Model, which conceptualises MD not as a passive symptom but as a hypothesised compensatory co-regulation loop within the frontostriatal network. We posit that during low-stimulation phases, the ADHD brain experiences the convergence of a dopaminergic engine (a tonic dopaminergic deficit contributing to task-evoked dysphoria) and an attentional engine (an attentional overflow arising from prefrontal inhibition failure and Default Mode Network activation). To offset this understimulation, the system may capture task-unrelated thoughts to scaffold narrative scenarios. Under a proposed striatal source blindness, this self-generated activity is hypothesised to engage the reward prediction error mechanism, which may increase dopamine release and transiently offset the deficit. We grade each link of the proposed chain by its evidential status and propose ethically feasible tests of this attentional-to-dopaminergic recycling hypothesis, combining dynamic causal modelling, [11 C]raclopride PET and a methylphenidate challenge. If supported, the model would shift clinical focus from behavioural suppression toward stabilisation of the underlying deficit.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Basal forebrain atrophy links short-latency afferent inhibition to cognition in Parkinson's disease.</title>
-      <link>https://doi.org/10.1093/brain/awag281</link>
-      <guid isPermaLink="false">doi:10.1093/brain/awag281</guid>
-      <description>Brain : a journal of neurology
-
-Cognitive impairment in Parkinson's disease is closely associated with degeneration of the cholinergic system, yet the precise structure-function relationships underlying this link remain incompletely characterized. Short-latency afferent inhibition (SAI) is a widely used neurophysiological marker of cholinergic circuit integrity, but its specific anatomical substrate and relationship to domain-specific cognitive decline are not fully elucidated. This study integrated neurophysiology, structural MRI and cognitive data to characterize the association between cholinergic basal forebrain (cBF) atrophy, SAI and cognitive performance in Parkinson's disease. In this cross-sectional study, we enrolled 119 patients with Parkinson's disease spanning the cognitive continuum from normal cognition to dementia (mean age 63.9 ± 9 years) and 32 healthy controls. All participants underwent assessment of SAI and multimodal MRI for automated volumetry of anterior and posterior basal forebrain subregions and substantia nigra free-water mapping. Cognitive status was classified using the Parkinson's Disease Cognitive Rating Scale (PD-CRS), yielding scores for global cognition and fronto-subcortical and posterior-cortical functions. Regression models and bootstrap mediation analysis were used to examine the SAI-cognition association and decompose it into components shared with and independent of the cBF volume. SAI was reduced in patients compared with controls. Within the PD group, after adjustment for clinically relevant covariates, SAI was significantly associated with PD-CRS total (β = -0.19, P = 0.013) and posterior-cortical scores (β = -0.44, P &lt; 0.001), but not with the fronto-subcortical score (β = -0.13, P = 0.103). A mediation analysis identified a significant indirect path from SAI to global cognition through the posterior cBF volume [indirect β = -0.071, 95% confidence interval (CI) (-0.158, -0.013); 42% of the total association], with the residual direct path no longer statistically significant after inclusion of the mediator (β = -0.083, P = 0.260). A significant indirect path through the posterior cBF was additionally observed for the posterior-cortical score [indirect β = -0.061, 95% CI (-0.127, -0.006); 15% of the total association], alongside a substantial residual direct effect (β = -0.36, P &lt; 0.001), consistent with SAI capturing aspects of the cholinergic system relevant to posterior-cortical performance beyond macroscopic cBF atrophy alone. These findings are consistent with SAI reflecting cholinergic circuit integrity linked to cBF structural status. The observed pattern of association, in which the posterior cBF volume captures a substantial proportion of the SAI-cognition covariance, positions SAI as a candidate functional marker for tracking cholinergic contributions to cognitive decline in Parkinson's disease, pending longitudinal validation.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Epigenetic enzymes in autism spectrum disorder: a brain imaging study.</title>
-      <link>https://doi.org/10.1038/s41380-026-03978-6</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03978-6</guid>
-      <description>Molecular psychiatry
-
-Genetics, environmental factors and epigenetic processes contribute to the etiology of autism spectrum disorder (ASD). Epigenetic alterations that have been reported in ASD through human postmortem work include alterations in histone acetylation and density of histone deacetylases (HDACs), which are epigenetic enzymes that decrease histone acetylation and repress gene transcription. Histone deacetylases are altered in autism-relevant animal models and treatments targeting HDACs result in symptom rescue in these models. Here, we used positron emission tomography (PET) with the radiotracer [11 C]Martinostat to measure HDACs in vivo in the brain. Twenty-one autistic adults and 23 non-autistic neurotypical adults (NT) completed a [11 C]Martinostat PET-magnetic resonance imaging brain scan. Region of interest analysis showed that [11 C]Martinostat uptake was lower in the anterior cingulate cortex (ACC) in autistic adults compared to NT. Exploratory whole brain voxelwise analysis showed lower [11 C]Martinostat uptake in the insula, hippocampus, and superior temporal gyrus in the right hemisphere, and the orbitofrontal cortex bilaterally in autistic adults compared to NT. No regions showed higher [11 C]Martinostat uptake in autistic adults compared to NT. These findings provide evidence for lower in vivo HDAC levels (as measured by [11 C]Martinostat uptake) in ASD in brain areas involved in socio-emotional processing and implicate HDACs in ASD, which may lead to future therapeutic investigations.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>A staged microstructural mechanism of electroconvulsive therapy: disruption, potentiation, and rewiring.</title>
-      <link>https://doi.org/10.1038/s41380-026-03975-9</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03975-9</guid>
-      <description>Molecular psychiatry
-
-Electroconvulsive therapy (ECT) is among the most effective treatments in psychiatry, yet its mechanism remains elusive. We tested the Disrupt, Potentiate, and Rewire (DPR) hypothesis, a staged model in which transient disruption is followed by neuroplastic potentiation and network reorganization, using densely sampled longitudinal multishell diffusion MRI in individuals with depression receiving ECT and age- and sex-matched healthy controls. MRI was acquired 2 h before (TP1) and after (TP2) the first ECT session, 7-14 days after the last session (TP3), and 6 months later (TP4). Multicompartment diffusion metrics were used to characterize diffusion-signal changes putatively related to edema-related changes (free water), extracellular microstructural complexity (hindered diffusion), and gray matter neurite density as well as white matter microstructural integrity (restricted diffusion). Analyses of 141 MRI scans from 22 individuals with depression receiving ECT and 15 healthy controls revealed two complementary findings. First, ECT increased hindered diffusion and decreased free water, predominantly in right-lateralized gray matter regions, suggesting that the well-replicated gray matter volume expansion following ECT may be more consistent with neuroplastic remodeling than with edema. Second, clinical improvement was associated with increased white matter restricted diffusion, with the most extensive associations and strongest statistical support emerging during the TP2-TP3 interval, after an initial TP1-TP2 reduction. These findings provide in vivo human evidence that ECT engages a staged disruption-rewiring process, offering a unifying framework for understanding how ECT-induced perturbation may evolve into therapeutic brain reorganization.Clinical Trial Registration: NCT04348825.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Disrupted event segmentation in amnestic mild cognitive impairment: Everyday memory and entorhinal correlates.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109629</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109629</guid>
-      <description>Neuropsychologia
-
-Event segmentation-the parsing of continuous experience into meaningful temporal units-supports everyday memory. Although prior research has examined event segmentation and memory in healthy aging and very mild dementia, it remains unclear whether explicit segmentation performance in neuropsychologically characterized amnestic mild cognitive impairment (aMCI) is differentially related to distinct components of episodic memory, including immediate and delayed memory for event gist and specific details, and how it relates to broader cognitive abilities and medial temporal lobe integrity. Healthy older adults (HOA) and individuals with aMCI viewed a naturalistic video, completed immediate memory tests, and performed explicit event segmentation during a second viewing. Structural MRI was available for a subset of participants. Compared with HOA, individuals with aMCI identified fewer event boundaries and showed lower agreement with a young-adult normative pattern. Segmentation agreement was associated with memory and working memory/executive composites in pooled analyses; within-group models were nonsignificant, and pooled associations may reflect group differences. After correction for multiple comparisons, lower segmentation agreement was associated with poorer one-day delayed detail recall in the aMCI group. Both groups showed better recognition of non-boundary than boundary objects, and better temporal order memory for across-event than within-event pairs. In the MRI subset, greater left entorhinal cortical thickness was associated with higher segmentation agreement, whereas hippocampal volume and parahippocampal cortical thickness were not. These findings identify altered explicit segmentation performance in aMCI and associations with broader cognitive functioning, delayed memory for event details, and entorhinal cortical integrity, although their causal organization remains unresolved.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Insomnia reorganizes large-scale functional connectivity abnormalities in depression: Evidence from functional gradients and neurotransmitter mapping.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122369</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122369</guid>
-      <description>NeuroImage
-
-Sleep disorders are one of the most prevalent and clinically important features of depression, yet their impact on the large-scale organization of brain functional abnormalities remains unclear. Here, we investigated whether insomnia reshapes whole-brain resting-state functional connectivity (RSFC) abnormalities in depression and alter their hierarchical and neurochemical organization. Resting-state fMRI data were acquired from depressed patients with (INS, n = 32) and without insomnia symptoms (NINS, n = 24), and healthy controls (HC, n = 45). Network-based statistics (NBS) was used to identify altered RSFC subnetworks. We then examined the hierarchical distribution of network abnormalities using the principal functional gradient, assessed clinical relevance, and evaluated their spatial correspondence with neurotransmitter atlas. Results showed that the INS group exhibited more widespread functional connectivity impairments, primarily concentrated in the visual and sensorimotor networks. Moreover, these abnormal connections showed a hierarchical distribution pattern along the principal functional gradient, with lower-level sensory systems more affected than higher-level cognitive networks. Significant differences in node degree were observed in the visual network, and functional connectivity within this network was associated with anxiety scores in the INS group. Spatial similarity analyses revealed overlapping but distinct neurotransmitter profiles across groups, with shared correlations for mGluR5 and stronger μ-opioid-related associations in the INS group. These findings suggest that insomnia symptoms in depression are associated not simply with more severe dysfunction, but with a reorganization of large-scale functional abnormalities toward lower-order sensory systems, characterized by a gradient-dependent connectivity distribution and altered associations with specific neurotransmitter systems, particularly μ-opioid receptors.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>
