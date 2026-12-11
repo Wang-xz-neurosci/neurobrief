@@ -5,9 +5,29 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:04:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:06:25 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Correlates of hot and cool executive function in toddlers born very preterm.</title>
+      <link>https://doi.org/10.1093/chidev/aacag194</link>
+      <guid isPermaLink="false">doi:10.1093/chidev/aacag194</guid>
+      <description>Child development
+
+Preterm research has largely focused on executive function (EF) outcomes after the age of four, specifically cool EF, which reflects cognitive, abstract-based skills. Less is known about hot EF, which involves emotionally driven, goal-directed processes. This study investigated hot and cool EF in 71 toddlers (Mage = 30.7 months, 44% female, 59% White) from a longitudinal cohort in London, UK. The study explored individual variability of EF and associations with neonatal brain morphology and parent-reported behavioral outcomes at 30 months and 8-10-year follow-up. Preterm birth negatively impacted both EF domains. Hot and cool EFs were associated with distinct behavioral outcomes, but showed overlapping correlates with neonatal regional brain volumes. Hot and cool EF difficulties may follow distinct developmental pathways after preterm birth.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Diffusion Tensor Imaging of Olfactory Network Abnormalities in Early-Stage Psychosis.</title>
+      <link>https://doi.org/10.1016/j.bpsc.2026.11.013</link>
+      <guid isPermaLink="false">doi:10.1016/j.bpsc.2026.11.013</guid>
+      <description>Biological psychiatry. Cognitive neuroscience and neuroimaging
+
+BACKGROUND: Negative symptoms represent persistent and clinically challenging abnormalities in psychotic disorders. Numerous studies have shown that olfactory dysfunction is specifically associated with negative symptoms, social cognition, and neuropsychological performance, but not with positive symptoms, suggesting a specific mechanistic involvement of the olfactory neuronal network in negative symptoms. However, systematic neuroimaging investigations of the olfactory network in psychosis remain lacking. This study aimed to address this knowledge gap. METHODS: We examined olfactory network microstructure in 94 patients with early-stage psychosis and 93 healthy controls using diffusion tensor imaging (DTI) and evaluated its associations with clinical outcomes. RESULTS: Patients exhibited microstructural abnormalities in the anterior olfactory nucleus, frontal piriform cortex, entorhinal cortex, hippocampus, and insula compared with controls. Notably, diffusion metrics across the olfactory network were significantly associated with negative symptoms, but not with positive symptoms. Furthermore, the patient subgroup with predominantly negative symptoms exhibited greater olfactory network microstructural deviations than the subgroup with predominantly positive symptoms. CONCLUSIONS: Our findings highlight a specific association between olfactory network microstructural alterations and negative symptoms in early-stage psychosis. This study also demonstrates a standardized DTI pipeline integrating an in vivo olfactory atlas for psychiatric research and beyond, such as Long COVID and neurodegenerative diseases where the olfactory system may play a role in their pathology. This approach supports future multimodal studies linking olfactory pathology, molecular alterations, neural circuit abnormalities, and clinical outcomes in the broad area of biological psychiatry.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Functional Architecture of Microstructurally Defined Cortical Communities</title>
       <link>https://doi.org/10.64898/2026.12.07.771831</link>
@@ -57,6 +77,16 @@ OBJECTIVE: Neuroimaging studies of autism spectrum disorder (ASD) have reported 
       <description>Neuron
 
 Infancy is a period of rapid cortical expansion, yet the impact of the early environment remains uncertain. Using a large, longitudinal neuroimaging cohort (n = 292), we tested whether exposure to prenatal social disadvantage (PSD), a latent factor made up of income-to-needs ratio, area deprivation index, maternal education, insurance status, and the healthy eating index predicts trajectories of cortical surface area, gray matter volume, and folding over the first 3 years of life. Higher PSD was associated with (1) smaller total cortical surface area, volume, and folding; for surface area and volume, these differences were larger at older ages; and (2) greater variability in expansion across the cortex. Additionally, postnatal exposure to basic environmental supports was associated with increased expansion when controlling for PSD. Given the implications of brain size for cognitive and psychiatric outcomes, this underscores the importance of providing resources to families exposed to PSD.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Neuroimaging Correlates of Chemotherapy-Related Cognitive Impairment in Pediatric Hematologic Cancer Survivors: A Systematic Review.</title>
+      <link>https://doi.org/10.1002/1545-5017.70886</link>
+      <guid isPermaLink="false">doi:10.1002/1545-5017.70886</guid>
+      <description>Pediatric blood &amp; cancer
+
+Childhood chemotherapy can disrupt normal brain development and contribute to chemotherapy-related cognitive impairment (CRCI). This review synthesizes multimodal magnetic resonance imaging (MRI) findings in pediatric hematologic cancer survivors treated with chemotherapy, integrating neuroimaging evidence with neurocognitive outcomes while evaluating current methodologies. Peer-reviewed studies using structural MRI, diffusion tensor imaging (DTI), task-based functional MRI, and resting-state functional MRI were qualitatively reviewed. Structural MRI demonstrated reduced global and regional gray matter volumes, together with white matter volume loss and increased white matter hyperintensities. DTI generally identified widespread microstructural abnormalities, including reduced fractional anisotropy and increased diffusivity within major white matter tracts. Functional MRI revealed altered activation during executive function and working memory tasks, disrupted resting-state connectivity within large-scale brain networks, reduced network efficiency, and regionally increased connectivity that has been interpreted as compensatory reorganization. These neuroimaging abnormalities were frequently associated with deficits in attention, memory, executive function, processing speed, and academic performance. However, heterogeneity in imaging protocols, analytical methods, cognitive assessments, and follow-up durations limited cross-study comparisons. Overall, multimodal MRI demonstrates persistent structural and functional brain alterations after childhood chemotherapy, highlighting the need for standardized longitudinal studies to establish reliable imaging biomarkers for survivorship care.</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -496,37 +526,6 @@ Learning is associated with rapid microstructural changes in the human brain, ye
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Non-invasive prediction of conduction velocities in the human brain from MRI-derived microstructure features at 7 Tesla.</title>
-      <link>https://doi.org/10.1162/imag.a.1479</link>
-      <guid isPermaLink="false">doi:10.1162/imag.a.1479</guid>
-      <description>Imaging neuroscience (Cambridge, Mass.)
-
-The conduction velocity of neuronal signals along axons is a key neurophysiological property that can be altered in various disease processes. While cortico-cortical evoked potentials (CCEPs) can be measured in presurgical assessment to provide information about conduction delay between a subset of brain regions, it is currently not possible to efficiently and systematically estimate conduction velocity in vivo across the whole brain. Given the established link between conduction velocity and axon morphology (most notably axon diameter but also myelination), mapping a reliable and quantitative metric linked to axon properties could fill the gap of inferring conduction velocity across the entire human brain. By integrating multiple MRI-derived microstructural measures from 20 healthy participants-including axon radius, axonal water fraction, extra-axonal perpendicular diffusivity, and longitudinal relaxation time-and conduction velocity estimates obtained from a large database of CCEPs, we developed a whole-brain prediction model for log-transformed conduction velocity. Our multivariate MRI-based model explained 29% of variance in neurophysiological velocity estimates, making it possible to partially predict whole-brain conduction velocity and delay matrices along connections for which no direct measurement is commonly available from epilepsy surgery investigations. This integrative MRI-based approach could provide a non-invasive framework for comprehensively characterising conduction delays in vivo across the human brain white matter.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Effect of adenotonsillectomy on cortical thickness and hippocampal volume in pediatric obstructive sleep apnea.</title>
-      <link>https://doi.org/10.1159/dne/aclag008</link>
-      <guid isPermaLink="false">doi:10.1159/dne/aclag008</guid>
-      <description>Developmental neuroscience
-
-Introduction Children with obstructive sleep apnea (OSA) are vulnerable to brain insults from intermittent hypoxia. Adenotonsillectomy, the most common treatment for pediatric OSA, is widely performed. However, longitudinal data on brain recovery remain limited. Methods We studied 23 children with OSA (13.48±2.03-year-old, 12 male), who underwent pre- and post-adenotonsillectomy, polysomnography (time interval: 1.07±0.64 years), and magnetic resonance imaging scans (time interval: 0.91±0.57 years). Longitudinal MRI measures were also evaluated in 23 age- and gender-matched controls. Longitudinal hippocampal volume trajectories were directly compared between the OSA and control groups using linear mixed-effects models with Time × Group interactions. Changes in cortical thickness (∆CTh) and hippocampal subfield volumes (∆HPsv) were assessed using multiple linear regression. Semi-partial correlations assessed association with change in apnea-hypopnea index (∆AHI) and brain structure changes. Additionally, mediation analysis evaluated whether hypoxemia and composite sleep fragmentation index (∆cSFI) mediated ∆AHI effects on brain structure. Results Cortical thickening was observed in the right medial orbito-frontal and rostral anterior cingulate cortices. The entire hippocampus, right subiculum, and right molecular layer volumes decreased, while right fissure increased (all p-values &lt; 0.05). Significant Time × Group interactions were observed for the right subiculum and right hippocampal fissure, but not for the whole hippocampal volume. ∆AHI positively correlated with right molecular layer (r = 0.603), dentate (r = 0.588), cornu ammonis 4 (r = 0.569), and the entire hippocampus (r = 0.547, all p-values &lt; 0.05). Mediation analysis demonstrated ∆cSFI fully mediated ∆AHI effects on the right hippocampus, cornu ammonis 1, and fissure, and partially mediated effects in entire hippocampus and right molecular layer. Conclusions Children with OSA who showed postoperative improvement in AHI demonstrated longitudinal brain structural changes associated with improvements in OSA severity and sleep fragmentation after adenotonsillectomy. These findings suggest that treatment-related improvement in pediatric OSA may be associated with region-specific brain structural changes during development.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Fetal growth restriction-related brain developmental compromises and implications for interventions.</title>
-      <link>https://doi.org/10.1093/brain/awag426</link>
-      <guid isPermaLink="false">doi:10.1093/brain/awag426</guid>
-      <description>Brain : a journal of neurology
-
-Fetal growth restriction (FGR) is characterized by a failure to achieve genetically determined growth potential due to intrauterine pathological insults, which is associated with increased risk of adverse neurodevelopmental outcomes. This review synthesizes evidence from mechanistic studies, neuroimaging, and longitudinal follow-up to establish a framework that how neuroimaging bridges the connections between neuropathological processes and brain developmental compromises, and how such brain indications implicate future treatment development. Oxidative stress, neuroinflammation, impaired neurotrophic signaling, epigenetic dysregulation, neurotransmitter imbalance, and neurovascular instability have been associated with alterations in neurogenesis, oligodendrocyte maturation, synaptic development, and neural network organization. Neuroimaging studies indicate structural and functional brain alterations in FGR, mainly involving the hippocampus, frontal regions, cerebellum, and major white matter tracts, and these imaging phenotypes were associated with cognitive and motor compromises. The identified brain indications and underlying neuropathological processes offer biological alterations that future treatments with novel medications and interventions could target specifically with more precision and individualization. The integration with artificial intelligence into coordinated multicenter studies with dense phenotyping and longitudinally follow-up may accelerate the process by identifying imaging markers for risk stratification and treatment selection.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
     </item>
   </channel>
 </rss>

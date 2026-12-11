@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:04:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:06:25 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Bayesian account of line bisection in spatial neglect.</title>
+      <link>https://doi.org/10.1371/journal.pcbi.1014930</link>
+      <guid isPermaLink="false">doi:10.1371/journal.pcbi.1014930</guid>
+      <description>PLoS computational biology
+
+Spatial neglect is a neuropsychological syndrome characterized by an asymmetry of attention and behavior away from one side of space, following unilateral brain damage. We develop a Bayesian framework for understanding a specific manifestation of spatial neglect: the characteristic pattern of responses observed on line bisection tasks. When asked to mark the middle of a horizontal line, patients with neglect often bisect lines away from the neglected side, but can also show paradoxical "cross-over" responses, deviating toward the neglected side under some stimulus conditions. We model bisection as perceptual inference under uncertainty, in which an observer combines noisy estimates of the line endpoints with prior expectations about line length. In this framework, increased uncertainty about the left endpoint reduces the constraining influence of sensory evidence from that side, increasing the role of a task-level prior expectation about line length in shaping the direction and magnitude of bisection errors, including crossover effects. Applied to patient and control data, we found that neglect patients showed greater estimated uncertainty for the left endpoint than healthy controls, whereas right-endpoint uncertainty was comparatively similar across groups. Model-derived parameters were also associated with established measures of neglect and distinguished previously classified neglect patients from controls. These findings suggest that Bayesian perceptual inference provides a useful quantitative account of line bisection behavior in neglect, enriching our understanding of spatial neglect through the lens of perceptual uncertainty and top-down influences on perception.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Pathogenesis, biomarkers, imaging, and pharmacological intervention of repeated low-level blast-induced traumatic brain injury</title>
       <link>https://europepmc.org/article/PMC/PMC13845724</link>
@@ -549,18 +560,6 @@ Opioid use disorder (OUD) is associated with persistent catecholaminergic dysfun
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Age-dependent associations between left uncinate fasciculus microstructure, phonological working memory, and visual attention span in children with reading disability.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109627</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109627</guid>
-      <description>Neuropsychologia
-
-Reading disability (RD) is linked to altered white matter microstructure, but prior diffusion studies emphasized dorsal pathways and phonological outcomes, rarely testing whether brain-behavior associations shift with age. Our exploratory screen of six bilateral dorsal and ventral tracts tested fractional anisotropy (FA) associations with visual attention span (VAS), phonological working memory (PWM), and phonological awareness in 184 children in grades 3-5 (98 research-defined RD, 53 typically developing [TD], 11 ADHD-only, 22 other). Under global FDR correction across 36 tests, only the left uncinate fasciculus (UF-L) FA-PWM association survived (r = .24, q = .044). In follow-ups conditioned on this result, the UF-L showed an age-dependent crossover in RD: in younger children (&lt;10 years), FA correlated with VAS (r = .45; multiple-imputation pooled r = .35, 95% CI [-.00, .63]) but not PWM. In older children (≥10 years) it reversed (PWM r = .34; VAS r = -.07). The FA × Age × Outcome interaction was significant in RD (β = .45, p = .004; permutation p = .008), held with partial-report VAS, which avoids verbal serial recall (β = .50, p &lt; .001), was not detected in TD or non-RD, specific to FA and radial diffusivity, and survived motion and outlier controls. Whole-report VAS and PWM were uncorrelated within RD (r = .07), so phonological demands are unlikely to account for the younger-group association. Null results in 11 other tracts and the age-bounded UF-L pattern suggest narrower, more age-dependent structure-function relationships in pediatric RD than age-collapsed analyses reveal.</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
     </item>
   </channel>
 </rss>

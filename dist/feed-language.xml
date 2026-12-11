@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:04:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:06:25 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What does it mean to understand language?</title>
+      <link>https://doi.org/10.1016/j.tics.2026.11.005</link>
+      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.005</guid>
+      <description>Trends in cognitive sciences
+
+Language understanding entails not just extracting the surface-level meaning of the linguistic input but also constructing rich mental models of the situation it describes. In this opinion article, we propose that because processing within the brain's core language system is fundamentally limited, deeply understanding language requires exporting information from the language system to other brain regions that construct mental models of minds, objects, and places, and that compute perceptual and motor representations. Building on earlier theorizing and empirical work, we argue that recent progress in cognitive neuroscience provides both the conceptual foundation and the methods to directly evaluate this hypothesis, thus opening up a new strategy to reveal what it means, cognitively and neurally, to understand language.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
     <item>
       <title>Making multi-clinician emergency EEG reports machine-readable through local LLM-based semantic normalization</title>
       <link>https://europepmc.org/article/PMC/PMC13844629</link>
@@ -230,6 +240,17 @@ Current knowledge of brain functions and mechanisms mainly stems from investigat
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>结构与功能</category>
+    </item>
+    <item>
+      <title>A prediction network drives semantic anticipation in atypical contexts.</title>
+      <link>https://doi.org/10.1093/cercor/bhag206</link>
+      <guid isPermaLink="false">doi:10.1093/cercor/bhag206</guid>
+      <description>Cerebral cortex (New York, N.Y. : 1991)
+
+Prediction can not only arise from stable regularities in the environment, but also be flexibly modulated to allow active prediction in atypical situations. Previous research has suggested that such predictions recruit an active prediction network (APN) incorporating both semantic and domain-general control regions. However, it remains unclear whether this increased activity reflects a genuine predictive process or is instead consequence-namely, altered processing of the predicted target word. In this fMRI study, participants (n = 25) read sentences alternating with an atypical yet predictable pattern, allowing target prediction in half of the trials. Critically, to disentangle predictive from post-stimulus mechanisms, we masked the target word in a subset of sentences. APN was recruited to a comparable extent regardless of the presence or masking of the predictable target word, confirming its predictive nature. Prediction was associated with a corresponding decrease in response in semantic representational regions consistent with more efficient processing of the target. Moreover, multivariate pattern analysis suggests that APN may accomplish prediction through the flexible representations of the semantic content of incoming stimuli. Overall, results show that APN supports the prediction of upcoming events in unusual contexts that underlie our ability to flexibly adapt to novel circumstances.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
     </item>
     <item>
       <title>Neural adaptation to cross-linguistic syntax in Chinese-Japanese bilingual sentence production.</title>
@@ -510,26 +531,6 @@ Modern human cognition is distinguished not only by representational richness bu
       <description>The European journal of neuroscience
 
 Speech perception often takes place in environments with competing sensory inputs, both within the auditory modality and across modalities, for example, following a conversation in a noisy cafe while simultaneously reading a menu. This study examined the extent to which dividing attention between auditory and visual modalities (bimodal divided attention) influences linguistic context processing across hierarchical levels during continuous speech perception in noise. Electroencephalographic (EEG) responses were recorded while participants listened to audiobook stories in multitalker babble as a secondary task, concurrently performing a demanding primary visual task that imposed either low or high cognitive load. Behaviorally, speech comprehension accuracy was significantly lower under high-load than low-load dual-task conditions. Multivariate temporal response function (mTRF) encoding models were used to predict EEG responses from information-theoretic measures (entropy and surprisal) indexing linguistic context at the sublexical, word-form, and sentence levels. Significant neutral tracking was observed at all three linguistic levels. Critically, neutral tracking of sentence-level linguistic representations was significantly reduced under high compared to low load, with effects emerging between 160 and 350 ms. In contrast, neutral tracking of sublexical- and word-form-level representations remained largely unaffected by dual-task load. mTRF analyses further revealed that neutral tracking of acoustic features was not significantly modulated by dual-task load. These findings indicate that bimodal divided attention selectively disrupts cortical representations of sentence-level linguistic context, while largely preserving lower-level linguistic and acoustic processing. Such disruptions to higher-level linguistic processing may contribute to reduced speech comprehension during multitasking in noisy environments.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Mismatch Negativity in Language and Learning Disorders: A Systematic Review and Meta-Analysis.</title>
-      <link>https://doi.org/10.1111/ejn.70720</link>
-      <guid isPermaLink="false">doi:10.1111/ejn.70720</guid>
-      <description>The European journal of neuroscience
-
-Learning disorders (SLDs) and developmental language disorders (DLDs) are conventionally diagnosed behaviorally and present as complex, multicomponent developmental conditions with significant overlap in their manifestations. Though studied with a variety of neuroimaging techniques, it remains unclear whether SLD and DLD can be differentiated based on their neurophysiological profiles. Thus, although auditory processing deficits have been reported in both SLD and DLD, prior findings on this overlap have been inconsistent regarding how central these deficits are to each disorder. We conducted a systematic review and meta-analysis of mismatch negativity (MMN) studies comparing children with SLD (primarily dyslexia) or DLD to typically developing controls. The meta-analyses included 22 studies (34 latency effect sizes and 104 amplitude effect sizes) and examined moderators including clinical group (SLD, DLD), stimulus type, age, cortical region, and analysis time windows. While no amplitude effect size differences emerged between SLD and DLD groups, we found a significant clinical group by stimulus type interaction for MMN latency (p = 0.02). Post hoc group analyses revealed that, relative to controls, children with DLD showed significantly prolonged latency for speech sounds (Hedges' g = 0.47), with no statistically significant difference for nonspeech stimuli; conversely, children with LD showed significantly prolonged latency for nonspeech sounds (Hedges' g = 0.85), with no statistically significant difference for speech stimuli. Although we could not directly compare SLD and DLD groups due to the absence of studies directly comparing these groups, our analyses indicate that their profiles differ when each is considered relative to controls. Future research involving both SLD and DLD groups is needed to assess how participant characteristics and methodological factors influence auditory response as measured by the MMN.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>A Funny Companion: Distinct Neural Responses to AI- Versus Human-Attributed Humor.</title>
-      <link>https://doi.org/10.1111/cogs.70290</link>
-      <guid isPermaLink="false">doi:10.1111/cogs.70290</guid>
-      <description>Cognitive science
-
-As artificial intelligence (AI) companions become capable of human-like communication, including telling jokes, understanding how people cognitively and affectively respond to AI-attributed humor becomes increasingly important. This study used electroencephalography to compare how people process culturally embedded puns versus controls attributed to either an AI agent or a human. In an interaction task, participants guessed punchlines based on joke setups before they were disclosed by the interlocutor. Behavioral analysis revealed that participants rated AI- and human-attributed humor as comparably funny. However, neurophysiological data showed that AI-attributed humor elicited a reduced and sustained N400 effect compared to human-attributed humor, suggesting reduced cognitive effort in semantic conflict detection and resolution, or attenuated feedback-related processing. This was also accompanied by a larger late positive potential (LPP), reflecting intensified late-stage affective and evaluative processing. This likely reflects a process where the brain reconciles AI's delivery of culturally embedded puns with prior low expectations, leading to intensified affective engagement and interlocutor model updating. Individual differences in social perceptions further influenced neural responses. Higher perceived AI sincerity and trustworthiness were associated with a globally reduced N400, facilitating semantic integration for both humorous and nonhumorous AI language. Additionally, increased AI trustworthiness predicted an enhanced LPP, indicating more intensified updating of the interlocutor model during humor comprehension. These findings indicate that the brain's neural sensitivity to AI-attributed humor bypasses biases like algorithm aversion. This highlights the brain's adaptation to humor from a novel source and underscores humor's potential for fostering genuine engagement in human-AI social interaction.</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
