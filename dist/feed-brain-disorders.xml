@@ -5,9 +5,31 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:06:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:09:59 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From Bibliometric Growth to Translational Integration: A Systematic-Bibliometric Review of Delay Discounting Neuroscience Across Humans and Non-Human Animals.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107135</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107135</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Delay discounting (DD), the decline in subjective value as reward receipt is delayed, is used to study intertemporal choice and psychiatric vulnerability across humans and non-human animals. Its translational value depends on whether comparable choices reflect related neural mechanisms and computations, rather than on shared terminology alone. We conducted a systematic-bibliometric review of 765 neuroscience-focused publications from 2000 to 2025, including 682 empirical reports and 83 reviews. Empirical eligibility required reported DD-linked qualifying neural or neurogenetic evidence, or a targeted neurobiological manipulation evaluated in relation to DD; behavioral-only studies were outside the systematic corpus. Publication, keyword, species, task, and method analyses characterized the field, followed by a non-exhaustive interpretive synthesis using representative neural and contextual behavioral evidence. Human studies predominantly used monetary or symbolic tasks and noninvasive measurements, whereas animal studies predominantly used experienced operant tasks and pharmacological, lesion, or recording methods. Selected comparisons show why shared anatomy or a similar discount rate is insufficient for translation: orbitofrontal lesion effects depend on subregion and task, hippocampal findings differ between described and experienced outcomes, and experiential choices can support competing value and reward-rate accounts. Substance use disorder and attention-deficit/hyperactivity disorder provide clinical contexts for translation, while lesion studies contribute a distinct form of mechanistic evidence. These findings support task- and mechanism-specific hypotheses, not diagnostic universality or a graded ranking of conserved DD systems. The review connects bibliometric asymmetries to explicit interpretive boundaries and priorities for comparable task designs, transparent reporting, and computational models that test shared processes rather than assume them.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Spiking activity in the human subthalamic nucleus increases during memory-dependent decisions.</title>
+      <link>https://doi.org/10.1016/j.cub.2026.11.035</link>
+      <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.035</guid>
+      <description>Current biology : CB
+
+The subthalamic nucleus (STN) plays a critical role in response selection during high-conflict or uncertain motor-based and perceptual decisions. Yet, conflict and uncertainty are also common in more complex real-world decisions that rely on memory. Indeed, effective decision-making often requires retrieving information from past experiences to select the appropriate response for the current context. This is particularly important for context-dependent decisions, in which the correct response differs between contexts and, thus, may evoke uncertainty as evidence accumulates from memory. The role of the STN in these context-dependent decisions is less understood. We recorded intraoperative electrophysiology from the STN in Parkinson's patients undergoing neurosurgery for the implantation of deep brain stimulation electrodes as they performed a novel memory decision task with both context-dependent and context-free decisions. Context-dependent decisions produce more errors and slower correct responses, indicating greater uncertainty. Akin to high-conflict motor tasks, context-dependent decisions also exhibit increased STN spiking relative to context-free decisions. Modeling task behavior using a drift diffusion model suggests that these behavioral effects are due to slower evidence accumulation, i.e., drift rates, during the decision. Additionally, trials with greater STN spiking prior to decision execution correspond to slower drift rates, suggesting STN spiking tracks evidence accumulation and is amplified in uncertain decisions even when the source of uncertainty is from memory rather than perceptual information. Thus, beyond its known role in motor and perceptual decisions, these results implicate the STN in decisions that require retrieving information from memory and flexibly adapting responses across contexts.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>A Bayesian account of line bisection in spatial neglect.</title>
       <link>https://doi.org/10.1371/journal.pcbi.1014930</link>
@@ -17,6 +39,27 @@
 Spatial neglect is a neuropsychological syndrome characterized by an asymmetry of attention and behavior away from one side of space, following unilateral brain damage. We develop a Bayesian framework for understanding a specific manifestation of spatial neglect: the characteristic pattern of responses observed on line bisection tasks. When asked to mark the middle of a horizontal line, patients with neglect often bisect lines away from the neglected side, but can also show paradoxical "cross-over" responses, deviating toward the neglected side under some stimulus conditions. We model bisection as perceptual inference under uncertainty, in which an observer combines noisy estimates of the line endpoints with prior expectations about line length. In this framework, increased uncertainty about the left endpoint reduces the constraining influence of sensory evidence from that side, increasing the role of a task-level prior expectation about line length in shaping the direction and magnitude of bisection errors, including crossover effects. Applied to patient and control data, we found that neglect patients showed greater estimated uncertainty for the left endpoint than healthy controls, whereas right-endpoint uncertainty was comparatively similar across groups. Model-derived parameters were also associated with established measures of neglect and distinguished previously classified neglect patients from controls. These findings suggest that Bayesian perceptual inference provides a useful quantitative account of line bisection behavior in neglect, enriching our understanding of spatial neglect through the lens of perceptual uncertainty and top-down influences on perception.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Multimodal MRI characterization of cingulate structural and functional abnormalities and their clinical associations in multiple sclerosis</title>
+      <link>https://europepmc.org/article/PMC/PMC13847904</link>
+      <guid isPermaLink="false">PMC:PMC13847904</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Corticomuscular coupling reveals hierarchical motor control reversion after stroke: a hypothesis and theory</title>
+      <link>https://europepmc.org/article/PMC/PMC13847877</link>
+      <guid isPermaLink="false">PMC:PMC13847877</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
     </item>
     <item>
@@ -42,12 +85,24 @@ Spatial neglect is a neuropsychological syndrome characterized by an asymmetry o
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Heterogeneous Encoding Patterns of Dynamic Audiovisual Social Stimuli in Autism Spectrum Disorder (Heterogeneous Encoding Patterns in Autism).</title>
+      <link>https://doi.org/10.1523/jneurosci.0055-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.0055-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+The neural basis of social difficulties in autism spectrum disorder (ASD) remains uncertain. Prior studies typically used static stimuli or reduced complex stimuli to only a few dimensions, obscuring real-world complexity. Here, we used videos with social content to engage brain networks and trained encoding models to predict brain activity from high-dimensional audio, visual, and more abstract socially relevant features (e.g., valence). We hypothesized that brain activity in autistic adults would be less accurately predicted and more heterogeneous within and across individuals than in neurotypical (NT) participants, particularly for socially relevant features. Participants [48 ASD (13 female), 90 NT (25 female)] viewed six videos (5-20 min). Brain activity was measured using fMRI. Cross-validated encoding models were assessed on prediction accuracy, variance, and pattern similarity. Brain activity was predicted significantly above chance across brain networks and videos with striking consistency between groups. Auditory and language networks were most accurately predicted. Within-participant predictions were equally variable between groups; however, autistic participants exhibited lower within-group encoding pattern similarity than NT participants and greater across-group than within-group similarity. Analyses using only socially relevant features showed the largest across-group differences in encoding pattern similarity. The novel application of encoding models to multiple videos in ASD suggests greater heterogeneity in neural representations of social information in ASD. Although group-averaged encoding accuracies were comparable across groups, ASD participants showed more heterogeneous regional encoding patterns. These idiosyncratic patterns underscore the need to incorporate individual variation in brain representations when developing translational neuroimaging approaches in autism.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Intermittent theta burst stimulation modulates working memory-related theta-gamma coupling in adolescents with ADHD.</title>
       <link>https://doi.org/10.1016/j.brs.2026.103276</link>
       <guid isPermaLink="false">doi:10.1016/j.brs.2026.103276</guid>
       <description>Brain stimulation
 
-OBJECTIVE: Working memory (WM) deficits are a co-occurring feature to numerous neuropsychiatric disorders, particularly attention-deficit/hyperactivity disorder (ADHD), and there remain no treatments that directly target WM. The coupling between the phase of theta band activity and amplitude of gamma band activity (i.e., TGC) is an established neural correlate of WM. However, no studies have examined WM-related TGC in ADHD or whether neuromodulation can modulate these oscillatory dynamics in youth. This set of studies examined the effects of intermittent theta burst stimulation (iTBS) to the left dorsolateral prefrontal cortex (DLPFC) and left posterior parietal cortex (PPC) on TGC in youth with ADHD. METHODS: In two randomized, double-blind, sham-controlled crossover trials, adolescents with ADHD and clinically significant parent-reported WM symptoms first completed a single-session study comparing DLPFC versus PPC iTBS targeting (n = 47) and then a multi-session clinical trial comparing 10 sessions of active versus sham left DLPFC iTBS (n = 29). Participants completed a computerized visuospatial Sternberg WM task with concurrent electroencephalography (EEG) before and after the single sessions, as well as at baseline, midway through treatment, and approximately 24 hours after the final session within the multi-session trial. Phase-amplitude coupling between theta phase and gamma amplitude was quantified using the Kullback-Leibler modulation index at frontoparietal electrodes. Linear mixed-effects models examined treatment effects and associations between change in TGC and WM status (including accuracy, reaction time, and clinical symptoms). This manuscript reports the prespecified primary EEG analyses from these two studies of iTBS in adolescents with ADHD. RESULTS: Across participants, lower TGC was associated with lower symptoms and better WM performance, including higher accuracy, faster and more consistent RT. Active iTBS increased frontoparietal TGC relative to sham stimulation, with effects observed both acutely after a single session and ∼24 hours after multiple sessions. DLPFC-targeted iTBS increased TGC, whereas PPC-iTBS had no measurable effect. Change in TGC was associated with change in WM, such that a decrease in TGC was associated with faster RT and decreased RT variability. Higher baseline TGC was associated with greater improvement in WM. Active iTBS decoupled the TGC-WM association observed during sham iTBS, and greater electric field intensity of iTBS was associated with greater improvement in WM accuracy and greater decrease in TGC. CONCLUSIONS: Active iTBS to the left DLPFC modulated WM-related TGC in youth with ADHD. These findings provide preliminary evidence that iTBS modulates oscillatory dynamics within frontoparietal networks and that individual differences in this modulation are related to WM outcomes. Larger clinical trials with higher stimulation doses are needed to determine whether targeting oscillatory coupling represents a potential therapeutic strategy for WM deficits.</description>
+Objective Working memory (WM) deficits are a co-occurring feature to numerous neuropsychiatric disorders, particularly attention-deficit/hyperactivity disorder (ADHD), and there remain no treatments that directly target WM. The coupling between the phase of theta band activity and amplitude of gamma band activity (i.e., TGC) is an established neural correlate of WM. However, no studies have examined WM-related TGC in ADHD or whether neuromodulation can modulate these oscillatory dynamics in youth. This set of studies examined the effects of intermittent theta burst stimulation (iTBS) to the left dorsolateral prefrontal cortex (DLPFC) and left posterior parietal cortex (PPC) on TGC in youth with ADHD. Methods In two randomized, double-blind, sham-controlled crossover trials, adolescents with ADHD and clinically significant parent-reported WM symptoms first completed a single-session study comparing DLPFC versus PPC iTBS targeting (n = 47) and then a multi-session clinical trial comparing 10 sessions of active versus sham left DLPFC iTBS (n = 29). Participants completed a computerized visuospatial Sternberg WM task with concurrent electroencephalography (EEG) before and after the single sessions, as well as at baseline, midway through treatment, and approximately 24 hours after the final session within the multi-session trial. Phase-amplitude coupling between theta phase and gamma amplitude was quantified using the Kullback-Leibler modulation index at frontoparietal electrodes. Linear mixed-effects models examined treatment effects and associations between change in TGC and WM status (including accuracy, reaction time, and clinical symptoms). This manuscript reports the prespecified primary EEG analyses from these two studies of iTBS in adolescents with ADHD. Results Across participants, lower TGC was associated with lower symptoms and better WM performance, including higher accuracy, faster and more consistent RT. Active iTBS increased frontoparietal TGC relative to sham stimulation, with effects observed both acutely after a single session and ∼24 hours after multiple sessions. DLPFC-targeted iTBS increased TGC, whereas PPC-iTBS had no measurable effect. Change in TGC was associated with change in WM, such that a decrease in TGC was associated with faster RT and decreased RT variability. Higher baseline TGC was associated with greater improvement in WM. Active iTBS decoupled the TGC-WM association observed during sham iTBS, and greater electric field intensity of iTBS was associated with greater improvement in WM accuracy and greater decrease in TGC. Conclusions Active iTBS to the left DLPFC modulated WM-related TGC in youth with ADHD. These findings provide preliminary evidence that iTBS modulates oscillatory dynamics within frontoparietal networks and that individual differences in this modulation are related to WM outcomes. Larger clinical trials with higher stimulation doses are needed to determine whether targeting oscillatory coupling represents a potential therapeutic strategy for WM deficits.</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
@@ -108,17 +163,15 @@ Concussion causes a cascade of potentially damaging neural effects. Biomarkers o
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Widespread Morphological-Functional Decoupling in High-Functioning Autism Spectrum Disorder and Its Association with Serotonergic System.</title>
+      <title>Widespread morphological-functional decoupling in high-functioning autism spectrum disorder and its association with serotonergic system.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122391</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122391</guid>
       <description>NeuroImage
 
 Individuals with autism spectrum disorder (ASD) showed impairments in both structural and functional connectivity (FC); however, whether morphological-functional coupling (MFC) is disrupted in ASD and the mechanisms underlying such disruption, remains unclear. T1-weighted and resting-state fMRI data from 84 high-functioning ASD (HF-ASD) individuals and 129 typically developing controls (TDCs) were obtained from the Autism Brain Imaging Data Exchange (ABIDE) I. Morphological structural covariance (SC) and FC were calculated to derive individual MFC profiles. Group differences in MFC were assessed using two-sample t-tests. Correlation analyses were used to assess associations between MFC and clinical symptoms as well as neurotransmitter distributions. Compared to TDCs, HF-ASD individuals exhibited reduced MFC in the frontoparietal cortex, lingual gyrus, middle temporal gyrus, fusiform gyrus, and amygdala. Notably, reduced MFC in the left inferior parietal lobe was significantly negatively correlated with impaired communication performance. Moreover, group-level MFC differences showed significant negative spatial associations with serotonin receptor distributions (5-HT1A, 5-HT1B, and 5-HT2A). These receptor maps also exhibited significant modulation on the relationship between SC and FC alterations in HF-ASD. Collectively, our findings link morphological-functional decoupling in HF-ASD to communication difficulties and the spatial distribution of serotonin receptors, providing a basis for further investigation of their potential neurochemical relevance.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Disrupted individualized structural covariance network architecture in medication-naïve and medicated major depressive disorder.</title>
@@ -504,62 +557,6 @@ Unilateral spatial neglect (USN) is a common consequence of right-hemisphere str
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Inner Speech, Emotions, and Musical Skills in Aphasia: The Precursor Studies of Jules "the Little" Falret.</title>
-      <link>https://doi.org/10.1212/wnl.0000000000218875</link>
-      <guid isPermaLink="false">doi:10.1212/wnl.0000000000218875</guid>
-      <description>Neurology
-
-Jules Falret, better known for his work on the shared delusional disorder "folie à deux,"introduced the first critical review of language disorders and aphasia in 1864. Drawing on existing literature, observations, and case reports, he organized aphasic symptoms clinically and broadened the concept of aphasia beyond speech (articulate language) to include writing and reading, as well as drawing, music, and arithmetic as language-related functions. Falret also described in aphasia the phenomenon of speech in song, that is, words that could be sung but were otherwise unavailable to be spoken voluntarily, as well as speech elicited by strong emotions such as anger or fear. These observations of emotionally evoked involuntary speech, which he meticulously highlighted, were congruent with subsequent ones by Baillarger and Hughlings Jackson, the latter of whom recognized Falret's contribution. Debate over the terms aphasia (Trousseau), aphemia (Broca), and alalia (Lordat) culminated in the 1865 discussions at the Academy of Medicine in Paris, as ideas about aphasia, language localization, and functional cerebral asymmetry took shape. Along with a review of language disorders, Falret provided an exposition of 19th-century views of aphasia that dominated academic debate. In his critical review of aphasia, Falret innovatively linked emotions and music (song) to speech facilitation in aphasia, adding to the clinical semiology. He also provided an impressively rich historical overview. His fundamental contributions to the study of aphasia are highlighted, giving Jules Falret the recognition he deserves in the history of aphasia and language disorders.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Individualized multimodal deviations reveal a depression-dominant functional-structural axis.</title>
-      <link>https://doi.org/10.1093/brain/awag417</link>
-      <guid isPermaLink="false">doi:10.1093/brain/awag417</guid>
-      <description>Brain : a journal of neurology
-
-Major depressive disorder (MDD) is characterised by profound clinical and neurobiological heterogeneity. Although previous neuroimaging studies have characterised individual differences in MDD, the joint organisation of functional and structural deviations remains incompletely understood. We therefore developed a symptom-informed multimodal normative-deviation framework to integrate individualized functional and structural abnormalities into continuous multimodal axes and characterise their clinical, network-level, biological, and treatment-related relevance. Across large-scale, multisite resting-state fMRI and T1-weighted MRI cohorts comprising 1,450 patients with MDD and 2,234 healthy controls (HC), individualized deviation profiles were estimated for functional connectivity (FC) and T1-derived grey-matter density (GMD) features relative to covariate-adjusted HC reference distributions. Structural deviation burden was consistently elevated in MDD, while FC burden showed greater variation across reference analyses and cohorts. Block-weighted multimodal decomposition identified a dominant functional-structural deviation axis associated with depressive symptom variation after adjustment for covariates and other symptom dimensions. Its network-centred profile showed higher relative loadings in frontoparietal, somatomotor and ventral-attention systems, and lower loadings in limbic and visual systems. In the independent cohort, the association with depressive symptoms was positive in unadjusted analyses and attenuated after covariate adjustment. Individual scores showed high concordance across parcellations. Transcriptomic enrichment highlighted mitochondrial and synaptic processes, while neurochemical and cellular reference maps suggested complementary spatial correspondences. In exploratory analyses, higher scores on a separate multimodal overlap-burden component were associated with less symptomatic improvement after ketamine treatment. These findings reveal a coordinated functional-structural organisation of individual differences in MDD and establish a framework for investigating their clinical and biological relevance.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Postcentral cortical thickness reduction in trigeminal neuralgia: a whole-brain surface-based morphometry MRI study</title>
-      <link>https://europepmc.org/article/PMC/PMC13811966</link>
-      <guid isPermaLink="false">PMC:PMC13811966</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Early detection of drug-resistant epilepsy via multi-domain EEG fusion with prefrontal candidate biomarkers</title>
-      <link>https://europepmc.org/article/PMC/PMC13811950</link>
-      <guid isPermaLink="false">PMC:PMC13811950</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Blunted modulation of hierarchical brain organization in opioid use disorder.</title>
-      <link>https://doi.org/10.1038/s41380-026-03965-x</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03965-x</guid>
-      <description>Molecular psychiatry
-
-Opioid use disorder (OUD) is associated with persistent catecholaminergic dysfunction, but its impact on large-scale cortical organization remains unclear. We used pharmacological resting-state fMRI and functional gradient mapping to test whether OUD alters catecholaminergic modulation of cortical hierarchy. Fifty-three individuals with OUD and 40 healthy controls underwent resting-state fMRI after placebo and methylphenidate. Under placebo, principal and secondary cortical gradients showed canonical organization with no group differences. In controls, methylphenidate compressed the dynamic range of the principal gradients while preserving their spatial topology, indicating state-dependent modulation of the unimodal-transmodal hierarchy. This response was attenuated in OUD and further reduced among participants receiving methadone or buprenorphine. Methylphenidate improved visual attention in controls but not in OUD, and gradient modulation predicted attentional benefit only in controls. Gradient features also predicted years of opioid use in OUD participants. These findings identify blunted catecholaminergic modulation of cortical hierarchy as a clinically relevant systems-level feature of OUD that is not ameliorated by medications for OUD (MOUD).</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>

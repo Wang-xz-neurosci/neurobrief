@@ -5,9 +5,59 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:06:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:09:59 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Altered neural connectivity of phonatory and articulatory control during speech in Parkinson's disease</title>
+      <link>https://doi.org/10.64898/2026.12.10.772869</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.10.772869</guid>
+      <description>[预印本] bioRxiv
+
+Background: Parkinson's disease disrupts auditory-motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired differently, but their neural correlates remain poorly understood. Objectives: To characterize oscillatory power and connectivity during phonatory and articulatory auditory feedback perturbations in Parkinson's disease, and to determine whether phonation and articulation are altered differently. Methods: We recorded 64-channel electroencephalography while 21 people with Parkinson's disease (12 hours off medication) and 21 age- and sex-matched controls sustained a vowel under altered auditory feedback targeting fundamental frequency (+100, +200 cents shifts) and first formant frequency (+15%, +30% shifts). We used analyses of variance and covariate-adjusted linear mixed-effects models to analyze time-frequency power and weighted phase-lag index connectivity across delta-gamma bands over frontal, central and parietal electrodes. Results: Behavioral responses were heterogeneous in both groups. In Parkinson's disease, left frontopolar-right inferior frontal delta connectivity was higher for fundamental frequency. For first formant frequency, central delta and right fronto-central low-beta connectivity were lower. Each connectivity effect survived correction in one of two models. Weaker parietal beta desynchronization in Parkinson's disease did not survive correction. Conclusions: Parkinson's disease was associated with model-dependent connectivity differences during phonatory and articulatory perturbations. In phonation, higher frontal delta coupling may reflect greater reliance on feedback control involving prefrontal regions; in articulation, lower central delta and fronto-central low-beta coupling may reflect weaker frontal-sensorimotor coordination. These findings provide preliminary evidence that neural coordination during speech feedback control is altered differently for phonation and articulation.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Neural implementation of conceptual convergence in face-to-face dialogue</title>
+      <link>https://doi.org/10.64898/2026.12.09.767635</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.09.767635</guid>
+      <description>[预印本] bioRxiv
+
+Human linguistic communication is often framed as an information transfer process where signals are encoded and decoded from a common lexicon. However, this view neglects the referential flexibility and contextual dependency that characterize natural human interaction, where meanings are negotiated on the fly. We investigated the neural mechanisms supporting the resolution of these flexible signal-referent relations during face-to-face dialogue. We quantified individual conceptual, lexical, and neural representations of a set of 16 novel objects in 56 dyads (N = 112), before and after they engaged in interactive, multi-modal, face-to-face dialogue to jointly identify each object within the set. Our results demonstrate that face-to-face dialogue induces robust interpersonal convergence between interlocutors' representations of the same objects in both conceptual and lexical spaces. This convergence was accompanied by a compression of individual conceptual spaces, as indicated by a significant reduction in the dimensionality of feature-based representations of the objects. Inter-subject representational similarity analysis (IS-RSA) of fMRI data indicated that the right ventromedial prefrontal cortex (vmPFC) tracked this dialogue-driven convergence in the conceptual spaces of the interlocutors. Before dialogue, differences in vmPFC activation patterns mirrored differences in how participants conceived the objects; after dialogue, this correspondence disappeared, with neural representations in this region becoming significantly more similar within interlocutors. These findings suggest that the vmPFC facilitates conceptual coordination by selecting low-dimensional, task-relevant conceptual axes that enable mutual understanding. Our study provides a mechanistic bridge between interactive accounts of communication and neural theories of conceptual representation.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Brain Specializations for Reading Music and Words: A 7-Tesla fMRI Study in Musicians and Non-Musicians</title>
+      <link>https://doi.org/10.64898/2026.12.08.771195</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.08.771195</guid>
+      <description>[预印本] bioRxiv
+
+Humans have invented graphic symbolic systems for words and music. Using 7-Tesla fMRI, we investigated how the visual cortex supports the perception of musical notation, and how this specialization relates to that for written words. Seventeen expert musicians and 19 musically illiterate participants viewed written words, single-staff measures of notes (crossing the presence or absence of melodic and rhythmic structure), signatures (clefs and accidentals), and matched scrambled controls, while performing a simple oddball detection task. We combined group-level analyses with individual-level, voxel-wise characterization of category sensitivity and selectivity. Group analyses revealed a tripartite organization: Words activated a strictly left-lateralized ventral system centered on the Visual Word Form Area (VWFA); Notes recruited the bilateral lateral occipital cortex (LOC) and intraparietal sulcus (IPS), spanning ventral and dorsal streams; Signatures engaged a right-predominant ventral territory plus the IPS. Individual analyses showed most responsive voxels were sensitive to a single symbol type, with jointly sensitive voxels fewer than predicted under statistical independence, indicating mutual exclusivity. Thus, macroscopic overlap largely reflects the interleaving of distinct, rather than shared, neural populations. Sensitivity to melodic and rhythmic structure was found mostly in musicians, in distinct voxels and regions of the posterior occipital, LOC and IPS regions. The overall topography of activations was largely independent of musical expertise, which mainly sharpened the extraction of melody and rhythm. Successful notations may thus exploit the pre-existing architecture of the visual cortex, mapping informationally distinct dimensions onto visually and neurally separable channels.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Hierarchical Organization of Visual Word Recognition Revealed by Source-Localized MEG and Fast Periodic Visual Stimulation</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11943147/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11943147/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract Visual word recognition involves a hierarchy of processing stages, from letter identification (coarse tuning) to detection of orthographic patterns (sublexical tuning) and mapping to meaning (lexical tuning). We combined oddball fast periodic visual stimulation (FPVS) with magnetoencephalography (MEG) to investigate discrimination responses at these levels in 25 adult Russian readers. Base stimuli were presented at 6 Hz and deviant stimuli from another category at 1.2 Hz. Conditions contrasted pseudofont strings with nonwords (coarse sublexical tuning), nonwords with pseudowords (fine sublexical tuning), and pseudowords with words (lexical tuning). Robust discrimination responses were observed at all levels. Coarse tuning elicited widespread activation across occipital, parietal, and ventral occipitotemporal cortices, whereas fine sublexical and lexical tuning shifted toward a more focal, left-lateralized temporal network centered on the primary auditory cortex. Reading fluency was positively associated with the sublexical discrimination response (pseudowords among nonwords) in the left calcarine cortex, right thalamus, and right middle cingulate cortex. The lexical discrimination response (words among pseudowords) in the left primary auditory cortex was associated with more efficient pseudoword relative to word decoding, but not with reading fluency. These findings support a hierarchical organization of visual word recognition in which coarse orthographic processing relies on bilateral visual cortex, while sublexical and lexical tuning engage left-lateralized phonological networks, and suggest that reading skill relies both on the sensitivity of early visual cortex to orthographic regularities and on automatic access to phonological representations of written words.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>How the brain distinguishes a bilingual’s languages is partly shared across people and partly their own</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11900890/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11900890/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract To what extent is the same cognitive distinction represented similarly across people? We studied this question in 77 Chinese–English bilinguals naming pictures in either language. Using single-trial fMRI, we decoded language use from cortex-wide brain activity. Classifiers distinguished the languages within individuals (59.6% balanced accuracy, chance 50%) and transferred from one person to another (56.9%). We found that transfer between people was carried by a subset of cortical activity patterns corresponding to the main axes of variation in task activity. Removing these patterns nearly eliminated transfer of language decoding across people. Yet language decoding from individuals remained just as accurate as with the full cortical pattern. The remaining activity was stable across runs and identified individuals with 74% accuracy (chance 1.3%), compared with 28% using the full pattern. Age of English acquisition was associated with transfer along the shared axes, but not with the remaining activity.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
     <item>
       <title>What does it mean to understand language?</title>
       <link>https://doi.org/10.1016/j.tics.2026.11.005</link>
@@ -60,6 +110,18 @@ Little is known about how the auditory cortex (AC) dynamically adapts to frequen
       <category>语言与脑</category>
     </item>
     <item>
+      <title>Brain Responses to Naturalistic Language during Movie-Watching as Markers of Current and Future Cognitive Function in Older Adults.</title>
+      <link>https://doi.org/10.1523/jneurosci.2139-25.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.2139-25.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Monitoring global cognitive function in older adults is crucial for timely detection and intervention of cognitive impairment. While cognitive tests and traditional magnetic resonance imaging have been widely used, more sensitive methods are needed. Conventionally, language production rather than comprehension has been emphasized for monitoring cognitive decline, as comprehension appears preserved in controlled laboratory paradigms. However, naturalistic language comprehension engages multiple aging-sensitive cognitive systems, making language-related brain activations during naturalistic tasks potentially sensitive markers of global cognitive function. This study investigated whether language-related activations during naturalistic movie-watching functional magnetic resonance imaging (mw-fMRI) could effectively monitor older adults' global cognitive function as assessed by the Montreal Cognitive Assessment (MoCA). We recruited 97 (43 females and 54 males) nondemented participants aged 60 years or older to undergo MRI scans and complete the MoCA at baseline; 50 (28 females and 22 males) completed follow-up assessments after 2 years. Language comprehension during movie-watching elicited activations in core frontotemporal and extended language networks that significantly correlated with MoCA scores. Using nested cross-validation, support vector classifiers demonstrated that mw-fMRI activation features effectively classified baseline cognitive status [area under the curve (AUC) = 0.811 ± 0.019] and forecasted 2-year cognitive change (AUC = 0.763 ± 0.036), outperforming demographics and traditional MRI features. We localized predictive activations and discussed potential compensatory mechanisms underlying these patterns. Our findings highlight naturalistic language comprehension during mw-fMRI as a biologically interpretable, ecologically valid tool for monitoring global cognitive function in older adults.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Neural mechanisms of cortical predictive processing: A collaborative community experiment through the OpenScope program.</title>
       <link>https://doi.org/10.1152/physrev.90063.2026</link>
       <guid isPermaLink="false">doi:10.1152/physrev.90063.2026</guid>
@@ -105,7 +167,7 @@ Visual metaphors require viewers to access visual features, integrate conflictin
       <guid isPermaLink="false">doi:10.64898/2026.12.04.771513</guid>
       <description>[预印本] bioRxiv
 
-Objective: Cochlear implant (CI) users rely on semantic context to compensate for degraded auditory input, yet the neural mechanisms underlying semantic processing remain poorly understood. This study investigated task-related functional connectivity during meaningful and anomalous sentence processing using functional near-infrared spectroscopy (fNIRS), focusing on its association with cognitive performance. Methods: Sixteen adult CI users completed an auditory language task comprising semantically meaningful, semantically anomalous, and silence conditions. Functional connectivity matrices were constructed using Pearson correlations between fNIRS channels. Network-Based Statistics (NBS) identified condition-related connectivity differences. Mean connectivity within the detected subnetwork was compared across conditions and correlated with speech-recognition and cognitive scores. Node strength and clustering coefficient were also evaluated. Results: NBS identified a significant, distributed frontotemporal subnetwork comprising 27 nodes and 42 edges with increased connectivity during anomalous sentence processing relative to silence, whereas no significant subnetwork was detected for meaningful sentences. Mean connectivity within this subnetwork increased consistently across all participants during anomalous processing. Importantly, greater connectivity enhancement was strongly associated with poorer cognitive performance in the domain of working memory. Conclusion: Anomalous sentence processing was associated with enhanced connectivity within a distributed frontotemporal subnetwork, with greater connectivity changes linked to poorer working-memory performance. This association may reflect increased reliance on working-memory processes when incoherent semantic cues limit automatic speech processing. These findings highlight the potential of task-based fNIRS connectivity analysis for characterizing individual differences in language-related brain network responses in CI users.</description>
+Objective Cochlear implant (CI) users rely on semantic context to compensate for degraded auditory input, yet the neural mechanisms underlying semantic processing remain poorly understood. This study investigated task-related functional connectivity during meaningful and anomalous sentence processing using functional near-infrared spectroscopy (fNIRS), focusing on its association with cognitive performance. Methods Sixteen adult CI users completed an auditory language task comprising semantically meaningful, semantically anomalous, and silence conditions. Functional connectivity matrices were constructed using Pearson correlations between fNIRS channels. Network-Based Statistics (NBS) identified condition-related connectivity differences. Mean connectivity within the detected subnetwork was compared across conditions and correlated with speech-recognition and cognitive scores. Node strength and clustering coefficient were also evaluated. Results NBS identified a significant, distributed frontotemporal subnetwork comprising 27 nodes and 42 edges with increased connectivity during anomalous sentence processing relative to silence, whereas no significant subnetwork was detected for meaningful sentences. Mean connectivity within this subnetwork increased consistently across all participants during anomalous processing. Importantly, greater connectivity enhancement was strongly associated with poorer cognitive performance in the domain of working memory. Conclusion Anomalous sentence processing was associated with enhanced connectivity within a distributed frontotemporal subnetwork, with greater connectivity changes linked to poorer working-memory performance. This association may reflect increased reliance on working-memory processes when incoherent semantic cues limit automatic speech processing. These findings highlight the potential of task-based fNIRS connectivity analysis for characterizing individual differences in language-related brain network responses in CI users.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
@@ -125,7 +187,7 @@ Electroencephalography (EEG) decoding during naturalistic Chinese reading is eas
       <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109641</guid>
       <description>Neuropsychologia
 
-The transition from preschool to formal schooling is a crucial period for children's developmental and academic trajectories. Yet, longitudinal evidence on how foundational cognitive-linguistic skills mature during this age range, and how this development relates to neural speech processing, remains limited. To address this gap, the present study followed approximately 80 typically developing children over a 20-month period, collecting behavioral and neural data at four time points between the ages of five and six years. We examined the development of phonological awareness, auditory closure, serial naming, vocabulary, inhibitory control, and nonverbal intelligence, and assessed how these skills related to mismatch negativity (MMN) and late discriminative negativity (LDN) elicited by five phonemic changes. The results revealed that while most behavioral domains exhibited steady linear improvement, phonological awareness displayed an accelerating pattern of growth, suggesting a specific sensitivity to the onset of formal pre-primary instruction. Neural findings showed that larger MMN amplitudes were associated with better inhibitory control, whereas smaller LDN amplitudes-indicative of a more mature auditory system-predicted stronger auditory closure and nonverbal intelligence. Crucially, these brain-behavior associations were strongest at the start of pre-primary education and attenuated over time. This attenuation suggests that shared learning environments and structured language exposure may help mitigate initial disparities linked to auditory processing efficiency. Overall, this study identifies MMN and LDN as dynamic neural markers of individual differences during this critical developmental window, highlighting the complex interplay between sensory processing and higher-order cognitive maturation.</description>
+The transition from preschool to formal schooling is a crucial period for children's developmental and academic trajectories. Yet, longitudinal evidence on how foundational cognitive-linguistic skills mature during this age range, and how this development relates to neural speech processing, remains limited. To address this gap, the present study followed approximately 80 typically developing children over a 20-month period, collecting behavioral and neural data at four time points between the ages of five and nearly sevenyears. We examined the development of phonological awareness, auditory closure, serial naming, vocabulary, inhibitory control, and nonverbal intelligence, and assessed how these skills related to mismatch negativity (MMN) and late discriminative negativity (LDN) elicited by five phonemic changes. The results revealed that while most behavioral domains exhibited steady linear improvement, phonological awareness displayed an accelerating pattern of growth, suggesting a specific sensitivity to the onset of formal pre-primary instruction. Neural findings showed that larger MMN amplitudes were associated with better inhibitory control, whereas smaller LDN amplitudes-indicative of a more mature auditory system-predicted stronger auditory closure and nonverbal intelligence. Notably, these brain-behavior associations were strongest at the start of pre-primary education and attenuated over time. This attenuation suggests that shared learning environments and structured language exposure may help mitigate initial disparities linked to auditory processing efficiency. Overall, this study identifies MMN and LDN as dynamic neural markers of individual differences during this critical developmental window, highlighting the complex interplay between sensory processing and higher-order cognitive maturation.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>其他认知与脑</category>
@@ -139,19 +201,6 @@ The transition from preschool to formal schooling is a crucial period for childr
 Comprehending spoken language requires extracting syntactic structure and meaning from a continuous acoustic signal. Psycholinguistic evidence points to a key role for prosody in this process. However, because interactions between prosody and syntax are typically demonstrated using carefully controlled sentence constructions, it remains unclear whether such interactions constitute a general, default property of spoken language processing. Addressing this question requires naturalistic, broad-coverage data. Here, we combined experimental psycholinguistics with naturalistic neuroscience to investigate the joint neural encoding of syntax and prosody in MEG recordings of 26 participants (19 female) listening to narrative speech. Linguistic annotations revealed that strong prosodic boundaries tend to coincide with syntactic phrase closures, and that the strength of prosodic boundaries scales with the number of phrases closed. Using time-resolved regression with temporal response functions, we modeled how these features relate to delta-band neural activity during continuous speech processing. Our results reveal a bidirectional interaction between syntax and prosody. Prosodic marking modulates the neural processing of syntax, with phrase closures being encoded more strongly when accompanied by strong prosodic boundaries. Conversely, syntactic structure shapes prosodic encoding, such that boundary strength is neurally encoded primarily at points of syntactic phrase closure. These findings demonstrate that syntax and prosody are encoded not independently, but in a context-dependent and mutually constraining manner, highlighting their joint role in guiding structure building during naturalistic spoken language comprehension.Significance statement How the brain transforms continuous sensory stimulation into structured representations is a central question in cognitive neuroscience. Spoken language comprehension provides a particularly compelling case: as the acoustic signal alone underdetermines linguistic meaning, the brain must integrate bottom-up sensory information with top-down linguistic knowledge, such as syntax. Here, we recorded brain activity during audiobook listening to examine how syntax and prosody jointly shape neural responses to narrative speech. We find evidence for a bidirectional neural interaction: prosody modulates the neural encoding of syntax, and syntactic context shapes the neural encoding of prosody. These findings suggest that the brain flexibly integrates bottom-up and top-down information depending on how informative each cue is for extracting structured meaning from naturalistic speech.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Widespread Morphological-Functional Decoupling in High-Functioning Autism Spectrum Disorder and Its Association with Serotonergic System.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122391</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122391</guid>
-      <description>NeuroImage
-
-Individuals with autism spectrum disorder (ASD) showed impairments in both structural and functional connectivity (FC); however, whether morphological-functional coupling (MFC) is disrupted in ASD and the mechanisms underlying such disruption, remains unclear. T1-weighted and resting-state fMRI data from 84 high-functioning ASD (HF-ASD) individuals and 129 typically developing controls (TDCs) were obtained from the Autism Brain Imaging Data Exchange (ABIDE) I. Morphological structural covariance (SC) and FC were calculated to derive individual MFC profiles. Group differences in MFC were assessed using two-sample t-tests. Correlation analyses were used to assess associations between MFC and clinical symptoms as well as neurotransmitter distributions. Compared to TDCs, HF-ASD individuals exhibited reduced MFC in the frontoparietal cortex, lingual gyrus, middle temporal gyrus, fusiform gyrus, and amygdala. Notably, reduced MFC in the left inferior parietal lobe was significantly negatively correlated with impaired communication performance. Moreover, group-level MFC differences showed significant negative spatial associations with serotonin receptor distributions (5-HT1A, 5-HT1B, and 5-HT2A). These receptor maps also exhibited significant modulation on the relationship between SC and FC alterations in HF-ASD. Collectively, our findings link morphological-functional decoupling in HF-ASD to communication difficulties and the spatial distribution of serotonin receptors, providing a basis for further investigation of their potential neurochemical relevance.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
     </item>
     <item>
@@ -174,6 +223,16 @@ Word learning difficulties in children with developmental language disorder (DLD
 
 Understanding the neural mechanisms of agreement and disagreement is relevant to models of interpersonal communication and may also be of interest for research on binary brain-computer interfaces (BCIs) that aim to recognize "Yes" and "No" intentions from their native neurophysiological correlates. A framework was previously proposed in which participants experience agreement or disagreement in two phases: while perceiving a question and while evaluating a Sham-BCI's "guess" of their answer. In that work, the event-related potential components N400 and feedback-related negativity (FRN) were identified as correlates of these reactions, but their underlying cortical sources remained unknown. The present study aimed to estimate the cortical sources associated with agreement and disagreement. We recorded high-density electroencephalography (128 channels) with individually digitized electrode positions and individual MRI scans in 25 healthy participants, and performed eLORETA source localization with spatiotemporal cluster-based permutation testing of the agreement-disagreement contrast. During question perception, disagreement was associated with stronger estimated activation of the left lateral and medial orbitofrontal cortex, pars orbitalis, and rostral anterior cingulate cortex. While evaluating the Sham-BCI's guess, disagreement was associated with stronger estimated activation of the right insula, lateral orbitofrontal cortex, and temporal pole. These regions are implicated in decision-making, semantic retrieval and control, context monitoring, and the updating of internal representations of the environment. The findings characterize candidate cortical sources of agreement and disagreement and may provide background for future work on model systems for evoking these states in BCI research.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Landau-Kleffner Syndrome</title>
+      <link>https://europepmc.org/article/MED/31613525</link>
+      <guid isPermaLink="false">MED:31613525</guid>
+      <description>StatPearls Publishing, Treasure Island (FL)
+
+Landau-Kleffner syndrome (LKS) is a rare, age-related epileptic encephalopathy characterized by developmental regression in language and electroencephalogram (EEG) abnormalities located mainly in the temporoparietal regions. When present, seizures consist of absence seizures or tonic-clonic episodes and occur more frequently during sleep. Behavioral disorders may also form part of the clinical picture. The syndrome, first described in 1957, is also known as acquired aphasia with epilepsy (International Classification of Diseases, 10th Revision [ICD-10], code F80.3), a name that outlines its main features. The 2022 ILAE classification considers LKS a subtype of epileptic encephalopathy or developmental and epileptic encephalopathy with spike-wave activation in sleep (EE-SWAS/DEE-SWAS), the group formerly termed continuous spike-waves during slow sleep (CSWS) syndrome, although LKS differs from other forms of EE-SWAS/DEE-SWAS in clinical presentation and diagnostic significance.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
     <item>
@@ -209,6 +268,17 @@ Glucagon‑like peptide‑1 receptor (GLP‑1R) agonists have emerged as potenti
       <category>语言与脑</category>
     </item>
     <item>
+      <title>Tractography-Based Predictors of Poststroke Aphasia: A Systematic Review.</title>
+      <link>https://doi.org/10.3174/ajnr.a9333</link>
+      <guid isPermaLink="false">doi:10.3174/ajnr.a9333</guid>
+      <description>AJNR. American journal of neuroradiology
+
+Background Poststroke aphasia is a common and disabling consequence of ischemic stroke, affecting communication and quality of life. Early identification of patients at risk is essential for prognosis and rehabilitation planning. Diffusion tractography has recently been used to map white matter pathways implicated in language processing and to evaluate their predictive value for poststroke aphasia. Purpose In this study, we aimed to evaluate the prognostic value of DTI characteristics of key white matter tracts. Data sources A systematic search was conducted in PubMed, Embase, and Scopus until April 2025. Study selection We considered studies eligible if they used diffusion MRI tractography to assess structural language pathways in patients with stroke and investigated their association with poststroke aphasia occurrence or severity. Data analysis Extracted data included study characteristics, tractography methodology, language assessment tools, and key imaging findings, including tract specific diffusion metrics and tractography derived measures. Because of data insufficiency, qualitative synthesis was conducted. Data synthesis Twenty-one studies comprising 550 patients with poststroke aphasia were included. Participants were predominantly older adults, with mean/median ages generally in the late 50s to early 70s. Baseline NIHSS values were commonly in the ∼5-14 range. The timing of diffusion/DTI acquisition varied substantially, spanning hyperacute/acute imaging, early subacute assessments, and later evaluations in the chronic phase. Studies identified left arcuate fasciculus integrity, fractional anisotropy, axial diffusivity, or reconstruction status as the strongest single predictor of aphasia severity and recovery. Loss of arcuate fasciculus reconstruction was associated with markedly lower follow-up Western Aphasia Battery Aphasia Quotient. Ventral stream involvement added prognostic value in several studies. Right hemisphere contributions were inconsistent, although higher callosal anisotropy predicted comprehension gains in 1 cohort. Overall, tract specific microstructure improved prognostic models beyond lesion volume or NIHSS, accounting for an additional 12%-29% of outcome variance in several multivariate analyses. Limitations Methodologic variability limited cross-study comparability and precluded quantitative pooling and, as a result, generalizability. Conclusions Tractography provides valuable insights into the structural substrates of poststroke aphasia, with the arcuate fasciculus emerging as the most robust predictor. Standardization of tractography protocols and multicenter validation are needed before routine clinical translation.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>Establishing Pediatric MRI Atlases for Chromosome 8p Rearrangements: Linking Neuroanatomy to Language and Communication Development</title>
       <link>https://doi.org/10.20944/preprints202612.0510.v1</link>
       <guid isPermaLink="false">doi:10.20944/preprints202612.0510.v1</guid>
@@ -240,17 +310,6 @@ Current knowledge of brain functions and mechanisms mainly stems from investigat
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>A prediction network drives semantic anticipation in atypical contexts.</title>
-      <link>https://doi.org/10.1093/cercor/bhag206</link>
-      <guid isPermaLink="false">doi:10.1093/cercor/bhag206</guid>
-      <description>Cerebral cortex (New York, N.Y. : 1991)
-
-Prediction can not only arise from stable regularities in the environment, but also be flexibly modulated to allow active prediction in atypical situations. Previous research has suggested that such predictions recruit an active prediction network (APN) incorporating both semantic and domain-general control regions. However, it remains unclear whether this increased activity reflects a genuine predictive process or is instead consequence-namely, altered processing of the predicted target word. In this fMRI study, participants (n = 25) read sentences alternating with an atypical yet predictable pattern, allowing target prediction in half of the trials. Critically, to disentangle predictive from post-stimulus mechanisms, we masked the target word in a subset of sentences. APN was recruited to a comparable extent regardless of the presence or masking of the predictable target word, confirming its predictive nature. Prediction was associated with a corresponding decrease in response in semantic representational regions consistent with more efficient processing of the target. Moreover, multivariate pattern analysis suggests that APN may accomplish prediction through the flexible representations of the semantic content of incoming stimuli. Overall, results show that APN supports the prediction of upcoming events in unusual contexts that underlie our ability to flexibly adapt to novel circumstances.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
     </item>
     <item>
       <title>Neural adaptation to cross-linguistic syntax in Chinese-Japanese bilingual sentence production.</title>
@@ -359,6 +418,16 @@ Humans communicate their thoughts through sequences of motor actions. Yet, the n
       <category>语言与脑</category>
     </item>
     <item>
+      <title>Enhancing subcortical and hippocampal subfield segmentation with a 3D hybrid CNN-Mamba architecture</title>
+      <link>https://europepmc.org/article/PMC/PMC13850638</link>
+      <guid isPermaLink="false">PMC:PMC13850638</guid>
+      <description>Neuroimage. Reports
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
       <title>Conversational AI and Psychosis: A Proposed Neurocognitive Framework Involving Anthropomorphism, Predictive Coding, and Delusional Reinforcement</title>
       <link>https://europepmc.org/article/PMC/PMC13826953</link>
       <guid isPermaLink="false">PMC:PMC13826953</guid>
@@ -461,78 +530,6 @@ Understanding language involves predicting upcoming words and updating expectati
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Two pathways link lip movements to lexical semantic representations: envelope tracking and viseme-based prediction refinement</title>
-      <link>https://doi.org/10.64898/2026.11.29.769986</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.29.769986</guid>
-      <description>[预印本] bioRxiv
-
-Seeing a talker’s mouth strengthens neural tracking of the speech envelope and enhances the representation of articulatory features. How these sensory and phonetic benefits extend to the representation of word meaning in context, however, has not been established. We tested two pathways linking lip movements to lexical representations during continuous speech. One draws on the timing of mouth movements to track the target voice. The other draws on the shape of the mouth at speech onset to refine predictions about upcoming words. We analyzed magnetoencephalography from 29 listeners who heard Mandarin stories with or without a view of the target talker’s mouth, alone or with a competing voice. Both pathways were tested against a common measure of lexical-semantic representation, the decodability of contextual word embeddings. In the envelope-tracking pathway, early decoding of the target speech envelope linked lip-contour decoding to word-embedding decoding in both audiovisual conditions. To test the prediction-refinement pathway, we developed viseme-based surprisal reduction (VBSR), which quantifies the gain in the target character’s log probability when contextual predictions are weighted by compatibility with its initial articulation. In single-speaker audiovisual speech, VBSR decoding linked articulatory-feature decoding to word-embedding decoding, even when the articulatory decoder used first phonemes alone. Seeing the talker also advanced the latency of VBSR decoding by 39.5 ms in single-speaker speech. Together, these findings support a dual-pathway account in which tracking the target voice and narrowing contextually predicted candidates both link visible articulation to lexical representations.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Differences attributed to bilingualism track population background, not bilingual status</title>
-      <link>https://doi.org/10.64898/2026.11.29.769163</link>
-      <guid isPermaLink="false">doi:10.64898/2026.11.29.769163</guid>
-      <description>[预印本] bioRxiv
-
-Whether bilingualism reshapes the brain has been debated for over a decade, with studies reporting structural increases, decreases, and null effects. This inconsistency is often attributed to sample and method heterogeneity. We argue it is substantive: an effect is attributable to bilingualism only if it replicates across independent bilingual populations. We scanned English and Mandarin monolinguals and Mandarin–English and Spanish–English bilinguals (N = 115) with anatomical, resting-state, and diffusion-weighted MRI, and examined gray and white matter volume, cortical thickness, white matter integrity and resting-state connectivity. Across univariate contrasts, single-subject pattern analysis, and continuous models of language experience, with Bayesian evidence for the non-replication, no signature of bilingualism generalized across populations. Differences between bilinguals and monolinguals tracked the groups compared, not bilingual status. Bilingualism per se produces no consistent neuroanatomical signature, what has been attributed to it belongs to the languages and populations from which samples are drawn.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Where Does Language Start and Vision End? Rethinking the Role of Visual Cortex in Sign Language</title>
-      <link>https://doi.org/10.31234/osf.io/x6gd7_v2</link>
-      <guid isPermaLink="false">doi:10.31234/osf.io/x6gd7_v2</guid>
-      <description>[预印本] PsyArXiv
-
-Despite their striking differences in sensory modality, signed and spoken languages recruit largely the same frontotemporal language network. Sign language, however, additionally engages occipito-temporal regions, whose contribution is generally interpreted in terms of perceptual processing. In this opinion paper, I explore the possibility that sign-language experience progressively integrates higher-order visual regions into the language network and potentially reshapes the information they represent. While most studies show that sign-language experience alters the activity of visual regions and their interactions with the language network, emerging evidence suggests that these regions may also become sensitive to linguistic distinctions beyond the visual properties of signs. A particularly intriguing aspect of sign language is that linguistic information is conveyed through biologically relevant visual categories—faces, hands, bodies, and their movements—for which specialized processing systems already exist. I propose that sign-language experience may build upon this pre-existing functional organization, progressively tuning visual regions to linguistically relevant distinctions. I discuss alternative interpretations of the available evidence and outline open questions concerning the organization, mechanisms, and causal contribution of language-related processing within visual cortex. More broadly, sign language offers a particularly informative model for investigating how linguistic experience shapes visual representations and how existing perceptual architecture constrains this plasticity.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Where Does Language Start and Vision End? Rethinking the Role of Visual Cortex in Sign Language</title>
-      <link>https://doi.org/10.31234/osf.io/x6gd7</link>
-      <guid isPermaLink="false">doi:10.31234/osf.io/x6gd7</guid>
-      <description>[预印本] PsyArXiv
-
-Despite their striking differences in sensory modality, signed and spoken languages recruit largely the same frontotemporal language network. Sign language, however, additionally engages occipito-temporal regions, whose contribution is generally interpreted in terms of perceptual processing. In this opinion paper, I explore the possibility that sign-language experience progressively integrates higher-order visual regions into the language network and potentially reshapes the information they represent. While most studies show that sign-language experience alters the activity of visual regions and their interactions with the language network, emerging evidence suggests that these regions may also become sensitive to linguistic distinctions beyond the visual properties of signs. A particularly intriguing aspect of sign language is that linguistic information is conveyed through biologically relevant visual categories—faces, hands, bodies, and their movements—for which specialized processing systems already exist. I propose that sign-language experience may build upon this pre-existing functional organization, progressively tuning visual regions to linguistically relevant distinctions. I discuss alternative interpretations of the available evidence and outline open questions concerning the organization, mechanisms, and causal contribution of language-related processing within visual cortex. More broadly, sign language offers a particularly informative model for investigating how linguistic experience shapes visual representations and how existing perceptual architecture constrains this plasticity.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Evoked Electroencephalographic Responses to Naturalistic Speech: A Review of Analytic Methods, Current Insights, and Future Directions.</title>
-      <link>https://doi.org/10.1162/jocn.a.2718</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2718</guid>
-      <description>Journal of cognitive neuroscience
-
-The use of natural and naturalistic speech, including continuous narratives, is increasingly popular among researchers who use EEG to study speech and language processing. Despite bridging the gap between laboratory studies and real-life situations, its continuous, multidimensional, and overlapping nature poses several difficulties to the classic ERP analysis. This review provides a conceptual overview of more recent analytic methods developed to overcome those challenges. Subsequently, we summarize critical insights from these lines of research, extending from relationships between EEG and single-stimulus features to interdependencies among variables. These findings are also compared with those from the classic ERP literature. Finally, we discuss some unanswered questions rooted in the larger language and speech science literature, calling for tighter integration with existing theories of representation and processing. Collectively, the naturalistic paradigm offers a promising framework to generate and test hypotheses in cognitive neuroscience of language and speech.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Shared Time: Energetic Constraint and Evolution of the Human Brain.</title>
-      <link>https://doi.org/10.1111/nyas.70466</link>
-      <guid isPermaLink="false">doi:10.1111/nyas.70466</guid>
-      <description>Annals of the New York Academy of Sciences
-
-Modern human cognition is distinguished not only by representational richness but by the capacity to align internal predictive models across individuals over extended timescales-termed "shared time". We propose that this capacity is constrained by the developmental feasibility of reliably constructing and sustaining a metabolically demanding association cortex. Much hominin encephalization and many human-specific developmental innovations preceded the Late Pleistocene, although modern cortical organization continued to evolve thereafter. We propose that subsequent climatic and demographic instability increased selection for developmental energetic robustness in small, structured populations. The fixed modern human substitution ADSL A429V provides a candidate test case for metabolic adaptation favoring developmental reliability rather than maximal anabolic throughput, within a broader landscape of temporally layered cortical and metabolic evolution. An expanded association cortex also requires continuous matching of ATP production to neuronal demand. Conserved IP3 receptor-mediated endoplasmic reticulum-mitochondrial Ca2 + transfer provides a physiological mechanism for this dynamic coupling. Once reliably constructed and sustained, association networks support temporally extended cognition and interpersonal coordination through rhythm, gaze, theory of mind, and language. This developmental-feasibility framework integrates paleoclimate, evolutionary genetics, developmental neurobiology, and cellular energetics while generating testable predictions for human cognitive evolution and association-network vulnerability in autism spectrum disorder.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Effects of Bimodal Divided Attention on Cortical Representations of Linguistic Context During Continuous Speech Perception in Noise.</title>
-      <link>https://doi.org/10.1111/ejn.70764</link>
-      <guid isPermaLink="false">doi:10.1111/ejn.70764</guid>
-      <description>The European journal of neuroscience
-
-Speech perception often takes place in environments with competing sensory inputs, both within the auditory modality and across modalities, for example, following a conversation in a noisy cafe while simultaneously reading a menu. This study examined the extent to which dividing attention between auditory and visual modalities (bimodal divided attention) influences linguistic context processing across hierarchical levels during continuous speech perception in noise. Electroencephalographic (EEG) responses were recorded while participants listened to audiobook stories in multitalker babble as a secondary task, concurrently performing a demanding primary visual task that imposed either low or high cognitive load. Behaviorally, speech comprehension accuracy was significantly lower under high-load than low-load dual-task conditions. Multivariate temporal response function (mTRF) encoding models were used to predict EEG responses from information-theoretic measures (entropy and surprisal) indexing linguistic context at the sublexical, word-form, and sentence levels. Significant neutral tracking was observed at all three linguistic levels. Critically, neutral tracking of sentence-level linguistic representations was significantly reduced under high compared to low load, with effects emerging between 160 and 350 ms. In contrast, neutral tracking of sublexical- and word-form-level representations remained largely unaffected by dual-task load. mTRF analyses further revealed that neutral tracking of acoustic features was not significantly modulated by dual-task load. These findings indicate that bimodal divided attention selectively disrupts cortical representations of sentence-level linguistic context, while largely preserving lower-level linguistic and acoustic processing. Such disruptions to higher-level linguistic processing may contribute to reduced speech comprehension during multitasking in noisy environments.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
     </item>
   </channel>
 </rss>
