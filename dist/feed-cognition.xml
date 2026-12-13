@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:09:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:38:18 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Spatial similarity between spontaneous fluctuations and threat-related neural signatures in the amygdala.</title>
+      <link>https://doi.org/10.1007/s00429-026-03251-0</link>
+      <guid isPermaLink="false">doi:10.1007/s00429-026-03251-0</guid>
+      <description>Brain structure &amp; function
+
+The brain remains intrinsically active in the absence of external demands, yet whether this activity contains spatial patterns resembling those evoked by evolutionarily relevant emotional stimuli is unclear. Here, we tested whether neural patterns evoked by threat-related face matching are spontaneously embedded within frame-by-frame resting-state activity. Using functional MRI data from 100 healthy adults (56 females) from the Human Connectome Project, we examined multivoxel pattern similarity between activity elicited by a face-matching condition (faces with angry or fearful expressions) and a shape-matching control task, and frame-by-frame resting-state patterns within the amygdala and hippocampus. Resting-state patterns in the right amygdala showed greater similarity to face-matching patterns than to shape-matching patterns, an effect that was also observed in a large validation sample (N = 377). At the whole-brain level, face-preferring and shape-preferring regions each exhibited higher resting-state similarity with their respective task-evoked patterns, confirming content-specific spatial correspondence. In the right amygdala, face-specific resting-state similarity showed a preliminary association with individual differences in emotion recognition performance. These findings demonstrate a spatial correspondence between resting-state activity and face-matching patterns within the right amygdala, supporting the view that resting-state activity maintains a spatial scaffold of task-evoked patterns, which may support the ongoing processing of behaviorally relevant information. Since the amygdala represents a core node of the neurocircuitry implicated in anxiety disorders and post-traumatic stress disorder, the persistence of threat-related spatial patterns during rest may serve as a candidate process for future investigation into understanding how maladaptive fear representations become entrenched in psychiatric conditions.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>How does the brain reshape the neural space to find a target?</title>
       <link>https://doi.org/10.1371/journal.pbio.3004122</link>
@@ -15,16 +26,6 @@
       <description>PLoS biology
 
 Finding a target in a complex scene may involve more than increasing the activity of certain neurons. A new study in PLOS Biology reveals how the human brain dynamically reshapes the geometry of neural population representations during visual search.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Dissociable spectral components of episodic memory.</title>
-      <link>https://doi.org/10.1016/j.tics.2026.11.002</link>
-      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.002</guid>
-      <description>Trends in cognitive sciences
-
-Spectral analyses of electroencephalogram recordings have revealed frequency-specific power modulations that predict successful episodic memory performance. We suggest that this literature indicates a spectral T+A-G+ signature of mnemonic success, characterized by increased low-theta (3-5 Hz), decreased alpha (8-12 Hz), and increased gamma (above 30 Hz) activity, which signal successful encoding and retrieval across a broad range of memory tasks. We propose a component theory of T+A-G+ in which low-theta and theta-coupled gamma support item-context binding, broadband gamma reflects effortful neural processing, and alpha suppression marks the engagement of a task-general effector mechanism. Although no single component is unique to episodic memory, their joint occurrence may be more selective for memory processes than any one component alone.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
@@ -80,6 +81,16 @@ The subthalamic nucleus (STN) plays a critical role in response selection during
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline</title>
+      <link>https://europepmc.org/article/PMC/PMC13860376</link>
+      <guid isPermaLink="false">PMC:PMC13860376</guid>
+      <description>Science advances
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
     </item>
     <item>
       <title>A microcircuit model for initiation and reward-dependent termination of hippocampal replay</title>
@@ -521,16 +532,6 @@ The accurate assessment of consciousness in non-communicative patients remains a
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Rhythmic brain-behavior coupling in the visuo-motor system: theta-band coherence links saccades and oculomotor brain regions.</title>
-      <link>https://doi.org/10.1038/s42003-026-11340-3</link>
-      <guid isPermaLink="false">doi:10.1038/s42003-026-11340-3</guid>
-      <description>Communications biology
-
-To ensure stable visual perception, the brain requires sensorimotor integration. A proposed top-down predictive model for this integration is the internal forward model, previously suggested to operate rhythmically in the theta frequency band. This study examined how rhythmic brain activity coordinates with eye movements during smooth pursuit. We recorded magnetoencephalography and eye movement data from 22 participants performing a continuous smooth pursuit task. Saccades showed a preferred intersaccadic interval of 150-300 ms, corresponding to the theta band. Coherence analyses revealed significant coupling between eye-movement related measures and cortical activity in key oculomotor regions. Lateralization varied by eye movement direction. The networks identified by our coherence analysis correspond to those reported in fMRI studies. Our findings show delta-band stimulus-driven cortical activity in sensorimotor areas and saccade-related theta coherence between eye velocity and activity in V5 or parietal areas. Eye velocity showed alpha-band coherence with brain activity in visual areas, potentially optimizing neural excitability and perception. Together, these results indicate a rhythmic top-down regulation of saccades during pursuit, linked to theta activity in posterior oculomotor hubs.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
     </item>
   </channel>
 </rss>

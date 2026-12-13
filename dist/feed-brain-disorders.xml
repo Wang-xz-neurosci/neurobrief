@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:09:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:38:18 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -119,6 +119,17 @@ Background A substantial number of individuals with depression have evidence of 
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Disrupted individualized structural covariance network architecture in medication-naïve and medicated major depressive disorder.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122389</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122389</guid>
+      <description>NeuroImage
+
+Major depressive disorder (MDD) is associated with widespread brain structural abnormalities. Delineating the coordinated brain structural changes may shed new light on the neuropathology of MDD and inform biomarkers for precision diagnosis. In this study, we used a single-subject structural covariance network (SCN) to investigate abnormal brain topological architecture in a large-sample of medication and medication-naïve MDD patients. Both MDD groups exhibited disrupted global network topology including small-worldness, shortest path length and clustering coefficients compared with healthy controls (HCs), indicating impaired balance between network integration and segregation. For network nodal properties, the most pronounced effect emerged in emotion regulation network and thalamus. Specifically, the inferior temporal gyrus, amygdala and left thalamus showed altered nodal network parameters only in mediation-naïve MDD, with thalamic alterations additionally correlating with depressive symptom severity. Furthermore, both MDD groups exhibited structural alterations in the inferior frontal gyrus, lateral orbitofrontal gyrus (OrG) and posterior superior temporal sulcus, regions involved in social processing and affective-cognitive control, suggesting that these differences may reflect illness-related rather than medication-related features. In contrast, medication-related alterations were primarily localized to the anterior cingulate gyrus, bilateral medial OrG, and middle frontal gyrus, regions embedded within fronto-limbic regulatory circuits. Taken together, our results indicate that MDD patients showed disrupted personalized structural network topological architecture and that medication may contribute to additional network reorganization. These findings highlight the utility of individualized SCNs for distinguishing illness-related from medication-related patterns and may help guide future longitudinal studies and contribute to more individualized diagnostic and treatment strategies.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>Perineuronal net alterations in psychiatric disorders and in response to psychotropic medication.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107141</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107141</guid>
@@ -169,17 +180,6 @@ Concussion causes a cascade of potentially damaging neural effects. Biomarkers o
       <description>NeuroImage
 
 Individuals with autism spectrum disorder (ASD) showed impairments in both structural and functional connectivity (FC); however, whether morphological-functional coupling (MFC) is disrupted in ASD and the mechanisms underlying such disruption, remains unclear. T1-weighted and resting-state fMRI data from 84 high-functioning ASD (HF-ASD) individuals and 129 typically developing controls (TDCs) were obtained from the Autism Brain Imaging Data Exchange (ABIDE) I. Morphological structural covariance (SC) and FC were calculated to derive individual MFC profiles. Group differences in MFC were assessed using two-sample t-tests. Correlation analyses were used to assess associations between MFC and clinical symptoms as well as neurotransmitter distributions. Compared to TDCs, HF-ASD individuals exhibited reduced MFC in the frontoparietal cortex, lingual gyrus, middle temporal gyrus, fusiform gyrus, and amygdala. Notably, reduced MFC in the left inferior parietal lobe was significantly negatively correlated with impaired communication performance. Moreover, group-level MFC differences showed significant negative spatial associations with serotonin receptor distributions (5-HT1A, 5-HT1B, and 5-HT2A). These receptor maps also exhibited significant modulation on the relationship between SC and FC alterations in HF-ASD. Collectively, our findings link morphological-functional decoupling in HF-ASD to communication difficulties and the spatial distribution of serotonin receptors, providing a basis for further investigation of their potential neurochemical relevance.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Disrupted individualized structural covariance network architecture in medication-naïve and medicated major depressive disorder.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122389</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122389</guid>
-      <description>NeuroImage
-
-Major depressive disorder (MDD) is associated with widespread brain structural abnormalities. Delineating the coordinated brain structural changes may shed new light on the neuropathology of MDD and inform biomarkers for precision diagnosis. In this study, we used a single-subject structural covariance network (SCN) to investigate abnormal brain topological architecture in a large-sample of medication and medication-naïve MDD patients. Both MDD groups exhibited disrupted global network topology including small-worldness, shortest path length and clustering coefficients compared with healthy controls (HCs), indicating impaired balance between network integration and segregation. For network nodal properties, the most pronounced effect emerged in emotion regulation network and thalamus. Specifically, the inferior temporal gyrus, amygdala and left thalamus showed altered nodal network parameters only in mediation-naïve MDD, with thalamic alterations additionally correlating with depressive symptom severity. Furthermore, both MDD groups exhibited structural alterations in the inferior frontal gyrus, lateral orbitofrontal gyrus (OrG) and posterior superior temporal sulcus, regions involved in social processing and affective-cognitive control, suggesting that these differences may reflect illness-related rather than medication-related features. In contrast, medication-related alterations were primarily localized to the anterior cingulate gyrus, bilateral medial OrG, and middle frontal gyrus, regions embedded within fronto-limbic regulatory circuits. Taken together, our results indicate that MDD patients showed disrupted personalized structural network topological architecture and that medication may contribute to additional network reorganization. These findings highlight the utility of individualized SCNs for distinguishing illness-related from medication-related patterns and may help guide future longitudinal studies and contribute to more individualized diagnostic and treatment strategies.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
       <category>脑疾病机理</category>

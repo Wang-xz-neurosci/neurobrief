@@ -5,9 +5,49 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:09:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:38:18 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Evolution of Age-Related Brain Iron Accumulation: Exploring a Potential Factor in Human-Specific Vulnerability in Neurodegeneration</title>
+      <link>https://doi.org/10.64898/2026.12.11.772613</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.11.772613</guid>
+      <description>[预印本] bioRxiv
+
+No other species, including non-human great apes, suffers from neurodegeneration and related cognitive decline to the extent seen in humans. There is increasing evidence that this is not solely due to our longer lifespan but that additional factors render the human brain more vulnerable to degeneration. A major risk factor for human neurodegenerative diseases including most prevalent Alzheimer's and Parkinson's diseases is "brain rusting" - the age-related accumulation of iron promoting oxidative stress. Subcortical regions accumulate disproportionately high levels of iron in humans, making them particularly vulnerable. It has not previously been studied whether increased subcortical iron accumulation is a feature of the large, metabolically active human brain or is shared with other hominids. To answer this question, we compared the regional patterns and lifespan dynamics of subcortical iron accumulation in humans and chimpanzees combining ultra-high-field quantitative MRI with X-ray fluorescence microscopy in ethically sourced post mortem chimpanzee brains. We observed human-like inter-regional distribution of subcortical iron in our closest living relatives, differing from more distantly related primates. However, iron accumulation rates differed significantly between humans and chimpanzees: in humans, iron levels increased more rapidly with age, resulting in higher concentrations earlier in adulthood. Sex-specific analysis revealed a strong difference between species: female chimpanzees showed higher iron levels than males, a difference not detected in humans. These findings suggest that accelerated subcortical iron accumulation may be an evolutionarily recent feature of human brain aging and that the human brain may experience greater lifetime exposure to iron-mediated oxidative stress, potentially increasing its vulnerability to neurodegeneration.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study</title>
+      <link>https://doi.org/10.64898/2026.12.09.772585</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.09.772585</guid>
+      <description>[预印本] bioRxiv
+
+Alzheimer's disease, Frontotemporal dementia, Multiple Sclerosis and Parkinson's disease have distinct patterns of neuronal loss, but all four affect deep grey matter structures. Most studies have examined these diseases separately, so it remains unclear whether they share patterns of deep grey matter involvement or affect these regions differently. Deep grey matter structures were segmented using a multi-atlas pipeline in 3,351 participants (aged 19 to 100 years) from seven cohorts, spanning mild cognitive impairment and Alzheimer's disease, three variants of frontotemporal dementia, clinically isolated syndrome and two forms of multiple sclerosis and two stages of Parkinson's disease, alongside healthy controls. Normative modelling was applied to volumetric and shape measurements of twenty-one bilateral deep grey matter nuclei to reveal shared and disease-specific involvement. Age, sex, intracranial volume and site-adjusted normative models were built from 2,619 healthy controls, providing deviation scores for volume and six shape features. Group-level deviations, extreme individual deviation counts, divergence age, shape-volume divergence concordance, hemispheric laterality and neuropsychological associations were compared across disease subgroups, and cross-disease similarities were assessed using hierarchical clustering. Normative modelling identified more abnormal regions than case-control comparisons in early disease. Deep grey matter was abnormal in all four diseases, with a shared set of nuclei (hippocampus, claustrum, mediodorsal nucleus and pulvinar) affected across Alzheimer's disease, Frontotemporal dementia and Multiple Sclerosis to differing extents. The wider pattern differed by network. Limbic nuclei (hippocampus, amygdala and accumbens) and the claustrum were most affected in Alzheimer's disease and Frontotemporal dementia, whereas in Multiple sclerosis the thalamic and sensory relay nuclei (pulvinar and lateral geniculate) predominated, sparing limbic and basal nuclei. Parkinson's disease showed the smallest abnormalities, with relative hypertrophy in some nuclei and focal changes in the lateral geniculate nucleus, amygdala and caudate. Divergence occurred earliest in the hippocampus and amygdala in Alzheimer's disease (57.0 and 57.4 years) and the claustrum and mediodorsal nucleus in behavioural variant frontotemporal dementia (46.0 and 46.1 years). Shape features identified abnormalities not detected by volume alone in the lateral geniculate nucleus in early mild cognitive impairment, the amygdala in prodromal Parkinson's disease and the ventral lateral anterior nucleus in relapsing-remitting multiple sclerosis. Deep grey matter involvement was shared across diseases, with thalamic nuclei forming one component of a disease-specific pattern. Volume captured most of the changes, while shape revealed a few additional abnormalities. Normative modelling also showed differences between individual patients that were less apparent in group-level analyses.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Case Report: Simultaneous four-lead deep brain stimulation of the subcallosal cingulate and the nucleus accumbens/anterior limb of the internal capsule in treatment-resistant depression</title>
+      <link>https://europepmc.org/article/PMC/PMC13856778</link>
+      <guid isPermaLink="false">PMC:PMC13856778</guid>
+      <description>Frontiers in psychiatry
+
+来源未提供摘要。</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>AI-empowered high-resolution musculoskeletal imaging and motion rehabilitation: a new paradigm for precise monitoring and personalized intervention in knee osteoarthritis—from joint microstructure remodeling to intelligent exercise prescription</title>
+      <link>https://europepmc.org/article/PMC/PMC13856724</link>
+      <guid isPermaLink="false">PMC:PMC13856724</guid>
+      <description>Frontiers in bioengineering and biotechnology
+
+来源未提供摘要。</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Shared normative brain morphometry across the psychosis spectrum and unaffected first-degree relatives</title>
       <link>https://doi.org/10.64898/2026.12.10.26370036</link>
@@ -15,6 +55,16 @@
       <description>[预印本] medRxiv
 
 Background: and Hypothesis Schizophrenia (SCZ), schizoaffective disorder (SAD) and bipolar disorder (BD) have substantially overlapping genetic architecture and neurobiological substrates, yet their structural overlap has not been mapped on a common scale. Brain abnormalities have been found in relatives as well, although the extent and overlap across relative groups have seldom been investigated within a psychosis-spectrum scaffolding. Study Design SCZ, SAD, BD, and their relatives were charted using the population modeling framework on cortical thickness (CT), gray matter volume (GMV), surface area (SA) and subcortical gray matter volume in 1,561 individuals across 14 sites to investigate shared brain morphometry across clinical individuals and unaffected relatives. Study Results Each disorder showed lower centile scores than controls, with the largest differences in SCZ and more moderate decreases in SAD and BD. The three maps were positively correlated, and this result held against spatial autocorrelation models (spin test). Brain patterns were not modulated by interactions between diagnosis and sex/age in either case-control or cross-diagnostic analyses. When comparing clinical individuals vs their unaffected relatives, SA and GMV showed the strongest similarity between the two groups, with relatives expressing between 30% and 70% of the patient-level deviation from controls in each region. Moreover, relatives of one disorder resembled the clinical maps of the other two disorder groups, indicating common structural differences in relatives as well. Conclusions This evidence shows a brain morphometric pattern spanning from the psychosis spectrum to their unaffected relatives, and highlights the value of population modeling for studying shared neurobiology across diagnoses.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Investigating the association of physical activity and muscular fitness with structural brain changes and cognitive performance.</title>
+      <link>https://doi.org/10.1186/s42466-026-00561-w</link>
+      <guid isPermaLink="false">doi:10.1186/s42466-026-00561-w</guid>
+      <description>Neurological research and practice
+
+Physical activity (PA) is a modifiable factor linked to cognitive decline, but its relationship with structural brain changes remains inconsistent. We studied associations of self-reported PA and handgrip strength with brain structure and cognition. We examined middle-aged to elderly participants from the population-based Hamburg City Health Study, who underwent brain MRI and cognitive testing. PA was assessed via questionnaires (overall PA, sport participation, strength training frequency), and handgrip strength indexed muscular fitness. MRI markers included among others peak width of skeletonized mean diffusivity (PSMD), cortical thickness, and structural connectivity metrics. Cognition was assessed with CERAD-Plus subtests. Associations were examined using multivariable linear regression and mediation analysis. Among 2,618 participants (mean age 64 ± 8.3 years; 44% female), higher handgrip strength was associated with lower PSMD (β = -0.117, 95% CI [-0.194, -0.041]), greater cortical thickness (β = 0.100, 95% CI [0.019, 0.181]), and faster processing speed (β = -0.155, 95% CI [-0.234, -0.076]). Self-reported PA showed no associations with brain structure. Sport participation was associated with faster processing speed (β = -0.059, 95% CI [-0.105, -0.014]), better executive function (β = -0.045, 95% CI [-0.088, -0.002]), and better verbal memory (β = 0.052, 95% CI [0.007, 0.097]). PSMD partially mediated the association between handgrip strength and processing speed (ab = -0.008, 95% CI [-0.019, -0.001]). Handgrip strength, unlike self-reported PA, was associated with brain structure and cognitive performance, highlighting the importance of PA assessment modality in brain health research. Mediation of associations between handgrip strength and cognition by PSMD suggests white matter microstructural injury as one pathway linking neuromuscular and cognitive function. ClinicalTrials.gov number, NCT03934957.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -127,7 +177,7 @@ Cortical microstructure and functional connectivity provide complementary perspe
       <guid isPermaLink="false">doi:10.64898/2026.12.06.771389</guid>
       <description>[预印本] bioRxiv
 
-Alcohol use disorder (AUD) is a heterogeneous condition, with substantial variability in behavioural, clinical and physiological features. It remains unclear whether neuroanatomical heterogeneity in AUD reflects discrete subtypes or continuous variation. Here, we first identified neuroanatomical subtypes of reduced grey matter (GM) volume in AUD by performing dimensionality reduction and clustering; we then assessed whether patterns of reduced GM shared spatial relationships with maps of neurotransmitter density/availability and cognitive activation. We analysed structural T1 weighted magnetic resonance images of those with AUD (n=2037) and healthy controls (n=988) across 42 Enhancing NeuroImaging Genetics through Meta-Analysis Addiction Working Group consortium sites. Regional GM volume deviations (expressed as W-scores) in AUD were computed by linear mixed effects normative models fitted on HC, accounting for age, sex, estimated total intracranial volume, and FreeSurfer version as fixed effects, and site as a random intercept. Two neuroanatomical subtypes of AUD were identified using full empirical Bayes adjustment, 15-dimensional UMAP and K=2 K-means clustering. Subtype 1 (n=1071, 52.6%) showed relatively preserved regional volumes (mean regional W-score=0.02), and Subtype 2 (n=966, 47.4%) with widespread lower regional volumes (mean regional W-score=-0.65). However, global mean adjusted W-score alone nearly reproduced subtype assignments, while regional information provided minimal additional discrimination (Change in AUC=0.003, 95% CI=-0.002 to 0.009). The cortical PC1 loading pattern showed spatial associations with normative NMDA, CB1 and mGluR5 receptor maps (FDR-adjusted p=0.022-0.026), whereas no significant multivariate association was identified with cognitive maps. Our findings suggest AUD neuroanatomical heterogeneity was organised predominantly along a continuum rather than into discrete subtypes.</description>
+Alcohol use disorder (AUD) is a heterogeneous condition, with substantial variability in behavioural, clinical and physiological features. It remains unclear whether neuroanatomical heterogeneity in AUD reflects discrete subtypes or continuous variation. Here, we first identified neuroanatomical subtypes of reduced grey matter (GM) volume in AUD by performing dimensionality reduction and clustering; we then assessed whether patterns of reduced GM shared spatial relationships with maps of neurotransmitter density/availability and cognitive activation. We analysed structural T1 weighted magnetic resonance images of those with AUD (n=2037) and healthy controls (n=988) across 42 Enhancing NeuroImaging Genetics through Meta-Analysis Addiction Working Group consortium sites. Regional GM volume deviations (expressed as W-scores) in AUD were computed by linear mixed effects normative models fitted on HC, accounting for age, sex, estimated total intracranial volume, and FreeSurfer version as fixed effects, and site as a random intercept. Two neuroanatomical subtypes of AUD were identified using full empirical Bayes adjustment, 15-dimensional UMAP and K=2 K-means clustering. Subtype 1 (n=1071, 52.6%) showed relatively preserved regional volumes (mean regional W-score=0.02), and Subtype 2 (n=966, 47.4%) with widespread lower regional volumes (mean regional W-score=−0.65). However, global mean adjusted W-score alone nearly reproduced subtype assignments, while regional information provided minimal additional discrimination (ΔAUC=0.003, 95% CI=−0.002 to 0.009). The cortical PC1 loading pattern showed spatial associations with normative NMDA, CB1 and mGluR5 receptor maps (FDR-adjusted p=0.022–0.026), whereas no significant multivariate association was identified with cognitive maps. Our findings suggest AUD neuroanatomical heterogeneity was organised predominantly along a continuum rather than into discrete subtypes.</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -137,7 +187,7 @@ Alcohol use disorder (AUD) is a heterogeneous condition, with substantial variab
       <guid isPermaLink="false">doi:10.64898/2026.12.05.771636</guid>
       <description>[预印本] bioRxiv
 
-Diffusion-MRI is widely used to non-invasively quantify the microstructure of hippocampal tissue, although it is limited in its specificity. This includes an inability to separately quantify properties of axonal and dendritic neurites (e.g., volume fractions, morphometries). Increasing this specificity has important implications for the non-invasive monitoring of the hippocampus in health and disease. In the hippocampus, axons and dendrites exhibit distinct signatures of molecular diffusion, including differences in diffusivity relative to the curvature of the hippocampal surface and in the magnitude of diffusion kurtosis. Here, using multishell diffusion-MRI collected at clinically feasible acquisition parameters (b=0, 1500, 3000 s/mm2; 185 directions; 1.5mm; 22m 40s protocol, N=10 Human Connectome Project), we demonstrate that these diffusion signatures discriminate between high-depth and low-depth voxels in the hippocampus, as expected based on the spatial segregation of axons and dendrites across the hippocampal laminae (AUC: mean kurtosis = 0.80 +/- 0.02; surface-relative diffusivity = 0.69 +/- 0.04; their common spatial gradient = 0.79 +/- 0.02; spatial permutation p-values &lt; 0.05). Using these signatures, we develop a computational technique that can be applied to multishell diffusion-MRI data to identify axon-dense and dendrite-dense hippocampal voxels. Using this technique, we demonstrate that estimates of neurite microstructure in axon-dense and dendrite-dense regions show medium effect-size differences relative to the whole hippocampus (Cohen's d ranging from 0.39 to 0.64). We also validate this technique in a pediatric sample (aged 5-6 years, N=4), and demonstrate it is not explained by partial volume effects, despite being sensitive to the tissue type of neighbouring extra-hippocampal voxels. These results increase the biological specificity of diffusion-MRI, helping to advance it as a tool for non-invasive histology.</description>
+Diffusion-MRI is widely used to non-invasively quantify the microstructure of hippocampal tissue, although it is limited in its specificity. This includes an inability to separately quantify properties of axonal and dendritic neurites (e.g., volume fractions, morphometries). Increasing this specificity has important implications for the non-invasive monitoring of the hippocampus in health and disease. In the hippocampus, axons and dendrites exhibit distinct signatures of molecular diffusion, including differences in diffusivity relative to the curvature of the hippocampal surface and in the magnitude of diffusion kurtosis. Here, using multishell diffusion-MRI collected at clinically feasible acquisition parameters ( b = 0, 1500, 3000 s/mm 2 ; 185 directions; 1.5mm; 22m 40s protocol, N =10 Human Connectome Project), we demonstrate that these diffusion signatures discriminate between high-depth and low-depth voxels in the hippocampus, as expected based on the spatial segregation of axons and dendrites across the hippocampal laminae (AUC: mean kurtosis = 0.80 ± 0.02; surface-relative diffusivity = 0.69 ± 0.04; their common spatial gradient = 0.79 ± 0.02; spatial permutation p -values &lt; 0.05). Using these signatures, we develop a computational technique that can be applied to multishell diffusion-MRI data to identify axon-dense and dendrite-dense hippocampal voxels. Using this technique, we demonstrate that estimates of neurite microstructure in axon-dense and dendrite-dense regions show medium effect-size differences relative to the whole hippocampus (Cohen’s d ranging from 0.39 to 0.64). We also validate this technique in a pediatric sample (aged 5–6 years, N =4), and demonstrate it is not explained by partial volume effects, despite being sensitive to the tissue type of neighbouring extra-hippocampal voxels. These results increase the biological specificity of diffusion-MRI, helping to advance it as a tool for non-invasive histology.</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -220,6 +270,17 @@ Summary White matter (WM) mapping of the visual pathways has been described most
       <description>Molecular psychiatry
 
 Background A substantial number of individuals with depression have evidence of low-grade peripheral inflammation. A comprehensive understanding of how this inflammatory burden relates to in vivo brain structure and function is lacking. Methods Following PRISMA guidelines and a pre-registered protocol (PROSPERO: CRD420251180655), we systematically searched PubMed, EMBASE, and Web of Science to 30 July 2025 for studies examining associations between peripheral inflammatory markers (CRP, IL-6, TNF-α, IL-1β) and MRI-based brain measures in clinically diagnosed depression. Because of methodological heterogeneity, findings were synthesized qualitatively. Results Of 1911 identified records, 40 studies met the inclusion criteria. Across imaging modalities, higher peripheral inflammation was most consistently associated with three patterns: 1) lower white matter integrity in the corpus callosum and limbic tracts; 2) lower gray matter volume/thickness in prefrontal and hippocampal regions; and 3) reduced functional connectivity within cortico-striatal-limbic reward circuitry and between default mode and ventral attention networks. Inflammation-related alterations were also observed in sensorimotor and visual networks. While negative associations predominated, occasional positive findings (e.g., within-default-mode connectivity) were better explained by maladaptive hypersynchrony than compensation. Distinct inflammatory markers showed overlapping yet partially divergent imaging correlates, though marker-specific mechanisms remain speculative. Conclusions This systematic review synthesizes evidence linking peripheral inflammation to distributed multi-system brain alterations in depression, with consistent involvement of emotion-regulation, reward, and cognitive circuits. These findings provide a neurobiological framework for understanding inflammation-related pathophysiology and suggest potential avenues for biomarker-informed treatment stratification.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Disrupted individualized structural covariance network architecture in medication-naïve and medicated major depressive disorder.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122389</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122389</guid>
+      <description>NeuroImage
+
+Major depressive disorder (MDD) is associated with widespread brain structural abnormalities. Delineating the coordinated brain structural changes may shed new light on the neuropathology of MDD and inform biomarkers for precision diagnosis. In this study, we used a single-subject structural covariance network (SCN) to investigate abnormal brain topological architecture in a large-sample of medication and medication-naïve MDD patients. Both MDD groups exhibited disrupted global network topology including small-worldness, shortest path length and clustering coefficients compared with healthy controls (HCs), indicating impaired balance between network integration and segregation. For network nodal properties, the most pronounced effect emerged in emotion regulation network and thalamus. Specifically, the inferior temporal gyrus, amygdala and left thalamus showed altered nodal network parameters only in mediation-naïve MDD, with thalamic alterations additionally correlating with depressive symptom severity. Furthermore, both MDD groups exhibited structural alterations in the inferior frontal gyrus, lateral orbitofrontal gyrus (OrG) and posterior superior temporal sulcus, regions involved in social processing and affective-cognitive control, suggesting that these differences may reflect illness-related rather than medication-related features. In contrast, medication-related alterations were primarily localized to the anterior cingulate gyrus, bilateral medial OrG, and middle frontal gyrus, regions embedded within fronto-limbic regulatory circuits. Taken together, our results indicate that MDD patients showed disrupted personalized structural network topological architecture and that medication may contribute to additional network reorganization. These findings highlight the utility of individualized SCNs for distinguishing illness-related from medication-related patterns and may help guide future longitudinal studies and contribute to more individualized diagnostic and treatment strategies.</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
@@ -338,17 +399,6 @@ Individuals with autism spectrum disorder (ASD) showed impairments in both struc
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Disrupted individualized structural covariance network architecture in medication-naïve and medicated major depressive disorder.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122389</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122389</guid>
-      <description>NeuroImage
-
-Major depressive disorder (MDD) is associated with widespread brain structural abnormalities. Delineating the coordinated brain structural changes may shed new light on the neuropathology of MDD and inform biomarkers for precision diagnosis. In this study, we used a single-subject structural covariance network (SCN) to investigate abnormal brain topological architecture in a large-sample of medication and medication-naïve MDD patients. Both MDD groups exhibited disrupted global network topology including small-worldness, shortest path length and clustering coefficients compared with healthy controls (HCs), indicating impaired balance between network integration and segregation. For network nodal properties, the most pronounced effect emerged in emotion regulation network and thalamus. Specifically, the inferior temporal gyrus, amygdala and left thalamus showed altered nodal network parameters only in mediation-naïve MDD, with thalamic alterations additionally correlating with depressive symptom severity. Furthermore, both MDD groups exhibited structural alterations in the inferior frontal gyrus, lateral orbitofrontal gyrus (OrG) and posterior superior temporal sulcus, regions involved in social processing and affective-cognitive control, suggesting that these differences may reflect illness-related rather than medication-related features. In contrast, medication-related alterations were primarily localized to the anterior cingulate gyrus, bilateral medial OrG, and middle frontal gyrus, regions embedded within fronto-limbic regulatory circuits. Taken together, our results indicate that MDD patients showed disrupted personalized structural network topological architecture and that medication may contribute to additional network reorganization. These findings highlight the utility of individualized SCNs for distinguishing illness-related from medication-related patterns and may help guide future longitudinal studies and contribute to more individualized diagnostic and treatment strategies.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
       <title>Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions.</title>
       <link>https://doi.org/10.1016/j.biopsych.2026.11.014</link>
       <guid isPermaLink="false">doi:10.1016/j.biopsych.2026.11.014</guid>
@@ -370,6 +420,16 @@ Word learning difficulties in children with developmental language disorder (DLD
       <category>语言与脑</category>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Associations of Natural and Denture-Replaced Teeth with Diet, Brain MRI Measures, and Dementia in Older Japanese Adults: A Cross-Sectional Study.</title>
+      <link>https://doi.org/10.3390/nu18234107</link>
+      <guid isPermaLink="false">doi:10.3390/nu18234107</guid>
+      <description>Nutrients
+
+Background/Objectives: Tooth loss is associated with dementia and brain atrophy, but whether denture-replaced teeth show the same associations as natural teeth is unclear. Methods: In this cross-sectional study of Japanese adults aged ≥60 years, we examined denture use in relation to mild cognitive impairment (MCI) and dementia in 861 participants with ≤19 natural teeth (747 denture users). In 732 cognitively normal participants (717 in brain analyses), natural and total teeth were entered simultaneously to compare natural with denture-replaced teeth for 156 nutrients and 37 brain measures. Results: Denture use was not significantly associated with MCI (odds ratio 1.06, 95% CI 0.58-1.95) and was inversely associated with dementia (0.23, 0.10-0.53), mainly moderate to severe dementia (imprecise for mild dementia). After false discovery rate correction, only 4 of 156 nutrients remained associated with natural teeth and 6 with total teeth. Compared with a denture-replaced tooth, a natural tooth was associated with larger parahippocampal gyrus and smaller white matter hyperintensity volume (Bonferroni-corrected p = 0.011 and 0.016; about 0.1 SD per 10 teeth). These associations changed little after adjustment for measured diet but were attenuated and no longer significant after excluding edentulous participants or adjusting for occlusal support (imprecise estimates). For these volumes, denture-replaced and missing teeth did not differ significantly, but equivalence was not established. Conclusions: Natural and denture-replaced teeth differed in cross-sectional associations with brain structure. Measured diet explained little of this difference, but measurement error could hide a larger contribution; causal direction and denture function could not be assessed.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
     </item>
     <item>
       <title>Altered Frontal Theta Activities are Linked to Impaired Verbal Retrieval Function and White Matter Integrity in Chronic Traumatic Brain Injury.</title>
@@ -464,66 +524,6 @@ Depression is associated with structural and molecular changes in the neural sys
 Current knowledge of brain functions and mechanisms mainly stems from investigations in males, from cell lines to animal models to humans. However, there is strong evidence for sex differences in functional brain phenotypes due to molecular, cellular and structural differences. We provide an integrative account of sex differences in brain function and resulting behavioral phenotypes in four core domains that are essential for human existence and experience: cognition, emotion and stress, communication, and metabolism. Rather than favoring either sex, the evidence points to differences in how shared systems are used: cognitive sex differences are rarely global but concern strategies and circuit recruitment for navigation, memory, and decision-making. Emotional and stress circuits share a common architecture but differ in responsiveness and connectivity, in line with sex-biased vulnerability to affective disorders. Communication, from hearing to turn-taking, shows graded, context-dependent sex differences. Female and male bodies partition nutrients differently, and brain control of eating diverges, often subtly, at homeostatic, hedonic, and cognitive levels, presumably involving differences in neuroendocrine pathways. Many sex differences in brain function are dynamic, with estrogens acting as state-setting signals across the menstrual cycle. Brain function is moreover shaped not only by biological sex but also by sociocultural gender, resulting in a mosaic-like organization that suggests a non-dimorphic spectrum of brain phenotypes. Consequently, a comprehensive neuroscience framework needs to integrate both sex and gender as fundamental dimensions of brain function to arrive at new insights and to inform precision interventions to maintain and preserve brain health.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Neuroimmune signatures linking inflammatory proteomics to temporal cortical structure in mothers who perpetrated child maltreatment.</title>
-      <link>https://doi.org/10.1016/j.jad.2026.122822</link>
-      <guid isPermaLink="false">doi:10.1016/j.jad.2026.122822</guid>
-      <description>Journal of affective disorders
-
-Neurobiological mechanisms underlying child maltreatment perpetration remain poorly understood, and the role of immune dysregulation has rarely been examined. Here, we tested whether peripheral inflammatory signatures are linked to brain structural alterations in mothers who have perpetrated maltreatment, and whether such alterations mediate this link to perpetration. In this cross-sectional study integrating structural MRI and inflammatory proteomics, 16 mothers with histories of maltreatment perpetration and 145 control mothers underwent brain imaging, and a subgroup (n = 52; 11 maltreatment, 41 control) also completed plasma proteomic profiling using the Olink Target 96 Inflammation panel. Whole-brain voxel-based morphometry revealed significantly reduced gray matter volume (GMV) in the maltreatment group in the right middle/inferior temporal gyri, a region implicated in social cognition and contextual interpretation. This difference was maintained after adjustment for socioeconomic, clinical, and psychological covariates. Proteomic analysis identified 16 immune-related proteins differentially expressed between groups, of which ten were significantly associated with GMV in this temporal region. Lower GMV was associated with higher levels of two upregulated immune-related proteins (CCL20, IL-17C) and with lower levels of eight downregulated immune-related proteins (CXCL1, CXCL6, SIRT2, STAMBP, MCP-2, MCP-4, 4E-BP1, and TWEAK). Mediation analyses indicated that both protein sets were indirectly associated with perpetration through this regional GMV. These findings suggest that alterations across peripheral immune-related pathways are associated with structural variation in a temporal cortical region involved in social cognition in perpetrating mothers, and point to immune-brain associations as a potential biological correlate of caregiving difficulties.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Cumulative hippocampal network modulation and memory gains with accelerated, personalized theta‑burst stimulation in older adults.</title>
-      <link>https://doi.org/10.1007/s11357-026-02690-1</link>
-      <guid isPermaLink="false">doi:10.1007/s11357-026-02690-1</guid>
-      <description>GeroScience
-
-The hippocampus anchors distributed cortical networks that enable the formation and retrieval of episodic memories. Age-related disruption of these circuits contributes to cognitive decline and is associated with a heightened vulnerability to neurodegeneration. Here, we demonstrate that tractography-guided repetitive transcranial magnetic stimulation delivered in an accelerated, multi-session format produces cumulative modulation of hippocampal networks with additive benefits for associative memory in older adults. Using a randomized, crossover design, participants completed both a single-session and an accelerated intermittent theta-burst stimulation (iTBS) protocol delivered to individualized parietal targets defined by their structural connectivity with the hippocampus. Behaviorally, three iTBS sessions delivered within a single day yielded greater and more durable improvements in associative memory than a conventional single-session protocol. Multi-level functional MRI analyses characterized changes in hippocampal network connectivity that accompanied these behavioral effects. Accelerated iTBS progressively strengthened functional coupling between the parietal stimulation site and the hippocampus, with effects extending to medial temporal and midline cortical hubs implicated in memory. Network-level analyses further demonstrated selective enhancement of hippocampal integration within the medial temporal and posterior medial networks, with no effects in control networks. Greater increases in stimulation-site-hippocampus connectivity were associated with greater memory improvement at both assessments, and this association did not differ between protocols. Finally, between-participant differences in modeled electric field strength at the stimulation site were associated with the magnitude of memory improvement under both protocols, indicating that local stimulation intensity contributes to individual responsiveness; we did not detect evidence that field strength moderated the incremental benefit of repeated sessions, although the sample provides limited power for that test. These findings indicate that accelerated, individualized iTBS can modulate hippocampal network activity and associative memory in cognitively unimpaired older adults. They provide evidence for the modifiability of an aging-sensitive memory network; whether such effects are relevant to the prevention or treatment of neurodegenerative disease remains to be examined in biomarker-characterized and clinically defined populations.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Mismatch Between Atrophy and Hypometabolism in a Case of Posterior Cortical Atrophy as a Cause of Balint Syndrome</title>
-      <link>https://europepmc.org/article/PMC/PMC13832584</link>
-      <guid isPermaLink="false">PMC:PMC13832584</guid>
-      <description>Neuro-ophthalmology (Aeolus Press)
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>1,2,3-Triazole derivatives enable therapeutic and diagnostic strategies for neurodegenerative diseases</title>
-      <link>https://europepmc.org/article/PMC/PMC13831168</link>
-      <guid isPermaLink="false">PMC:PMC13831168</guid>
-      <description>Frontiers in pharmacology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Association between white-matter lesion volume and heart-rate variability: a comparison of T1w, T1w + T2w and T1w + FLAIR-based segmentations using FreeSurfer SAMSEG</title>
-      <link>https://europepmc.org/article/PMC/PMC13830874</link>
-      <guid isPermaLink="false">PMC:PMC13830874</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Network associations and candidate epicenter mapping of gray matter volume differences in type 2 diabetes mellitus</title>
-      <link>https://europepmc.org/article/PMC/PMC13830646</link>
-      <guid isPermaLink="false">PMC:PMC13830646</guid>
-      <description>Frontiers in medicine
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
   </channel>
