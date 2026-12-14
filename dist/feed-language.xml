@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:38:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:08:04 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>When “Normal” Is Too Low: Iatrogenic Cerebral Hypoperfusion, Delirium Misattribution, and Sedation-Masked Examination in Acute Ischemic Stroke With Chronic Uncontrolled Hypertension</title>
+      <link>https://europepmc.org/article/PMC/PMC13863311</link>
+      <guid isPermaLink="false">PMC:PMC13863311</guid>
+      <description>Cureus
+
+来源未提供摘要。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
     <item>
       <title>Editorial: Microglia and neuroinflammation: a journey through brain aging and neurodegeneration</title>
       <link>https://europepmc.org/article/PMC/PMC13856044</link>
@@ -87,6 +97,17 @@ Abstract Visual word recognition involves a hierarchy of processing stages, from
 Abstract To what extent is the same cognitive distinction represented similarly across people? We studied this question in 77 Chinese–English bilinguals naming pictures in either language. Using single-trial fMRI, we decoded language use from cortex-wide brain activity. Classifiers distinguished the languages within individuals (59.6% balanced accuracy, chance 50%) and transferred from one person to another (56.9%). We found that transfer between people was carried by a subset of cortical activity patterns corresponding to the main axes of variation in task activity. Removing these patterns nearly eliminated transfer of language decoding across people. Yet language decoding from individuals remained just as accurate as with the full cortical pattern. The remaining activity was stable across runs and identified individuals with 74% accuracy (chance 1.3%), compared with 28% using the full pattern. Age of English acquisition was associated with transfer along the shared axes, but not with the remaining activity.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Local and distributed information coding in the ventral stream.</title>
+      <link>https://doi.org/10.1162/imag.a.1488</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1488</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Neuroscience is replete with evidence that cognitive representations are distributed across many cortical regions. Yet, the scale and content of such distributed processing are unclear. Do findings of widespread information coding suggest a large-scale "forest" of regions interacting to represent information or instead imply a multitude of small-scale "trees," processing information as independent units? To investigate this distinction, we used visual and semantic representational analysis of fMRI data from 60 participants viewing everyday objects in multiple task contexts, and we examined the relationships between regions in terms of information coding. We demonstrate that coding of visual content in the occipital lobe is overwhelmingly modular, such that different occipital structures show limited coordination and tend to encode information redundantly. By contrast, the coding of semantic content in the inferior temporal lobe involves a high degree of coordination between regions, which optimize their coding to collectively represent a large semantic space with minimal redundancy between regions. No other brain area-neither the parietal nor prefrontal cortices-shows the preference for large-scale coding seen in the inferior temporal lobe. Taken together, these results outline a framework of how the ventral stream transitions from small-scale to large-scale coding as information progresses from visual to semantic representations.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
     </item>
     <item>
       <title>What does it mean to understand language?</title>
@@ -181,7 +202,7 @@ Visual metaphors require viewers to access visual features, integrate conflictin
       <category>语言与脑</category>
     </item>
     <item>
-      <title>Mapping the Gut-Liver-Brain Axis in Alcohol Misuse.</title>
+      <title>Mapping the gut-liver-brain axis in alcohol misuse.</title>
       <link>https://doi.org/10.1016/j.alcohol.2026.107513</link>
       <guid isPermaLink="false">doi:10.1016/j.alcohol.2026.107513</guid>
       <description>Alcohol (Fayetteville, N.Y.)
@@ -505,26 +526,6 @@ We sample visual scenes with short gaze fixations separated by saccades. While l
       <description>Neuropsychology, development, and cognition. Section B, Aging, neuropsychology and cognition
 
 Prediction theories propose that readers generate expectations about upcoming words, potentially extending to their visual form. The sensory hypothesis suggests that such predictions should modulate early event-related potential (ERP) components, including the P130 and N170. However, little is known about how aging affects predictive processing during the earliest stages of visual word recognition. We analyzed EEG data from younger and older adults completing a picture-word matching task focusing on the P130 and the N170 amplitudes. In Lexical-Predictive trials, a picture predicted a specific upcoming word (e.g. a picture of an apple followed by apple or banana ), whereas in Category-Predictive trials, a picture constrained only the semantic category of the upcoming word (e.g. a food/drink cue followed by apple or lion ). P130 amplitudes were sensitive to both predictiveness and congruency, and the effect of predictiveness differed by age group; however, there was no reliable age difference in congruency effects. In contrast, the N170 showed a significant Congruency × Age Group interaction: younger adults exhibited a reliable congruency effect, whereas older adults did not, although the younger-adult effect was opposite the hypothesized direction. Importantly, neither component showed a Predictiveness × Congruency × Age Group interaction. Therefore, contextual information influenced neural responses within the first 200 ms of visual word processing, but age-related differences did not depend on whether context predicted a specific word or broader semantic category. Overall, the findings provide limited support for the form-specific predictions of a strong sensory hypothesis.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Functional connectivity during reading comprehension correlates of reading fluency in children with self-limited epilepsy with centrotemporal spikes.</title>
-      <link>https://doi.org/10.1016/j.yebeh.2026.111390</link>
-      <guid isPermaLink="false">doi:10.1016/j.yebeh.2026.111390</guid>
-      <description>Epilepsy &amp; behavior : E&amp;B
-
-Introduction Children with Self-Limited Epilepsy with Centrotemporal Spikes (SeLECTS) often experience difficulties in reading fluency and reading comprehension. The current study examined functional brain network connectivity correlates of reading fluency in children with SeLECTS compared to typically developing peers. Methods Fifty children aged 7-13 (19 with SeLECTS and 31 typically developing (TD) readers) participated in the study. All completed standardized reading and cognitive control (i.e executive function) assessments. Functional MRI was conducted during a contextual reading task, and functional connectivity was examined across cognitive control (cingulo-opercular, frontoparietal, dorsal and ventral attention) and sensory (auditory, visual) networks. Diffusion maps were utilized to examine individual-level similarity in large-scale functional connectivity organization. Results Children with SeLECTS read aloud more slowly than TD children (large effects that survived multiple-comparison correction) and showed exploratory reductions in phonological awareness and inhibitory control. Individual-level diffusion map analyses showed that the network organization of children with SeLECTS largely overlapped with that of TD, and no group difference in network connectivity survived correction for multiple comparisons. Brain-behavior relationships differed between the groups: in children with SeLECTS, but not in TD, inhibitory control was associated with frontoparietal-ventral attention connectivity; other brain-behavior differences, including the association between reading fluency and cingulo-opercular-dorsal attention connectivity in TD, were exploratory. Discussion Children with SeLECTS show specific difficulties in reading fluency despite a largely typical large-scale network organization. Whether these difficulties relate to altered integration of cognitive control or sensory processing should be tested in larger samples.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Dissociation between neurometabolic and neurovascular responses at regional and network scales during a language task.</title>
-      <link>https://doi.org/10.1007/s00259-026-08271-w</link>
-      <guid isPermaLink="false">doi:10.1007/s00259-026-08271-w</guid>
-      <description>European journal of nuclear medicine and molecular imaging
-
-Introduction Simultaneous [18 F]fluorodeoxyglucose (FDG) functional positron emission tomography (fPET) and functional magnetic resonance imaging (fMRI) provide complementary measures of cerebral glucose metabolism and hemodynamic responses. While language networks have been characterised with fMRI, their neurometabolic dynamics remain uncharacterised with fPET. Methods Thirty healthy right-handed adults performed a fingers flexions (n = 10) or sentence-completion task (n = 20) during PET-MR acquisition. The experiment included 10-min baseline and three alternating 6-min task/rest blocks (30-s epochs), using a bolus-plus-continuous FDG infusion. Task-evoked fPET and fMRI responses were quantified using standard pipelines. For language task, correlation-based metabolic connectivity (cMC) was compared to fMRI-derived correlation connectivity. Results Both modalities revealed convergent increases in task-positive regions, including left precentral gyrus (motor task) or left inferior frontal gyrus (language task).Several language-related regions exhibited divergent neurovascular and neurometabolic responses, notably the supplementary motor area, and cerebellum. The posterior default mode network (DMN) exhibited fMRI decreases without significant corresponding metabolic changes. Cross-modal connectivity showed moderate overlap between fPET and fMRI during task and rest (Dice: 0.55 and 0.54). Task-to-rest reconfiguration was greater for metabolic than functional connectivity with corresponding Dice coefficients between task and rest being low for fPET (0.56), but substantially higher for fMRI (0.91). Conclusion Simultaneous fPET/fMRI revealed region-specific neurovascular and neurometabolic profiles during a language task. While key neocortical language regions showed concordant hemodynamic and metabolic recruitment, dissociations emerged in associative, cerebellar and task-negative networks. The brain connectome also showed limited fPET/fMRI overlap at rest and task. These findings extend fPET/fMRI observations to a language paradigm and highlight the value of multimodal imaging for studying the metabolic basis of language function.</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
