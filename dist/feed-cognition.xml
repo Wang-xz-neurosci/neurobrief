@@ -5,9 +5,53 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:08:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:28:13 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Training-induced recovery of motion perception is linked to stronger visual-attentional neural connectivity in post-stroke vision loss.</title>
+      <link>https://doi.org/10.1523/jneurosci.1069-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1069-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Damage to primary visual cortex (V1) following stroke causes contralesional visual field loss. Yet many individuals retain residual visual abilities inside their blind field, and extensive blind-field training may restore some of the lost vision. Given recent evidence that these phenomena reflect plasticity in visual and attentional areas, we investigated how training modulates functional connectivity across visual and attentional regions. Sixteen participants (5 female) with chronic visual field deficits post-stroke completed ≥6 months of blind-field motion discrimination and integration training. Pre- and post-training lab visits assessed motion discrimination thresholds (trained task), detection and awareness of drifting Gabors (untrained task), and neural connectivity with resting-state functional MRI. Functional connectivity analyses identified regions showing BOLD correlations with two visual regions (V1 and motion-sensitive hMT+) and two attentional areas [intraparietal sulcus (IPS) and dorsolateral prefrontal cortex (DLPFC)]. Post-stroke participants exhibited widespread V1 hyperconnectivity but lower hMT+ and IPS connectivity with early visual areas compared to healthy controls (N=16, 6 female). With training, connectivity partially normalised, and hMT+ demonstrated greater coupling with parietal regions. Improvements in motion discrimination were associated with increased connectivity between hMT+ and prefrontal regions, and between DLPFC and visual areas. Similarly, enhanced DLPFC-visual coupling and strengthened frontoparietal connectivity correlated with Gabor detection gains, while awareness was linked to enhanced hMT+, IPS, and DLPFC integration with frontal attentional regions. To conclude, training-related improvements were associated with strengthened visual-attentional connectivity, highlighting the importance of engaging attentional mechanisms in rehabilitation. Future research should explore multisensory and immersive approaches to enhance and expedite recovery.Significance Statement Vision loss is very common after acquired brain injury and profoundly affects daily life, yet there is currently no clinically available rehabilitation to recover visual function. Recent trials piloting restorative therapies show promise, but effects are modest and variable. Thus, mechanistic studies need to reveal the key factors impacting outcome so we can develop improved therapies. Here, we show that training-related improvements in motion processing and awareness are associated with strengthened functional connectivity between extrastriate visual, and frontoparietal attentional, areas, suggesting that attentional networks are promising targets for rehabilitation. This finding highlights the need for interventions that enhance visual relearning through increased attention to residual vision, accelerating and optimising recovery in patients with visual field loss.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Decoding the vagal grammar of brain function and dysfunction.</title>
+      <link>https://doi.org/10.1016/j.tins.2026.11.007</link>
+      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.007</guid>
+      <description>Trends in neurosciences
+
+The vagus nerve conveys peripheral information to the brain through a complex yet structured system of interoceptive signaling. We propose that this body-brain communication follows a biological grammar shaped by the molecular identity and organ origin of vagal afferents, the nature of interoceptive signals, and physiopathological contexts. We examine how vagal signals are routed and integrated within the brainstem and higher-order circuits to link bodily states to central mechanisms underlying homeostatic regulation, motivated behavior, and cognitive processes. We further discuss how spatial routing, temporal multiplexing, and state-dependent gain control gate information processing and neural adaptation. Deciphering this biological grammar may provide a framework for understanding vagal contributions to brain function and dysfunction and guide the development of more precise neuromodulation strategies.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>EEG Microstate Dynamics During Immersive VR Earthquake Exposure: Signatures of Threat Reactivity and Recovery.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122400</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122400</guid>
+      <description>NeuroImage
+
+Adapting to natural disasters requires rapid and flexible regulation of emotional and physiological responses, yet the large-scale brain dynamics supporting this process remain poorly understood. Using an immersive virtual reality (VR) earthquake simulation, we investigated real-time neural responses to acute environmental threat and, in exploratory analyses, their relation to resilience. Seventy-six participants were randomly assigned to a VR earthquake simulation (VR-ES, n = 38) or a control VR condition (VR-CTRL, n = 38). We recorded cortisol, emotional reactivity, and resting-state electroencephalography (EEG) before and after the VR experience, and continuous mobile EEG during the simulation. EEG microstate analysis was used to characterize large-scale brain dynamics associated with threat exposure and the post-exposure period. Exposure to the simulated disaster induced distinct alterations in cortisol, affective reactivity, and microstate dynamics, with changes in microstate E during VR-ES. Moreover, distinct patterns of post-exposure neural reorganization were observed in the resting state after VR-ES, with microstates C and E modulated in opposite directions relative to the control group. Exploratory moderation analyses identified resilience- and trauma-related patterns in the associations between microstate dynamics and emotional reactivity. Still, these were significant only before multiple-comparison correction and should be considered hypothesis-generating. These findings indicate that immersive simulated-disaster exposure is accompanied by rapid reorganization of large-scale brain states during exposure and in the immediate post-exposure period; whether these changes support emotional recovery remains to be established. This work highlights the value of ecologically valid VR paradigms combined with mobile neurophysiology for studying neural responses to environmental threat.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Closed-loop hypothesis generation and testing for characterizing representations in visually responsive brain regions.</title>
+      <link>https://doi.org/10.1016/j.cub.2026.11.039</link>
+      <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.039</guid>
+      <description>Current biology : CB
+
+A fundamental goal of visual neuroscience is to reveal the information represented in visual brain regions. Traditional targeted experiments provide strong tests of predefined hypotheses but scale poorly across the large space of possible representational features.1,2 In contrast, large-scale, condition-rich studies allow broader model comparisons but may lack the specificity for discriminating among competing hypotheses.3,4 Together, these constraints restrict the space of hypotheses that can be evaluated within any individual study. To address these challenges, we introduce a closed-loop approach that generates in silico brain responses to natural images, derives candidate representational dimensions, and tests them in vivo with targeted neuroimaging experiments.5,6,7,8,9 Applied to the fusiform face area (FFA),10 this approach revealed 15 hypothesized representational dimensions from in silico responses to 26,107 images, including distinct dimensions for human faces, animal faces, and other non-face dimensions. We assess the relevance of these dimensions for FFA responses in two new neuroimaging experiments. First, we showcase how these dimensions can be linked to readily available large-scale neuroimaging data, testing their relevance for predicting in vivo responses. Second, we close the loop by translating these in silico hypotheses into rigorous experimental validation, testing the degree to which they are represented in separable and generalizable activation patterns. The results confirm separable dimension-evoked responses for human faces, animal faces, and other non-face dimensions in human FFA. Together, these findings establish a broadly applicable framework for scalable hypothesis generation and experimental validation, enabling the systematic identification of interpretable representations in human visual cortex.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
     <item>
       <title>Behavioral and Neural comparison of Blindsight and Conscious Visual Perception: A Case Study on Orientation Discrimination.</title>
       <link>https://doi.org/10.1016/j.neuropsychologia.2026.109647</link>
@@ -489,48 +533,6 @@ The organization of semantic knowledge within the brain has long been studied th
 The hippocampus forms concepts by integrating multi-feature relations into a unified representation. An open question is whether such cognitive maps afford interpolations to never-experienced states. We addressed this by using a category-learning problem in which prototypes are omitted from training but guide category-based decisions in a subsequent feature-inference task. Consistent with behavior, inferred stimulus features were represented at prototypical values in visual cortex. This cortical completion effect correlated with responses in the hippocampus, which in turn encoded the distance between imagined prototypes and experienced exemplars. Our results suggest that abstracted prototypes correspond to central states within a cognitive map that guide cortical pattern completion during category-based decisions.</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>From attention control to stimulus selection: Neural mechanisms revealed by multivariate decoding and functional connectivity analyses.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122386</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122386</guid>
-      <description>NeuroImage
-
-Visual spatial attention deployed in advance of sensory stimulation enhances the processing of the stimuli at an attended location. While it is understood that the attention control signals are established even before the stimulus occurs, how these signals help achieve stimulus selection is still not clear. Here, we investigated the neural mechanisms of spatial attention control and subsequent stimulus selection by recording fMRI data from participants performing a cued visual spatial attention task. At the beginning of each trial, participants were cued to covertly attend either the left or the right visual field. Following a random cue-target period, a target stimulus appeared either at the attended location or at the unattended location. Participants discriminated the stimulus appearing at the attended location and ignored the stimulus appearing at the unattended location. Using MVPA decoding and multivariate functional connectivity techniques, we investigated the nature of the information in visual cortex during both the cue and target periods, and further probed how cue-related information was related to target-related sensory processing. The following results were found: (1) attend-left vs. attend-right conditions could be decoded from the cue-period neural activity in visual cortex, (2) target position (target-left vs. target-right) could also be decoded from the target-evoked activity in visual cortex, (3) classifiers built on cue-period neural activity could cross-decode attended target-evoked neural activity in visual cortex and vice versa, (4) higher pattern similarity across cue and target periods, as indexed by cross-decoding accuracy, was correlated with better behavioral performance, (5) the strength of cue-evoked multivariate functional connectivity patterns in visual cortex was positively correlated with behavioral performance, and (6) cue-evoked multivariate functional connectivity patterns resembled those evoked by the attended targets, and higher cue-target connectivity-pattern similarity was associated with better behavioral performance. These results suggest that top-down attention control enables the formation of (1) a location-based spatial attentional template at the level of individual visual cortical areas and (2) an attention network template across visual areas, and these neural patterns support stimulus selection, likely via a template-matching mechanism, at both areal and pathway levels.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>The suppression effect of prefrontal activation on objective attention in ADHD children with varying intelligence levels: An fNIRS study.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122385</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122385</guid>
-      <description>NeuroImage
-
-This study investigated the associations among Full Scale Intelligence Quotient (FSIQ), objective attentional performance, and task-evoked prefrontal oxygenation in medication-naive children with attention-deficit/hyperactivity disorder (ADHD).Sixty-five children completed caregiver ratings (SNAP-IV, BRIEF), the Integrated Visual and Auditory Continuous Performance Test (IVA-CPT), and functional near-infrared spectroscopy (fNIRS) measuring oxygenated hemoglobin (ΔHbO) during a Go/No-go task, grouped into cognitive vulnerability (FSIQ 70-89, n = 31) and cognitive advantage (FSIQ ≥ 90, n = 34) strata. Adjusting for age and sex, no significant group differences were detected in parent-rated symptoms, everyday executive difficulties, or Go/No-go commission errors (p = 0.913), whereas the cognitive advantage group showed higher Go accuracy (p = 0.001), faster Go reaction times (p = 0.011), and higher IVA-CPT Full Scale Attention Quotients (FSAQ, p = 0.009). During Go/No-go execution, the cognitive advantage group showed lower right dorsolateral prefrontal ΔHbO (p = 0.007, pFDR = 0.043); after additionally adjusting for task accuracy and reaction time, the effect direction and magnitude remained similar (uncorrected p = 0.016, qFDR = 0.094). In an exploratory age- and sex-adjusted path model (10,000 bootstrap resamples), FSIQ associated negatively with left medial prefrontal (LmPFC) ΔHbO (p = 0.007) and LmPFC ΔHbO associated positively with FSAQ controlling for FSIQ (p = 0.043; indirect effect = -0.1322, 95% BCa CI [-0.3842, -0.0067]; direct c' = 0.548 vs. total c = 0.416). Children with ADHD without significant differences in caregiver ratings nonetheless show FSIQ-related variation in laboratory vigilance and prefrontal recruitment.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Efficacy of BCI-based interventions for post-stroke cognitive impairment: a systematic review with quantitative synthesis of recent randomized controlled trials (2021–2026)</title>
-      <link>https://europepmc.org/article/PMC/PMC13830046</link>
-      <guid isPermaLink="false">PMC:PMC13830046</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Entorhinal grid-like coding during auditory-only navigation in a pitch-duration space.</title>
-      <link>https://doi.org/10.1523/jneurosci.0960-25.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0960-25.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Grid-like signals in human entorhinal cortex are well established during real-world navigation and have also been reported in several non-physical feature spaces. However, many previous paradigms used visual stimuli, audiovisual feature mappings, or trial-wise visual depictions of feature magnitude, leaving open whether such coding is recruited when a two-dimensional feature space is learned and navigated without visual scaffolding. Here we tested this question using an auditory-only pitch-duration space. In Experiment 1, participants of either sex trained for five days to transform tones within this space, then underwent fMRI on Day 6. We observed six-fold modulation of entorhinal BOLD signal aligned to each participant's trajectory angles, similar to grid-like signals reported in physical navigation. Stronger grid-like coding was associated with larger training-related gains. In Experiment 2, a new cohort of participants of either sex performed the same auditory task under either a High-Spatial or Low-Spatial interference load. The High-Spatial load condition selectively slowed performance on trials requiring mental movement through the pitch-duration space. These findings provide evidence that transformations within feature spaces learned without any visual input are associated with entorhinal grid-like computations and are susceptible to spatial interference.Significance statement Entorhinal grid-like signals are well established in physical navigation and have been reported in several non-physical spaces. The present study asks whether such coding is recruited when a two-dimensional feature space is learned and navigated through sound, without visual stimuli or visual magnitude displays. Participants trained to transform tones in a pitch-duration space showed six-fold entorhinal BOLD modulation during mental navigation, and stronger modulation was associated with training-related improvement. A separate behavioral experiment showed that a high-spatial load selectively slowed auditory transformations. These findings extend grid-like coding to an auditory feature space learned and navigated with no visual scaffolding. They suggest that navigation circuits may help organize continuous auditory features relevant to speech and music.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>

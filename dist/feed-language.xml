@@ -5,9 +5,82 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:08:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:28:13 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neural speech tracking across adulthood: Effects of background noise and associations with auditory and cognitive abilities</title>
+      <link>https://doi.org/10.64898/2026.12.12.773544</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.12.773544</guid>
+      <description>[预印本] bioRxiv
+
+Neural speech tracking (NST) reflects how ongoing neural activity follows specific features of continuous speech. Previous studies show that cortical tracking of the speech envelope can increase with advancing age and under challenging listening conditions. However, the relationship between these changes in NST and individual auditory and cognitive abilities remains poorly understood. This study examined the effects of background noise on NST and its associations with auditory and cognitive abilities in 62 adults aged 21-76 years, divided into young, middle-aged, and older groups. EEG was recorded during continuous speech listening in clear and noise conditions, using individually adjusted signal-to-noise ratios for comparable speech intelligibility in noise. NST was assessed using forward modeling (temporal response functions (TRFs) and EEG prediction accuracy) and backward modeling (speech envelope reconstruction accuracy). Hearing sensitivity, speech-in-noise performance, and temporal and spectral auditory processing were assessed alongside cognitive measures of working memory, inhibitory control, and cognitive flexibility. NST increased with age across all measures. Noise increased P2-N1 TRF amplitudes across all age groups, whereas P1-N1 amplitudes remained unchanged. EEG prediction and envelope reconstruction accuracy increased in noise among middle-aged and older adults, but not younger adults. After age adjustment, better psychoacoustic performance was associated with larger TRF amplitudes and higher EEG prediction accuracy, whereas hearing thresholds, speech-in-noise performance, and cognitive abilities showed no significant associations with NST. These associations did not differ significantly between conditions. These findings highlight age- and measure-dependent noise effects on NST and the importance of psychoacoustic abilities in NST interpretation.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Beyond bilingualism: multilingual experience, interference control and regional grey matter volume</title>
+      <link>https://doi.org/10.64898/2026.12.11.773201</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.11.773201</guid>
+      <description>[预印本] bioRxiv
+
+Managing multiple languages is expected to place substantial demands on executive functions, yet despite extensive research on the relationships between these functions, bilingualism, and brain structure, relatively little is known about how these relationships extend, across the multilingual spectrum. The present study investigated the relationships between multilingual experience, interference control, and the grey matter volume of brain regions supporting inhibition, as well as the shape of these relationships (i.e., linear or nonlinear). A sample of 112 adults with a wide variety of multilingual backgrounds (2 to 13 known languages) was assessed using a continuous multilingual speaking measure and interference control performance derived from the ANT-I task. Grey matter volumes were extracted from 18 cortical and subcortical regions implicated in inhibitory control, and generalised additive (mixed) models (GAMs) were used to characterise the shape of the relationships. Greater multilingual experience was significantly associated with poorer interference control performance through a linear relationship. In contrast, multilingual experience was not associated with grey matter volume in inhibitory control-related brain regions and did not modulate the relationship between interference control performance and regional brain volume. Interference control performance itself was nonlinearly associated with the volume of the right anterior insula and right putamen, characterised by a negative plateauing and a U-shaped relationship, respectively. These findings indicate a behavioural association between multilingual experience and interference control without a corresponding association with ROI volume, and highlight that relationships beyond bilingualism may differ from those commonly proposed by the bilingual advantage literature. More broadly, they emphasize the importance of characterising multilingualism as a continuous and heterogeneous experience and of examining both linear and nonlinear relationships when investigating its cognitive and neuroanatomical correlates.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Surprise in the Mind and Brain Tracks Representational Prediction Error in Large Language Models</title>
+      <link>https://doi.org/10.64898/2026.12.10.772918</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.10.772918</guid>
+      <description>[预印本] bioRxiv
+
+Surprise in language occurs when incoming linguistic information, such as an event in a story, violates expectations. Here we ask what computation drives people's surprise in narratives. We introduce a measure, representational prediction error, which leverages large language models (LLMs) to quantify similarity between predicted and actual story text. Across two audio stories (one in English, and a second presented in English, Mandarin Chinese, and French), we quantified event-level surprise using human self-reported ratings and a brain-based model of surprise applied to fMRI data. Representational prediction error correlated with self-reported and brain signatures of surprise across events in both stories, suggesting that surprise during narratives is driven by mismatch between representations of expectation and reality in semantic space.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Development of a direct-ink-write bioelectronic fabrication platform enabling high-fidelity cortical recordings from human patients</title>
+      <link>https://doi.org/10.64898/2026.12.08.772393</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.08.772393</guid>
+      <description>[预印本] bioRxiv
+
+Electrocorticography (ECoG) enables real-time mapping of brain activity and underpins both clinical neurosurgery and emerging brain-computer interface technologies. However, conventional clinical ECoG arrays are typically assembled manually using hand-soldered components with rigid backings and millimeter-scale contact spacing — limiting spatial resolution, cortical conformity, and scalability. High-density research arrays address some of these limitations but often rely on cleanroom microfabrication processes that are costly, slow, and difficult to customize. Together, these fabrication strategies are constrained by slow, resource-intensive manufacturing workflows that limit rapid iteration, increase cost, and restrict the scalable deployment of high-performance cortical interfaces across research and clinical settings. Here, we developed a cleanroom-free direct-ink-write printing platform that enables rapid, low-cost, and customizable fabrication of high-density bioelectronic interfaces, accelerating design iteration and enabling scalable device development. The platform integrates printable polyimide substrates, conductive titanium carbide MXene traces, and elastomeric PDMS encapsulation within a fully printed, end-to-end fabrication workflow, enabling multilayer devices with feature sizes below 250 micrometers and full device fabrication in under 8 hours. Printed electrodes exhibited low impedance and high charge injection capacities across electrode contacts ranging from 2 millimeters to 350 micrometers, with electrochemical performance preserved after clinical autoclave sterilization. In vivo validation in rodents demonstrated noise-free cortical recordings, spatially localized sensory responses, and effective cortical stimulation that evoked graded hindlimb movements. Extending validation to a clinical setting, a 126-channel printed μECoG array was intraoperatively deployed in human patients undergoing epilepsy surgeries. The conformal device recorded spontaneous epileptiform activity, stimulus-evoked high-gamma responses to speech, and state-dependent shifts in neural frequency bands during emergence from anesthesia. These results establish direct-ink-write printing as a scalable platform that could broaden access to high-resolution physiological mapping and accelerate the translation of next-generation diagnostic and therapeutic bioelectronic technologies.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>An fMRI dataset of deaf signers processing short sentences and lists of signs in German Sign Language (DGS) and a sign language unknown to them</title>
+      <link>https://doi.org/10.12688/f1000research.178165.1</link>
+      <guid isPermaLink="false">doi:10.12688/f1000research.178165.1</guid>
+      <description>[预印本] F1000Res
+
+Abstract* Background Task-based functional magnetic resonance imaging ([f]MRI) has been instrumental in investigating the neural basis of language, while sign languages provide a unique opportunity to examine whether the organization of language-relevant networks is independent of speech and audition. Methods Here, we describe a publicly available resource containing fMRI data from a group of 23 deaf signers who acquired German Sign Language (DGS) already early in life and one additional participant with a different native sign language, as well as data from an age- and sex-matched control group of hearing non-signers without knowledge of any sign language. During scanning, all participants viewed videos of short sentences or lists of signs in DGS or an unknown sign language (2 × 2 factorial design with the factors Syntax and Semantics ). Results The dataset is organised according to the Brain Imaging Data Structure (BIDS) standard and includes raw functional and defaced structural MRI images, metadata, stimulus materials, event files, and motion-tracking data extracted from the stimulus videos. These are publicly available from Edmond, the open data repository of the Max Planck Society. Conclusion We hope that this dataset may be useful to other researches for carrying out meta-analyses or additional exploratory analyses beyond the original research question.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Feasibility and exploratory associations between diffusion metrics and language performance in late-talking toddlers.</title>
+      <link>https://doi.org/10.1080/02699206.2026.2772884</link>
+      <guid isPermaLink="false">doi:10.1080/02699206.2026.2772884</guid>
+      <description>Clinical linguistics &amp; phonetics
+
+Late talking, defined as delayed onset of expressive or combined expressive-receptive language, affects approximately 10-15% of toddlers. Although most late talkers (LT) catch up by preschool age, an estimated 20% later meet criteria for developmental language disorder (DLD). The neural mechanisms underlying late talking in early childhood, however, remain poorly understood. This study examined the feasibility of using diffusion MRI to investigate neural correlates of language abilities in toddlers and explored preliminary associations between white-matter microstructure and early language performance. Twenty-seven toddlers completed behavioural assessments, with 16 of these toddlers (7 LT, 9 typically developing; age range: 18-30 months) provided usable diffusion MRI data. Overall, more than half (59.26%) of the enrolled participants successfully completed the scans, but excessive motion remained the primary barrier to acquiring high-quality data. Exploratory Bayesian analyses revealed associations between language performance and fractional anisotropy (FA) in regions involved in procedural learning (e.g. basal ganglia, motor cortex, and cerebellum). While preliminary and based on a small sample, these patterns are consistent with theoretical accounts proposing that procedural memory systems, supported by cortico-basal ganglia-cerebellar networks, contribute to the implicit learning and automatisation of language-related patterns and sequences during early development. These findings highlight both the promise and challenges of applying diffusion MRI in toddlers and provide evidence supporting the feasibility of integrating neuroimaging with behavioural assessment in early language development.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Equivalence of tbfMRI and rsfMRI in evaluating language lateralization in patients with intractable temporal lobe epilepsy.</title>
+      <link>https://doi.org/10.1016/j.pnpbp.2026.112053</link>
+      <guid isPermaLink="false">doi:10.1016/j.pnpbp.2026.112053</guid>
+      <description>Progress in neuro-psychopharmacology &amp; biological psychiatry
+
+INTRODUCTION: This study investigates the feasibility of using resting-state functional MRI (rsfMRI) as a clinical alternative to task-based functional MRI (tbfMRI) for language lateralization mapping in patients with drug-resistant temporal lobe epilepsy (TLE). Given that tbfMRI requires patient cooperation and specific task performance, rsfMRI offers a potentially less demanding option, particularly for patients who may be unable to comply with task instructions. MATERIALS AND METHODS: We conducted a retrospective analysis of 34 patients with drug-resistant TLE who underwent both tbfMRI and rsfMRI. For tbfMRI, two language tasks were performed and analyzed with two different multiple comparisons correction strategies: voxel-based and cluster-based. rsfMRI data were processed using a data-driven Independent Component Analysis. Laterality indices were calculated for both modalities, and language dominance was categorized using asymmetric thresholds. Correlation, equivalence, and sensitivity analyses were performed to compare the agreement between the two techniques. RESULTS: Both tbfMRI and rsfMRI demonstrated high sensitivity in detecting language areas. Correlation and equivalence analyses revealed a strong agreement between the two techniques. Notably, combining two language tasks for tbfMRI laterality index computation led to a better concordance with rsfMRI findings. Additionally, a voxel-based correction strategy for multiple comparisons appeared to slightly increase the agreement between the two techniques. CONCLUSION: Our findings show that rsfMRI may be a reliable alternative to tbfMRI for language lateralization mapping in patients with drug-resistant TLE. Strong correlation, and good equivalence between the two techniques suggest that rsfMRI could streamline pre-surgical evaluations and improve patient accessibility.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>When “Normal” Is Too Low: Iatrogenic Cerebral Hypoperfusion, Delirium Misattribution, and Sedation-Masked Examination in Acute Ischemic Stroke With Chronic Uncontrolled Hypertension</title>
       <link>https://europepmc.org/article/PMC/PMC13863311</link>
@@ -456,78 +529,6 @@ Reading and writing are foundational skills for academic development. Resting-st
       <category>语言与脑</category>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>A hierarchy of dynamic neural codes supports successive linguistic neural representations and coordinates language production in the human brain.</title>
-      <link>https://doi.org/10.1016/j.celrep.2026.118426</link>
-      <guid isPermaLink="false">doi:10.1016/j.celrep.2026.118426</guid>
-      <description>Cell reports
-
-Humans communicate their thoughts through sequences of motor actions. Yet, the neural processes that coordinate language production remain largely unknown, in part because speech artifacts limit the use of neuroimaging. To elucidate the unfolding of language production, we investigate with magnetoencephalography (MEG) and electroencephalography (EEG) the neurophysiological activity of 35 skilled typists while they typed sentences on a keyboard. This approach confirms the hierarchical predictions of linguistic theories: the neural activity preceding the production of each word is marked by the sequential rise and fall of context-, word-, syllable-, and letter-level representations. Remarkably, each of these neural representations is maintained over long time periods within levels of the language hierarchy. This phenomenon results in a superposition of successive representations that is supported by a hierarchy of dynamic neural codes. These findings provide a precise computational breakdown of the neural dynamics that coordinate the production of language in the human brain.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Enhancing subcortical and hippocampal subfield segmentation with a 3D hybrid CNN-Mamba architecture</title>
-      <link>https://europepmc.org/article/PMC/PMC13850638</link>
-      <guid isPermaLink="false">PMC:PMC13850638</guid>
-      <description>Neuroimage. Reports
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Conversational AI and Psychosis: A Proposed Neurocognitive Framework Involving Anthropomorphism, Predictive Coding, and Delusional Reinforcement</title>
-      <link>https://europepmc.org/article/PMC/PMC13826953</link>
-      <guid isPermaLink="false">PMC:PMC13826953</guid>
-      <description>Cureus
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Linguistic ODER: A Theory of Semantic Access</title>
-      <link>https://doi.org/10.20944/preprints202504.0130.v6</link>
-      <guid isPermaLink="false">doi:10.20944/preprints202504.0130.v6</guid>
-      <description>[预印本] Preprints.org
-
-Linguistic material can be present while the relation needed for a particular use remains unavailable to its reader. Observer-dependent entropy retrieval (ODER) asks what a processing history or retained record must preserve for that relation to become usable. In a finite Gibbs interpretation model with fixed costs and clock, a complete depth history identifies the prior mass at each cost level. Across all positive priors it identifies a semantic target probability exactly when the target is a union of whole cost levels. Otherwise, one exact semantic-probability observation per mixed level is necessary and sufficient to recover the target trajectory, even with deterministic adaptive sampling. Bounded-error analysis gives an optimal sampling time in a three-level model and shows how closely spaced costs or vanishing prior mass can make recovery unstable. Further results separate state closure from identification, constrain joint observations under a certified Gibbs model, and show that equally informative route records can reverse their usefulness as the consultation budget changes. The empirical companion tests which records preserve observer-paired EEG timing relations and which features of a reading profile predict the same reader on other texts. A prospective role-binding protocol distinguishes retention from the benefit of renewed consultation.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Disentangling the Spatiotemporal Neural Dynamics of Conflict Detection and Resolution between Lexical and Sublexical Processes in Oral Word Reading: An Intracranial SEEG Study.</title>
-      <link>https://doi.org/10.1523/jneurosci.1183-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.1183-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Object recognition relies on correspondence between whole objects and their subcomponents. When this correspondence is disrupted, accurate recognition requires detecting conflicts and inhibiting misleading subcomponent information, yet the neural basis underlying these processes remains unclear. Written language, with sublexical components that may conflict with whole words, provides an ideal testbed. Using stereo-electroencephalography (SEEG) recorded from 39 participants (both sexes) during Chinese character reading, we revealed a functional dissociation between neural systems supporting conflict detection and inhibitory control. Conflict detection was associated with β band activity in the fusiform gyrus and widespread θ and α band effects across temporal and parietal regions. Inhibitory control was associated with α and β band activity in the inferior frontal and precentral gyri. Granger causality analysis showed increased β band connectivity from conflict processing to inhibitory control regions under conflict conditions. These findings demonstrate that disruptions of whole-sublexical correspondence engage dissociable neural systems for conflict detection and inhibitory control, implemented through frequency- and region-specific neural oscillations and coordinated via increased information transfer from posterior to frontal regions.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>During Natural Vision, Semantic Novelty Modulates Fixation-Related Processing in the Primate Cortex.</title>
-      <link>https://doi.org/10.1523/jneurosci.0826-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0826-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-We sample visual scenes with short gaze fixations separated by saccades. While low-level integration is known, semantic integration of foveal vision across fixations remains unclear. We hypothesized that the brain responds to changes in semantic information from one fixation to the next and therefore postulated a neural signal associated with semantic novelty for each saccade. Novelty was measured from different layers of a deep network on foveal vision. Only semantic, and not low- or midlevel, novelty-modulated frontal and occipital fixation-related potentials in male and female human scalp EEG during natural viewing of full-length movies (3.4 × 106 saccades). Intracranial recordings in male and female humans (9.0 × 104 saccades) and female nonhuman primates (Macaca mulatta ; 3.3 × 104 saccades) revealed broadband high-frequency activity modulations in scene-specific ventral visual and frontal brain areas only for semantic novelty. This modulation was stronger for movies than static images, and frontal modulation occurred early alongside occipital modulation, suggesting top-down effects. This modulation of fixation-related activity with novelty suggests that foveal representations are compared between consecutive fixations to construct scene representations during natural viewing in primates.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Early brain responses in lexical prediction: the sensory hypothesis in younger and older adults.</title>
-      <link>https://doi.org/10.1080/13825585.2026.2767585</link>
-      <guid isPermaLink="false">doi:10.1080/13825585.2026.2767585</guid>
-      <description>Neuropsychology, development, and cognition. Section B, Aging, neuropsychology and cognition
-
-Prediction theories propose that readers generate expectations about upcoming words, potentially extending to their visual form. The sensory hypothesis suggests that such predictions should modulate early event-related potential (ERP) components, including the P130 and N170. However, little is known about how aging affects predictive processing during the earliest stages of visual word recognition. We analyzed EEG data from younger and older adults completing a picture-word matching task focusing on the P130 and the N170 amplitudes. In Lexical-Predictive trials, a picture predicted a specific upcoming word (e.g. a picture of an apple followed by apple or banana ), whereas in Category-Predictive trials, a picture constrained only the semantic category of the upcoming word (e.g. a food/drink cue followed by apple or lion ). P130 amplitudes were sensitive to both predictiveness and congruency, and the effect of predictiveness differed by age group; however, there was no reliable age difference in congruency effects. In contrast, the N170 showed a significant Congruency × Age Group interaction: younger adults exhibited a reliable congruency effect, whereas older adults did not, although the younger-adult effect was opposite the hypothesized direction. Importantly, neither component showed a Predictiveness × Congruency × Age Group interaction. Therefore, contextual information influenced neural responses within the first 200 ms of visual word processing, but age-related differences did not depend on whether context predicted a specific word or broader semantic category. Overall, the findings provide limited support for the form-specific predictions of a strong sensory hypothesis.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
     </item>
   </channel>
 </rss>
