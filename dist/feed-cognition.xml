@@ -5,9 +5,62 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:28:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:06:06 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The neural basis of face detection.</title>
+      <link>https://doi.org/10.1016/j.tins.2026.11.005</link>
+      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.005</guid>
+      <description>Trends in neurosciences
+
+Faces convey information about identity, emotion, attention, and intention, making face perception fundamental to primate social behaviour. Face detection is frequently treated as the first stage of face perception and is often assumed to have a single neural locus. In this article, we propose an alternative functional definition of face detection, grounded in natural behaviour, as the process of locating potential faces throughout the visual field. We review studies in humans and non-human primates and evaluate candidate neural mechanisms against three functional criteria: sensitivity to face-defining information, operation across visual space, and a link to behaviour. While few studies have directly investigated the neural mechanisms of face detection, our review of related empirical evidence provides clear theoretical direction for future research.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Task-modulated connectivity of inhibitory-control circuits in children with ADHD.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122402</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122402</guid>
+      <description>NeuroImage
+
+How regional activation and task-modulated connectivity differ between ADHD presentations during response inhibition remains unclear. We examined stop-signal task performance, regional activation, and task-modulated connectivity in 91 children, comprising 29 with predominantly inattentive ADHD (ADHD-I), 29 with combined ADHD (ADHD-C), and 33 typically developing (TD) children. Stop-signal reaction time differed across groups, and Go accuracy was lower in the ADHD-C group than in TD children. Pairwise activation comparisons controlling age, sex, IQ, and overall mean FD revealed greater right frontal opercular activation in ADHD-I than in ADHD-C and TD for successful stop &gt; correct Go, and greater bilateral insular/opercular activation in ADHD-I than in ADHD-C for failed stop &gt; correct Go. Using five anatomical seeds in generalized psychophysiological interaction analyses, we found that three pre-supplementary motor area (pre-SMA) connections differed between presentations. The failed stop &gt; correct Go contrast showed stronger connectivity with lingual/pericalcarine and left occipital regions in ADHD-I, whereas successful stop &gt; failed stop showed stronger lingual/pericalcarine connectivity in ADHD-C. Descriptive condition estimates indicated that failed stops primarily contributed to the presentation differences in the three selected connections. Within the 51 children with ADHD, connectivity-symptom associations weakened after adjusting for presentation, and none survived correction. These exploratory findings link ADHD presentation to differences in pre-SMA coupling with visual regions during the stop-signal task. Condition estimates suggest a prominent contribution from failed stopping, while symptom analyses indicate that presentation differences contribute to pooled brain-symptom associations.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Resolving Conflict over Time: A Temporal and Oscillatory Perspective on Intertemporal Reward Decision-Making.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122399</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122399</guid>
+      <description>NeuroImage
+
+Intertemporal choices often require a tradeoff between immediate and delayed outcomes, wherein decision conflict is closely intertwined with temporal delay. However, the temporal dynamics by which the brain processes conflict and delay information during intertemporal reward evaluation remain unclear. Here, we addressed this issue by parametrically manipulating the conflict level using an individualized discounting task. In Experiment 1, we investigated how conflict and delay influence behavior. In Experiment 2, we examined the neural mechanism of these effects using electroencephalography (EEG). Behaviorally, high-conflict trials were associated with longer reaction times, while immediate-choice rates showed delay-related differences. Event-related potentials (ERPs) and event-related spectral perturbation (ERSP) analyses revealed significant interactions between conflict level and delay time across ERP components (P2 and N2) and neural oscillatory dynamics (alpha). Representational similarity analysis revealed an early negative association with the delay model using Euclidean distance, but this effect was not replicated using correlation distance. Furthermore, conflict-related P2 difference amplitudes were positively associated with discounting rates. Taken together, these findings highlight the dynamic interplay between delay and decisional conflict during intertemporal reward evaluation.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Mitochondria as Integrative Regulators of Human Brain Development and Function: A Systematic Review and GRADE-Informed Certainty Assessment.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107147</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107147</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Mitochondria regulate brain development through coordinated effects on organelle dynamics, bioenergetics and biogenesis, quality control, and Ca²⁺/redox signaling. This systematic review, reported with reference to PRISMA 2020 with documented deviations (§4.6), evaluates mitochondrial contributions across four mechanistic axes (M1 dynamics; M2 bioenergetics/biogenesis; M3 mitophagy; M4 Ca²⁺/ROS) and five developmental stages, together with two cross-cutting phenotype questions on primary mitochondrial disease and idiopathic neurodevelopmental disorders. Six databases were searched through 31 July 2026 using ten Boolean queries; 1,838 unique records advanced to screening. Of 456 reports assessed at full text in the historical screening tally, 147 were excluded. Certainty was rated using a GRADE-informed, domain-adapted framework on the four canonical categories, alongside design-level narrative risk-of-bias appraisal rather than formal per-study scoring. Fission/fusion machinery (DRP1, MFF, OPA1, MFN1/2) assigned progenitor fate, sized presynaptic terminals, and set parvalbumin-interneuron rhythms (Moderate). The glycolysis-to-OXPHOS switch, oligodendrocyte lactate coupling, activity-dependent synaptic ATP, and PGC-1α/mtDNA biogenesis paced every stage (Moderate). BNIP3L/NIX mitophagy instructed differentiation and PINK1/Parkin shaped synapse number, but mitophagy-axis evidence at myelination and neurotransmitter cycling remained data-poor (Low). Compartmentalized H₂O₂, MCU-dependent synaptic ATP, and MICU2 in migration were instructive Ca²⁺/redox signals (Moderate). Primary mitochondrial diseases produced delay, regression, epilepsy, and leukoencephalopathy (Moderate); a subgroup of common neurodevelopmental disorders showed mitochondrial dysfunction (Low). Mitochondrial competence is stage- and mechanism-specific and depends on continuous stage-invariant homeostatic functions, motivating biomarker-stratified evaluation in selected patients. REGISTRATION: Retrospectively registered with the Open Science Framework (OSF; https://osf.io/h9pxj) concurrent with manuscript submission.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>NMDA receptors in traumatic brain injury: stage-specific modulation for synaptic repair and neural regeneration</title>
+      <link>https://europepmc.org/article/PMC/PMC13865870</link>
+      <guid isPermaLink="false">PMC:PMC13865870</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Training-induced recovery of motion perception is linked to stronger visual-attentional neural connectivity in post-stroke vision loss.</title>
       <link>https://doi.org/10.1523/jneurosci.1069-26.2026</link>
@@ -19,6 +72,16 @@ Damage to primary visual cortex (V1) following stroke causes contralesional visu
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>A conceptual framework for empathy.</title>
+      <link>https://doi.org/10.1038/s41583-026-01108-3</link>
+      <guid isPermaLink="false">doi:10.1038/s41583-026-01108-3</guid>
+      <description>Nature reviews. Neuroscience
+
+Empathy - the capacity to share another individual's affective, sensory or physiological state or to understand another's experience or perspective - encompasses multiple processes that shape social interactions. Advances in rodent behavioural paradigms and circuit-level tools have enabled mechanistic investigation of specific components of empathy, particularly affective state sharing. However, interpreting these findings requires distinguishing the processes under study from the measures used to infer them. Here we propose a framework that distinguishes three levels of analysis: what is shared or represented (form), how it is expressed and measured (manifestation) and how it is implemented (mechanism). Form encompasses motor, physiological and emotional states, as well as cognitive representations, with potential overlap among these domains. Manifestations include neural activity, bodily changes, behaviour and task performance. Mechanism comprises the supporting circuits and neuromodulatory processes. These distinctions clarify what each paradigm measures, whether its findings support state correspondence rather than other socially regulated responses and how evidence can be compared across paradigms. We review neural circuits and neuromodulatory systems implicated in state sharing and prosocial behaviour, examining both overlapping involvement and specificity across tasks. The conceptual framework also distinguishes state sharing from prosocial action and highlights priorities for testing when shared states contribute to helping; how motor, physiological, emotional and cognitive domains interact; and how sharing extends from negative to positive affect.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
     </item>
     <item>
       <title>Decoding the vagal grammar of brain function and dysfunction.</title>
@@ -48,7 +111,7 @@ Adapting to natural disasters requires rapid and flexible regulation of emotiona
       <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.039</guid>
       <description>Current biology : CB
 
-A fundamental goal of visual neuroscience is to reveal the information represented in visual brain regions. Traditional targeted experiments provide strong tests of predefined hypotheses but scale poorly across the large space of possible representational features.1,2 In contrast, large-scale, condition-rich studies allow broader model comparisons but may lack the specificity for discriminating among competing hypotheses.3,4 Together, these constraints restrict the space of hypotheses that can be evaluated within any individual study. To address these challenges, we introduce a closed-loop approach that generates in silico brain responses to natural images, derives candidate representational dimensions, and tests them in vivo with targeted neuroimaging experiments.5,6,7,8,9 Applied to the fusiform face area (FFA),10 this approach revealed 15 hypothesized representational dimensions from in silico responses to 26,107 images, including distinct dimensions for human faces, animal faces, and other non-face dimensions. We assess the relevance of these dimensions for FFA responses in two new neuroimaging experiments. First, we showcase how these dimensions can be linked to readily available large-scale neuroimaging data, testing their relevance for predicting in vivo responses. Second, we close the loop by translating these in silico hypotheses into rigorous experimental validation, testing the degree to which they are represented in separable and generalizable activation patterns. The results confirm separable dimension-evoked responses for human faces, animal faces, and other non-face dimensions in human FFA. Together, these findings establish a broadly applicable framework for scalable hypothesis generation and experimental validation, enabling the systematic identification of interpretable representations in human visual cortex.</description>
+A fundamental goal of visual neuroscience is to reveal the information represented in visual brain regions. Traditional targeted experiments provide strong tests of predefined hypotheses but scale poorly across the large space of possible representational features.1 , 2 In contrast, large-scale, condition-rich studies allow broader model comparisons but may lack the specificity for discriminating among competing hypotheses.3 , 4 Together, these constraints restrict the space of hypotheses that can be evaluated within any individual study. To address these challenges, we introduce a closed-loop approach that generates in silico brain responses to natural images, derives candidate representational dimensions, and tests them in vivo with targeted neuroimaging experiments.5 , 6 , 7 , 8 , 9 Applied to the fusiform face area (FFA),10 this approach revealed 15 hypothesized representational dimensions from in silico responses to 26,107 images, including distinct dimensions for human faces, animal faces, and other non-face dimensions. We assess the relevance of these dimensions for FFA responses in two new neuroimaging experiments. First, we showcase how these dimensions can be linked to readily available large-scale neuroimaging data, testing their relevance for predicting in vivo responses. Second, we close the loop by translating these in silico hypotheses into rigorous experimental validation, testing the degree to which they are represented in separable and generalizable activation patterns. The results confirm separable dimension-evoked responses for human faces, animal faces, and other non-face dimensions in human FFA. Together, these findings establish a broadly applicable framework for scalable hypothesis generation and experimental validation, enabling the systematic identification of interpretable representations in human visual cortex.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
@@ -83,6 +146,17 @@ The brain remains intrinsically active in the absence of external demands, yet w
 Finding a target in a complex scene may involve more than increasing the activity of certain neurons. A new study in PLOS Biology reveals how the human brain dynamically reshapes the geometry of neural population representations during visual search.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>A modular flexible helmet for OPM-MEG.</title>
+      <link>https://doi.org/10.1162/imag.a.1486</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1486</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Optically pumped magnetometer-based magnetoencephalography (OPM-MEG) is a wearable, motion-robust neuroimaging modality that measures brain function via assessment of magnetic fields generated by neural current. A significant advantage of OPM-MEG (over conventional MEG) is that the magnetic field sensors used (OPMs) are small, lightweight, and can be located flexibly on the scalp surface, ostensibly adapting to head shape and size. However, challenges in mounting the sensors and determining array geometries relative to brain anatomy have limited the realisation of this flexibility. Specifically, existing instruments typically use either generic rigid helmets (which cannot adapt to head shape), bespoke helmets (that require a new helmet for each participant), stationary helmets (which adapt to head shape but prevent participant movement), or flexible helmets (which have intensive co-registration processes). Here, we develop a new type of flexible helmet that conforms to head size-enabling data collection in children and adults. Our system also exploits sensor array calibration and co-registration technologies to derive accurate knowledge of sensor locations/orientations with respect to an anatomical scan. We demonstrate performance by quantifying localisation accuracy in a magnetic dipole phantom to &lt;1 mm. We show experimentally that the sensors remain stable even in the presence of large (&gt;100-mm and 39°) head movements. Finally, we demonstrate beta-band modulation during a naturalistic hand-writing task in adults and children. Our new helmet facilitates high-fidelity MEG recordings in a practical form factor; it will enable scanning of large cohorts with minimal hardware customisation whilst providing sufficient on-scalp coverage to maximise signal strength.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Dissociable spectral components of episodic memory.</title>
@@ -196,6 +270,17 @@ Neuroscience is replete with evidence that cognitive representations are distrib
 
 Statistical learning enables people to automatically extract regularities from environmental inputs. Event-related potential (ERP) components and neural oscillatory activity across frequency bands have been linked to this process. However, the magnitude of these effects and the sources of variation across studies remain unclear. This meta-analysis estimated the effect sizes for ERP and spectral outcomes and tested whether they varied with participant (age) and task characteristics (modality, experimental paradigm, stimulus type), and, for ERP outcomes, the component examined. A database search identified 77 articles reporting 83 studies with 2,772 participants ranging from newborn infants to adults. Robust variance estimation model yielded a significant positive overall effect (g = 1.05), with significant effects for both ERP (g = 1.08) and spectral outcomes (g = 0.92). ERP effect sizes varied significantly by modality, experimental paradigm, and component, but neither age nor stimulus type was a significant moderator. No significant moderators emerged for spectral outcomes, although the evidence was smaller. These findings suggest that both ERP and spectral measures capture neural responses to learned regularities. For ERP measures, larger effects do not necessarily indicate stronger statistical learning because their magnitude also varies with both how regularities are presented and which component is measured. Whether spectral effects are similarly context-dependent remains unresolved given the smaller evidence base.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Infant brain responses in speech perception: A quantitative review of the factors influencing the polarity of the mismatch response.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101873</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101873</guid>
+      <description>Developmental cognitive neuroscience
+
+Auditory discrimination can be electrophysiologically measured by the mismatch response (MMR). Whereas in adults, this response occurs with a negative polarity (mismatch negativity; MMN), in infants it may either occur with a positive (pMMR) or a negative polarity (nMMR). Infant age has been identified as a key factor influencing MMR polarity, as the pMMR seems to change towards an adult-like nMMR with increasing age. It has also been suggested that pMMR and nMMR reflect different underlying processes, and growing evidence suggests that age triggers these processes in concert with other individual and methodological factors. The current quantitative review assessed the factors influencing the discrimination of speech sound contrasts in 0- to 24-month-old typically developing monolingual infants, with a focus on vowels, consonants as well as lexical tones. We found that the MMR polarity is affected not only by age but also by interindividual, experimental, and data-analysis factors. Based on our findings, we offer methodological considerations for developmental EEG researchers for each study phase. In sum, our systematic approach disentangling the factors affecting the MMR polarity elucidates the processes underlying pMMR and nMMR and thus informs future study design and data interpretation in the widespread application of the MMR in developmental studies.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
       <category>其他认知与脑</category>
     </item>
     <item>
@@ -448,90 +533,6 @@ Making social evaluations from visual input is a core human ability that engages
 
 Sensory cues signal food availability and serve as key triggers for ingestive behaviour. Despite the central role of food cue percepts in eating, traditional models assume they are processed in parallel to metabolic and motivational states. In this review, we synthesise literature from human neuroimaging alongside insights from non-human primate and rodent models to challenge this assumption. Recent findings indicate a shared neural circuitry for food-related exteroceptive sensory inputs and metabolic feedback that assigns subjective reward value to food percepts. Evidence suggests that the anterior insula likely functions as an integrative node for exteroceptive and interoceptive cues. We propose reframing food cue perception as an allostatic process weighing sensory rewards by their predicted effects on internal states via a distributed cortical network.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Sensory cortex participation in human motor learning and memory.</title>
-      <link>https://doi.org/10.1016/j.tins.2026.11.003</link>
-      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.003</guid>
-      <description>Trends in neurosciences
-
-Research on motor learning has documented plasticity in frontal motor areas and subcortical motor structures. In the present Opinion article, we summarize a growing body of evidence that sensory cortex plasticity is likewise necessary for motor learning and memory and that aspects of the motor memory itself are encoded in sensory brain regions. The key evidence for sensory encoding of learning is that disruption of sensory cortex following learning impairs the retention of newly learned movements. Plasticity in sensory cortex may be a general feature of motor learning, as retention is impaired following somatosensory disruption in upper-limb tasks and also following somatosensory or auditory disruption in speech. Collectively, these findings suggest a reformulation that includes sensory cortex in the causal neural substrates subserving motor learning and memory.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Stages of human development through the lens of neuroplasticity.</title>
-      <link>https://doi.org/10.1016/j.tics.2026.11.003</link>
-      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.003</guid>
-      <description>Trends in cognitive sciences
-
-Humans undergo prolonged postnatal development, with each stage marked by distinct experiences and social demands. Here, we revisit human development through the lens of neuroscience. We review in vivo imaging markers of four neurobiological mechanisms that regulate brain plasticity and their developmental trajectories: synaptogenesis peaks in infancy, neural inhibition plateaus in childhood, dopamine signaling peaks in adolescence, and myelination continues through adulthood. We frame development as the construction of efficient brain networks, linking these neurobiological processes to characteristic behaviors and functional demands: infancy as model building, childhood as model training, adolescence as model testing, and adulthood as fine-tuning. This framework may offer insights into how social and educational environments provide experiences that support the distinct demands of each developmental stage.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>The cerebellum in late-life depression: An overlooked node in cognitive-affective networks. A scoping review.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107138</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107138</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Late-life depression (LLD) combines affective symptoms with cognitive impairment, psychomotor slowing, apathy and vascular brain changes, yet its neurobiological models remain largely supratentorial. This scoping review maps the neuroimaging evidence on the cerebellum in LLD and appraises its adequacy for cerebellar inference. Following PRISMA-ScR, four databases were searched from inception to 9 October 2026 for in vivo neuroimaging studies reporting cerebellar results in major depression in adults aged 60 years or older, late-onset depression, or community samples with depressive symptoms. Cerebellum-specific methodological features were charted, and reported coordinates were relabelled on a probabilistic cerebellar atlas. Twenty-one reports from approximately fifteen independent cohorts were included, predominantly resting-state fMRI studies, alongside task fMRI, PET, SPECT and arterial spin labelling studies. Patient samples ranged from 9 to 64, and none of the studies measured cerebellar volume or white matter. Findings were bidirectional, most often involved Crus I/II and their coupling with prefrontal, cingulate, parietal and temporal regions, and repeatedly involved the anterior cerebellum. Cerebellar alterations were also reported after treatment and in remission. Associations with mood and cognition were inconsistent and largely uncorrected for multiple testing, and several published cerebellar labels did not match their coordinates. Meta-analyses showed no robust cerebellar convergence, and no functional study used cerebellum-optimised pipelines. Current evidence does not support a cerebellar signature of LLD and has no direct clinical application, but it justifies hypothesis-driven, cerebellum-optimised, multimodal and longitudinal studies, including diffusion imaging of cerebellar pathways within the vascular depression framework.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective.</title>
-      <link>https://doi.org/10.1038/s41380-026-03994-6</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03994-6</guid>
-      <description>Molecular psychiatry
-
-The regulation of cravings for alcohol is a fundamental process employed by persons in recovery from alcohol use disorder (AUD). Whether and how alcohol craving regulation strategies change over the course of recovery, and whether these changes involve different neural substrates, remains largely unknown. In this Perspective, we examine evidence from studies involving two approaches to craving regulation that may engage different regions of the dorsolateral prefrontal cortex (DLPFC). Reappraisal of alcohol cues through thinking about the negative consequences of drinking, in which individuals directly modify the value of an alcohol stimulus, is associated with activity in the posterior middle frontal gyrus (pMFG). In contrast, prayer in long-term members of Alcoholics Anonymous (AA), despite not explicitly referencing alcohol, is associated with reduced alcohol craving and activity in the anterior middle frontal gyrus (aMFG). We consider evidence that cognitive processes associated with pMFG may contribute to regulation of responses to specific alcohol stimuli, whereas aMFG is associated with stable cognitive control across task sets and the evaluation of internally generated information. We propose that the latter processes may support more generalized forms of cognitive control that are not explicitly tied to the evaluation of a specific external stimulus. Together, these findings suggest that the addition of aMFG-associated regulation of craving alongside pMFG-associated regulation may contribute to sustained recovery from AUD and provide a framework for longitudinal studies examining how these processes and their neural correlates change during recovery.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Similar comprehension, distinct recall: neural dynamics of fake- versus fact-labeled narratives.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122388</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122388</guid>
-      <description>NeuroImage
-
-Narratives are powerful vehicles for misinformation, and pre-exposure warnings often fail. To examine the underlying mechanisms, we conducted an fMRI study in which 60 participants listened to a narrative labeled as factual or fake news, followed by covert recall. Although participants in the fake-labeled condition explicitly rejected the narrative, they showed comparable engagement and memory fidelity to those in the fact-labeled condition. Neural results revealed similar brain state dynamics during comprehension but distinct patterns during covert recall, and state features predicted memory fidelity differently across conditions. A follow-up experiment showed that adding a fake-news label immediately before covert recall improved memory fidelity. These findings suggest a dual-phase model of narrative processing, in which early comprehension may unfold in a manner consistent with a truth bias, potentially fostering immersive engagement, whereas later memory processes involve reconstructions that initiate re-evaluation. Together, the two experiments suggest that the post-encoding phase may represent an important window for fake news intervention.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Volitional control of neural dynamics supported by brain state-informed task initiation.</title>
-      <link>https://doi.org/10.1523/jneurosci.1440-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.1440-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Neural oscillations fluctuate before task onset, but whether these spontaneous pre-task states shape the volitional controllability of the subsequent dynamics remains unclear. Here, in human participants of both sexes, we tested whether spontaneous fluctuations in pre-task sensorimotor alpha activity constrain the magnitude of subsequent volitional alpha desynchronization, and whether aligning cue onset to high-alpha states enhances this controllability. In a retrospective analysis of a publicly available high-density electroencephalography dataset acquired during closed-loop neurofeedback training, trial-by-trial pre-task amplitude of alpha oscillations in primary sensorimotor cortex predicted subsequent desynchronization magnitude. A data-driven neural dynamics analysis further showed that occupancy of a recurrent high-alpha latent state at cue onset differed between trials with high and low resting-state sensorimotor rhythm amplitude. In the prospective experiment, twenty-eight right-handed adults performed closed-loop neurofeedback training with alpha-contingent cue timing (triggered group) or a previously stored cue-timing schedule (open-loop group). State-dependent cueing produced significantly larger modulation during the feedback period than open-loop cueing. Together, these results identify pre-task sensorimotor oscillatory state as a trial-by-trial predictor of subsequent volitional control of population activity and demonstrate that state-contingent cue delivery is sufficient to enhance volitional neural state transitions.Significance Statement Humans can volitionally control the oscillatory dynamics of their own sensorimotor cortex, yet this ability varies markedly across individuals and from trial to trial, and the origin of this variability is unknown. We show that the variability is structured: spontaneous sensorimotor alpha activity is organized into recurrent latent states, and the state the cortex occupies at the moment of the cue predicts how strongly subsequent motor imagery desynchronizes sensorimotor rhythms. In a prospective controlled experiment, triggering cues to coincide with this permissive state was sufficient to enhance volitional control. These findings identify the ongoing cortical state as a gate on the volitional control of population dynamics, with direct implications for neurofeedback-based training in motor learning and stroke rehabilitation.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Semantic Distance Differently Modulates FPVS-EEG Responses to Words and Pictures.</title>
-      <link>https://doi.org/10.1162/nol.a.315</link>
-      <guid isPermaLink="false">doi:10.1162/nol.a.315</guid>
-      <description>Neurobiology of language (Cambridge, Mass.)
-
-The organization of semantic knowledge within the brain has long been studied through various theoretical frameworks and is still a matter of debate. Many studies that have helped advancing our knowledge about this topic have approached it in the context of its deterioration, notably in patients with semantic dementia. In healthy subjects, the question whether and how semantic distance between concepts represented by picture or word stimuli influences brain responses remains understudied. In this study with 24 healthy subjects, we used EEG recordings coupled with a fast periodic visual stimulation (FPVS) approach, for the first time, to assess the semantic distance effect with different stimulus modalities. Picture or word stimuli from a reference category (birds) appeared every fourth item among a 4-Hz stream of either man-made objects (forming the high distance [HD] condition) or other animals (low distance [LD] condition). Within a few minutes of recording, EEG responses were observed at the predetermined frequency of the reference category presentation (at 1 Hz), suggesting its exemplars were activated at least sufficiently to be automatically discriminated from different superordinate (HD) and basic (LD) categories, for both pictures and words. Pictures and words elicited a different pattern of response to semantic distance, with larger amplitudes in the HD than in the LD condition for pictures but a reversed pattern of somewhat greater amplitudes in the LD than in the HD condition for words. Our findings support a similarity-based structure of semantic representations and provide evidence for a differential mapping between semantic and picture/word surface representations.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>The hippocampus supports interpolation into new states during category abstraction.</title>
-      <link>https://doi.org/10.1038/s41467-026-78950-7</link>
-      <guid isPermaLink="false">doi:10.1038/s41467-026-78950-7</guid>
-      <description>Nature communications
-
-The hippocampus forms concepts by integrating multi-feature relations into a unified representation. An open question is whether such cognitive maps afford interpolations to never-experienced states. We addressed this by using a category-learning problem in which prototypes are omitted from training but guide category-based decisions in a subsequent feature-inference task. Consistent with behavior, inferred stimulus features were represented at prototypical values in visual cortex. This cortical completion effect correlated with responses in the hippocampus, which in turn encoded the distance between imagined prototypes and experienced exemplars. Our results suggest that abstracted prototypes correspond to central states within a cognitive map that guide cortical pattern completion during category-based decisions.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
   </channel>
