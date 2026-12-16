@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/</link>
     <description>语言与大脑、结构与功能、脑疾病机理、静息态与自然刺激的文献观察</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:06:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:12:50 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Altered regional brain activity and synchronization in untreated early-stage hypertension: a resting-state functional MRI study.</title>
+      <link>https://doi.org/10.1097/hjh.0000000000004523</link>
+      <guid isPermaLink="false">doi:10.1097/hjh.0000000000004523</guid>
+      <description>Journal of hypertension
+
+OBJECTIVES: To investigate alterations in local resting-state brain function in untreated patients with early-stage hypertension and their associations with SBP, DBP, and heart rate (HR). METHODS: Thirty-three untreated patients with early-stage hypertension and 35 healthy controls underwent resting-state functional MRI. SBP, DBP, and HR were recorded before scanning. The amplitude of low-frequency fluctuations (ALFF) and regional homogeneity (ReHo) were calculated. Voxel-wise between-group comparisons used a general linear model with age and sex as covariates and t-contrasts, with Gaussian random field correction (voxel-level P &lt; 0.001; cluster-level P &lt; 0.05). Right putamen ALFF and ReHo were correlated with SBP, DBP, and HR. Exploratory correlations in other regions showing group differences were assessed with false discovery rate (FDR) correction. RESULTS: Compared with healthy controls, patients with untreated early-stage hypertension showed altered local resting-state brain function, with group differences involving the hippocampus, basal ganglia, thalamus, and some cortical and cerebellar regions. Both ALFF and ReHo were increased in the right putamen and positively correlated with SBP. After FDR correction, positive ALFF-SBP correlations remained significant in the bilateral caudate nuclei, thalami, and hippocampi, right putamen and pallidum, and left cerebellar lobules IV-V. CONCLUSION: Untreated patients with early-stage hypertension showed altered local resting-state BOLD signal characteristics involving the hippocampus, basal ganglia, thalamus, and other cortical and cerebellar regions. These findings provide supplementary information for further understanding brain functional alterations associated with early-stage hypertension and their potential associations with blood pressure and HR measures.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Predicting human hippocampal microstructure by frequency-dependent multidimensional MRI</title>
       <link>https://doi.org/10.64898/2026.12.15.26369823</link>
@@ -131,6 +141,16 @@ Brain hubs are conceptually defined as highly central and connected regions, ass
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Overcoming the Curse of Dimensionality: Structural Connectivity Reconstruction via Pairwise Information Flow in Nonlinear Networks.</title>
+      <link>https://doi.org/10.34133/research.1465</link>
+      <guid isPermaLink="false">doi:10.34133/research.1465</guid>
+      <description>Research (Washington, D.C.)
+
+The structural connectivity of a network governs its collective dynamics and information processing. Yet inferring this architecture from observed activity alone remains a fundamental open problem across complex systems, nonlinear dynamics, and network sciences, particularly for systems for which direct measurements are unavailable. Existing approaches each incur characteristic limitations: model-based methods require prior knowledge of the mechanistic form of the underlying dynamics, while model-free approaches often lack quantitative correspondence to network structural connectivity and suffer from the curse of dimensionality as the size and complexity of the system increases. Here, we show that pairwise time-delayed information flow can recover, without high-dimensional conditioning, structural connectivity in broad classes of simulated nonlinear networks, and validate this recovery against known ground truth. We introduce a pairwise delayed information flow (PDIF) as an information-theoretic framework and derive, to leading order under weak coupling, a theoretical quadratic relationship between PDIF and coupling strength, establishing a quantitative correspondence between information flow and network connectivity. We further show that indirect interaction contributions are suppressed at leading order, enabling accurate reconstruction solely from pairwise measurements. Combining binary state representations, pairwise inference, and time-delayed statistics, PDIF overcomes the dimensionality barrier while remaining model agnostic and scalable. Validated across biological neuronal network models and various types of nonlinear dynamical systems, PDIF achieves high reconstruction accuracy and robustness to noise, outperforming existing methods. Further supported by application to large-scale electrophysiological recordings, PDIF consistently reconstructs directed, event-based effective connectivity across brain states. These results establish a principled, efficient, and model-agnostic framework for connectivity reconstruction and reveal a mechanism by which pairwise observable statistics encode network structure in the nonlinear systems examined.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>White-matter microstructure of the splenium modulates right hemisphere ERP correlates of syntactic processing in older adults</title>
       <link>https://doi.org/10.31234/osf.io/6wnr9_v2</link>
       <guid isPermaLink="false">doi:10.31234/osf.io/6wnr9_v2</guid>
@@ -244,6 +264,16 @@ A thorough understanding of the growth and developmental patterns of the calvari
       <category>结构与功能</category>
     </item>
     <item>
+      <title>Precuneus Inter-Brain Synchrony Tracks Dyadic Interaction Dynamics During Naturalistic Competitive Gaming: A Dual-Scanner fMRI Hyperscanning Study.</title>
+      <link>https://doi.org/10.1093/scan/nsag097</link>
+      <guid isPermaLink="false">doi:10.1093/scan/nsag097</guid>
+      <description>Social cognitive and affective neuroscience
+
+Real-world social interaction involves continuously monitoring, predicting, and responding to another person in a shared situation, during which interacting individuals' neural activity may become temporally aligned. However, such inter-brain synchrony may reflect shared sensory input and similar behavior rather than interaction dynamics. We used dual-scanner fMRI hyperscanning during real-time competitive gaming to test whether inter-brain synchrony captured evolving dyadic interaction beyond shared sensory input and low-level motor coupling. General linear modeling showed activation in visual, motor, parietal, temporal, and posterior midline regions, while inter-brain synchrony analyses revealed significant synchrony in theory-of-mind-related regions, including medial prefrontal cortex (mPFC), temporoparietal junction (TPJ), and precuneus, as well as visual-auditory and motor regions. ROI analyses revealed temporal variation only in the precuneus, with synchrony highest during the middle 5-min window; no stage-related differences emerged in the mPFC, rTPJ, and a control visual ROI. A computer-vision-derived social interaction index capturing spatially organized dyadic engagement was positively associated with precuneus synchrony after controlling for low-level visual similarity, motor coupling, time trends, and dyad fixed effects. This association was not significant in the mPFC, rTPJ, or visual control ROI. These findings suggest that precuneus inter-brain synchrony tracks a spatially organized dimension of social interaction during dyadic competition.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Decoding music-brain interaction during sleep via tensor component analysis.</title>
       <link>https://doi.org/10.1088/1741-2552/aeca76</link>
       <guid isPermaLink="false">doi:10.1088/1741-2552/aeca76</guid>
@@ -262,6 +292,27 @@ Objective. Music-aided sleep modulation is an emerging non-pharmacological inter
 Background To characterize whole-brain topological and functional network alterations in severe unilateral middle cerebral artery (MCA) stenosis with newly developed watershed infarction and explore their clinical relevance. Methods The cross-sectional study included 40 patients with left-sided MCA stenosis (MCAS-L), 48 with right-sided MCA stenosis (MCAS-R), and 35 healthy controls undergoing resting-state functional magnetic resonance imaging (rs-fMRI). Weighted undirected networks were constructed using a 142-node Dosenbach atlas. Global topology was assessed across densities of 10-34% using area-under-the-curve measures, with exploratory nodal, cross-network, and clinical correlation analyses. Results Both patient groups showed reduced global and local efficiency and increased characteristic path length versus controls; differences remained significant after Tukey-Kramer adjustment, and the corresponding omnibus group effects survived false discovery rate correction. Clustering coefficient was nominally lower in MCAS-L but not significant after Tukey-Kramer adjustment. Nodal abnormalities were lesion-side-concordant, and connectivity reductions were predominantly centered on the somatomotor network. In MCAS-L, exploratory analyses showed nominal positive correlations of Montreal Cognitive Assessment (MoCA) scores with global efficiency, local efficiency, and clustering coefficient (r = 0.354-0.384; p = 0.014-0.025) and a negative correlation with characteristic path length (r = -0.347; p = 0.028). These associations did not survive false discovery rate correction. No nominally significant correlations were observed in MCAS-R. Conclusion Severe unilateral MCA stenosis with watershed infarction was associated with distributed network alterations. Exploratory associations between cognitive performance and network topology were observed in MCAS-L, although these findings do not establish a statistically significant difference between patient groups.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>A cortical functional network mediating naturalistic navigation in humans.</title>
+      <link>https://doi.org/10.1038/s41593-026-02528-1</link>
+      <guid isPermaLink="false">doi:10.1038/s41593-026-02528-1</guid>
+      <description>Nature neuroscience
+
+Navigation through the real world requires close coordination of perception, planning and action. Although previous studies have suggested that navigation-related information is represented broadly across the human cerebral cortex, the precise anatomical and functional organization of the navigation network is still unclear. Here we used functional magnetic resonance imaging (fMRI) to record brain activity from participants performing a naturalistic navigation task in virtual reality. Banded ridge regression was used to fit high-dimensional voxelwise encoding models (38 feature spaces, 28,134 features) to the data. We found a network of 11 functionally distinct cortical regions that support navigation: 5 prefrontal and 3 parietal regions and 3 previously identified regions located in the visual cortex. Each of these 11 regions represents a unique combination of navigation-related features, and they are organized along broadly distributed functional cortical gradients. These results provide a unified description of the cortical network that mediates naturalistic navigation and will provide useful targets for future studies.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Mapping individual neuroanatomical alterations to schizophrenia psychopathology with normative modeling.</title>
+      <link>https://doi.org/10.1038/s41398-026-04597-z</link>
+      <guid isPermaLink="false">doi:10.1038/s41398-026-04597-z</guid>
+      <description>Translational psychiatry
+
+Schizophrenia spectrum disorders (SSDs) are clinically and neurobiologically heterogeneous. Normative modeling addresses heterogeneity of structural brain alterations by focusing on individual-level deviations, but their relation to clinical features requires further investigation. We mapped the relationship between individual gray matter volume (GMV) deviations and schizophrenia diagnosis and symptoms. Normative models of GMV were established using cross-sectional, T1-weighted magnetic resonance imaging data from a large, multi-site, healthy reference cohort (N = 7957). Deviations were derived for SSD patients (n = 379) and healthy controls (HCs, n = 149). We replicated that SSD is characterized by a more negative global deviation compared to HCs, yet extreme negative deviations exhibit substantial spatial heterogeneity. Regional deviations predicted diagnostic status with adequate performance (AUC = 0.79). A more negative deviation was associated with higher symptom severity and lower cognitive functioning in SSD. Negative deviations were scattered across the brain, with the largest alterations in the salience network. Our findings strengthen the potential of normative modeling to disentangle the heterogeneous underpinnings of SSD and provide further evidence for individualized structural deviations, particularly in the salience network, as promising markers of illness severity in SSDs.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
     </item>
     <item>
       <title>Structural neurobiological correlates of emotion dysregulation and callous-unemotional traits in children and adolescents with externalizing behaviors: A systematic review.</title>
@@ -366,6 +417,17 @@ Major depressive disorder (MDD), bipolar disorder (BD), and schizophrenia (SZ) s
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>White Matter Microstructure in Early Psychosis and Comorbid Cannabis Use Disorder: A Fixel-Based Analysis Approach.</title>
+      <link>https://doi.org/10.1002/hbm.70699</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70699</guid>
+      <description>Human brain mapping
+
+Psychotic disorders such as schizophrenia are severe, debilitating and profoundly impact perception, emotion and cognition, yet their neurobiological correlates remain poorly understood. While chronic stages of schizophrenia consistently exhibit white matter alterations across frontal and temporal regions, it is unclear the extent to which these exist at early stages of psychosis, a critical period to determine prognosis and disorder trajectory. Additionally, the role of confounders that also affect white matter microstructure, such as cannabis use disorder (CUD), remains unexplored. We used fixel-based analysis (FBA) to examine brain-wide white matter microstructural differences between individuals early in psychosis onset (EP; n = 116) and controls (n = 50), using diffusion-weighted imaging data from the Human Connectome Project for Early Psychosis. Additionally, we examined associations with psychosis symptom severity in EP and compared white matter microstructure in EP with comorbid CUD (n = 25) to those without (n = 91). Compared to controls, individuals with EP demonstrated significantly lower fibre density (% effect: mean = 1.64, SD = 10.56) and fibre density and cross-section (% effect: mean = 2.53, SD = 11.34) in frontal, temporal and parietal pathways (pFWE &lt; 0.05). In participants with EP, there was a negative correlation between fibre bundle cross-section and psychotic symptom severity in cerebellar tracts (r: mean = -0.0047, SD = 0.013; pFWE &lt; 0.05). There was no significant difference in FBA metrics between EP individuals with and without comorbid CUD (pFWE &gt; 0.05). Subtle alterations of white matter microstructure in EP, and in correlation with symptom severity, are consistent with findings in samples with established schizophrenia. Longitudinal designs are required to track how white matter microstructural alterations might change over time as symptoms progress and further explore the role of comorbid CUD.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>NMDA receptors in traumatic brain injury: stage-specific modulation for synaptic repair and neural regeneration</title>
       <link>https://europepmc.org/article/PMC/PMC13865870</link>
       <guid isPermaLink="false">PMC:PMC13865870</guid>
@@ -455,67 +517,6 @@ Rapid processing of affectively salient sounds is essential for survival and may
 Managing multiple languages is expected to place substantial demands on executive functions, yet despite extensive research on the relationships between these functions, bilingualism, and brain structure, relatively little is known about how these relationships extend, across the multilingual spectrum. The present study investigated the relationships between multilingual experience, interference control, and the grey matter volume of brain regions supporting inhibition, as well as the shape of these relationships (i.e., linear or nonlinear). A sample of 112 adults with a wide variety of multilingual backgrounds (2 to 13 known languages) was assessed using a continuous multilingual speaking measure and interference control performance derived from the ANT-I task. Grey matter volumes were extracted from 18 cortical and subcortical regions implicated in inhibitory control, and generalised additive (mixed) models (GAMs) were used to characterise the shape of the relationships. Greater multilingual experience was significantly associated with poorer interference control performance through a linear relationship. In contrast, multilingual experience was not associated with grey matter volume in inhibitory control-related brain regions and did not modulate the relationship between interference control performance and regional brain volume. Interference control performance itself was nonlinearly associated with the volume of the right anterior insula and right putamen, characterised by a negative plateauing and a U-shaped relationship, respectively. These findings indicate a behavioural association between multilingual experience and interference control without a corresponding association with ROI volume, and highlight that relationships beyond bilingualism may differ from those commonly proposed by the bilingual advantage literature. More broadly, they emphasize the importance of characterising multilingualism as a continuous and heterogeneous experience and of examining both linear and nonlinear relationships when investigating its cognitive and neuroanatomical correlates.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Multiscale reorganization of functional brain geometry and dynamics under psilocybin</title>
-      <link>https://doi.org/10.64898/2026.12.11.773181</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.11.773181</guid>
-      <description>[预印本] bioRxiv
-
-The neurobiological mechanisms underlying psilocybin's effects remain debated, with prominent neurodynamic accounts emphasizing globally increased brain entropy. Here, using an active-controlled (methylphenidate), within-subject resting-state fMRI design, we apply manifold- and geometry-based analyses to provide a multiscale account of psilocybin's effects on brain dynamics. At the global scale, brain dynamics became simpler and more stable, with reduced effective dimensionality of the dynamical manifold, fewer transitions between recurrent states, lower state-occupancy entropy, and increased functional integration. This global simplification was accompanied by a scale-dependent dissociation in spatial complexity: local (vertex-level) complexity increased relative to drug-free baseline, and relative to methylphenidate after global signal regression, whereas macro-scale (network-level) complexity was lower than under methylphenidate. The dimensional collapse phenotype was replicated in an independent N,N-dimethyltryptamine (DMT) cohort but was not observed under lysergic acid diethylamide (LSD), which increased spatial complexity without reducing dimensionality, suggesting differences between tryptamine and ergoline dynamics, although direct cross-cohort contrasts were not significant. Three weeks after dosing, networks were more closely aligned with the global brain state than at baseline. These findings suggest that psilocybin does not simply increase disorder, but drives a scale-dependent reorganization of brain geometry into a globally simpler, more stable, yet locally richer dynamical regime.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Temporal dynamics of whole-brain connectivity states are associated with positive symptom dimensions in schizophrenia-spectrum disorders: a resting-state fMRI study</title>
-      <link>https://doi.org/10.64898/2026.12.11.772065</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.11.772065</guid>
-      <description>[预印本] bioRxiv
-
-The neural basis of positive psychotic symptoms remains poorly understood, partly due to the heterogeneity of schizophrenia and inconsistent findings across studies. To address this gap, we investigated whether state-specific network connectivity tracks symptom severity. In 83 patients (including 61 who were medicated), we estimated time-resolved network-to-network connectivity across multiple temporal scales using the spatially constrained independent component analysis (CICA) via multi-objective optimization with reference (MOO-ICAR) using NeuroMark template and single-sideband modulation plus sliding-window Pearson correlation (SSB+SWPC), which captures rapid connectivity changes. This framework distinguished transient from persistent brain states through frame derivation, state clustering, and state-resolved mapping. We selected four PANSS items capturing distinct, clinically relevant manifestations of positive symptoms for the present analyses. Some of these symptoms may involve intrusive or preoccupying experiences, as suggested by previous literature, and may be associated with altered communication among large-scale functional networks and their temporal organization. To examine how functional connectivity patterns within distinct temporal states relate to clinical severity, we independently identified the shortest and longest-dwell states, without reference to symptom severity, and evaluated their associations using label-permutation testing. The analyses identified symptom-associated patterns of state-specific functional connectivity across multiple temporal window lengths. Although interactions involving the middle occipital gyrus (MOG) and higher-order regions recurred across selected analyses, the specific connected regions and associated symptom dimensions differed between the primary and motion-restricted samples. Consequently, while these findings nominate MOG-involving visual-higher-order interactions as candidate substrates for further investigation, they do not establish a common mechanism across positive symptoms or demonstrate that connectivity reconfiguration dictates clinical expression. As intrusive thoughts in these patients were not directly assessed, their potential neural associations remain speculative and require independent validation.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Surprise in the Mind and Brain Tracks Representational Prediction Error in Large Language Models</title>
-      <link>https://doi.org/10.64898/2026.12.10.772918</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.10.772918</guid>
-      <description>[预印本] bioRxiv
-
-Surprise in language occurs when incoming linguistic information, such as an event in a story, violates expectations. Here we ask what computation drives people's surprise in narratives. We introduce a measure, representational prediction error, which leverages large language models (LLMs) to quantify similarity between predicted and actual story text. Across two audio stories (one in English, and a second presented in English, Mandarin Chinese, and French), we quantified event-level surprise using human self-reported ratings and a brain-based model of surprise applied to fMRI data. Representational prediction error correlated with self-reported and brain signatures of surprise across events in both stories, suggesting that surprise during narratives is driven by mismatch between representations of expectation and reality in semantic space.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Development of a direct-ink-write bioelectronic fabrication platform enabling high-fidelity cortical recordings from human patients</title>
-      <link>https://doi.org/10.64898/2026.12.08.772393</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.08.772393</guid>
-      <description>[预印本] bioRxiv
-
-Electrocorticography (ECoG) enables real-time mapping of brain activity and underpins both clinical neurosurgery and emerging brain-computer interface technologies. However, conventional clinical ECoG arrays are typically assembled manually using hand-soldered components with rigid backings and millimeter-scale contact spacing — limiting spatial resolution, cortical conformity, and scalability. High-density research arrays address some of these limitations but often rely on cleanroom microfabrication processes that are costly, slow, and difficult to customize. Together, these fabrication strategies are constrained by slow, resource-intensive manufacturing workflows that limit rapid iteration, increase cost, and restrict the scalable deployment of high-performance cortical interfaces across research and clinical settings. Here, we developed a cleanroom-free direct-ink-write printing platform that enables rapid, low-cost, and customizable fabrication of high-density bioelectronic interfaces, accelerating design iteration and enabling scalable device development. The platform integrates printable polyimide substrates, conductive titanium carbide MXene traces, and elastomeric PDMS encapsulation within a fully printed, end-to-end fabrication workflow, enabling multilayer devices with feature sizes below 250 micrometers and full device fabrication in under 8 hours. Printed electrodes exhibited low impedance and high charge injection capacities across electrode contacts ranging from 2 millimeters to 350 micrometers, with electrochemical performance preserved after clinical autoclave sterilization. In vivo validation in rodents demonstrated noise-free cortical recordings, spatially localized sensory responses, and effective cortical stimulation that evoked graded hindlimb movements. Extending validation to a clinical setting, a 126-channel printed μECoG array was intraoperatively deployed in human patients undergoing epilepsy surgeries. The conformal device recorded spontaneous epileptiform activity, stimulus-evoked high-gamma responses to speech, and state-dependent shifts in neural frequency bands during emergence from anesthesia. These results establish direct-ink-write printing as a scalable platform that could broaden access to high-resolution physiological mapping and accelerate the translation of next-generation diagnostic and therapeutic bioelectronic technologies.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Higher-Order Thalamic State Dynamics Links Sleep-Onset Difficulty in Depression to Physiological Sleep Entry</title>
-      <link>https://doi.org/10.21203/rs.3.rs-12056717/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-12056717/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Difficulty falling asleep (DFS) could reflect impaired sensory gating or impaired large-scale state coordination, predicting preferential involvement of first-order sensory relays or higher-order (HO) thalamic nuclei. We tested these predictions in severe DFS among patients with major depressive disorder (MDD). We examined these nuclei during increasing sleepiness and EEG-defined N1 sleep in independent healthy cohorts. In the Depression Imaging Research Consortium (DIRECT), whole-brain morphometry identified lower gray-matter volume in bilateral mediodorsal thalamus (MD) and medial pulvinar (PuM) in severe DFS than in healthy controls. Within MDD, lower volume tracked DFS severity but not non-sleep related depressive burden, most consistently for PuM. Severe DFS was also associated with lower waking amplitude of low-frequency fluctuations (ALFF); a group-by-class interaction indicated larger standardized case-control differences in HO than sensory-relay nuclei. In Stockholm Sleepy Brain, MD/PuM amplitude increased during sleepier periods of maintained wakefulness, with reduced PuM-temporal coupling. In independent EEG-fMRI data, amplitude increased more in HO than sensory-relay nuclei from stable wakefulness to N1, with reduced MD-frontal coupling. In a clinically motivated follow-up EEG-fMRI analysis, lower participant-mean waking HO amplitude was associated with slower subsequent N1 entry. MD and pulvinar excitatory neurons showed distinct expression profiles of ion-channel genes involved in tonic–burst switching compared with those in LGN and VPL. These findings connect DFS with HO thalamic state sensitivity and subsequent sleep entry, supporting a state-coordination account as an anatomically explicit extension of the sleep initiation.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>White Matter Microstructural Alterations and Multidimensional Cognitive Dysfunction in Adolescents with Major Depressive Disorder</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11797490/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11797490/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Adolescents with major depressive disorder (MDD) are characterized by multidimensional cognitive deficits and white matter abnormalities, yet the relationships among white matter microstructure, clinical characteristics, and cognitive impairments remain unclear. To characterize white matter microstructural alterations in adolescents with MDD and examine their associations with clinical characteristics and multidimensional cognitive dysfunction, a total of 169 adolescents with MDD (age = 15.86 ± 1.93, 46 males) and 141 healthy controls (age = 15.87 ± 2.97, 48 males) with diffusion tensor images were included. White matter integrity differences between groups were examined, followed by subgroup analyses according to depression severity, illness duration, suicidal ideation, and suicide risk. Finally, LASSO regression was used to examine associations between white matter diffusion metrics and 21 cognitive measures across seven domains. Adolescents with MDD exhibited widespread microstructural alterations, with decreased fractional anisotropy and increased radial diffusivity observed in white matter tracts. Greater white matter alterations were observed in adolescents with more severe depression, longer illness duration, and higher levels of suicidality. The LASSO regression showed fractional anisotropy models exhibited more extensive associations with cognitive performance than mean diffusivity and radial diffusivity models. Notably, anterior thalamic radiation was consistently identified across microstructural models, indicating its involvement in multidimensional cognitive dysfunction. Adolescents with MDD exhibited widespread white matter microstructural alterations associated with clinical characteristics and multidimensional cognitive impairments. The consistent involvement of the anterior thalamic radiation highlights its potential relevance to cognitive dysfunction in adolescent MDD.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
   </channel>

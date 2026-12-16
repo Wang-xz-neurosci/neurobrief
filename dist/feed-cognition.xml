@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:06:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:12:50 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A cortical functional network mediating naturalistic navigation in humans.</title>
+      <link>https://doi.org/10.1038/s41593-026-02528-1</link>
+      <guid isPermaLink="false">doi:10.1038/s41593-026-02528-1</guid>
+      <description>Nature neuroscience
+
+Navigation through the real world requires close coordination of perception, planning and action. Although previous studies have suggested that navigation-related information is represented broadly across the human cerebral cortex, the precise anatomical and functional organization of the navigation network is still unclear. Here we used functional magnetic resonance imaging (fMRI) to record brain activity from participants performing a naturalistic navigation task in virtual reality. Banded ridge regression was used to fit high-dimensional voxelwise encoding models (38 feature spaces, 28,134 features) to the data. We found a network of 11 functionally distinct cortical regions that support navigation: 5 prefrontal and 3 parietal regions and 3 previously identified regions located in the visual cortex. Each of these 11 regions represents a unique combination of navigation-related features, and they are organized along broadly distributed functional cortical gradients. These results provide a unified description of the cortical network that mediates naturalistic navigation and will provide useful targets for future studies.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>The neural basis of face detection.</title>
       <link>https://doi.org/10.1016/j.tins.2026.11.005</link>
@@ -522,16 +533,6 @@ Recent evidence supports that non-linear segments of brain activity carries most
       <description>Proceedings of the National Academy of Sciences of the United States of America
 
 Making social evaluations from visual input is a core human ability that engages brain regions involved in social perception, as well as higher-order mentalizing regions. One common hypothesis proposes that these regions operate hierarchically: social perception regions like posterior superior temporal sulcus (pSTS) implement bottom-up computations to generate fast, stimulus-derived representations of social interactions, while mentalizing regions like the temporoparietal junction (TPJ) perform top-down computations to infer the underlying goals and motivations driving interactions. However, this computational-neural mapping has never been formally tested, largely due to the lack of successful computational models of social processing. We developed models aligned with both frameworks: a graph-neural-network (GNN) model that recognizes social interactions by relying on relational visual information, and a generative inverse-planning model that does so by inverting a model of agents' goals and the physical world. In this preregistered study, we collected fMRI responses while participants watched videos of animated shapes depicting social interactions and compared neural responses to both models. Surprisingly, we found that both the GNN and inverse-planning model explained neural responses in pSTS and TPJ, even after controlling for variance explained by the other model. Exploratory analyses, however, revealed a shift from early perceptual processing toward later higher-order reasoning in both regions, suggesting a temporal rather than spatial hierarchy. Overall, this study provides evidence that both social perception and mentalizing regions carry out a combination of relational bottom-up and higher-order inferential computations, and demonstrates that theory-driven cognitive models can successfully predict fMRI responses to social scenes.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Perceptual regulation of food intake and dietary preference formation.</title>
-      <link>https://doi.org/10.1016/j.tins.2026.11.006</link>
-      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.006</guid>
-      <description>Trends in neurosciences
-
-Sensory cues signal food availability and serve as key triggers for ingestive behaviour. Despite the central role of food cue percepts in eating, traditional models assume they are processed in parallel to metabolic and motivational states. In this review, we synthesise literature from human neuroimaging alongside insights from non-human primate and rodent models to challenge this assumption. Recent findings indicate a shared neural circuitry for food-related exteroceptive sensory inputs and metabolic feedback that assigns subjective reward value to food percepts. Evidence suggests that the anterior insula likely functions as an integrative node for exteroceptive and interoceptive cues. We propose reframing food cue perception as an allostatic process weighing sensory rewards by their predicted effects on internal states via a distributed cortical network.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
