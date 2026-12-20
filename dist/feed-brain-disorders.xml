@@ -5,9 +5,66 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:57:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:47:23 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107154</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107154</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Whether blast exposure causes transient disturbance or persistent neuropathology remains unresolved. Focusing on studies with defined exposures or clinical diagnoses and timed outcomes, this review separates clinically diagnosed blast-related traumatic brain injury (bTBI) from repetitive low-level blast exposure (LLBE) without established TBI. Longitudinal bTBI cohorts show heterogeneous disability trajectories, whereas LLBE cohorts report outcome-specific functional imaging or short-window fluid shifts alongside null findings in brain volume, cognition, and selected blood markers. In experimental models, blast loading disrupts the neurovascular unit, glial and peripheral immune signalling, synaptic mitochondrial respiration, white-matter integrity, and protein homeostasis; recovery versus persistence depends on the model, exposure schedule, and inter-exposure interval. Current human evidence establishes neither a shared pathogenic trajectory across exposure contexts nor progression to a defined neurodegenerative disease. Combined glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) testing informs acute head computed tomography decisions in selected general TBI settings, whereas neurofilament, tau-related assays, and advanced neuroimaging require longitudinal blast-specific validation for monitoring or prognosis. Preclinical intervention outcomes likewise depend on treatment timing and follow-up duration, defining where longitudinal validation is most urgently needed.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Prediction of discourse informativeness and fluency in subacute post-stroke aphasia.</title>
+      <link>https://doi.org/10.1016/j.bandl.2026.105881</link>
+      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105881</guid>
+      <description>Brain and language
+
+Identifying early predictors of language recovery in people with post-stroke aphasia (PSA) is critical for prognosis and intervention planning. Connected speech analysis offers an ecologically valid approach to assessing language in PSA, yet factors shaping recovery remain poorly understood. This study investigated whether post-stroke white matter integrity and initial severity can predict subacute connected speech. Twenty-five participants with PSA (mean age = 66 years, SD =14; 10 women) were recruited and underwent diffusion MRI and language assessment during the acute phase (T1, &lt;3 days post-stroke), with behavioral follow-up in the subacute phase (T2, 10 ± 3 days). Connected speech was collected using the "Picnic scene" from the Western Aphasia Battery - Revised, generating measures of informativeness, efficiency, fluency and syntactical complexity, at both timepoints (acute and subacute measures), as well as change scores (T2-T1). Acute diffusion metrics were extracted from the arcuate fasciculus (AF) and inferior fronto-occipital fasciculus (IFOF) bilaterally and frontal part of the corpus callosum (Fr-CC). We analyzed recovery trajectories in discourse measures, as well as possible correlations between language variables. We analyzed the prediction of subacute discourse measures using diffusion metrics, initial aphasia severity and covariates (age, education, and lesion volume) as predictors. Diffusion metrics from Fr-CC predicted all informativeness measures, at similar or better level than initial severity. Moreover, diffusion metrics from left IFOF and left AF, and partially from their right counterparts, could predict speech fluency. These findings highlight the usefulness of white matter derived metrics for investigating connected speech in PSA, particularly during the early stages of recovery.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Aberrant claustrum connectivity in preterm-born neonates and adults.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122406</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122406</guid>
+      <description>NeuroImage
+
+The development of the claustrum and its widespread connectivity depends on subplate neurons and oligodendrocytes, both specifically vulnerable to preterm birth. We hypothesized that preterm birth would be associated with altered claustrum connectivity in both neonates and adults, relating to the attention and executive impairments common in prematurity. We also explored whether the early environment influences claustrum connectivity. Two independent cohorts underwent structural and diffusion-weighted MRI and clinical, cognitive and social-developmental assessments: preterm-born and term-born neonates from the Developing Human Connectome Project (n = 72/72) and very preterm/very low birthweight and full-term adults from the Bavarian Longitudinal Study (n = 65/81). Using deep learning-based claustrum segmentation and claustrum-seeded probabilistic tractography, we derived connection probability between the claustrum and 11 cortical regions. Group differences were assessed by analysis of covariance, and within-group associations with perinatal, developmental and cognitive measures using general linear models. In neonates, preterm birth was associated with widespread connectivity reductions across associative, primary and limbic cortices. In adults, alterations were more regionally specific, including reduced connectivity to occipital and parietal and increased connectivity to prefrontal and temporal associative cortices. Exploratory analyses showed no significant associations between early environmental factors and claustrum connectivity. Within preterm-born individuals, higher connectivity to primary motor cortex was associated with faster attentional orienting in adults, and higher connectivity to parietal associative cortex and hippocampus with higher cognitive scores in neonates. In conclusion, preterm birth is associated with altered claustrum connectivity in both neonates and adults, and, within preterm-born adults, claustrum connectivity is associated with attentional orienting.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>UBA5-ORP8 bridges UFMylation and lipophagy to suppress seizure susceptibility in epilepsy.</title>
+      <link>https://doi.org/10.1093/brain/awag447</link>
+      <guid isPermaLink="false">doi:10.1093/brain/awag447</guid>
+      <description>Brain : a journal of neurology
+
+Dysregulated lipid metabolism is increasingly implicated in epileptogenesis, but the mechanisms linking lipid homeostasis to neuronal hyperexcitability remain poorly defined. Here, we investigated whether UBA5, the E1-activating enzyme of the UFMylation pathway, regulates seizure susceptibility through lipid-droplet (LD) homeostasis. Using kainic acid (KA)-based in vivo and in vitro models, human temporal lobe epilepsy tissue, AAV-mediated gene manipulation, electroencephalography, proteomics, and whole-cell patch-clamp recording, we examined the relationship among UBA5, UFMylation, neuronal lipid homeostasis, and seizure susceptibility. UBA5 expression was reduced in human temporal lobe epilepsy tissue and in experimental epilepsy models. In mice, UBA5 knockdown increased seizure susceptibility, whereas UBA5 overexpression reduced chronic seizure burden. UBA5 deficiency promoted neuronal LD accumulation, redox imbalance, reactive oxygen species (ROS) accumulation, lipid peroxidation, and apoptosis. It was also associated with more pronounced lipid/redox abnormalities and impaired inhibitory function in parvalbumin-positive (PV+) interneurons. Mechanistically, we identified oxysterol-binding protein-like 8 (ORP8) as a UFMylation substrate. UBA5-dependent UFMylation of ORP8 at K721, K723, K781, and K845 limited ORP8 polyubiquitination and proteasomal degradation. A UFMylation-deficient ORP8-4R mutant showed reduced stability and failed to restore LD-directed lipophagic flux or fully suppress lipid peroxidation and apoptosis. ORP8 knockdown also attenuated the protective effects of UBA5 overexpression in vitro and in vivo. Together, these findings identify UBA5-dependent ORP8 UFMylation as a mechanism coupling protein stability to LD-directed lipophagy, neuronal lipid/redox homeostasis, and seizure susceptibility, providing a mechanistic basis for future therapeutic investigation.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Social environments set health trajectories throughout development: models, mechanisms, outcomes, and new perspectives going beyond deprivation.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107150</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107150</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Early life stress is a profound modulator of physiological and neural development, conferring enduring, lifelong vulnerability to complex medical and psychiatric pathologies. Although classical preclinical stress and social deprivation paradigms have illuminated the long-term consequences of early neonatal adversity, the subsequent juvenile and peri-adolescent periods have received far less empirical attention, despite their cardinal developmental significance and their potential role in programming adult health outcomes. During this unique window of rapid, ongoing neural remodeling, environmental social stimuli are key drivers of brain circuit maturation, structural connectivity enhancement, neuroimmune crosstalk, and behavioral shifts. This narrative review bridges preclinical rodent paradigms and human clinical data to delineate how early life social stress dysregulates a core neuroendocrine trifecta: the hypothalamic-pituitary-adrenal (HPA) axis, oxytocin signaling, and the endogenous opioid system. We examine how different social stressors impact those systems and shape the neuro-behavioral landscape of the developing offspring. Furthermore, we critically evaluate traditional deprivation models against novel, dynamic social paradigms that better capture the environmental complexity of juvenility and middle childhood, often showing a latent biological and behavioral embedding, while addressing pressing limitations such as the lack of sex-specific exploration. We conclude by outlining key methodological considerations to guide future translational research toward socially dynamic and more ecological models of health, disease, and resilience.</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Assessment of supervised machine learning approaches for distinguishing myalgic encephalomyelitis/chronic fatigue syndrome from healthy controls using MRI-derived brain features</title>
       <link>https://europepmc.org/article/PMC/PMC13873781</link>
@@ -40,6 +97,18 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Training-Induced Recovery of Motion Perception Is Linked to Stronger Visual-Attentional Neural Connectivity in Post-Stroke Vision Loss.</title>
+      <link>https://doi.org/10.1523/jneurosci.1069-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1069-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Damage to primary visual cortex (V1) following stroke causes contralesional visual field loss. Yet many individuals retain residual visual abilities inside their blind field, and extensive blind-field training may restore some of the lost vision. Given recent evidence that these phenomena reflect plasticity in visual and attentional areas, we investigated how training modulates functional connectivity across visual and attentional regions. Sixteen participants (5 female) with chronic visual field deficits post-stroke completed ≥6 months of blind-field motion discrimination and integration training. Pre- and post-training lab visits assessed motion discrimination thresholds (trained task), detection and awareness of drifting Gabors (untrained task), and neural connectivity with resting-state functional MRI. Functional connectivity analyses identified regions showing BOLD correlations with two visual regions (V1 and motion-sensitive hMT+) and two attentional areas [intraparietal sulcus (IPS) and dorsolateral prefrontal cortex (DLPFC)]. Post-stroke participants exhibited widespread V1 hyperconnectivity but lower hMT+ and IPS connectivity with early visual areas compared with healthy controls (N = 16, 6 female). With training, connectivity partially normalized, and hMT+ demonstrated greater coupling with parietal regions. Improvements in motion discrimination were associated with increased connectivity between hMT+ and prefrontal regions and between DLPFC and visual areas. Similarly, enhanced DLPFC-visual coupling and strengthened frontoparietal connectivity correlated with Gabor detection gains, while awareness was linked to enhanced hMT+, IPS, and DLPFC integration with frontal attentional regions. To conclude, training-related improvements were associated with strengthened visual-attentional connectivity, highlighting the importance of engaging attentional mechanisms in rehabilitation. Future research should explore multisensory and immersive approaches to enhance and expedite recovery.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>The Meaning of Meaning: The Implications of Neural Decoding for Disorders of Consciousness.</title>
@@ -75,6 +144,28 @@ Alzheimer's disease (AD) is defined by the presence of amyloid-β plaques and ta
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Task-modulated connectivity of inhibitory-control circuits in children with ADHD.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122402</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122402</guid>
+      <description>NeuroImage
+
+How regional activation and task-modulated connectivity differ between ADHD presentations during response inhibition remains unclear. We examined stop-signal task performance, regional activation, and task-modulated connectivity in 91 children, comprising 29 with predominantly inattentive ADHD (ADHD-I), 29 with combined ADHD (ADHD-C), and 33 typically developing (TD) children. Stop-signal reaction time differed across groups, and Go accuracy was lower in the ADHD-C group than in TD children. Pairwise activation comparisons controlling age, sex, IQ, and overall mean FD revealed greater right frontal opercular activation in ADHD-I than in ADHD-C and TD for successful stop &gt; correct Go, and greater bilateral insular/opercular activation in ADHD-I than in ADHD-C for failed stop &gt; correct Go. Using five anatomical seeds in generalized psychophysiological interaction analyses, we found that three pre-supplementary motor area (pre-SMA) connections differed between presentations. The failed stop &gt; correct Go contrast showed stronger connectivity with lingual/pericalcarine and left occipital regions in ADHD-I, whereas successful stop &gt; failed stop showed stronger lingual/pericalcarine connectivity in ADHD-C. Descriptive condition estimates indicated that failed stops primarily contributed to the presentation differences in the three selected connections. Within the 51 children with ADHD, connectivity-symptom associations weakened after adjusting for presentation, and none survived correction. These exploratory findings link ADHD presentation to differences in pre-SMA coupling with visual regions during the stop-signal task. Condition estimates suggest a prominent contribution from failed stopping, while symptom analyses indicate that presentation differences contribute to pooled brain-symptom associations.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Self-relevance influences the expression of interpretation bias and dlPFC activation in high-anxiety adolescents: An fNIRS study.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101879</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101879</guid>
+      <description>Developmental cognitive neuroscience
+
+Adolescence is a critical developmental period in which anxiety is highly prevalent, yet the cognitive-neural mechanisms underlying anxiety-related interpretation bias remain unclear. This study examined whether self-relevance modulates interpretation bias and its cortical correlates in adolescents with high versus low self-reported anxiety symptoms. Sixty-five adolescents aged 12-14 years were classified into high- and low-anxiety groups based on Screen for Child Anxiety Related Emotional Disorders scores. Participants completed a modified Sentence Word Association Task under self-relevant and non-self-relevant conditions while functional near-infrared spectroscopy signals were recorded. Adolescents with high anxiety symptoms endorsed more negative interpretations across both conditions. Under the self-relevant condition, they also endorsed fewer positive interpretations than adolescents with low anxiety symptoms, suggesting that self-relevance influences the expression rather than simply the magnitude of interpretation bias. Neurally, interpretation processing engaged the dorsolateral and medial prefrontal cortices. Under the self-relevant condition, the high-anxiety group showed greater left dorsolateral prefrontal cortex activation than the low-anxiety group, indicating increased prefrontal involvement in processing personally relevant ambiguity. These findings suggest that adolescents with elevated anxiety symptoms may rely more on affective states than on self-schema specificity when interpreting ambiguity, supporting the affect-as-information account. Altered dorsolateral prefrontal recruitment further highlights the role of self-referential processing in adolescent anxiety-related interpretation bias. These findings may inform interventions targeting affect-driven negative interpretations by incorporating self-relevant materials during adolescence.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>Spatiotemporal Trajectories of Plasma Biomarkers and Diffusion MRI Metrics in Parkinson Disease.</title>
       <link>https://doi.org/10.1212/wnl.0000000000218690</link>
       <guid isPermaLink="false">doi:10.1212/wnl.0000000000218690</guid>
@@ -83,17 +174,6 @@ Alzheimer's disease (AD) is defined by the presence of amyloid-β plaques and ta
 Background and objectives Cognitive impairment is a major source of disability in Parkinson disease (PD), yet reliable biomarkers for early detection and therapeutic targeting remain limited. Glial fibrillary acidic protein (GFAP) and neurofilament light chain (NfL) may serve as peripheral biomarkers of neuroinflammation and axonal degeneration, while diffusion MRI-derived free water (FW) and intracellular volume fraction (ICVF) are associated with extracellular (including inflammatory) and axonal structural changes, respectively. We aimed to determine the spatiotemporal relationships between these multimodal biomarkers and their contribution to early cognitive decline. Methods In a longitudinal study from the Juntendo PD Registry, individuals with clinically established or probable PD underwent plasma biomarker assessment and diffusion MRI at baseline and follow-up periods. Primary longitudinal analyses used 1- and 2-year data sets, whereas only 3-year data were used for hierarchical Bayesian modeling. FW and ICVF were quantified in the nucleus basalis of Meynert (NBM) and major white matter tracts. Associations were examined using covariate-adjusted regression and tract-based spatial statistics (TBSS). One-year cognitive decline was predicted using gradient boosting. Temporal ordering was modeled using hierarchical Bayesian approaches. Results Ninety-nine participants were included (mean age 65.8 years, 35% female). Higher baseline GFAP levels were associated with greater FW increases in individuals with normal cognition in the anterior limb of the internal capsule (ALIC) (β = 0.45; 95% CI 0.14-0.76; q = 0.019). By contrast, higher baseline NfL levels were associated with greater ICVF reductions in individuals with cognitive impairment in the superior longitudinal fasciculus (β = -0.63; 95% CI -1.07 to -0.20; q = 0.029). TBSS confirmed these patterns. Machine learning identified FW and GFAP as the strongest contributors to cognitive decline at 1-year, with the NBM and ALIC showing the highest regional importance. Hierarchical sigmoid modeling revealed a temporal sequence, beginning with increased FW in the NBM and ending with increased plasma NfL. Discussion Plasma biomarkers and diffusion MRI metrics capture complementary inflammatory and degenerative processes, supporting a model whereby early NBM-centered neuroinflammatory changes may precede white matter degeneration and cognitive decline. However, the observational design, limited sample size, and absence of Alzheimer disease-related biomarkers warrant cautious interpretation.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Task-modulated connectivity of inhibitory-control circuits in children with ADHD.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122402</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122402</guid>
-      <description>NeuroImage
-
-How regional activation and task-modulated connectivity differ between ADHD presentations during response inhibition remains unclear. We examined stop-signal task performance, regional activation, and task-modulated connectivity in 91 children, comprising 29 with predominantly inattentive ADHD (ADHD-I), 29 with combined ADHD (ADHD-C), and 33 typically developing (TD) children. Stop-signal reaction time differed across groups, and Go accuracy was lower in the ADHD-C group than in TD children. Pairwise activation comparisons controlling age, sex, IQ, and overall mean FD revealed greater right frontal opercular activation in ADHD-I than in ADHD-C and TD for successful stop &gt; correct Go, and greater bilateral insular/opercular activation in ADHD-I than in ADHD-C for failed stop &gt; correct Go. Using five anatomical seeds in generalized psychophysiological interaction analyses, we found that three pre-supplementary motor area (pre-SMA) connections differed between presentations. The failed stop &gt; correct Go contrast showed stronger connectivity with lingual/pericalcarine and left occipital regions in ADHD-I, whereas successful stop &gt; failed stop showed stronger lingual/pericalcarine connectivity in ADHD-C. Descriptive condition estimates indicated that failed stops primarily contributed to the presentation differences in the three selected connections. Within the 51 children with ADHD, connectivity-symptom associations weakened after adjusting for presentation, and none survived correction. These exploratory findings link ADHD presentation to differences in pre-SMA coupling with visual regions during the stop-signal task. Condition estimates suggest a prominent contribution from failed stopping, while symptom analyses indicate that presentation differences contribute to pooled brain-symptom associations.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
     <item>
@@ -117,18 +197,6 @@ Mitochondria regulate brain development through coordinated effects on organelle
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Training-induced recovery of motion perception is linked to stronger visual-attentional neural connectivity in post-stroke vision loss.</title>
-      <link>https://doi.org/10.1523/jneurosci.1069-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.1069-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Damage to primary visual cortex (V1) following stroke causes contralesional visual field loss. Yet many individuals retain residual visual abilities inside their blind field, and extensive blind-field training may restore some of the lost vision. Given recent evidence that these phenomena reflect plasticity in visual and attentional areas, we investigated how training modulates functional connectivity across visual and attentional regions. Sixteen participants (5 female) with chronic visual field deficits post-stroke completed ≥6 months of blind-field motion discrimination and integration training. Pre- and post-training lab visits assessed motion discrimination thresholds (trained task), detection and awareness of drifting Gabors (untrained task), and neural connectivity with resting-state functional MRI. Functional connectivity analyses identified regions showing BOLD correlations with two visual regions (V1 and motion-sensitive hMT+) and two attentional areas [intraparietal sulcus (IPS) and dorsolateral prefrontal cortex (DLPFC)]. Post-stroke participants exhibited widespread V1 hyperconnectivity but lower hMT+ and IPS connectivity with early visual areas compared to healthy controls (N=16, 6 female). With training, connectivity partially normalised, and hMT+ demonstrated greater coupling with parietal regions. Improvements in motion discrimination were associated with increased connectivity between hMT+ and prefrontal regions, and between DLPFC and visual areas. Similarly, enhanced DLPFC-visual coupling and strengthened frontoparietal connectivity correlated with Gabor detection gains, while awareness was linked to enhanced hMT+, IPS, and DLPFC integration with frontal attentional regions. To conclude, training-related improvements were associated with strengthened visual-attentional connectivity, highlighting the importance of engaging attentional mechanisms in rehabilitation. Future research should explore multisensory and immersive approaches to enhance and expedite recovery.Significance Statement Vision loss is very common after acquired brain injury and profoundly affects daily life, yet there is currently no clinically available rehabilitation to recover visual function. Recent trials piloting restorative therapies show promise, but effects are modest and variable. Thus, mechanistic studies need to reveal the key factors impacting outcome so we can develop improved therapies. Here, we show that training-related improvements in motion processing and awareness are associated with strengthened functional connectivity between extrastriate visual, and frontoparietal attentional, areas, suggesting that attentional networks are promising targets for rehabilitation. This finding highlights the need for interventions that enhance visual relearning through increased attention to residual vision, accelerating and optimising recovery in patients with visual field loss.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Behavioral and neural comparison of blindsight and conscious visual perception: A case study on orientation discrimination.</title>
@@ -172,6 +240,16 @@ The subthalamic nucleus (STN) plays a critical role in response selection during
 Spatial neglect is a neuropsychological syndrome characterized by an asymmetry of attention and behavior away from one side of space, following unilateral brain damage. We develop a Bayesian framework for understanding a specific manifestation of spatial neglect: the characteristic pattern of responses observed on line bisection tasks. When asked to mark the middle of a horizontal line, patients with neglect often bisect lines away from the neglected side, but can also show paradoxical "cross-over" responses, deviating toward the neglected side under some stimulus conditions. We model bisection as perceptual inference under uncertainty, in which an observer combines noisy estimates of the line endpoints with prior expectations about line length. In this framework, increased uncertainty about the left endpoint reduces the constraining influence of sensory evidence from that side, increasing the role of a task-level prior expectation about line length in shaping the direction and magnitude of bisection errors, including crossover effects. Applied to patient and control data, we found that neglect patients showed greater estimated uncertainty for the left endpoint than healthy controls, whereas right-endpoint uncertainty was comparatively similar across groups. Model-derived parameters were also associated with established measures of neglect and distinguished previously classified neglect patients from controls. These findings suggest that Bayesian perceptual inference provides a useful quantitative account of line bisection behavior in neglect, enriching our understanding of spatial neglect through the lens of perceptual uncertainty and top-down influences on perception.</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Innate and adaptive immunity interactions: Implications of neuroinflammation in cognitive impairment.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107143</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107143</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Cognitive Impairment (CI) represents a growing burden in modern society with little to no effective treatments currently available. The mechanisms underlying CI remain poorly understood, though neuroinflammation has emerged as a key driver across multiple disorders of the Central Nervous System (CNS). Historically, the CNS was viewed as immune-privileged, fully isolated from our immune system, as the presence of peripheral immune cells in the brain was always associated with a pathological event. Decades of research have refined our understanding of the immune privilege status of the brain, showing that these systems are under continuous and bidirectional communication, supporting neuroimmune functions beyond immune surveillance and protection. Specifically, the crosstalk between CNS-specific T cells and microglia appears to positively contribute to cognitive functions, such as learning and memory. However, under various inflammatory conditions, this crosstalk might be disrupted, with profound implications in cognitive functions. In this review, we explore the evidence of this crosstalk in sustained neuroinflammation as well as in other brain alterations such as demyelination and altered synaptic activity that are intimately associated with CI. We highlight the role of the innate and adaptive immune systems in the CNS, particularly microglia and T cells, respectively, and how their abnormal crosstalk may be a potential driver of the alterations observed in CI across different inflammatory conditions including Aging; Alzheimer´s Disease; Multiple Sclerosis and Viral infections.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
     </item>
     <item>
@@ -406,6 +484,18 @@ This study investigated the associations among Full Scale Intelligence Quotient 
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Clinical characteristics and neuroimaging and electroencephalographic features of pediatric MOG-ab and NMDAR-ab overlapping syndrome: a single-center retrospective study.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1983166</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1983166</guid>
+      <description>Frontiers in neurology
+
+Objective To investigate the clinical characteristics, auxiliary examinations, treatment, and outcomes of children with myelin oligodendrocyte glycoprotein (MOG) antibody and N-methyl-D-aspartate receptor (NMDAR) antibody overlapping syndrome (MNOS). Methods We retrospectively analyzed the clinical data of 12 children with MNOS and compared them with those of 32 children with myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD) and 20 children with N-methyl-D-aspartate receptor antibody encephalitis (NMDAR-Ab-E). Clinical manifestations, laboratory findings, neuroimaging features, electroencephalographic (EEG) findings, treatment response, and relapse were compared among the three groups. Results The mean age at onset in the MNOS group was 7.67 ± 2.81 years, and 75.0% of the patients were female. The most common clinical manifestations included headache, fever, psycho-behavioral abnormality, consciousness disturbance, sleep disorder, and seizures. Type II cerebrospinal fluid (CSF) oligoclonal bands (OCBs) were detected in 83.3% of children with MNOS. Magnetic resonance imaging (MRI) abnormalities were observed in 83.3%, predominantly involving the deep white matter, hippocampus, and brainstem. EEG abnormalities were present in 91.7%, most commonly characterized by background slowing and slow-wave or epileptiform discharges. Compared with the MOG-ab (+) /NMDAR-ab (-) group, children with MNOS more frequently exhibited psycho-behavioral abnormality, hippocampal involvement, type II CSF OCBs, and posteriorly distributed EEG abnormalities. Compared with the NMDAR-ab (+)/MOG-ab (-) group, patients with MNOS were younger at disease onset and showed more prominent CSF inflammatory findings and MRI abnormalities. All patients with MNOS received acute-phase immunotherapy, with improvement in neurological function following treatment. During a median follow-up of 43.5 months, the relapse rate was 75.0% in the MNOS group, compared with 40.6% in the MOGAD group and 0% in the NMDAR-Ab-E group. Conclusion Pediatric MNOS exhibits overlapping features of MOGAD and NMDAR-Ab-E, with potentially distinguishing findings in CSF, MRI, and EEG. Most patients respond favorably to acute-phase immunotherapy; however, relapses are common, highlighting the importance of early recognition and long-term follow-up.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>Toward a composite framework of consciousness: Integrating brain-body interactions, sentience, and neuroimaging in disorders of consciousness.</title>
       <link>https://doi.org/10.1162/imag.a.1477</link>
       <guid isPermaLink="false">doi:10.1162/imag.a.1477</guid>
@@ -472,93 +562,6 @@ Chronic pain is a leading cause of disability, yet the neural-cognitive mechanis
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Fetal growth restriction-related brain developmental compromises and implications for interventions.</title>
-      <link>https://doi.org/10.1093/brain/awag426</link>
-      <guid isPermaLink="false">doi:10.1093/brain/awag426</guid>
-      <description>Brain : a journal of neurology
-
-Fetal growth restriction (FGR) is characterized by a failure to achieve genetically determined growth potential due to intrauterine pathological insults, which is associated with increased risk of adverse neurodevelopmental outcomes. This review synthesizes evidence from mechanistic studies, neuroimaging, and longitudinal follow-up to establish a framework that how neuroimaging bridges the connections between neuropathological processes and brain developmental compromises, and how such brain indications implicate future treatment development. Oxidative stress, neuroinflammation, impaired neurotrophic signaling, epigenetic dysregulation, neurotransmitter imbalance, and neurovascular instability have been associated with alterations in neurogenesis, oligodendrocyte maturation, synaptic development, and neural network organization. Neuroimaging studies indicate structural and functional brain alterations in FGR, mainly involving the hippocampus, frontal regions, cerebellum, and major white matter tracts, and these imaging phenotypes were associated with cognitive and motor compromises. The identified brain indications and underlying neuropathological processes offer biological alterations that future treatments with novel medications and interventions could target specifically with more precision and individualization. The integration with artificial intelligence into coordinated multicenter studies with dense phenotyping and longitudinally follow-up may accelerate the process by identifying imaging markers for risk stratification and treatment selection.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study.</title>
-      <link>https://doi.org/10.1038/s41380-026-03960-2</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03960-2</guid>
-      <description>Molecular psychiatry
-
-Major depressive disorder (MDD) has been linked to prefrontal metabolic alterations, but it remains unclear how these relate to early life adversity (ELA). We investigated whether ELA and MDD show distinct and interactive associations with in vivo cortical glucose (Glc) and lactate (Lac), and whether these metabolites track psychotherapy-related change. Using two-dimensional J-resolved proton magnetic resonance spectroscopy, we quantified Glc and Lac at rest in the pregenual anterior cingulate cortex (pgACC) and, for comparison, the anterior midcingulate cortex (aMCC) in healthy controls (HC; n = 27) and individuals with MDD (n = 38). A subset of patients (n = 20) was rescanned after ~6 months of naturalistic psychodynamic psychotherapy. Linear mixed-effects models (covarying medication) tested main and interactive effects of region, diagnosis, and ELA; linear regressions examined associations between metabolite and symptom change. At baseline, ELA showed a diagnosis-specific association with pgACC Glc: higher ELA was associated with lower Glc in MDD but higher Glc in HC. No such effects emerged for Lac or in the aMCC. Depressive symptoms decreased during psychotherapy, but symptom change did not relate to changes in Glc or Lac. Exploratorily, the negative ELA-pgACC Glc association within MDD did not significantly change over time. Our findings suggest that ELA may contribute to MDD heterogeneity through altered pgACC glucose metabolism, with stress-reactivity and emotion-regulation models offering possible explanations to be tested in future studies. The longitudinal findings provide an initial basis for larger, controlled studies examining the temporal course and treatment relevance of this association.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Altered resting-state activity and functional connectivity in the inter-effector subregion of primary motor cortex in somatic symptom disorder.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122384</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122384</guid>
-      <description>NeuroImage
-
-Background Somatic Symptom Disorder (SSD) involves disrupted mind-body integration; however, its neural basis remains incompletely understood. The somato-cognitive action network (SCAN), associated with psychophysiological disorders, is implicated in this condition. The primary motor cortex (M1), a constituent of this network, may play a pivotal role in SSD owing to its sensorimotor and affective functions. This study investigates functional alterations in the subregion of M1 and its whole-brain connectivity in patients with SSD. Methods Multimodal MRI (T1-weighted, resting-state fMRI, and diffusion-weighted imaging) were obtained from 28 SSD patients and 27 matched healthy controls. Analyses of local neural activity and functional connectivity (FC) were conducted, concentrating on the M1 inter-effector subregions. Results Patients with SSD exhibited a markedly decreased integrated local correlation within the inferior left inter-effector subregion of M1. In an exploratory analysis in a subset of patients (n = 14), this ILC reduction showed a preliminary correlation with depressive symptom severity (uncorrected). A reduction in functional connectivity was observed between inter-effector subregions of M1 and multiple critical brain nodes. These nodes spanned the default mode network (posterior cingulate cortex, precuneus, angular gyrus), temporal regions (superior and middle temporal gyri), the central executive network (superior frontal gyrus), and the cerebellar vermis. Conclusion In summary, our findings are consistent with a role of M1 inter-effector subregions in SSD, evidenced by local functional dyssynchrony within these subregions together with their altered functional coupling with large-scale networks governing self-processing and cognition. This preliminary evidence highlights a potential neural substrate for the mind-body dissociation in SSD and warrants further investigation.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Ventral striatal dysfunction during reward processing in relation to apathy in Huntington's disease.</title>
-      <link>https://doi.org/10.1007/s00415-026-14258-2</link>
-      <guid isPermaLink="false">doi:10.1007/s00415-026-14258-2</guid>
-      <description>Journal of neurology
-
-Background Reward processing and motivation are significantly impacted in Huntington's Disease (HD). The ventral striatum (VS) plays a crucial role in these processes. However, the extent to which functional deficits in the VS are present and influence HD symptomatology remains unclear. Objectives We evaluated the role of the VS in the interplay between reward processing and motivational behavior in Huntington's disease gene expansion carriers (HDGECs) and whether amotivated behavior (i.e., apathy) influences neural responses associated with gain and loss valuation. Methods Thirty-nine HDGECs (20 motor-manifest, 19 premanifest) and 26 non-apathetic control participants underwent functional magnetic resonance imaging (fMRI) during a gambling task targeting the VS. The short-Lille Apathy Rating Scale was used to assess apathy, characterizing its three subdomains: emotional, executive, and auto-activation. Results Whole-brain analysis during gain processing revealed significantly reduced left VS activity in HDGECs compared to controls. This effect was driven by lower levels of activation in the clinically apathetic subgroup. Furthermore, higher levels of global, emotional, and auto-activation apathy (but not executive apathy) were linked to decreased activity related to gain processing in the VS. These associations were independent of disease stage and cognitive performance. Conclusions Our findings highlight the vulnerability of the left VS in HD and its association with the altered processing of gains, while no whole-brain differences emerged for losses. We propose reward insensitivity, underpinned by functional deficits in VS, as a potential mechanism of emotional and auto-activation apathy in HD. This could inform incentive-based behavioral strategies to address amotivation.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Mitochondrial Complex I in Schizophrenia.</title>
-      <link>https://doi.org/10.1001/jamapsychiatry.2026.4038</link>
-      <guid isPermaLink="false">doi:10.1001/jamapsychiatry.2026.4038</guid>
-      <description>JAMA psychiatry
-
-Importance Cognitive impairment in schizophrenia has no licensed treatment. Mitochondrial complex I dysfunction is implicated in cognitive impairment in schizophrenia, but complex I levels have never been measured in the brain in vivo, and their relationship to altered neural responses in schizophrenia is unclear. Objective To determine whether brain complex I levels are lower in schizophrenia, whether antipsychotic treatment affects complex I, and whether pharmacological bypass of complex I modulates task-related neural activity. Design, setting, and participants This case-control study and 2 related studies were a case-control positron emission tomography (PET) study, a randomized preclinical study, and a placebo-controlled, double-blind, crossover, pharmacological functional magnetic resonance imaging study conducted from 2018 to 2026. The clinical studies enrolled people with schizophrenia, including patients who were antipsychotic free and those with early-course illness for the PET study (clinical study 1). Exposures and interventions Clinical study 1 compared schizophrenia with controls. Clinical study 2 compared intravenous methylene blue (0.5 mg/kg) with placebo in people with schizophrenia and controls. In the preclinical study, rats received olanzapine or vehicle for 28 days. Main outcomes and measures Whole-gray-matter [18F]BCPP-EF volume of distribution (VT), complex I expression and activity, and task-related blood oxygen level-dependent signal. Results Clinical study 1 included 66 participants (mean [SD] age, 34.1 [11.9] years; 56 male [84.8%] and 10 female [15.2%]; 41 with schizophrenia and 25 controls). Clinical study 2 included 42 participants with usable paired data (21 per group; mean [SD] age, 30.9 [10.6] years; 27 male [67.5%] and 15 female [22.5%]), and the preclinical study included 15 male rats. In clinical study 1, the schizophrenia group had significantly lower VT values than control participants (mean VT, 21.929 vs 24.880 mL/cm3; mean difference, -2.951 mL/cm3; 95% CI, -4.987 to -0.915; Hedges g = -0.825; Welch t36.145 = -2.939; P = .006). VT was lower in both medicated and unmedicated subgroups and was not related to antipsychotic dose. Olanzapine did not significantly alter complex I expression or activity in the hippocampus and frontal cortex of rats. In clinical study 2, under placebo, when participants were performing a working memory task, schizophrenia was associated with hyperactivation during encoding and maintenance and hypoactivation during retrieval. Methylene blue had no significant effect in controls but reduced encoding-phase activity and increased retrieval-phase activity in schizophrenia (cluster-corrected P &lt; .05). Conclusions and relevance This study showed that brain gray-matter complex I levels were lower in schizophrenia. Antipsychotic treatment did not alter complex I expression and activity in rats. Using methylene blue to bypass complex I normalized task-related neural activity in the randomized crossover study, supporting further investigation of complex I as a therapeutic target.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Gray matter abnormalities in late life depression with and without mild cognitive impairment.</title>
-      <link>https://doi.org/10.1093/cercor/bhag203</link>
-      <guid isPermaLink="false">doi:10.1093/cercor/bhag203</guid>
-      <description>Cerebral cortex (New York, N.Y. : 1991)
-
-Late-life depression (LLD) is a prevalent and disabling disorder, frequently co-occurring with mild cognitive impairment (MCI), which is linked to poor medication response and increased dementia risk. However, the neural substrates of this clinical heterogeneity remain unclear. We aimed to identify consistent gray matter (GM) abnormalities in LLD and, critically, to find the neural signature associated with comorbid MCI. We performed a coordinate-based meta-analysis of 27 whole-brain voxel-based morphometry studies (36 datasets), comparing 978 LLD patients and 1,073 controls using Seed-based d Mapping with Permutation of Subject Images (SDM-PSI). To isolate the effect of cognitive impairment, we performed subgroup analyses and indirect comparisons on datasets of LLD with MCI (LLD + MCI) and LLD without MCI (LLD-alone). The main analysis revealed a robust low GM volume in the right insula across all patients with LLD and also in the LLD + MCI subgroup; this cluster survived family-wise error correction. Exploratory analysis revealed lower GM volume in further areas within the fronto-striatal and limbic system, while no significant GM volume alterations were seen in the LLD-alone group. These findings suggest a core insular GM deficit in LLD and specifically underlying its cognitively impaired subtype, with potential as distinct neurobiological signatures to support diagnosis and treatment.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Simultaneous resting-state fMRI and EEG recordings in schizophrenia.</title>
-      <link>https://doi.org/10.1093/cercor/bhag201</link>
-      <guid isPermaLink="false">doi:10.1093/cercor/bhag201</guid>
-      <description>Cerebral cortex (New York, N.Y. : 1991)
-
-We evaluated functional connectivity (FC) in schizophrenia using simultaneous resting-state functional MRI (rs-fMRI) and electroencephalography (EEG). We acquired rs-fMRI-EEG data from 30 patients with schizophrenia and 30 healthy controls. Region of interest (ROI)-to-ROI FCs were calculated using the CONN toolbox, and the standardized low-resolution electromagnetic tomography (sLORETA)-based intracortical lagged coherence was calculated. Rs-fMRI identified two principal clusters of FC abnormalities in patients: networks centered on the right supplementary motor area and the right temporal occipital fusiform cortex. On sLORETA, patients presented attenuated FC projecting to the caudate, precuneus, or lateral occipital cortex. In addition, group differences in associations between FCs were significant, and only the patients presented negative or positive correlations between FCs among the clusters. Therefore, abnormally increased or attenuated FC and group differences in associations between FCs may be interpretable as decreased network segregation.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Subtyping autism via high-resolution morphometrics.</title>
-      <link>https://doi.org/10.1093/cercor/bhag199</link>
-      <guid isPermaLink="false">doi:10.1093/cercor/bhag199</guid>
-      <description>Cerebral cortex (New York, N.Y. : 1991)
-
-Autism spectrum disorder (ASD) is a heterogeneous neurodevelopmental disorder where inter-subject heterogeneity is a primary barrier to precise diagnosis and intervention. To identify potential ASD subtypes, this study utilized structural magnetic resonance imaging data from 2,145 Autism Brain Imaging Data Exchange subjects and constructed a high-resolution brain atlas based on the Desikan-Killiany parcellation. Cortical thickness features were harmonized for site effects and adjusted for age and sex, and using Louvain community detection on these features, we identified 2 distinct subtypes exhibiting opposite cortical thickness patterns. Partial least squares regression was then applied to map these phenotypes to gene expression profiles. Subtype 1-associated genes were enriched in neurodevelopment and cell differentiation, whereas subtype 2 genes involved ion transmembrane transport and immune-related processes. The subtypes further differed in cell-type-specific expression, protein-protein interaction network hub genes, and individual deviation structural covariance networks. By linking macro-scale cortical morphology to micro-scale molecular associations, this study highlights the value of subtyping and high-resolution atlases in characterizing ASD heterogeneity, ultimately providing a potential foundation for precise stratification and clinical management.</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
     </item>
   </channel>
 </rss>
