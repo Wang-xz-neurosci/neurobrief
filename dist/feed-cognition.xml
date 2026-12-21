@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:01:08 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Effects of Subthalamic Deep Brain Stimulation on Emotion Processing in Parkinson's Disease.</title>
+      <link>https://doi.org/10.1016/j.brs.2026.103288</link>
+      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103288</guid>
+      <description>Brain stimulation
+
+BACKGROUND: Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. OBJECTIVE: To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. METHODS: 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. RESULTS: A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. CONCLUSION: STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107154</link>
@@ -26,7 +37,7 @@ Whether blast exposure causes transient disturbance or persistent neuropathology
       <guid isPermaLink="false">doi:10.1016/j.brs.2026.103285</guid>
       <description>Brain stimulation
 
-BACKGROUND: The broadband scale-free organization of neural activity is increasingly recognized as a fundamental determinant of cortical state, yet whether it causally contributes to human perception and cognition remains unknown. Here, we addressed this question by engineering individualized transcranial electrical stimulation waveforms from each participant's endogenous EEG activity, selectively manipulating the broadband aperiodic component to bidirectionally flatten and steepen the neural spectrum while preserving oscillatory dynamics. METHODS: Twenty-eight participants completed four randomized biomimetic stimulation conditions in which individualized endogenous stimulation waveforms derived from each participant's resting-state EEG were replayed with a flatter (-50%), steeper (+50%), or unmodified aperiodic spectrum, alongside a sham (placebo) condition. During stimulation, participants performed a two-flash fusion task probing visual temporal perception, with resting-state EEG recorded before and immediately after stimulation. RESULTS: Relative to sham and other active stimulation conditions, steepened stimulation increased perceptual precision, whereas flattened stimulation broadened temporal windows and reduced sensitivity, suggesting that temporal precision scales with the steepness of the endogenous neural spectrum. These behavioral changes were accompanied by steepening and flattening of the EEG aperiodic exponent during post-stimulation resting state, showing significant modulations relative to other active conditions and Sham for Steepened stimulation, while endogenous oscillatory neural dynamics remained largely preserved. Finally, baseline cortical state predicted individual responsiveness to broadband stimulation, with steeper baseline spectra associated with larger aperiodic exponent changes. CONCLUSIONS: Together, these findings identify scale-free neural activity as a potential causal determinant of human visual perception and frame individualized broadband neuromodulation as a highly promising approach for probing and reshaping cortical function through the steepening and flattening of neural spectra.</description>
+Background The broadband scale-free organization of neural activity is increasingly recognized as a fundamental determinant of cortical state, yet whether it causally contributes to human perception and cognition remains unknown. Here, we addressed this question by engineering individualized transcranial electrical stimulation waveforms from each participant's endogenous EEG activity, selectively manipulating the broadband aperiodic component to bidirectionally flatten and steepen the neural spectrum while preserving oscillatory dynamics. Methods Twenty-eight participants completed four randomized biomimetic stimulation conditions in which individualized endogenous stimulation waveforms derived from each participant's resting-state EEG were replayed with a flatter (-50%), steeper (+50%), or unmodified aperiodic spectrum, alongside a sham (placebo) condition. During stimulation, participants performed a two-flash fusion task probing visual temporal perception, with resting-state EEG recorded before and immediately after stimulation. Results Relative to sham and other active stimulation conditions, steepened stimulation increased perceptual precision, whereas flattened stimulation broadened temporal windows and reduced sensitivity, suggesting that temporal precision scales with the steepness of the endogenous neural spectrum. These behavioral changes were accompanied by steepening and flattening of the EEG aperiodic exponent during post-stimulation resting state, showing significant modulations relative to other active conditions and Sham for Steepened stimulation, while endogenous oscillatory neural dynamics remained largely preserved. Finally, baseline cortical state predicted individual responsiveness to broadband stimulation, with steeper baseline spectra associated with larger aperiodic exponent changes. Conclusions Together, these findings identify scale-free neural activity as a potential causal determinant of human visual perception and frame individualized broadband neuromodulation as a highly promising approach for probing and reshaping cortical function through the steepening and flattening of neural spectra.</description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
@@ -448,6 +459,16 @@ Hemianopia is a visual field defect caused by lesions in the post-chiasmatic bra
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Distinct EEG connectivity signatures of working memory distraction.</title>
+      <link>https://doi.org/10.1016/j.cortex.2026.12.002</link>
+      <guid isPermaLink="false">doi:10.1016/j.cortex.2026.12.002</guid>
+      <description>Cortex; a journal devoted to the study of the nervous system and behavior
+
+Neuronal oscillations constitute a fundamental mechanism underlying cognitive processing and have been extensively studied in working memory (WM), primarily in terms of spectral power dynamics and their relationship to WM performance. However, focusing exclusively on local spectral power overlooks a key property of oscillatory activity: its ability to couple distant neuronal populations into functional networks that support information transfer and WM processes. In this study, we investigated oscillatory dynamics during a WM task involving distractors presented during or after memory-item encoding. Healthy participants performed an adapted Sternberg WM task while EEG was recorded. Functional connectivity was quantified at the source level using complementary phase- and amplitude-based coupling measures, namely the imaginary phase-locking value (iPLV) and power-envelope correlation (PEC). Our results revealed pronounced differences in the connectivity patterns captured by the two metrics. During encoding, theta-band iPLV increased and beta-band iPLV decreased within fronto-posterior and occipito-parietal networks. Notably, theta-band iPLV was significantly modulated by distractors and differentially predicted WM performance. In contrast, PEC modulation during encoding was restricted to the alpha band, while during retention, trials with distractors resulted in reduced theta-band PEC. Together, these findings highlight the essential role of large-scale functional connectivity derived from neuronal oscillatory dynamics during WM performance, including in the context of overcoming distractions during encoding.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>Spatial similarity between spontaneous fluctuations and threat-related neural signatures in the amygdala.</title>
       <link>https://doi.org/10.1007/s00429-026-03251-0</link>
       <guid isPermaLink="false">doi:10.1007/s00429-026-03251-0</guid>
@@ -517,27 +538,6 @@ Creative ideation depends not only on how much information is encoded but also o
       <description>Neuroscience and biobehavioral reviews
 
 Decoded neurofeedback (DecNef) has been widely interpreted as evidence that humans can learn to regulate specific neural representations without awareness of the reinforced target. However, this conclusion depends critically on how awareness is measured. The present study revisited this issue using two complementary approaches. First, we conducted a meta-analysis of post-training forced-choice identification tasks from DecNef studies to assess whether participants could explicitly identify the trained target. Second, we applied large language model (LLM)-based semantic analyses to participants' verbal strategy reports to test whether these reports contained information related to the DecNef target. The forced-choice judgments meta-analysis showed little evidence for above-chance identification of the DecNef target, consistent with the standard interpretation that participants lacked explicit awareness of the reinforced target. However, Bayesian evidence for chance-level performance was only moderate, indicating that existing awareness measures remain limited in sensitivity. In contrast, a classification analysis showed that participants' verbal reports reliably predicted the DecNef study they came from. This effect could not be explained by surface linguistic features, although other sources of between-study variance cannot be ruled out. A representational similarity analysis showed that reports were semantically closer to the target concept of their own study than to those of other studies. This effect was more modest but reliable across control analyses. Together, these findings support a correlated-hypothesis view of awareness in DecNef studies, whereby participants may fail to explicitly identify the target yet still use strategies or internal states that are indirectly related to the reinforced neural pattern. Future DecNef studies should therefore move beyond single forced-choice tests and adopt more sensitive, multidimensional awareness measures.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Spiking activity in the human subthalamic nucleus increases during memory-dependent decisions.</title>
-      <link>https://doi.org/10.1016/j.cub.2026.11.035</link>
-      <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.035</guid>
-      <description>Current biology : CB
-
-The subthalamic nucleus (STN) plays a critical role in response selection during high-conflict or uncertain motor-based and perceptual decisions. Yet, conflict and uncertainty are also common in more complex real-world decisions that rely on memory. Indeed, effective decision-making often requires retrieving information from past experiences to select the appropriate response for the current context. This is particularly important for context-dependent decisions, in which the correct response differs between contexts and, thus, may evoke uncertainty as evidence accumulates from memory. The role of the STN in these context-dependent decisions is less understood. We recorded intraoperative electrophysiology from the STN in Parkinson's patients undergoing neurosurgery for the implantation of deep brain stimulation electrodes as they performed a novel memory decision task with both context-dependent and context-free decisions. Context-dependent decisions produce more errors and slower correct responses, indicating greater uncertainty. Akin to high-conflict motor tasks, context-dependent decisions also exhibit increased STN spiking relative to context-free decisions. Modeling task behavior using a drift diffusion model suggests that these behavioral effects are due to slower evidence accumulation, i.e., drift rates, during the decision. Additionally, trials with greater STN spiking prior to decision execution correspond to slower drift rates, suggesting STN spiking tracks evidence accumulation and is amplified in uncertain decisions even when the source of uncertainty is from memory rather than perceptual information. Thus, beyond its known role in motor and perceptual decisions, these results implicate the STN in decisions that require retrieving information from memory and flexibly adapting responses across contexts.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline</title>
-      <link>https://europepmc.org/article/PMC/PMC13860376</link>
-      <guid isPermaLink="false">PMC:PMC13860376</guid>
-      <description>Science advances
-
-来源未提供摘要。</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>

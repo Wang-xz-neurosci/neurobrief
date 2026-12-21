@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:01:08 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Effects of Subthalamic Deep Brain Stimulation on Emotion Processing in Parkinson's Disease.</title>
+      <link>https://doi.org/10.1016/j.brs.2026.103288</link>
+      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103288</guid>
+      <description>Brain stimulation
+
+BACKGROUND: Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. OBJECTIVE: To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. METHODS: 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. RESULTS: A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. CONCLUSION: STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107154</link>
@@ -550,18 +561,6 @@ Reading and writing are foundational skills for academic development. Resting-st
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Resting-state neural archetypes link specific cognitive strategies to chronic pain.</title>
-      <link>https://doi.org/10.1126/sciadv.aec7369</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aec7369</guid>
-      <description>Science advances
-
-Chronic pain is a leading cause of disability, yet the neural-cognitive mechanisms underlying its persistence remain unclear. We hypothesized that chronic pain represents maladaptive anchoring to extreme neural configurations, or archetypes, optimized for specific cognitive strategies. Using a longitudinal sample from the general population (n = 892), we identified three functional resting-state archetypes. Longitudinal tracking suggested that these act as dynamic state attractors, allowing the adapted brain to maintain a dynamic equilibrium by navigating between them. We then projected cross-sectional data from individuals with subacute back pain (n = 76), chronic back pain (n = 30), and treatment-resistant depression (n = 24) into this space. The clinical pain samples mapped close to an archetype optimized for punishment learning and far from one optimized for conscientiousness and a third potentially linked to impulsivity. These archetypes were independently replicated within the pain samples. Our cross-sectional findings raise the hypothesis that pain persistence may represent a loss of systemic fluidity, potentially anchoring individuals in a state that promotes harm avoidance.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>
