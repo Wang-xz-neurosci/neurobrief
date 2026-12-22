@@ -5,16 +5,123 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:21:28 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neural representations supporting reuse of abstract structural knowledge in humans</title>
+      <link>https://europepmc.org/article/PMC/PMC13893357</link>
+      <guid isPermaLink="false">PMC:PMC13893357</guid>
+      <description>eLife
+
+来源未提供摘要。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Neural representations supporting reuse of abstract structural knowledge in humans.</title>
+      <link>https://doi.org/10.7554/elife.107162</link>
+      <guid isPermaLink="false">doi:10.7554/elife.107162</guid>
+      <description>eLife
+
+A human ability to adapt to the dynamics of novel environments relies on abstracting and generalizing from past experiences. Previous research has focused on generalization from isolated sequential processes, but how humans adapt to the complex dynamics governing much of everyday experience remains unclear. Here, using a sequence-learning task based on graph factorization and simultaneous magnetoencephalography recordings, we ask whether reuse of experiential 'building blocks' is reflected in neural representations that could support inference and generalization. Behavioral results were consistent with participants decomposing task experience into subprocesses, both abstracting dynamical structure away from their sensory specifics, and reusing these in a new task environment. Neurally, this was accompanied by a learning-induced, condition-specific increase in similarity among stimuli with shared structural roles in abstract subprocesses across distinct task phases. Consistent with this, a complementary decoding analysis showed enhanced neural decodability across contexts for stimuli sharing structural transition types, specifically when prior experience included the relevant graph structure. Decoding strength for these role representations was positively related to behavioral success in reuse of subprocess knowledge, a relationship that will require independent replication. The findings provide neural evidence suggesting that abstract role representations contribute to the reuse of experience within new contexts.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>The Representational Geometry of (Dis)Belief: A Multidimensional Space Organized by Belief Direction and Belief Extremity.</title>
+      <link>https://doi.org/10.1523/jneurosci.1324-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1324-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+In an era of competing narratives and widespread misinformation, people must continuously evaluate what to believe and what not to. Understanding the nature of belief and disbelief has therefore become increasingly important. Here, we aimed to characterize the representational geometry of (dis)belief during narrative comprehension. We analyzed a naturalistic fMRI dataset (N = 68; 34 males, 34 females) in which participants listened to extended testimonies and rated their eventual belief. Rather than assuming belief is represented along a single axis, we compared multiple belief-similarity models, each capturing a distinct hypothesis about how belief guides neural activity. Across narratives, belief-related neural activity tended to organize around two axes: directional position along the belief-disbelief continuum and, unexpectedly, extremity of (dis)belief, irrespective of the direction. Both patterns were most prominent within the default mode network. Furthermore, motivated by these findings, we examined a behavioral prediction: if extremity reflects certainty in interpretation, certainty should increase toward both belief and disbelief extremes. Consistent with this prediction, a follow-up behavioral experiment showed that certainty increased toward both stronger belief and stronger disbelief, and was lowest near the midpoint. Finally, despite the prominence of directionality and extremity, a ridge-based analysis showed that a belief-related neural representation was best described as a mixture of different axes. Together, our findings suggest that belief is represented as a multidimensional, context-sensitive geometry organized primarily around belief directionality and belief extremity.Significance statement In an era of competing narratives and widespread misinformation, understanding the nature of (dis)belief has become increasingly important. Using naturalistic fMRI, we compared competing models of how belief judgments organize neural responses. Belief-related activity was structured primarily by two dimensions: whether individuals tended toward belief or disbelief, and how far their judgments lay from ambivalence. To gain behavioral insight from our neural findings, a follow-up behavioral experiment showed that stronger belief and stronger disbelief were both associated with greater certainty in interpretation. These findings suggest that belief is not a single, fixed neural state, but a context-sensitive and multidimensional representational geometry. More broadly, our framework provides a way to compare how abstract cognitive concepts are organized during naturalistic experience.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Low-dimensional prefrontal representations of objects during working memory.</title>
+      <link>https://doi.org/10.1371/journal.pcbi.1015030</link>
+      <guid isPermaLink="false">doi:10.1371/journal.pcbi.1015030</guid>
+      <description>PLoS computational biology
+
+There is an ongoing debate regarding the dimensionality of neural representations. Some accounts emphasize representation within low-dimensional subspaces or manifolds, while others suggest high-dimensional neural codes where neurons respond independently. Here, we investigate the dimensionality of prefrontal cortex (PFC) representations of visual objects held in working memory. We found that object representations are low-dimensional, occupying only 3-6 effective dimensions during both encoding and maintenance in working memory. Control analyses indicate this dimensionality was not limited by the number of objects tested (40) or neurons sampled (~100). We also compared PFC dimensionality to that of well-established deep neural network models of its inferotemporal (IT) inputs and found an approximately 7-fold dimensionality reduction in PFC. These results suggest object representations are compressed into a low-dimensional manifold in PFC, which might be related to attractor dynamics for working memory, and might facilitate interaction with other variables and cognitive control.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>The same but different: Neuroplastic differentiation of language and toolmaking.</title>
+      <link>https://doi.org/10.1073/pnas.2521802123</link>
+      <guid isPermaLink="false">doi:10.1073/pnas.2521802123</guid>
+      <description>Proceedings of the National Academy of Sciences of the United States of America
+
+The development of language and complex toolmaking abilities are considered hallmarks of human cognitive evolution. Both capacities rely on complex sequencing, executive control, and motor coordination, and have been linked to the expansion and lateralization of dorsal-stream pathways, particularly the arcuate fasciculus (AF) and superior longitudinal fasciculus (SLF). However, competing hypotheses propose that these behaviors either share a common neural substrate, differentiate from overlapping circuits, or reflect parallel, domain-specific systems. We investigate these possibilities by studying neuroanatomical changes in the AF and SLF in participants undergoing intensive training in Paleolithic stone tool production using diffusion-weighted imaging and behavioral assessments, including toolmaking performance, PCA-based handaxe morphology, and artificial grammar learning. At baseline, we observe leftward AF and rightward SLF II/III asymmetry, along with pretraining associations of toolmaking skill with SLF II/III terminations in left supramarginal gyrus. Toolmaking training significantly shifted SLF II/III termination asymmetry in BA44 rightward, and we found trends suggesting focal decreases in left-hemisphere terminations of both AF and SLF II/III, particularly in Broca's area (BA44/45). However, artificial grammar learning performance that tapped into complex sequencing did not predict toolmaking performance or learning. These findings suggest that shared dorsal-stream architecture is shaped into functionally distinct systems through experience-dependent plasticity. These findings help explain how complex cognitive domains may have emerged from shared anatomical substrates without converging in function.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.</title>
+      <link>https://doi.org/10.1038/s41467-026-80528-2</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-80528-2</guid>
+      <description>Nature communications
+
+Therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent clinical trials have produced heterogenous results. Uncertainty in the neuroanatomical target may contribute to this heterogeneity. To derive a neuroanatomical target, we studied verbal episodic memory changes across 1247 patients in 12 independent datasets, including patients with focal lesions (n = 985), DBS sites (n = 180), and TMS sites (n = 82). We found lesion and stimulation sites causing verbal episodic memory changes converged on a common brain network. In 3 held-out datasets, we found that connectivity to this convergent memory network explained more variance than connectivity to modality-specific maps or other neuroanatomy previously implicated in memory. In a meta-analysis of 21 prior brain stimulation trials for Alzheimer Disease, overlap between stimulation site and our convergent memory network correlated with trial effect size. In conclusion, we find Lesions, DBS, and TMS sites influencing verbal episodic memory converge upon a single network, and this network may inform targeting in future neuromodulation trials.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Systemic cardiovascular risk links to white matter lesion topography and cognitive outcomes through arterial territory vulnerability.</title>
+      <link>https://doi.org/10.1038/s41467-026-80419-6</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-80419-6</guid>
+      <description>Nature communications
+
+Cardiovascular dysfunction is a well-established risk factor for cognitive decline, but the mechanisms linking cardiovascular risk, brain vulnerability, and cognition remain incompletely understood. We introduce a multimodal framework integrating white matter lesion (WML) topography, cardiovascular risk, arterial territory involvement, and cognition. Clustering independently in 1000BRAINS (n = 1,177) and NAKO (n = 28,954), we identified four reproducible WML-cardiovascular risk phenotypes with distinct topographies across cardiovascular burden. These phenotypes differed in arterial territory involvement and cognition, with largest differences in global cognition (Cohen's d = 1.94; d = 1.41). WML involvement at lowest cardiovascular burden was restricted to the pericallosal territory, suggesting potential vulnerability. Sensitivity analyzes showed that phenotypes were mainly driven by cardiovascular burden and WML location, but not WML volume alone, while cognitive differences were largely preserved after WML-volume adjustment. Our findings provide evidence for a link between cardiovascular health and cognitive performance through WML topography, highlighting lesion location as a marker of brain vulnerability beyond overall lesion burden.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Developing a sensory representation of an artificial body part.</title>
+      <link>https://doi.org/10.1038/s41467-026-79436-2</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-79436-2</guid>
+      <description>Nature communications
+
+Somatosensory feedback is crucial for motor control, yet artificial limbs are thought to lack such feedback. We investigated whether indirect feedback from a wearable motor augmentation device (a robotic extra digit) can inform the somatosensory system to support a distinct artificial limb representation.We first assessed whether participants can perceive somatosensory information through the device. Participants could discriminate haptic properties across spatial and temporal dimensions, demonstrating versatile, intuitive interpretation of indirect somatosensory signals. Using fMRI, we next studied the emergence of the extra digit's neural representation. Representational similarity analysis revealed a distinct, topographically-organised representation of the robotic digit. Following seven days of training to use the device, this representation refined to become more similar to the biological fingers, converging with experiential somatosensory integration of the extra digit. By probing the boundaries of brain plasticity through adaptation to an artificial limb, we have demonstrated the malleability of our sensory body representation. Understanding this seamless integration across the brain and body is crucial for our future relationship with technology.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Brain remodeling under microgravity: Neurobiological mechanisms and boundaries between adaptation and pathology.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107157</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107157</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Long-duration spaceflight remodels the human brain, but whether these changes represent successful adaptation or emerging maladaptation remains unresolved. Distinguishing context-dependent adaptive plasticity from changes that may signal emerging pathology is therefore a central challenge for space neuroscience, particularly as missions extend in duration and distance from Earth. Here, we critically integrate evidence from human spaceflight, ground-based analogs, animal models, and human-derived neural systems to address this interpretive gap. Structurally, spaceflight is characterized by intracranial fluid redistribution, ventricular enlargement, brain tissue displacement, regional gray- and white-matter alterations, and cerebrovascular remodeling. Functionally, microgravity reshapes large-scale network organization, vestibular and multisensory processing, and sensorimotor and cognitive performance. Mechanistically, converging evidence implicates interacting processes involving oxidative stress, calcium homeostasis, neuroimmune signaling, neurotrophic regulation, and synaptic plasticity. Crucially, the need for readaptation to terrestrial gravity does not necessarily indicate underlying pathology. Instead, we propose that brain remodeling reflects a dynamic balance between stress burden and compensatory capacity, operating along an adaptation-pathology continuum. To operationalize this continuum across biological scales and longitudinal trajectories, we propose five complementary dimensions for evaluating the biological significance of neural change and distinguishing adaptive from maladaptive trajectories: pattern, magnitude, spatial organization, temporal persistence, and functional consequence. Future research should prioritize longitudinal multimodal monitoring, cross-validation between authentic spaceflight and ground-based models, and mechanistic testing in human-derived neural systems to prospectively validate this framework across individuals. This framework moves space neuroscience beyond cataloguing microgravity-associated brain changes toward determining when adaptation remains effective, when compensatory capacity becomes insufficient, and when emerging maladaptation warrants intervention.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Probabilistic electrical stimulation mapping of the human insula.</title>
+      <link>https://doi.org/10.1016/j.brs.2026.103287</link>
+      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103287</guid>
+      <description>Brain stimulation
+
+The insular cortex is functionally heterogeneous, yet the spatial organization of stimulation-induced responses, particularly at finer scales, remains incompletely characterized. This study aimed to characterize the spatial distribution of stimulation-induced responses across the insula by applying probabilistic mapping to a large intracranial electrical stimulation dataset. We retrospectively analyzed 726 bipolar stimulation sites from 147 patients who underwent stereotactic depth electrode implantation for presurgical evaluation of drug-resistant epilepsy. Stimulation-induced clinical responses were systematically classified into major groups and corresponding subtypes. Spatially discrete stimulation sites were transformed into continuous probabilistic maps using site-weighted and patient-equal analyses, with cluster-based permutation testing to assess spatial significance. Clinical responses were elicited at 461 of 726 (63.5%) sites across the insula in 106 of 147 (72.1%) patients. Overall response probability increased from the anterior toward the posterior insula. Somatosensory responses (33.5%) were predominantly posterior, with significant clusters identified in both analyses. Body-region representations showed a rostrocaudal organization, with head, face, and neck responses located more anteriorly than trunk and limb responses. Finer somatosensory subtype patterns showed analysis-dependent statistical significance: clusters for numbness were identified only in the patient-equal analysis, whereas those for thermal, electric shock-like, and proprioceptive sensations were identified only in the site-weighted analysis. Visceral responses (19.1%) showed heterogeneous distributions across the central and anterior insula, while less frequent gustatory (1.0%), olfactory (2.3%), and vestibular (4.1%) responses showed heterogeneous spatial distributions. These findings provide a probabilistic characterization of the insula's broad functional organization, particularly its posterior somatosensory representation, while identifying exploratory subtype-specific spatial patterns. The lack of systematically documented sham-stimulation outcomes and repeated-stimulation reproducibility testing limits independent validation of the observed responses.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
     <item>
       <title>Effects of Subthalamic Deep Brain Stimulation on Emotion Processing in Parkinson's Disease.</title>
       <link>https://doi.org/10.1016/j.brs.2026.103288</link>
       <guid isPermaLink="false">doi:10.1016/j.brs.2026.103288</guid>
       <description>Brain stimulation
 
-BACKGROUND: Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. OBJECTIVE: To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. METHODS: 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. RESULTS: A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. CONCLUSION: STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.</description>
+Background Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. Objective To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. Methods 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. Results A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. Conclusion STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
@@ -50,6 +157,16 @@ Background The broadband scale-free organization of neural activity is increasin
 Following one speaker in a crowded room depends on selective auditory attention, an ability that is often impaired in hearing loss. Attention is known to modulate both slow cortical rhythms and high-frequency activity in the auditory cortex, but these signals have mostly been studied separately and in restricted regions. It therefore remains unclear whether attentional modulation follows a common organization across frequency and anatomy, and how the regions involved interact. We addressed this using intracranial recordings from the human temporal lobe while subjects listened to single- and multi-talker speech, measuring attentional modulation across low-, mid-, and high-frequency bands with a single metric. Modulation was concentrated in the low and high bands and was organized along two anatomical axes. Low-frequency modulation was relatively stronger in anterior regions and high-frequency modulation was strongest in the posterior superior temporal gyrus (STG), while a dorsoventral axis separated joint low- and high-band preference on the STG from mid-band preference toward the middle temporal gyrus. Directed connectivity analysis showed that attention strengthened high-frequency interactions within posterior auditory cortex and low-frequency interactions with the anterior temporal lobe, linked by a cross-frequency influence from posterior to anterior. These results show that attention to speech acts through distinct frequency channels with a systematic anatomical layout. They point to the STG as the site where these channels meet, and they indicate which regions and frequency bands are most informative for decoding auditory attention.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>How natural image structure and spatial complexity shape visual recognition.</title>
+      <link>https://doi.org/10.1162/imag.a.1494</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1494</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Visual recognition is not guaranteed by the presence of familiar visual elements: images composed of locally meaningful features can become unintelligible, whereas others are recognized effortlessly. This dissociation suggests that successful recognition depends on multiple image properties beyond local feature content. Here, we ask how distinct image properties shape visual recognition and how they are represented across the visual system. Using AI-generated images, we dissociate two image properties that are typically confounded in natural scenes. Image naturalness reflects conformity to learned statistical regularities of the natural world that support object- and scene-level representations. Spatial complexity reflects how informative features are distributed across space and is quantified as the entropy of saliency maps capturing the fragmentation of sensory evidence. Participants judged whether each image was recognizable while undergoing functional MRI. We show that image naturalness and spatial complexity make distinct contributions to recognition and are associated with dissociable neural representations across the visual hierarchy. Although the left middle frontal gyrus did not encode either image property, it exhibited functional connectivity with visual areas, and the subjective recognition judgment could be decoded from its activity. These findings suggest that visual recognition depends not only on sensory encoding but also on functional coupling between these visual and frontal regions.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
     <item>
@@ -333,6 +450,17 @@ Adolescence is a critical developmental period in which anxiety is highly preval
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Evaluating caregiver-child neural synchrony using ambulatory near-infrared spectroscopy in the home: Best practices and implications for developmental affective neuroscience.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101877</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101877</guid>
+      <description>Developmental cognitive neuroscience
+
+Hyperscanning, the simultaneous recording of neural activity from two individuals, enables the study of biobehavioral synchrony in caregiver-child dyads, a process central to the development of children's emotional self-regulation. Near-infrared spectroscopy (NIRS) hyperscanning is particularly well-suited for developmental research because it allows dyadic neural activity to be captured during naturalistic social interactions. However, laboratory-based NIRS protocols restrict ecological validity relative to recordings conducted during caregiver-child interactions in the home. In contrast, ambulatory NIRS hyperscanning in the home environment reduces participation barriers, improves retention, and enhances the inclusion of families historically under-represented in developmental neuroscience. Challenges relative to lab-based protocols include the need to standardize home environments and to implement procedures flexibly and respectfully around family needs. Overall, home-based NIRS holds promise for accelerating discovery, broadening participation, and advancing more inclusive and contextually meaningful developmental neuroscience.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>A cortical functional network mediating naturalistic navigation in humans.</title>
       <link>https://doi.org/10.1038/s41593-026-02528-1</link>
       <guid isPermaLink="false">doi:10.1038/s41593-026-02528-1</guid>
@@ -375,6 +503,17 @@ Mitochondria regulate brain development through coordinated effects on organelle
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Memory Training-Related Changes in Brain Connectome Gradients and Their Associations With Cognitive Function and Gene Expression Profiles.</title>
+      <link>https://doi.org/10.1002/hbm.70722</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70722</guid>
+      <description>Human brain mapping
+
+Memory training, as a non-pharmacological intervention, can effectively enhance working memory, attention, and related executive functions, thereby facilitating information processing efficiency and improving performance in complex cognitive tasks. However, existing findings on focal activation or pairwise connectivity remain inconsistent and are insufficient to capture the macroscale reorganization of brain function. As a continuous map of brain hierarchy, connectome gradients enable the identification of systematic functional reorganization beyond focal changes. In this study, we analyzed resting-state functional magnetic resonance imaging (fMRI) data from 46 healthy participants collected before and after a 28-day memory training program to characterize pre-to-post changes in connectome gradients. The results showed that, compared to the pre-training phase, participants exhibited significantly reduced reaction time (RT) and expansion of the connectome gradient after training. The observed behavioral gains (i.e., faster response times) were linked to a systematic expansion of the connectome gradient. In addition, baseline gradient features showed exploratory classification of RT change after training. Post-training gradient changes were significantly associated with cognitive terms related to lexical processing and cerebellum sensorimotor and regulatory functions. Gene expression profiles explained approximately 17.82% of the variance in gradient alterations, with the most strongly associated genes enriched in transporter complexes, transmembrane transporter complexes, and organelle inner membrane-related biological processes. Taken together, these findings characterize changes in the distribution of connectome gradient scores observed after the training period, along with their spatial associations with cognitive term maps and gene expression profiles.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>NMDA receptors in traumatic brain injury: stage-specific modulation for synaptic repair and neural regeneration</title>
       <link>https://europepmc.org/article/PMC/PMC13865870</link>
       <guid isPermaLink="false">PMC:PMC13865870</guid>
@@ -386,6 +525,16 @@ Mitochondria regulate brain development through coordinated effects on organelle
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Modulation of Feature-specific Processing in the Visual Cortex Depending on Attention and Prediction.</title>
+      <link>https://doi.org/10.1162/jocn.a.2767</link>
+      <guid isPermaLink="false">doi:10.1162/jocn.a.2767</guid>
+      <description>Journal of cognitive neuroscience
+
+Visual processing depends on hierarchical interactions between goal-directed attention and feature-specific sensory predictions. These interactions occur at distinct stages along the cortical hierarchy depending on the visual feature. The primary visual cortex (V1) is important for processing stimulus orientation, whereas later visual areas support processing of more complex features such as motion. However, the temporal dynamics of these mechanisms are poorly understood. Although previous research has shown that attention can modulate prediction effects in V1, it is unclear whether this can be attributed to feedforward or feedback transmissions. The present study aimed to establish the temporal and hierarchical profile of these interactions by factorially manipulating attention and prediction across hierarchically distinct feature levels (orientation vs. motion) and evaluating their effect on a neural marker thought to reflect afferent activity in V1, the C1 component, but also on subsequent ERPs. Behavioral results confirmed that unpredicted stimuli for each task-relevant feature led to reduced discrimination sensitivity. Despite employing a paradigm optimized to elicit a large C1 component, we found no evidence for its modulation by prediction or attention, regardless of feature. Instead, we found attention-dependent effects of prediction on later stages of processing (P2, N2, and P3), where prediction violations are processed earlier for orientation (P2) than motion (N2 and P3). These results indicate that the feature-specific interaction between attention and prediction is not resolved at the earliest stage of cortical processing in V1, but instead emerges further along the visual hierarchy, depending on the specific visual feature involved.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
       <title>Distinct Neural Correlates for Focusing on Similar Memory Contents Originating from Current or Previous Experience.</title>
       <link>https://doi.org/10.1162/jocn.a.2766</link>
       <guid isPermaLink="false">doi:10.1162/jocn.a.2766</guid>
@@ -393,152 +542,6 @@ Mitochondria regulate brain development through coordinated effects on organelle
 
 Flexible, goal-directed behavior depends on the ability to select and prioritize information from memory representations freshly encoded from the sensory stream as well as retrieved from previous experience. The spatial gating signatures of internal attention in working memory (WM) are increasingly well characterized, but it remains unclear whether the same neurophysiological mechanisms are recruited for orienting attention to items from long-term memory (LTM). We recorded EEG and eye movements while participants focused on WM versus LTM representations in a unified precision-report task. Retrocues improved performance for both WM and LTM items, but with larger behavioral gains for WM items. Neural and oculomotor markers of spatial orienting, including contralateral posterior alpha suppression and gaze biases toward remembered locations, were robust when focusing on WM items but were reliably weakened or absent when focusing on LTM items. Multivariate pattern analyses provided complementary evidence for the recruitment of dissociable neural mechanisms when focusing on WM versus LTM items. Together, the results establish the existence of dissociable neural mechanisms for internal attention, which can be deployed flexibly depending on the relevant memory trace to guide performance. The findings raise interesting and tractable questions about whether differences in representational formats or representational domains drive the distinct internal attention mechanisms.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Repetition Learning Depends on the Explicit Retrieval from Episodic Memory: Evidence from Electroencephalogram.</title>
-      <link>https://doi.org/10.1162/jocn.a.2754</link>
-      <guid isPermaLink="false">doi:10.1162/jocn.a.2754</guid>
-      <description>Journal of cognitive neuroscience
-
-A classic demonstration of long-term learning by repetition is the Hebb effect: Immediate recall improves for memory sets presented repeatedly amidst nonrepeated sets. Although long regarded as a form of implicit learning, recent work combining individual-participant analysis with computational modeling has shown that learning emerges only after participants become aware of the repetition. The reminding account of the Hebb effect explains these recent findings by proposing that repetition learning requires retrieving a prior encounter of the repeated material from episodic memory during re-encoding; repetitions that go unrecognized are encoded as novel episodes and produce no learning. Here, we tested this explanation using EEG. Participants performed a visual working memory task on 150 visual arrays per block, two of which recurred every approximately fifth trial. During the task, we measured recall performance, trial-by-trial repetition awareness, and EEG during encoding of arrays. Behaviorally, we replicate that learning of repeated arrays emerged only after participants recognized their repetition. At the neural level, the late positive component, an established marker of episodic recollection, was enhanced for repeated relative to novel arrays-but only after recognition and before recall improved. In contrast, the FN400, an index of familiarity, and a whole-scalp topographic analysis revealed no difference between unrecognized repeated and novel arrays, indicating that unrecognized repetitions are processed like new information. We conclude that repetition learning in the Hebb paradigm is gated not by the gradual, implicit accumulation of experience, but by the explicit retrieval of prior encounters from episodic memory at re-encoding.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>A conceptual framework for empathy.</title>
-      <link>https://doi.org/10.1038/s41583-026-01108-3</link>
-      <guid isPermaLink="false">doi:10.1038/s41583-026-01108-3</guid>
-      <description>Nature reviews. Neuroscience
-
-Empathy - the capacity to share another individual's affective, sensory or physiological state or to understand another's experience or perspective - encompasses multiple processes that shape social interactions. Advances in rodent behavioural paradigms and circuit-level tools have enabled mechanistic investigation of specific components of empathy, particularly affective state sharing. However, interpreting these findings requires distinguishing the processes under study from the measures used to infer them. Here we propose a framework that distinguishes three levels of analysis: what is shared or represented (form), how it is expressed and measured (manifestation) and how it is implemented (mechanism). Form encompasses motor, physiological and emotional states, as well as cognitive representations, with potential overlap among these domains. Manifestations include neural activity, bodily changes, behaviour and task performance. Mechanism comprises the supporting circuits and neuromodulatory processes. These distinctions clarify what each paradigm measures, whether its findings support state correspondence rather than other socially regulated responses and how evidence can be compared across paradigms. We review neural circuits and neuromodulatory systems implicated in state sharing and prosocial behaviour, examining both overlapping involvement and specificity across tasks. The conceptual framework also distinguishes state sharing from prosocial action and highlights priorities for testing when shared states contribute to helping; how motor, physiological, emotional and cognitive domains interact; and how sharing extends from negative to positive affect.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Decoding the vagal grammar of brain function and dysfunction.</title>
-      <link>https://doi.org/10.1016/j.tins.2026.11.007</link>
-      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.007</guid>
-      <description>Trends in neurosciences
-
-The vagus nerve conveys peripheral information to the brain through a complex yet structured system of interoceptive signaling. We propose that this body-brain communication follows a biological grammar shaped by the molecular identity and organ origin of vagal afferents, the nature of interoceptive signals, and physiopathological contexts. We examine how vagal signals are routed and integrated within the brainstem and higher-order circuits to link bodily states to central mechanisms underlying homeostatic regulation, motivated behavior, and cognitive processes. We further discuss how spatial routing, temporal multiplexing, and state-dependent gain control gate information processing and neural adaptation. Deciphering this biological grammar may provide a framework for understanding vagal contributions to brain function and dysfunction and guide the development of more precise neuromodulation strategies.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>EEG microstate dynamics during immersive VR earthquake exposure: signatures of threat reactivity and recovery.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122400</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122400</guid>
-      <description>NeuroImage
-
-Adapting to natural disasters requires rapid and flexible regulation of emotional and physiological responses, yet the large-scale brain dynamics supporting this process remain poorly understood. Using an immersive virtual reality (VR) earthquake simulation, we investigated real-time neural responses to acute environmental threat and, in exploratory analyses, their relation to resilience. Seventy-six participants were randomly assigned to a VR earthquake simulation (VR-ES, n = 38) or a control VR condition (VR-CTRL, n = 38). We recorded cortisol, emotional reactivity, and resting-state electroencephalography (EEG) before and after the VR experience, and continuous mobile EEG during the simulation. EEG microstate analysis was used to characterize large-scale brain dynamics associated with threat exposure and the post-exposure period. Exposure to the simulated disaster induced distinct alterations in cortisol, affective reactivity, and microstate dynamics, with changes in microstate E during VR-ES. Moreover, distinct patterns of post-exposure neural reorganization were observed in the resting state after VR-ES, with microstates C and E modulated in opposite directions relative to the control group. Exploratory moderation analyses identified resilience- and trauma-related patterns in the associations between microstate dynamics and emotional reactivity. Still, these were significant only before multiple-comparison correction and should be considered hypothesis-generating. These findings indicate that immersive simulated-disaster exposure is accompanied by rapid reorganization of large-scale brain states during exposure and in the immediate post-exposure period; whether these changes support emotional recovery remains to be established. This work highlights the value of ecologically valid VR paradigms combined with mobile neurophysiology for studying neural responses to environmental threat.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Closed-loop hypothesis generation and testing for characterizing representations in visually responsive brain regions.</title>
-      <link>https://doi.org/10.1016/j.cub.2026.11.039</link>
-      <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.039</guid>
-      <description>Current biology : CB
-
-A fundamental goal of visual neuroscience is to reveal the information represented in visual brain regions. Traditional targeted experiments provide strong tests of predefined hypotheses but scale poorly across the large space of possible representational features.1 , 2 In contrast, large-scale, condition-rich studies allow broader model comparisons but may lack the specificity for discriminating among competing hypotheses.3 , 4 Together, these constraints restrict the space of hypotheses that can be evaluated within any individual study. To address these challenges, we introduce a closed-loop approach that generates in silico brain responses to natural images, derives candidate representational dimensions, and tests them in vivo with targeted neuroimaging experiments.5 , 6 , 7 , 8 , 9 Applied to the fusiform face area (FFA),10 this approach revealed 15 hypothesized representational dimensions from in silico responses to 26,107 images, including distinct dimensions for human faces, animal faces, and other non-face dimensions. We assess the relevance of these dimensions for FFA responses in two new neuroimaging experiments. First, we showcase how these dimensions can be linked to readily available large-scale neuroimaging data, testing their relevance for predicting in vivo responses. Second, we close the loop by translating these in silico hypotheses into rigorous experimental validation, testing the degree to which they are represented in separable and generalizable activation patterns. The results confirm separable dimension-evoked responses for human faces, animal faces, and other non-face dimensions in human FFA. Together, these findings establish a broadly applicable framework for scalable hypothesis generation and experimental validation, enabling the systematic identification of interpretable representations in human visual cortex.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Behavioral and neural comparison of blindsight and conscious visual perception: A case study on orientation discrimination.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109647</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109647</guid>
-      <description>Neuropsychologia
-
-Hemianopia is a visual field defect caused by lesions in the post-chiasmatic brain regions, compromising vision of the contralateral portion of the visual field. Different patients may exhibit different subjective experiences or behavioral phenomena related to visual awareness and residual unconscious visual abilities. The aim of this study is to investigate a unique case of a patient with hemianopia exhibiting blindsight for orientation discrimination, alongside variable levels of conscious perceptual awareness in the blind field. During EEG recording, the patient with hemianopia performed a behavioral task in the blind field. Each trial assessed visual discrimination between straight and oblique stimuli, followed by an indication of the level of perceptual awareness. Behavioral results showed above-chance discrimination when no visual experience was reported. When some visual experience was reported, accuracy was the same but was not statistically distinguishable from chance. Accuracy was higher for straight than for oblique stimuli. Stimulus-absent catch trials revealed a preference for the straight response, mainly when some visual experience was reported; this preference may contribute to the straight-oblique asymmetry, but it cannot account for the above-chance overall accuracy. ERP analysis revealed a significant Late Positivity (LP) associated with reports of visual experience, although a contribution of response-related processes cannot be excluded. An N300 component was observed during trials with above-chance discrimination in the absence of subjective visual experience, although this effect was restricted to straight orientations. Time-frequency analysis revealed increased gamma power when partial awareness was reported, within the time range of the LP component. These findings provide evidence for distinct neural activity associated with subjective awareness and successful discrimination in the absence of subjective visual experience, while the specificity of the latter effect to blindsight remains to be determined. Thus, this study sheds light on the complex interplay between perceptual awareness and discrimination abilities and their neurophysiological background.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Distinct EEG connectivity signatures of working memory distraction.</title>
-      <link>https://doi.org/10.1016/j.cortex.2026.12.002</link>
-      <guid isPermaLink="false">doi:10.1016/j.cortex.2026.12.002</guid>
-      <description>Cortex; a journal devoted to the study of the nervous system and behavior
-
-Neuronal oscillations constitute a fundamental mechanism underlying cognitive processing and have been extensively studied in working memory (WM), primarily in terms of spectral power dynamics and their relationship to WM performance. However, focusing exclusively on local spectral power overlooks a key property of oscillatory activity: its ability to couple distant neuronal populations into functional networks that support information transfer and WM processes. In this study, we investigated oscillatory dynamics during a WM task involving distractors presented during or after memory-item encoding. Healthy participants performed an adapted Sternberg WM task while EEG was recorded. Functional connectivity was quantified at the source level using complementary phase- and amplitude-based coupling measures, namely the imaginary phase-locking value (iPLV) and power-envelope correlation (PEC). Our results revealed pronounced differences in the connectivity patterns captured by the two metrics. During encoding, theta-band iPLV increased and beta-band iPLV decreased within fronto-posterior and occipito-parietal networks. Notably, theta-band iPLV was significantly modulated by distractors and differentially predicted WM performance. In contrast, PEC modulation during encoding was restricted to the alpha band, while during retention, trials with distractors resulted in reduced theta-band PEC. Together, these findings highlight the essential role of large-scale functional connectivity derived from neuronal oscillatory dynamics during WM performance, including in the context of overcoming distractions during encoding.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Spatial similarity between spontaneous fluctuations and threat-related neural signatures in the amygdala.</title>
-      <link>https://doi.org/10.1007/s00429-026-03251-0</link>
-      <guid isPermaLink="false">doi:10.1007/s00429-026-03251-0</guid>
-      <description>Brain structure &amp; function
-
-The brain remains intrinsically active in the absence of external demands, yet whether this activity contains spatial patterns resembling those evoked by evolutionarily relevant emotional stimuli is unclear. Here, we tested whether neural patterns evoked by threat-related face matching are spontaneously embedded within frame-by-frame resting-state activity. Using functional MRI data from 100 healthy adults (56 females) from the Human Connectome Project, we examined multivoxel pattern similarity between activity elicited by a face-matching condition (faces with angry or fearful expressions) and a shape-matching control task, and frame-by-frame resting-state patterns within the amygdala and hippocampus. Resting-state patterns in the right amygdala showed greater similarity to face-matching patterns than to shape-matching patterns, an effect that was also observed in a large validation sample (N = 377). At the whole-brain level, face-preferring and shape-preferring regions each exhibited higher resting-state similarity with their respective task-evoked patterns, confirming content-specific spatial correspondence. In the right amygdala, face-specific resting-state similarity showed a preliminary association with individual differences in emotion recognition performance. These findings demonstrate a spatial correspondence between resting-state activity and face-matching patterns within the right amygdala, supporting the view that resting-state activity maintains a spatial scaffold of task-evoked patterns, which may support the ongoing processing of behaviorally relevant information. Since the amygdala represents a core node of the neurocircuitry implicated in anxiety disorders and post-traumatic stress disorder, the persistence of threat-related spatial patterns during rest may serve as a candidate process for future investigation into understanding how maladaptive fear representations become entrenched in psychiatric conditions.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>How does the brain reshape the neural space to find a target?</title>
-      <link>https://doi.org/10.1371/journal.pbio.3004122</link>
-      <guid isPermaLink="false">doi:10.1371/journal.pbio.3004122</guid>
-      <description>PLoS biology
-
-Finding a target in a complex scene may involve more than increasing the activity of certain neurons. A new study in PLOS Biology reveals how the human brain dynamically reshapes the geometry of neural population representations during visual search.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>A modular flexible helmet for OPM-MEG.</title>
-      <link>https://doi.org/10.1162/imag.a.1486</link>
-      <guid isPermaLink="false">doi:10.1162/imag.a.1486</guid>
-      <description>Imaging neuroscience (Cambridge, Mass.)
-
-Optically pumped magnetometer-based magnetoencephalography (OPM-MEG) is a wearable, motion-robust neuroimaging modality that measures brain function via assessment of magnetic fields generated by neural current. A significant advantage of OPM-MEG (over conventional MEG) is that the magnetic field sensors used (OPMs) are small, lightweight, and can be located flexibly on the scalp surface, ostensibly adapting to head shape and size. However, challenges in mounting the sensors and determining array geometries relative to brain anatomy have limited the realisation of this flexibility. Specifically, existing instruments typically use either generic rigid helmets (which cannot adapt to head shape), bespoke helmets (that require a new helmet for each participant), stationary helmets (which adapt to head shape but prevent participant movement), or flexible helmets (which have intensive co-registration processes). Here, we develop a new type of flexible helmet that conforms to head size-enabling data collection in children and adults. Our system also exploits sensor array calibration and co-registration technologies to derive accurate knowledge of sensor locations/orientations with respect to an anatomical scan. We demonstrate performance by quantifying localisation accuracy in a magnetic dipole phantom to &lt;1 mm. We show experimentally that the sensors remain stable even in the presence of large (&gt;100-mm and 39°) head movements. Finally, we demonstrate beta-band modulation during a naturalistic hand-writing task in adults and children. Our new helmet facilitates high-fidelity MEG recordings in a practical form factor; it will enable scanning of large cohorts with minimal hardware customisation whilst providing sufficient on-scalp coverage to maximise signal strength.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Dissociable spectral components of episodic memory.</title>
-      <link>https://doi.org/10.1016/j.tics.2026.11.002</link>
-      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.002</guid>
-      <description>Trends in cognitive sciences
-
-Spectral analyses of electroencephalogram recordings have revealed frequency-specific power modulations that predict successful episodic memory performance. We suggest that this literature indicates a spectral T+ A- G+ signature of mnemonic success, characterized by increased low-theta (3-5 Hz), decreased alpha (8-12 Hz), and increased gamma (above 30 Hz) activity, which signal successful encoding and retrieval across a broad range of memory tasks. We propose a component theory of T+ A- G+ in which low-theta and theta-coupled gamma support item-context binding, broadband gamma reflects effortful neural processing, and alpha suppression marks the engagement of a task-general effector mechanism. Although no single component is unique to episodic memory, their joint occurrence may be more selective for memory processes than any one component alone.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Can non-invasive brain stimulation over the frontotemporal cortex really alter visual art-making: A tDCS investigation on artistic, schematic, and realistic drawing.</title>
-      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109646</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109646</guid>
-      <description>Neuropsychologia
-
-The ability to produce creative visual art remains an omnipresent aspect across our cultures and a primary example of the unique aptitudes of humans. Due to the large number of interrelated processes, this phenomenon is also an under-explored area of empirical research. One promising entry into this topic involves case evidence suggesting interconnected changes in artistic ability and the brain from damage or neurodegeneration. This has served as inspiration for an emerging line of causative studies looking to duplicate effects via temporary stimulation, thus offering a means of better understanding or even 'unlocking' artistic ability itself. However, the existing attempts are both surprisingly few and based on methods potentially not suited to detecting actual--if any--artistic impacts. In the present exploratory study, sixty non-artistically trained participants underwent anodal transcranial direct current stimulation over either left/right frontotemporal regions (LFT/RFT), the main areas implicated in the extant causative art-making research. We employed a double-blind, counterbalanced design, with a series of previously validated creative and realistic drawing tasks. Drawings were evaluated by 30 professional artists, naive to artwork provenance. Results revealed no effects for stimulation on the outputs but salient (expected) learning effects. tDCS over the RFT versus LFT did positively impact participant's self-assessed imagination before drawing. These results are discussed in light of the underlying arguments for the brain's functional contribution to art making, NIBS research, and a potential new methodological basis for future, more robust neuromodulation studies of art.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Functional neuroanatomical pattern of encoding quality during narrative encoding predicts subsequent story ending originality.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122397</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122397</guid>
-      <description>NeuroImage
-
-Creative ideation depends not only on how much information is encoded but also on how that information is organized. Although memory-creativity interactions are well documented, it remains unclear whether the structural quality of encoding-the extent to which narrative information is encoded comprehensively and evenly across events-predicts creative generation and how this process is supported by the brain. Here, participants listened to naturalistic story backgrounds, freely recalled them, and created original story endings. We quantified encoding quality as encoding breadth (mean event recall) minus encoding dispersion (standard deviation of event recall), a metric that captures balanced, non-narrow encoding and is independent of overall recall amount. Across four independent narratives spanning crime, romance, and fantasy genres, higher encoding quality predicted greater story-ending originality. Using fMRI data collected during narrative listening, we applied connectome-based predictive modeling and identified a cross-story functional connectivity pattern that predicted story originality; the strongest contributing network pairs were DMN-FPCN, DMN-DAN, and DMN-SMN. Encoding quality mediated the association between this neural pattern and story originality. These findings were consistent across narrative genres. Collectively, this study identifies balanced encoding as a quantifiable organizational principle of memory that supports creative recombination, providing empirical evidence for how the structure, rather than merely the amount, of encoded experience shapes creativity.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Awareness in decoded neurofeedback: Meta-analytic evidence from forced-choice judgments and semantic analysis of verbal reports using large language models.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107134</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107134</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Decoded neurofeedback (DecNef) has been widely interpreted as evidence that humans can learn to regulate specific neural representations without awareness of the reinforced target. However, this conclusion depends critically on how awareness is measured. The present study revisited this issue using two complementary approaches. First, we conducted a meta-analysis of post-training forced-choice identification tasks from DecNef studies to assess whether participants could explicitly identify the trained target. Second, we applied large language model (LLM)-based semantic analyses to participants' verbal strategy reports to test whether these reports contained information related to the DecNef target. The forced-choice judgments meta-analysis showed little evidence for above-chance identification of the DecNef target, consistent with the standard interpretation that participants lacked explicit awareness of the reinforced target. However, Bayesian evidence for chance-level performance was only moderate, indicating that existing awareness measures remain limited in sensitivity. In contrast, a classification analysis showed that participants' verbal reports reliably predicted the DecNef study they came from. This effect could not be explained by surface linguistic features, although other sources of between-study variance cannot be ruled out. A representational similarity analysis showed that reports were semantically closer to the target concept of their own study than to those of other studies. This effect was more modest but reliable across control analyses. Together, these findings support a correlated-hypothesis view of awareness in DecNef studies, whereby participants may fail to explicitly identify the target yet still use strategies or internal states that are indirectly related to the reinforced neural pattern. Future DecNef studies should therefore move beyond single forced-choice tests and adopt more sensitive, multidimensional awareness measures.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
     </item>
   </channel>

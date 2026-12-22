@@ -5,16 +5,38 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:21:28 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Habenular functional connectivity plasticity during abstinence in substance use disorders.</title>
+      <link>https://doi.org/10.1093/brain/awag454</link>
+      <guid isPermaLink="false">doi:10.1093/brain/awag454</guid>
+      <description>Brain : a journal of neurology
+
+The habenula (Hb) is a key forebrain-midbrain hub involved in aversion and relapse vulnerability, yet its role in prolonged abstinence from substance use disorders remains poorly understood. We examined alterations and abstinence-related changes in habenular resting-state functional connectivity (RSFC) in methamphetamine use disorder (MUD) and heroin use disorder (HUD), and explored their associations with clinical symptoms and ventral tegmental area (VTA) glutamatergic metabolite levels. Resting-state functional MRI was acquired in a cross-sectional MUD sample (n=96), a longitudinal MUD cohort (n=45) scanned at baseline and after 8 months of abstinence, a longitudinal HUD cohort (n=36) assessed at the same interval, and healthy controls (n=37). Seed-based RSFC analyses were performed using a bilateral habenula seed. Clinical assessments included craving in MUD and HUD. In a subset of participants, proton magnetic resonance spectroscopy was used to quantify glutamatergic metabolite level in the ventral tegmental area. Across MUD and HUD, convergent abnormalities in habenular RSFC with striatal and thalamic regions were observed. Additional disorder-related patterns involved prefrontal-cingulate systems in MUD and midbrain-limbic circuits in HUD. Following abstinence, several habenular RSFC showed changes toward control level, although persistent abnormalities remained in specific pathways. Habenular RSFC was associated with craving severity across disorders, and RSFC changes tracked craving changes. Mediation analyses suggested that baseline craving may be more closely associated with Hb-nucleus accumbens connectivity, whereas craving changes during abstinence may be more consistently linked to changes in Hb-caudate RSFC. Exploratory analyses further suggested associations among ventral tegmental area glutamatergic metabolite level, craving severity and Hb-dorsolateral prefrontal RSFC. Habenular RSFC exhibits abstinence-related changes over time and shows potential relevance to craving in both MUD and HUD. These findings support the habenular network as a candidate circuit for future mechanistic and intervention targets in addiction.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.</title>
+      <link>https://doi.org/10.1038/s41467-026-80528-2</link>
+      <guid isPermaLink="false">doi:10.1038/s41467-026-80528-2</guid>
+      <description>Nature communications
+
+Therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent clinical trials have produced heterogenous results. Uncertainty in the neuroanatomical target may contribute to this heterogeneity. To derive a neuroanatomical target, we studied verbal episodic memory changes across 1247 patients in 12 independent datasets, including patients with focal lesions (n = 985), DBS sites (n = 180), and TMS sites (n = 82). We found lesion and stimulation sites causing verbal episodic memory changes converged on a common brain network. In 3 held-out datasets, we found that connectivity to this convergent memory network explained more variance than connectivity to modality-specific maps or other neuroanatomy previously implicated in memory. In a meta-analysis of 21 prior brain stimulation trials for Alzheimer Disease, overlap between stimulation site and our convergent memory network correlated with trial effect size. In conclusion, we find Lesions, DBS, and TMS sites influencing verbal episodic memory converge upon a single network, and this network may inform targeting in future neuromodulation trials.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Effects of Subthalamic Deep Brain Stimulation on Emotion Processing in Parkinson's Disease.</title>
       <link>https://doi.org/10.1016/j.brs.2026.103288</link>
       <guid isPermaLink="false">doi:10.1016/j.brs.2026.103288</guid>
       <description>Brain stimulation
 
-BACKGROUND: Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. OBJECTIVE: To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. METHODS: 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. RESULTS: A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. CONCLUSION: STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.</description>
+Background Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. Objective To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. Methods 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. Results A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. Conclusion STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
@@ -474,6 +496,17 @@ The regulation of cravings for alcohol is a fundamental process employed by pers
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Sex-specific gray matter network organization in youth with ADHD.</title>
+      <link>https://doi.org/10.1093/cercor/bhag189</link>
+      <guid isPermaLink="false">doi:10.1093/cercor/bhag189</guid>
+      <description>Cerebral cortex (New York, N.Y. : 1991)
+
+This study aims to explore sex-related differences in the topological organization of the gray matter (GM) network in children and adolescents with attention-deficit hyperactivity disorder (ADHD). In this study, imaging data from 62 individuals with ADHD (31 females, aged 7 to 18 years) and 62 typically developing controls (TCs) (31 females, aged 7 to 18 years) from the ADHD-200 dataset were utilized. Individual similarity whole-brain GM networks were constructed, topological metrics were calculated using graph theory analysis, and sex-related differences in topological metrics were evaluated through a 2 × 2 factorial analysis of covariance adjusted for age, full-scale intelligence quotient, and site. Significant diagnosis × sex interactions were identified for the clustering coefficient (Cp), global efficiency (Eglob), and local efficiency (Eloc) after false discovery rate correction. Post hoc analyses showed significantly higher Cp and Eloc in females with ADHD than in female TCs, whereas no significant diagnostic differences were observed among males. No nodal effects survived correction for multiple comparisons. These findings reveal sex-dependent alterations in GM network topology in ADHD and highlight the importance of considering sex in ADHD neuroimaging research.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>The suppression effect of prefrontal activation on objective attention in ADHD children with varying intelligence levels: An fNIRS study.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122385</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122385</guid>
@@ -525,40 +558,6 @@ The accurate assessment of consciousness in non-communicative patients remains a
 
 Severing the adult human corpus callosum results in a 'disconnection syndrome' in which sensory and motor information cannot transfer from one cortical hemisphere to the other. In contrast, case reports of complete agenesis of the corpus callosum (ACC) indicate that congenital absence of callosal connections limits, but does not eliminate, interhemispheric communication of sensory-motor information. In the largest study to date, we compared performance on two spatial-tactile inter-manual transfer tasks in 26 individuals with isolated ACC and full-scale IQ &gt;78 and 50 control participants. Interhemispheric information transfer was assessed using the Tactual Performance Test (TPT, dominant then nondominant hand attempts) and Finger Localization Task (FLT, same-vs. between-hand responding) at varied levels of task complexity (TPT: 6 and 10 blocks; FLT: 1, 2, and 4 fingers). Overall, performance in the ACC group was weaker than in the control group - slower on TPT and less accurate on FLT - with evidence of less interhemispheric information transfer than the control group on both tasks. TPT findings at both levels of complexity revealed significant information transfer between hands in the control group but not in the ACC group. FLT results at lower levels of complexity (1 and 2-finger trials) revealed weaker between-hand accuracy in the ACC group than the control group, and the within-participant difference of same-versus between-hand performance indicated less efficient interhemispheric transfer in ACC. These findings support the conclusion that interhemispheric transfer of spatial-tactile information is reduced in ACC and offer new insights into how task demands shape expression of IHT limitations.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Functional connectivity patterns of reading and writing abilities in children with typical development, reading difficulties, writing difficulties, and comorbid difficulties.</title>
-      <link>https://doi.org/10.1016/j.dcn.2026.101862</link>
-      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101862</guid>
-      <description>Developmental cognitive neuroscience
-
-Reading and writing are foundational skills for academic development. Resting-state functional connectivity (rs-FC) may provide neural patterns of reading and writing abilities, but whether patterns identified in typically developing (TD) individuals can generalize to individuals with reading difficulties (RD), writing difficulties (WD), or comorbid difficulties (CD) remains unclear. We applied connectome-based predictive modeling (CPM) to rs-FC data from 1158 children and adolescents in the Chinese Child Brain Development cohort (815 TD, 135 RD, 104 WD, and 104 CD) to identify connectivity patterns predicting reading and writing in the TD group and to test their generalization to atypical groups. In the TD group, rs-FC significantly predicted reading and writing abilities through distinct connectivity patterns. The TD-derived reading network significantly predicted reading ability in the CD group, showed a trend toward predicting reading ability in the RD group, but not in the WD group. In contrast, the TD-derived writing model significantly predicted writing ability in all three atypical groups. Furthermore, intersubject representational similarity analysis (IS-RSA) was used to examine how connectivity patterns within CPM-defined networks varied with reading and writing abilities. IS-RSA revealed convergence and nearest-neighbor patterns in writing-related connectivity in the TD group and a divergence pattern in reading-related connectivity in the RD group, suggesting distinct patterns of brain-behavior similarity associated with reading and writing abilities. These findings highlight the potential of connectivity patterns for characterizing individual differences in literacy abilities and providing neural markers for identifying literacy-related difficulties.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Association of depression and apathy with imaging biomarkers and cognitive function in patients with hypertension-associated cerebral small vessel disease</title>
-      <link>https://europepmc.org/article/PMC/PMC13823592</link>
-      <guid isPermaLink="false">PMC:PMC13823592</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Waking Slow Waves and Cortical State Instability: A Potential Mechanistic Basis for Attention and Vigilance Difficulties in Adult ADHD.</title>
-      <link>https://doi.org/10.1523/jneurosci.1033-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.1033-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-来源未提供摘要。</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>

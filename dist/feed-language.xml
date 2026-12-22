@@ -5,9 +5,21 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:21:28 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The same but different: Neuroplastic differentiation of language and toolmaking.</title>
+      <link>https://doi.org/10.1073/pnas.2521802123</link>
+      <guid isPermaLink="false">doi:10.1073/pnas.2521802123</guid>
+      <description>Proceedings of the National Academy of Sciences of the United States of America
+
+The development of language and complex toolmaking abilities are considered hallmarks of human cognitive evolution. Both capacities rely on complex sequencing, executive control, and motor coordination, and have been linked to the expansion and lateralization of dorsal-stream pathways, particularly the arcuate fasciculus (AF) and superior longitudinal fasciculus (SLF). However, competing hypotheses propose that these behaviors either share a common neural substrate, differentiate from overlapping circuits, or reflect parallel, domain-specific systems. We investigate these possibilities by studying neuroanatomical changes in the AF and SLF in participants undergoing intensive training in Paleolithic stone tool production using diffusion-weighted imaging and behavioral assessments, including toolmaking performance, PCA-based handaxe morphology, and artificial grammar learning. At baseline, we observe leftward AF and rightward SLF II/III asymmetry, along with pretraining associations of toolmaking skill with SLF II/III terminations in left supramarginal gyrus. Toolmaking training significantly shifted SLF II/III termination asymmetry in BA44 rightward, and we found trends suggesting focal decreases in left-hemisphere terminations of both AF and SLF II/III, particularly in Broca's area (BA44/45). However, artificial grammar learning performance that tapped into complex sequencing did not predict toolmaking performance or learning. These findings suggest that shared dorsal-stream architecture is shaped into functionally distinct systems through experience-dependent plasticity. These findings help explain how complex cognitive domains may have emerged from shared anatomical substrates without converging in function.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Neural discrimination of objects, faces, and print in dyslexic and typical readers: A steady-state visual evoked potential study</title>
       <link>https://doi.org/10.31234/osf.io/xpm7e_v2</link>
@@ -514,16 +526,6 @@ Bilinguals often code-switch between their languages when conversing. Although p
       <description>[预印本] PsyArXiv
 
 Bilinguals often code-switch between their languages when conversing. Although psycholinguistic research indicates that it is difficult for bilinguals to process code-switches, recent work suggests that bilinguals may also benefit from hearing code-switches. In particular, behavioral research suggests that bilingual listeners pay more attention to and better remember information near switches. We ask if bilinguals differently engage memory-related networks of the brain when hearing code-switches as compared to single-language matches, evaluating in real time if code-switches prompt deeper memory encoding, more efficient memory encoding, or no differences in memory encoding relative to single-language matches. In this fNIRS neuroimaging study, 35 Spanish-English bilingual adults listened to a naturalistic story that included code-switches and single-language matches that were contextually more or less predictable, and they answered comprehension questions that tested their memory of information from the story. Bilinguals had better memory for code-switched information than single-language information. Further, bilingual listeners showed less activation of a right-hemisphere frontal region associated with memory encoding for code-switches relative to controls. Thus, bilinguals may more efficiently engage memory encoding networks upon hearing a code-switch, allowing them to better remember information near code-switches. This study also adds to our limited understanding of how bilinguals neurally comprehend code-switches. In line with prior work, we found increased activation of right auditory cortices for code-switches relative to controls; however, the response to code-switches varied based on information predictability. Overall, our findings indicate that bilingual listeners use code-switches as a useful cue to efficiently adjust their language processing and memory encoding.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Neural Signatures of Predictive Processing during Natural Mandarin Speech Comprehension.</title>
-      <link>https://doi.org/10.1523/eneuro.0226-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/eneuro.0226-26.2026</guid>
-      <description>eNeuro
-
-Language comprehension requires the continuous transformation of speech into a hierarchy of linguistic units, from phonemes to syllables to words. Because speech unfolds rapidly, listeners are thought to predict upcoming content to keep pace. Previous research has provided empirical evidence for predictive processes operating at multiple linguistic levels during naturalistic listening, including words and phonemes. However, it remains unclear whether prediction also operates concurrently at other levels, such as syllabic and phrasal representation. Here we use Mandarin Chinese to examine the neural signatures of predictive processing across multiple levels of linguistic granularity during natural speech comprehension. Mandarin comprises four representational levels, phoneme, sub-syllabic, character, and word, and its lexical identity is largely constrained at the sub-syllabic level, potentially redistributing predictive weight across linguistic representations. We recorded magnetoencephalography data while 34 native Mandarin speakers (21 females) listened to a naturalistic audiobook and applied linear regression modeling to examine how linguistic features modulated neural activity. We found that the brain activity of listeners segmented speech into hierarchical units and that surprisal modulated responses simultaneously across sub-syllabic, character, and word levels. In contrast to findings from Indo-European languages, however, we did not observe unique surprisal effects at the lowest, phonemic level. Furthermore, the surprisal of lexical tone in Mandarin modulated brain activity only when integrated with its phonological components. These findings suggest that predictive processing during Mandarin speech comprehension operates concurrently across multiple (though not necessarily all) levels of linguistic granularity, with its implementation shaped by language-specific structural properties.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>

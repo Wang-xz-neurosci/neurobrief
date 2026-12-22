@@ -5,9 +5,84 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=rest-naturalistic</link>
     <description>静息态，以及电影、故事、自然语音与语篇理解中的脑活动</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:21:28 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-rest-naturalistic.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Habenular functional connectivity plasticity during abstinence in substance use disorders.</title>
+      <link>https://doi.org/10.1093/brain/awag454</link>
+      <guid isPermaLink="false">doi:10.1093/brain/awag454</guid>
+      <description>Brain : a journal of neurology
+
+The habenula (Hb) is a key forebrain-midbrain hub involved in aversion and relapse vulnerability, yet its role in prolonged abstinence from substance use disorders remains poorly understood. We examined alterations and abstinence-related changes in habenular resting-state functional connectivity (RSFC) in methamphetamine use disorder (MUD) and heroin use disorder (HUD), and explored their associations with clinical symptoms and ventral tegmental area (VTA) glutamatergic metabolite levels. Resting-state functional MRI was acquired in a cross-sectional MUD sample (n=96), a longitudinal MUD cohort (n=45) scanned at baseline and after 8 months of abstinence, a longitudinal HUD cohort (n=36) assessed at the same interval, and healthy controls (n=37). Seed-based RSFC analyses were performed using a bilateral habenula seed. Clinical assessments included craving in MUD and HUD. In a subset of participants, proton magnetic resonance spectroscopy was used to quantify glutamatergic metabolite level in the ventral tegmental area. Across MUD and HUD, convergent abnormalities in habenular RSFC with striatal and thalamic regions were observed. Additional disorder-related patterns involved prefrontal-cingulate systems in MUD and midbrain-limbic circuits in HUD. Following abstinence, several habenular RSFC showed changes toward control level, although persistent abnormalities remained in specific pathways. Habenular RSFC was associated with craving severity across disorders, and RSFC changes tracked craving changes. Mediation analyses suggested that baseline craving may be more closely associated with Hb-nucleus accumbens connectivity, whereas craving changes during abstinence may be more consistently linked to changes in Hb-caudate RSFC. Exploratory analyses further suggested associations among ventral tegmental area glutamatergic metabolite level, craving severity and Hb-dorsolateral prefrontal RSFC. Habenular RSFC exhibits abstinence-related changes over time and shows potential relevance to craving in both MUD and HUD. These findings support the habenular network as a candidate circuit for future mechanistic and intervention targets in addiction.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Multi-second cortical waves maintain hierarchical alignment across species and consciousness states with speed scaling allometrically</title>
+      <link>https://doi.org/10.64898/2026.12.18.775145</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.18.775145</guid>
+      <description>[预印本] bioRxiv
+
+Spontaneous brain activity in mammals shows widespread, multi-second fluctuations of unclear origin and role. In human fMRI and macaque electrocorticography (ECoG), these fluctuations can travel as waves along the cortical hierarchy. Whether such propagation generalizes across species and states of consciousness, and what determines its speed, remain unknown. Here, we applied lag mapping to 564 h of resting-state fMRI from 372 mice, rats, marmosets and humans during wakefulness and, in mice and humans, during sleep and anesthesia. In every species and state examined, propagation aligned with the cortical hierarchy, measured by principal functional connectivity gradients, with bottom-up more prevalent than top-down propagation during wakefulness. In simultaneous mouse ECoG-fMRI, multi-second gamma-band power propagation correlated most strongly with the fMRI-derived gradient. Estimated speed scaled allometrically with species-mean brain volume, rising tenfold over a 3,000-fold range while keeping awake cortical traversal time within ~10-14 s across species. Speed also varied with state: human waves were slower in stage 2-3 non-rapid eye movement sleep than during wakefulness, whereas mouse waves were faster under dexmedetomidine anesthesia. Together, these findings reveal that multi-second waves maintain evolutionarily conserved hierarchical alignment, while their speed scales with brain size and shifts across states of consciousness.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Network-Resolved Morphometric–Functional Coupling in Major Depressive Disorder: Frontal–Temporal Organization and Childhood Trauma</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11598511/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11598511/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract Major depressive disorder (MDD) involves depressive symptoms, sleep disturbances, and cognitive difficulties across cortical systems and is associated with childhood trauma. Previous imaging studies examined cortical morphology and functional connectivity separately. How morphometric–functional correspondence is organized across networks and relates to childhood trauma and clinical features in first-episode, medication-naïve MDD remains unclear. We studied 208 first-episode, medication-naïve patients with MDD and 135 healthy controls. Across 199 cortical parcels, morphometric inverse divergence (MIND) and resting-state functional connectivity (FC) provided matched source-to-target profiles. Spearman correspondence defined morphometric–functional coupling (MFC); exact rank-covariance decomposition quantified within-network (W) and between-network (B) contributions. Sensitivity analyses considered alternative network partitions and matched targets. Adjusted regressions and paired-source contrasts identified higher MFC in the right superior frontal gyrus (β = 0.049, FDR q = 0.004) and right superior temporal sulcus (β = 0.060, FDR q = 0.005). Both regions showed increased within-network correspondence and visual-system contributions. A dorsal-attention B diagnosis effect was greater at the temporal source (paired β = 0.008, FDR q = 0.017). Among patients, temporal MFC, global B, and temporal-minus-frontal MFC were positively associated with childhood trauma measured by the Childhood Trauma Questionnaire (CTQ; FDR q ≤ 0.007). The temporal ventral-attention B slope exceeded the frontal slope (β = 0.008, FDR q = 0.005). Temporal measures also showed nominal associations with sleep quality and cognitive performance. Network-resolved MFC offers a framework for interpreting cortical anatomical–functional organization and clinical heterogeneity in early MDD, highlighting the potential developmental relevance of childhood trauma.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>The Representational Geometry of (Dis)Belief: A Multidimensional Space Organized by Belief Direction and Belief Extremity.</title>
+      <link>https://doi.org/10.1523/jneurosci.1324-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.1324-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+In an era of competing narratives and widespread misinformation, people must continuously evaluate what to believe and what not to. Understanding the nature of belief and disbelief has therefore become increasingly important. Here, we aimed to characterize the representational geometry of (dis)belief during narrative comprehension. We analyzed a naturalistic fMRI dataset (N = 68; 34 males, 34 females) in which participants listened to extended testimonies and rated their eventual belief. Rather than assuming belief is represented along a single axis, we compared multiple belief-similarity models, each capturing a distinct hypothesis about how belief guides neural activity. Across narratives, belief-related neural activity tended to organize around two axes: directional position along the belief-disbelief continuum and, unexpectedly, extremity of (dis)belief, irrespective of the direction. Both patterns were most prominent within the default mode network. Furthermore, motivated by these findings, we examined a behavioral prediction: if extremity reflects certainty in interpretation, certainty should increase toward both belief and disbelief extremes. Consistent with this prediction, a follow-up behavioral experiment showed that certainty increased toward both stronger belief and stronger disbelief, and was lowest near the midpoint. Finally, despite the prominence of directionality and extremity, a ridge-based analysis showed that a belief-related neural representation was best described as a mixture of different axes. Together, our findings suggest that belief is represented as a multidimensional, context-sensitive geometry organized primarily around belief directionality and belief extremity.Significance statement In an era of competing narratives and widespread misinformation, understanding the nature of (dis)belief has become increasingly important. Using naturalistic fMRI, we compared competing models of how belief judgments organize neural responses. Belief-related activity was structured primarily by two dimensions: whether individuals tended toward belief or disbelief, and how far their judgments lay from ambivalence. To gain behavioral insight from our neural findings, a follow-up behavioral experiment showed that stronger belief and stronger disbelief were both associated with greater certainty in interpretation. These findings suggest that belief is not a single, fixed neural state, but a context-sensitive and multidimensional representational geometry. More broadly, our framework provides a way to compare how abstract cognitive concepts are organized during naturalistic experience.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Brain remodeling under microgravity: Neurobiological mechanisms and boundaries between adaptation and pathology.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107157</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107157</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Long-duration spaceflight remodels the human brain, but whether these changes represent successful adaptation or emerging maladaptation remains unresolved. Distinguishing context-dependent adaptive plasticity from changes that may signal emerging pathology is therefore a central challenge for space neuroscience, particularly as missions extend in duration and distance from Earth. Here, we critically integrate evidence from human spaceflight, ground-based analogs, animal models, and human-derived neural systems to address this interpretive gap. Structurally, spaceflight is characterized by intracranial fluid redistribution, ventricular enlargement, brain tissue displacement, regional gray- and white-matter alterations, and cerebrovascular remodeling. Functionally, microgravity reshapes large-scale network organization, vestibular and multisensory processing, and sensorimotor and cognitive performance. Mechanistically, converging evidence implicates interacting processes involving oxidative stress, calcium homeostasis, neuroimmune signaling, neurotrophic regulation, and synaptic plasticity. Crucially, the need for readaptation to terrestrial gravity does not necessarily indicate underlying pathology. Instead, we propose that brain remodeling reflects a dynamic balance between stress burden and compensatory capacity, operating along an adaptation-pathology continuum. To operationalize this continuum across biological scales and longitudinal trajectories, we propose five complementary dimensions for evaluating the biological significance of neural change and distinguishing adaptive from maladaptive trajectories: pattern, magnitude, spatial organization, temporal persistence, and functional consequence. Future research should prioritize longitudinal multimodal monitoring, cross-validation between authentic spaceflight and ground-based models, and mechanistic testing in human-derived neural systems to prospectively validate this framework across individuals. This framework moves space neuroscience beyond cataloguing microgravity-associated brain changes toward determining when adaptation remains effective, when compensatory capacity becomes insufficient, and when emerging maladaptation warrants intervention.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Aberrant dynamic functional connectivity associated with anhedonia in major depressive disorder: A co-activation pattern study.</title>
+      <link>https://doi.org/10.1016/j.jad.2026.122910</link>
+      <guid isPermaLink="false">doi:10.1016/j.jad.2026.122910</guid>
+      <description>Journal of affective disorders
+
+Anhedonia is a core symptom dimension of major depressive disorder (MDD), yet its relationship with the temporal organization of large-scale brain activity remains unclear. We investigated alterations in dynamic brain states associated with anhedonia in MDD (MDD-AH) using resting-state co-activation pattern (CAP) analysis. Forty MDD patients with anhedonia (MDD-AH), 31 patients without anhedonia (MDD-NAH), and 52 healthy controls (HCs) were included. Resting-state functional magnetic resonance imaging data were analyzed using seed-free CAP analysis to characterize transient whole-brain activity states and their temporal properties, including dwell time, occurrence rate, and transition probability. Associations between altered CAP metrics and clinical symptoms were examined. Support vector machine (SVM) classifiers with nested cross-validation were further used to evaluate the discriminative value of CAP-derived dynamic features. Six CAP states were identified. Compared with MDD-NAH, MDD-AH exhibited a longer dwell time in CAP4, characterized by predominant DMN deactivation. Additionally, MDD-AH showed a shorter dwell time in CAP5 (SMN+, DMN+, VIS-) and lower occurrence rates of CAP2 (FPN+, VIS-, SMN-), CAP3 (FPN-, VIS+, SMN+), and CAP5 relative to HCs. A reduced occurrence rate of CAP5 was also observed in MDD-NAH compared with HCs. Both MDD subgroups initially showed reduced transition probabilities across multiple CAP states relative to HCs; however, these differences were substantially attenuated following consistent frame reassignment. Exploratory SVM analyses distinguished MDD-AH and MDD-NAH from HCs with accuracies of 84.3%, and 85.9%, respectively, but failed to distinguish the two MDD subgroups (56.3%) reliably. MDD is associated with altered temporal organization of large-scale brain activity, while anhedonia is linked to prolonged persistence of a DMN-deactivated state. These findings provide preliminary evidence for the potential utility of dynamic characteristics as biomarkers for characterizing MDD-related brain dysfunction.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Associations of Resting-state EEG Beta1 Activity with Boredom Proneness and Future Time Orientation.</title>
+      <link>https://doi.org/10.1016/j.bbr.2026.116631</link>
+      <guid isPermaLink="false">doi:10.1016/j.bbr.2026.116631</guid>
+      <description>Behavioural brain research
+
+Future-oriented cognition and affect underpin adaptive decision making, goal pursuit, and mental health. Boredom proneness may compromise these processes, but its electrophysiological links to the cognitive and affective facets of future time orientation remain unclear. This study examined whether regional resting-state Beta1 activity is associated with future time perspective and future time attitude, with boredom proneness included in indirect-effect models. Two resting-state EEG studies recruited college students (Study 1: n = 62; Study 2: n = 63). In Study 1, higher parietal Beta1 activity was associated with greater boredom proneness and lower future time perspective, and boredom proneness showed a significant indirect association between parietal Beta1 activity and future time perspective. In Study 2, higher central Beta1 activity was associated with more negative future time attitude after correction, although only marginally, and boredom proneness was associated with both dimensions of future time attitude. Boredom proneness also showed significant indirect associations between central Beta1 activity and both positive and negative future time attitude. These findings provide preliminary electrophysiological evidence that regional Beta1 activity is indirectly linked to future-oriented cognition and affect through boredom proneness, thereby extending boredom research beyond present-moment engagement.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults</title>
       <link>https://doi.org/10.64898/2026.12.18.775136</link>
@@ -448,79 +523,6 @@ Damage to primary visual cortex (V1) following stroke causes contralesional visu
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Aging is Associated with the Compression of Functional Gradients from Rest to Naturalistic Processing.</title>
-      <link>https://doi.org/10.1523/jneurosci.0605-25.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0605-25.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-The functional cortical hierarchy of the human brain, a fundamental principle of brain organization, has been extensively characterized during the resting state for healthy younger adults. However, functional reorganization during naturalistic settings, such as movie watching, and its alterations across the adult lifespan remain poorly understood. Using resting-state and movie fMRI data from two large datasets, Cam-CAN (416 participants, 208 females) and DyNAMiC (156 participants, 82 females), this study conducted a comprehensive comparison of brain organization across two states and across the lifespan. We identified a robust reorganization with compression of functional gradients from rest to movie watching. Notably, this effect was observed both when gradients were aligned to a rest-derived template and when they were aligned to a hybrid template derived from both rest and movie data, indicating that the findings were not driven by the choice of a reference space. Moreover, the extent of compression from rest to movie was significantly greater in older adults and was associated with poorer cognitive performance among the elderly population. Our findings provide novel insights into how macroscale brain hierarchy is reorganized during naturalistic processing and how this reorganization during aging impacts cognitive processes, offering a deeper understanding of the neural basis of aging and cognition.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Directed brain connectomics revealed by bicommunity structure.</title>
-      <link>https://doi.org/10.1126/sciadv.aef9614</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aef9614</guid>
-      <description>Science advances
-
-The brain is a complex, interconnected system in which structural wiring underpins the flow of information between functional units. After two decades of advances in connectomics, the directionality of edge structures in large-scale brain networks remains largely unexplored. Here, we build a directed connectome combining structure and function and dissect its organization into bicommunities where sending and associated receiving sets of nodes, through clustering of directed-edge information, are fully acknowledged. Our findings reveal a primary directional axis from sensory to association cortices, indicative of bottom-up information flow. Validation with invasive electrophysiological measures demonstrates that these bicommunities capture an intermediate organizational scale at which directionality aligns across modalities. Last, sets of distinct known anatomical fiber bundles and their functional mapping are recovered as specific bicommunities. This work identifies directed pathways onto which neural computation can be expressed and establishes directed connectomics as a principled framework for understanding brain organization.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Metabolic connectivity gradients of the human brain.</title>
-      <link>https://doi.org/10.1126/sciadv.aef9367</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aef9367</guid>
-      <description>Science advances
-
-The functional architecture of the brain is organized along continuous, macroscale gradients. However, it is unknown whether the metabolic architecture of the brain displays similar gradient characteristics. Here, we use functional positron emission tomography with [F 18]-fluorodeoxyglucose to characterize the brain's metabolic connectivity gradients. We identified four principal metabolic connectivity gradients, with a primary transmodal-to-visual hierarchy. Subsequent gradients characterized association system differentiation, hemispheric asymmetry, and sensory system segregation. These gradients were coupled to neurobiological brain features such that transmodal poles were more metabolically active, had greater cortical thickness, and were more strongly linked to gene expression related to energy production than unimodal and sensory poles. A reduction in gradient strength, particularly at the gradient poles, was associated with older age and predicted worse cognitive performance. We conclude that the brain's metabolic organization constitutes a genetically grounded, structurally and energetically constrained gradient hierarchy that supports cognitive function and undergoes reorganization in aging.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness.</title>
-      <link>https://doi.org/10.1126/sciadv.aef8321</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aef8321</guid>
-      <description>Science advances
-
-Neuromodulatory systems dynamically reconfigure large-scale brain networks to support adaptation across behavioral and cognitive states. The locus coeruleus (LC), which broadcasts noradrenaline throughout the forebrain, is a central regulator of arousal and state-dependent dynamics. However, how LC activity manifests in brain-wide organization across physiological contexts, and how it biases fMRI connectivity, remains poorly understood. Using an optogenetically informed cross-species framework, we identify a transient LC-derived spatiotemporal pattern of brain activity accompanying brain-state transitions under progressively naturalistic conditions: controlled LC stimulation and endogenous LC fluctuations in anesthetized mice, sleep-wake transitions in rodents and humans, and resting-state activity in awake humans. This LC-derived signature is conserved across species and contexts, leaving a robust and detectable imprint on the BOLD signal. Critically, the strength of LC signature expression during a scan covaries with functional connectivity estimates in human fMRI. These findings establish LC activity as a mechanistically interpretable source of variability in resting-state measurements, with direct implications for the interpretation of fMRI biomarkers in arousal-related disorders.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>From topography to connectome: Toward an integrated understanding of the resting brain.</title>
-      <link>https://doi.org/10.1126/sciadv.aed7449</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aed7449</guid>
-      <description>Science advances
-
-As the field expands from early research into the human connectome, there has been a fast expansion in the number of analytical approaches to study resting-state functional magnetic resonance imaging (rsfMRI) data. With increasing focus on individual differences, topographical brain maps of spatial organization have emerged in addition to traditional functional connectomes. Here, we developed a deep learning model to embed topography maps and faithfully translate to connectomes. Results confirmed the validity of the surface vision transformer based on topography-to-topography reconstruction accuracy (0.73 ± 0.09) and accurate topography-to-connectome translation (0.43 ± 0.08). Translated connectomes retained identifiability and brain-cognition associations. These findings establish a direct mapping from topography maps to connectomes that can be used to integrate scientific insights across rsfMRI subfields. This is an important step toward broadening our conceptualization of the connectome and supporting a broader integration of findings to inform a complete understanding of the human connectome.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Mechanism-based clinical phenotyping of neuropathic, nociplastic, and mixed neuropathic/nociplastic pain and psychosocial outcomes and intrinsic brain functional connectivity in knee osteoarthritis.</title>
-      <link>https://doi.org/10.1097/j.pain.0000000000004148</link>
-      <guid isPermaLink="false">doi:10.1097/j.pain.0000000000004148</guid>
-      <description>Pain
-
-Abstract Symptomatic knee osteoarthritis is the most prevalent joint disease and a leading cause of disability. Chronic pain, its cardinal symptom, varies between patients due to the influence of psychosocial factors. This study used mechanism-based phenotypes to group patients with knee pain into clinical pain groups (ie, nociceptive, neuropathic, nociplastic, and neuropathic/nociplastic) and investigate their respective clinical and psychosocial profiles at baseline and 2 years later (ie, Time Point 2). Community-dwelling adults with symptomatic knee osteoarthritis (n = 177) completed multiple questionnaires, physical function assessment, quantitative sensory testing, and neuroimaging. Hierarchical cluster analysis identified pain profiles and analysis of covariance to assess differences across pain groups in clinical and psychosocial outcome variables. In addition, resting state fMRI analyses were conducted to characterize whole-brain connectivity differences between groups. Significant group differences emerged in psychological symptoms, clinical pain, disability, and functional performance (Ps &lt; 0.05), with the mixed neuropathic/nociplastic pain group showing the poorest outcomes. Group differences were observed in depression, catastrophizing, clinical pain and disability, and movement-evoked pain (Ps &lt; 0.05) at Time Point 2. Compared with the nociceptive group, reduced brain connectivity was observed in regions associated with the dorsal attention and visual networks in the neuropathic, and in default mode and frontoparietal networks in the neuropathic/nociplastic group. Our findings demonstrate that pain profiles including neuropathic and nociplastic features are associated with more complex symptom patterns and poorer outcomes over time, relative to nociceptive pain. Future research should investigate the mixed neuropathic/nociplastic group longitudinally, as this understudied phenotype may represent a higher-risk subgroup in chronic pain.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Identifying synchronized EEG patterns across individuals and datasets during emotional audiovisual stimulation.</title>
-      <link>https://doi.org/10.1088/1741-2552/aecba8</link>
-      <guid isPermaLink="false">doi:10.1088/1741-2552/aecba8</guid>
-      <description>Journal of neural engineering
-
-Objective. Emotional stimuli reliably evoke different neural activity than do neutral stimuli across individuals. However, whether the timing of this activity correlates across participants-and whether it generalizes across stimuli and cultures-is currently unknown.Approach. We analysed Electroencephalography data from the seven SEED datasets, comprising 102 participants from four language groups and 5839 film-clip trials recorded with the same 62-channel montage. Inter-subject correlation (ISC), inter-subject functional correlation (ISFC) and within-subject functional connectivity (FC) were computed from log-relative power spectral density in five frequency bands. We measured each emotion against neutral stimuli while accounting for differences between participants and between clips. We tested these effects with a crossed mixed model in each dataset, compared them across datasets and mapped them on topographic scalp maps.Main results. ISC in the beta band was significantly larger for high-arousal emotional stimuli than for neutral stimuli in four of the seven datasets, with the same direction in SEED-FRA and SEED-GER. This increase was most pronounced over central electrodes. The ISC increase was largest for fear and happy stimuli and not significant for sad stimuli. ISFC showed the same pattern as ISC, but weaker. FC, coupling between electrodes within each participant, was lower for emotional than neutral stimuli in alpha and beta bands, most consistently in the alpha band, where it was significant in four datasets.Significance. High-arousal emotional stimuli, such as those evoking fear or happiness, evoke synchronized neural activity that is consistent across participants. The beta ISC effect also appeared in Burmese participants and the alpha FC effect in Burmese and German participants, which suggests that these responses to emotional stimuli are not limited to one culture. Overall, beta ISC and alpha FC can serve as a physiological reference for interpreting the features learned by emotion-recognition models trained on the SEED datasets.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
     </item>
   </channel>
