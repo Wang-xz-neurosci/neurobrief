@@ -5,9 +5,70 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:21:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:54:31 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Artificial History: Language Change, Impossible Languages and Neurobiological Constraints</title>
+      <link>https://doi.org/10.31234/n3r79_v1</link>
+      <guid isPermaLink="false">doi:10.31234/n3r79_v1</guid>
+      <description>[预印本] PsyArXiv
+
+This paper investigates the relationship between diachronic language change, formal syntactic theory, and the neurobiology of language. Focusing on the syntax and grammaticalization cycle of copular constructions as a paradigmatic case study, it argues that the historical trajectories of linguistic variation are strictly bounded by endogenous neurobiological constraints. Converging evidence from functional neuroimaging, intracranial electrophysiology, first-language acquisition, and aphasiology demonstrates that human syntactic computations are universally structuredependent and hierarchical rather than linear. Defining the class of “impossible languages” delineates the structural perimeter—the boundaries of Babel—within which historical language change unfolds. Finally, based on these data and reflections, a further speculation will be addressed: artificial unconstrained statistical models of language, namely very Large Language Models (vLLMs), are expected not to generate language change as found in natural languages. This provides a novel perspective to establish the boundaries between artificial intelligence and the human language faculty.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Artificial History: Language Change, Impossible Languages and Neurobiological Constraints</title>
+      <link>https://doi.org/10.31234/n3r79</link>
+      <guid isPermaLink="false">doi:10.31234/n3r79</guid>
+      <description>[预印本] PsyArXiv
+
+This paper investigates the relationship between diachronic language change, formal syntactic theory, and the neurobiology of language. Focusing on the syntax and grammaticalization cycle of copular constructions as a paradigmatic case study, it argues that the historical trajectories of linguistic variation are strictly bounded by endogenous neurobiological constraints. Converging evidence from functional neuroimaging, intracranial electrophysiology, first-language acquisition, and aphasiology demonstrates that human syntactic computations are universally structuredependent and hierarchical rather than linear. Defining the class of “impossible languages” delineates the structural perimeter—the boundaries of Babel—within which historical language change unfolds. Finally, based on these data and reflections, a further speculation will be addressed: artificial unconstrained statistical models of language, namely very Large Language Models (vLLMs), are expected not to generate language change as found in natural languages. This provides a novel perspective to establish the boundaries between artificial intelligence and the human language faculty.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Effects of Narrative Structure, Semantic Cues, and Presentation time on Aesthetic Judgments of Dunhuang Paintings: An fNIRS Study</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11912224/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11912224/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract Background Although previous studies have examined how the formal characteristics of artworks influence aesthetic experience, systematic neuroscientific evidence on how narrative structure and semantic processing jointly shape aesthetic judgments in visual narrative art remains scarce. Methods This study used functional near-infrared spectroscopy (fNIRS) to examine the effects of semantic cues (present vs. absent) and presentation duration (3 s vs. 30 s) on aesthetic judgments of Dunhuang narrative murals differing in narrative structure (main body, serial, and multi-segment). Results The serial narrative structure showed a relatively stable advantage in understanding scores and liking ratings, whereas semantic cues did not yield the expected facilitative effect on understanding. At the neural level, cue-related changes in HbO concentration varied with duration and showed distinct temporal distributions across narrative structures: the serial structure showed cue differences mainly during the early-to-middle viewing period, with new changes emerging at the late stage; the multi-segment structure showed cue effects at both early and later time points; and the main body structure showed significant differences concentrated mainly in the earlier phase. Conclusions Narrative structure sets the temporal framework for the aesthetic processing of Dunhuang narrative murals, while the neural effects of semantic cues unfold at different stages of viewing depending on the type of narrative grammar. Aesthetic judgments of visual narrative art thus arise from the dynamic coupling of narrative grammar and semantic processing along the temporal dimension.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Concept representations are decodable from fMRI during failed naming after stroke</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11776817/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11776817/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract Implanted speech neuroprostheses now restore communication to people with paralysis by decoding attempted speech. When stroke instead damages language itself (aphasia), as in up to a third of survivors, many report knowing what they want to say but cannot retrieve the word. It is unclear whether the intended meaning survives in the brain. Here, in five such people scanned over more than a decade, non-invasive fMRI decoders never trained on the target concept recovered it when they named it incorrectly, said nothing, or had never named it correctly. The decoded information was semantic, not merely visual, and spared language cortex distinguished concepts within a category. This is the first direct, trial-level evidence that intended meaning is present and recoverable when the word cannot be produced. These findings have direct translational implications for neuroprostheses that decode language upstream of speech, and for diagnosing language disorders by their neurobiology rather than behavior alone.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Communicating thoughts via machines: towards developing a general-purpose language brain-computer interface.</title>
+      <link>https://doi.org/10.1088/1741-2552/aec8af</link>
+      <guid isPermaLink="false">doi:10.1088/1741-2552/aec8af</guid>
+      <description>Journal of neural engineering
+
+The human brain encodes spoken and abstract language features at distinct hierarchies and timescales. Remarkable recent progress has occurred in the restoration of communication, by decoding articulatory and phonological representations in individuals with motor disorders, but efforts toward decoding conceptual representations of language have been more gradual. We critically evaluate the state of the art of the field in restoring human language using intracranial brain-computer interfaces (iBCIs), along with the latest in hardware and deep learning algorithms. Additionally, we outline prospects for future iBCIs that may leverage broader representations within the extended language network to support semantic decoding for communication. Constraining this enterprise, we assess gaps in conceptual understanding of iBCIs for aphasia, hardware designs, current concerns over regulatory protocols, and ethical considerations. By delineating aspects of a generalizable language decoder which could expand the clinical population beyond dysarthria to include populations experiencing aphasia and apraxia, we outline a neurobiologically plausible framework for how future interventions can mature from basic speech reproduction to semantically rich, naturalistic communication.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Neural Correlates of Syntactic Processing Across Language, Mathematics, and Programming.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122410</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122410</guid>
+      <description>NeuroImage
+
+Syntactic structure is a defining feature of language, mathematics, and computer programming, yet it remains unclear whether processing these rule-governed systems relies on domain-specific circuits or similar neural mechanisms. To address this question, we manipulated syntactic structure across all three domains and examined whether syntactic processing engages similar neurocognitive processes. Participants completed a syntactic-violation task in which well-formed sequences and corresponding structurally incorrect sequences within each domain were presented using rapid serial visual presentation; participants judged grammatical acceptability while electroencephalography (EEG) was recorded. Event-related potentials (ERPs) were time-locked to the critical element. Across all three domains, syntactic violations elicited a robust late positive deflection relative to well-formed controls. While sharing a similar time course with the P600 component classically associated with syntactic reanalysis and integration difficulty in language, these late positivity exhibited distinct, domain-specific scalp distributions. Multivariate pattern analyses reliably decoded violation-related neural activity within each domain. Cross-classification analyses demonstrated that neural patterns trained to distinguish violations in language generalized to mathematics and programming. These results demonstrate that syntactic processing across domains draws upon overlapping neural representation while retaining domain-unique features.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+    </item>
     <item>
       <title>The same but different: Neuroplastic differentiation of language and toolmaking.</title>
       <link>https://doi.org/10.1073/pnas.2521802123</link>
@@ -124,7 +185,7 @@ Purpose Adults who stutter show distinct speech perception compared to people wh
       <category>语言与脑</category>
     </item>
     <item>
-      <title>Neurologic Music Therapy in Acquired Brain Injury: Evidence for Neuroplastic and Functional Recovery.</title>
+      <title>Neurologic music therapy in acquired brain injury: Evidence for neuroplastic and functional recovery.</title>
       <link>https://doi.org/10.1016/j.ctim.2026.103523</link>
       <guid isPermaLink="false">doi:10.1016/j.ctim.2026.103523</guid>
       <description>Complementary therapies in medicine
@@ -134,7 +195,7 @@ Introduction Acquired Brain Injury (ABI) leads to persistent motor, cognitive, a
       <category>语言与脑</category>
     </item>
     <item>
-      <title>A Walk Through The Words: Effects of Reading Nature and Urban Narratives on Mood and Attention.</title>
+      <title>A walk through the words: Effects of reading nature and urban narratives on mood and attention.</title>
       <link>https://doi.org/10.1016/j.biopsycho.2026.109453</link>
       <guid isPermaLink="false">doi:10.1016/j.biopsycho.2026.109453</guid>
       <description>Biological psychology
@@ -324,6 +385,18 @@ Abstract Individuals exhibiting a left visual field advantage (LVFA) are presume
       <category>语言与脑</category>
     </item>
     <item>
+      <title>Neural Representations and Functional Connectivity of the Left Temporoparietal Cortex: Insights From Language Learning and Age-Related Differences.</title>
+      <link>https://doi.org/10.1002/hbm.70726</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70726</guid>
+      <description>Human brain mapping
+
+The left temporoparietal cortex (TPC) is a key brain region for language processing, with its anterior and posterior subregions respectively engaged in phonological and semantic processing. The parietal unified connectivity-biased computation (PUCC) model proposes that the functional organization of the left TPC is determined by both local neurocomputational properties and long-range connectivity. The present study conducted two experiments to characterize the local neural representations of the left TPC associated with language learning, and to examine age-related differences in its functional network organization. In Experiment 1, participants underwent an artificial language learning paradigm that separately targeted phonological and semantic learning. Task-based fMRI combined with representational similarity analysis (RSA) revealed that its anterior and posterior subregions respectively encoded the phonological and semantic information of newly learned words, consistent with the functional organization previously observed for native language processing. In Experiment 2, we investigated age-related differences in the functional connectivity of the left TPC by comparing resting-state functional connectivity (RSFC) between children/adolescents and adults. The results revealed an age-related reorganization of the left TPC network: from localized connectivity with parietal regions to distributed long-range connectivity with frontal and temporal areas. Together, these findings provide new insights into the functional organization of the left TPC, highlighting distinct neural representations associated with phonological and semantic learning, alongside pronounced age-related differences in its large-scale functional network organization.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Detecting reading-induced confusion using EEG and eye tracking</title>
       <link>https://europepmc.org/article/PMC/PMC13864633</link>
       <guid isPermaLink="false">PMC:PMC13864633</guid>
@@ -458,76 +531,6 @@ Objective To examine neonatal functional connectivity post acute neonatal arteri
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>When “Normal” Is Too Low: Iatrogenic Cerebral Hypoperfusion, Delirium Misattribution, and Sedation-Masked Examination in Acute Ischemic Stroke With Chronic Uncontrolled Hypertension</title>
-      <link>https://europepmc.org/article/PMC/PMC13863311</link>
-      <guid isPermaLink="false">PMC:PMC13863311</guid>
-      <description>Cureus
-
-来源未提供摘要。</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>A Narrative Review of Artificial Intelligence Applications in Cancer Management.</title>
-      <link>https://doi.org/10.2147/cmar.s585991</link>
-      <guid isPermaLink="false">doi:10.2147/cmar.s585991</guid>
-      <description>Cancer management and research
-
-Background Artificial intelligence (AI) is an innovative technology in oncology that enhances cancer detection, diagnosis, prognosis, and clinical decision-making. This review examined recent evidence on the application of AI in cancer care, focusing on model trends, key features, clinical value, and future opportunities. Methods This narrative review critically examined 29 peer-reviewed studies on AI applications in oncology, focusing on five major cancer types: lung, brain, breast, skin, and prostate. A structured search was conducted in PubMed, IEEE Xplore, ScienceDirect, and Google Scholar. Inclusion criteria required journal articles published in the English language between 2020-2025, utilizing artificial intelligence techniques in breast, brain, lung, skin, and prostate cancers, reporting quantitative results, using a dataset or clinical cohort, and containing adequate information on AI techniques, features, and implications for clinical practice. Non-peer-reviewed studies, studies not in oncology, and non-validated studies were excluded. Twenty-nine studies met the eligibility criteria. Results Lung cancer was the most studied domain, representing 8 studies (27.6%). Brain cancer was represented by 4 studies (13.8%), skin cancer by 7 studies (24.1%), and both breast and prostate cancer by 5 studies each (17.2%). Convolutional neural networks (CNNs) were the leading AI architecture (17 of 39 model categorizations; 43.6%), while radiomics-based machine learning and federated/novel reinforcement learning approaches were less common (2 of 39; 5.1%). Regarding clinical significance, 24 studies (82.8%) reported improved diagnostic accuracy, 9 (31.0%) demonstrated earlier detection or triage efficiency, 6 (20.7%) achieved workload reduction, 5 (17.2%) enhanced reproducibility, and 1 (3.4%) supported standardized biopsy guidance or grading. Conclusion AI demonstrated consistent value as a supportive tool, enhancing accuracy, efficiency, and reproducibility in oncology. However, most included studies were retrospective or benchmark-based, and only 8 of 29 studies (27.6%) underwent external validation. Claims of clinical superiority over conventional tools should therefore be tempered pending prospective clinical validation. Future directions should integrate explainable AI, real-time monitoring, robotic surgery, and individualized treatment strategies supported by multidisciplinary collaboration and ethical supervision to ensure safe and fair implementation in cancer management.</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Editorial: Microglia and neuroinflammation: a journey through brain aging and neurodegeneration</title>
-      <link>https://europepmc.org/article/PMC/PMC13856044</link>
-      <guid isPermaLink="false">PMC:PMC13856044</guid>
-      <description>Frontiers in aging neuroscience
-
-来源未提供摘要。</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Editorial: Exploring the gut-brain axis in neurodevelopmental disorders: microbiome insights and therapy advancements</title>
-      <link>https://europepmc.org/article/PMC/PMC13855880</link>
-      <guid isPermaLink="false">PMC:PMC13855880</guid>
-      <description>Frontiers in microbiology
-
-来源未提供摘要。</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Altered neural connectivity of phonatory and articulatory control during speech in Parkinson’s disease</title>
-      <link>https://doi.org/10.64898/2026.12.10.772869</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.10.772869</guid>
-      <description>[预印本] bioRxiv
-
-Background Parkinson’s disease disrupts auditory–motor integration during speech. Behavioral studies suggest phonatory and articulatory control are impaired differently, but their neural correlates remain poorly understood. Objectives To characterize oscillatory power and connectivity during phonatory and articulatory auditory feedback perturbations in Parkinson’s disease, and to determine whether phonation and articulation are altered differently. Methods We recorded 64-channel electroencephalography while 21 people with Parkinson’s disease (≥12 hours off medication) and 21 age- and sex-matched controls sustained a vowel under altered auditory feedback targeting fundamental frequency (+100, +200 cents shifts) and first formant frequency (+15%, +30% shifts). We used analyses of variance and covariate-adjusted linear mixed-effects models to analyze time–frequency power and weighted phase-lag index connectivity across delta–gamma bands over frontal, central and parietal electrodes. Results Behavioral responses were heterogeneous in both groups. In Parkinson’s disease, left frontopolar–right inferior frontal delta connectivity was higher for fundamental frequency. For first formant frequency, central delta and right fronto-central low-beta connectivity were lower. Each connectivity effect survived correction in one of two models. Weaker parietal beta desynchronization in Parkinson’s disease did not survive correction. Conclusions Parkinson’s disease was associated with model-dependent connectivity differences during phonatory and articulatory perturbations. In phonation, higher frontal delta coupling may reflect greater reliance on feedback control involving prefrontal regions; in articulation, lower central delta and fronto-central low-beta coupling may reflect weaker frontal–sensorimotor coordination. These findings provide preliminary evidence that neural coordination during speech feedback control is altered differently for phonation and articulation.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Bilinguals efficiently engage memory networks upon hearing code-switches</title>
-      <link>https://doi.org/10.31234/yyauh_v1</link>
-      <guid isPermaLink="false">doi:10.31234/yyauh_v1</guid>
-      <description>[预印本] PsyArXiv
-
-Bilinguals often code-switch between their languages when conversing. Although psycholinguistic research indicates that it is difficult for bilinguals to process code-switches, recent work suggests that bilinguals may also benefit from hearing code-switches. In particular, behavioral research suggests that bilingual listeners pay more attention to and better remember information near switches. We ask if bilinguals differently engage memory-related networks of the brain when hearing code-switches as compared to single-language matches, evaluating in real time if code-switches prompt deeper memory encoding, more efficient memory encoding, or no differences in memory encoding relative to single-language matches. In this fNIRS neuroimaging study, 35 Spanish-English bilingual adults listened to a naturalistic story that included code-switches and single-language matches that were contextually more or less predictable, and they answered comprehension questions that tested their memory of information from the story. Bilinguals had better memory for code-switched information than single-language information. Further, bilingual listeners showed less activation of a right-hemisphere frontal region associated with memory encoding for code-switches relative to controls. Thus, bilinguals may more efficiently engage memory encoding networks upon hearing a code-switch, allowing them to better remember information near code-switches. This study also adds to our limited understanding of how bilinguals neurally comprehend code-switches. In line with prior work, we found increased activation of right auditory cortices for code-switches relative to controls; however, the response to code-switches varied based on information predictability. Overall, our findings indicate that bilingual listeners use code-switches as a useful cue to efficiently adjust their language processing and memory encoding.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Bilinguals efficiently engage memory networks upon hearing code-switches</title>
-      <link>https://doi.org/10.31234/yyauh</link>
-      <guid isPermaLink="false">doi:10.31234/yyauh</guid>
-      <description>[预印本] PsyArXiv
-
-Bilinguals often code-switch between their languages when conversing. Although psycholinguistic research indicates that it is difficult for bilinguals to process code-switches, recent work suggests that bilinguals may also benefit from hearing code-switches. In particular, behavioral research suggests that bilingual listeners pay more attention to and better remember information near switches. We ask if bilinguals differently engage memory-related networks of the brain when hearing code-switches as compared to single-language matches, evaluating in real time if code-switches prompt deeper memory encoding, more efficient memory encoding, or no differences in memory encoding relative to single-language matches. In this fNIRS neuroimaging study, 35 Spanish-English bilingual adults listened to a naturalistic story that included code-switches and single-language matches that were contextually more or less predictable, and they answered comprehension questions that tested their memory of information from the story. Bilinguals had better memory for code-switched information than single-language information. Further, bilingual listeners showed less activation of a right-hemisphere frontal region associated with memory encoding for code-switches relative to controls. Thus, bilinguals may more efficiently engage memory encoding networks upon hearing a code-switch, allowing them to better remember information near code-switches. This study also adds to our limited understanding of how bilinguals neurally comprehend code-switches. In line with prior work, we found increased activation of right auditory cortices for code-switches relative to controls; however, the response to code-switches varied based on information predictability. Overall, our findings indicate that bilingual listeners use code-switches as a useful cue to efficiently adjust their language processing and memory encoding.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
     </item>
   </channel>
 </rss>
