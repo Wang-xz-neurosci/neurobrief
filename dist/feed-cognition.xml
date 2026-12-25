@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:54:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:44:11 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From disease avoidance to social responsibility: the cognitive and neural architecture of pandemic stigma.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122419</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122419</guid>
+      <description>NeuroImage
+
+Stigma associated with infectious diseases can profoundly shape social responses during health crises, yet it remains unclear whether pandemic stigma represents a general form of disease stigma or may activate unique cognitive and neural mechanisms. Here, we combined behavioral explicit ratings, implicit association tests, and functional magnetic resonance imaging (fMRI) to examine how pandemic-related targets are represented relative to other-disease and healthy-control targets. We found that pandemic and other-disease targets shared core features of disease stigma, including heightened fear and perceived deviance, but diverged in internal attribution, with pandemic targets perceived as less personally responsible. Implicit measures further revealed that pandemic stigma was dominated by avoidance tendencies, accompanied by weaker negative social evaluations. At the neural level, univariate and multivariate analyses revealed that pandemic-related differentiation was supported by recurrent representations in higher-order social-cognitive regions, including the angular gyrus, precuneus, and anterior temporal cortex, rather than classical affective-salience regions such as the amygdala and insula. Greater activation in these social-cognitive regions, averaged across all experimental conditions, was associated with weaker implicit avoidance of pandemic-related targets. These findings suggest that pandemic stigma is not merely an amplified form of disease stigma, but emerges from the integration of evolutionarily conserved disease-avoidance mechanisms with uniquely human systems involved in social responsibility and meaning-making.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
     <item>
       <title>Probing the role of sequential sampling and integration in decisions about protracted, noiseless stimuli.</title>
       <link>https://doi.org/10.7554/elife.111167</link>
@@ -19,12 +29,107 @@ Perceptual decision behaviour is known to be well-captured by models based on se
       <category>其他认知与脑</category>
     </item>
     <item>
-      <title>Neural Correlates of Syntactic Processing Across Language, Mathematics, and Programming.</title>
+      <title>Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation.</title>
+      <link>https://doi.org/10.1371/journal.pcbi.1015032</link>
+      <guid isPermaLink="false">doi:10.1371/journal.pcbi.1015032</guid>
+      <description>PLoS computational biology
+
+Stimulus-evoked cortical responses range from tightly localized activations to spatially extended traveling waves, yet the mechanisms through which these distinct regimes are flexibly recruited remain unclear. Based on neuroanatomical and neuroimaging evidence, we hypothesize that ascending neuromodulatory systems, which deliver modulatory (gain-changing) rather than driving inputs to cortex, dynamically shape spatiotemporal propagation under a fixed anatomical backbone. To test this hypothesis, we extend an empirically grounded corticothalamic neural field model to incorporate a diffusely projecting modulatory population, parameterized on the noradrenergic (NA) arousal system of the locus coeruleus (LC) as the best-characterized case. We then examine evoked responses under transient stimulus-locked versus sustained modulation-corresponding to phasic and tonic modulation-with geometry given by distance-dependent connectivity plus additional fast-conducting non-local projections (FNPs). Transient modulation produces spatiotemporally sustained traveling waves of cortical activity, whereas sustained modulation yields temporally prolonged but spatially localized responses; without modulation, waves are weak and dissipative. The model shows that the timing and spatial pattern of modulatory engagement gate wave-onset latency and impose anisotropy, restricting stimulus propagation to modulated territories and halting it across unmodulated gaps. In the presence of FNPs, which capture contributions of long-range white matter fiber tracts in the brain, modulation also enables the rapid non-local activation of distant cortical regions required for selective long-distance routing. Our results identify patterned gain control as a parsimonious mechanism for variability in evoked dynamics, and suggest that ascending modulatory systems such as the NA system could transiently privilege specific pathways over a largely static connectome.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Temporal interference stimulation: from mechanisms to circuit-based therapeutics.</title>
+      <link>https://doi.org/10.1093/brain/awag455</link>
+      <guid isPermaLink="false">doi:10.1093/brain/awag455</guid>
+      <description>Brain : a journal of neurology
+
+Temporal interference stimulation (TIS) is an emerging non-invasive neuromodulation approach that exploits the interference of multiple kilohertz-frequency electric fields to generate spatially steerable envelopes at the difference frequency (Δf) within the brain. By shifting effective modulation away from superficial cortex toward deeper structures, TIS offers a potential non-invasive strategy for engaging subcortical and cortico-limbic circuits implicated in neurological and psychiatric disorders, complementing established neuromodulation approaches without established therapeutic equivalence to deep brain stimulation. Since its introduction, TIS research has expanded rapidly across biophysics, computational modelling and preclinical neuroscience, with a growing body of human and early clinical studies. Yet, fundamental questions remain regarding its mechanisms, target engagement and therapeutic translation. In this review, we integrate evidence across cellular, circuit and systems levels to clarify how mechanistic constraints shape clinical feasibility. At the cellular level, converging experimental and modelling work indicates that TIS acts through nonlinear, ion-channel-mediated demodulation of high-frequency carriers, producing subthreshold polarization at the envelope (difference) frequency rather than direct activation, placing inherent limits on field strength, focality and dose delivery in humans. At the network level, subtle timing perturbations can be amplified by recurrent circuitry, leading to frequency-, state- and task-dependent changes in synchrony, effective connectivity and plasticity that are directly relevant to therapeutic targeting. Preclinical and computational studies are reviewed primarily insofar as they inform clinically actionable parameters, demonstrating how electrode configuration, current ratios, carrier frequencies and waveform design govern depth-focality trade-offs and impose biophysical limits on modulation at safe intensities. Human studies provide evidence for the feasibility, tolerability and engagement of motor, cognitive and limbic circuits while revealing substantial variability driven by stimulation parameters, behavioural state and individual anatomy. Emerging clinical investigations in movement disorders, epilepsy and psychiatric conditions underscore both the promise of TIS for circuit-level intervention and the need for rigorous control conditions, individualized targeting and dose verification. Building on these findings, we propose a translational framework linking cellular demodulation, network-level phase-coherent modulation and behavioural outcomes, emphasizing frequency matching, state dependence and personalization as factors that may shape therapeutic efficacy. Finally, we discuss innovations in waveform design, multi-electrode and semi-invasive targeting, and integration with neuroimaging and closed-loop paradigms that may accelerate clinical deployment of TIS.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>A continuous cost-efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration.</title>
+      <link>https://doi.org/10.1073/pnas.2612026123</link>
+      <guid isPermaLink="false">doi:10.1073/pnas.2612026123</guid>
+      <description>Proceedings of the National Academy of Sciences of the United States of America
+
+Flexible cognition requires the brain to balance efficient information transfer across distributed regions against communication cost, but how this balance is dynamically reconfigured as cognitive demand changes remains unclear. Here, we inferred whole-brain effective connectivity from fMRI within a framework that generates a family of data-consistent network solutions. This revealed a continuous cost-efficiency spectrum spanning distributed, high-efficiency regimes and localized, low-cost regimes. Resting-state effective connectivity lay near a knee of this spectrum and close to the best attainable cost-efficiency boundary, indicating an operating point with low cost and high efficiency while preserving additional communication properties that may be advantageous under complex functional demands. During cognitive tasks, brain networks shifted along the same spectrum toward higher-cost, higher-efficiency regimes, driven mainly by stronger between-network communication. In major depressive disorder, this task-evoked shift was attenuated, suggesting reduced access to efficient communication regimes under cognitive demand. Together, these findings identify a continuous cost-efficiency spectrum underlying large-scale brain communication and advance the study of brain cost-efficiency trade-offs from static descriptions of single networks to dynamic positioning and reconfiguration along a common spectrum.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Hippocampal patterns and associative memory: Distinct intracranial EEG temporal encoding patterns support memory.</title>
+      <link>https://doi.org/10.1016/j.neuropsychologia.2026.109649</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109649</guid>
+      <description>Neuropsychologia
+
+Episodic memory depends on neural representations encoded in the hippocampus. Experimental and computational evidence suggests that the hippocampus encodes pattern-separated representations that support later recall of episodic event elements. While extant data in humans predominantly focus on assaying the relationship between the similarity of spatial neural patterns at encoding and later memory performance, similarity of neural patterns in the temporal domain may also reveal encoding computations predictive of future memory. To examine how the similarity among temporal patterns of hippocampal activity during encoding relates to later episodic retrieval (associative cued recall and recognition memory), hippocampal activity was recorded from human participants (n=7) with implanted intracranial electrodes while they encoded arbitrary (A-B) paired-associates. Subsequent memory analyses first revealed that hippocampal high-frequency broadband power (HFB; 70-180Hz) was linked to a graded increase in memory strength; HFB power was greater during the encoding of pairs later correctly recalled relative to events later recognized and was lowest for events later forgotten. Second, and critically, subsequent memory analyses further revealed that more distinctive temporal patterns in the hippocampus during encoding -- indexed by the similarity of the HFB time series elicited by a given event to that elicited by other events -- were associated with superior subsequent memory performance. Finally, exploratory analyses revealed stimulus category effects on hippocampal HFB power during encoding and retrieval cuing. These results suggest that the temporal distinctiveness of hippocampal traces during encoding is important for subsequent retrieval of episodic event elements, consistent with theories that posit that pattern separation facilitates future remembering.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Attention gates reward modulation of short-term ocular dominance plasticity.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122415</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122415</guid>
+      <description>NeuroImage
+
+Reward is a powerful modulator of learning and neural plasticity, yet whether it modulates short-term ocular dominance plasticity in adults and through what mechanism remains unknown. Here, combining behavioral experiments, functional magnetic resonance imaging (fMRI), and transcranial magnetic stimulation, we investigated whether reward enhances the short-term monocular deprivation effect and whether this enhancement reflects direct modulation of visual plasticity or operates through attentional control. We found that reward enhanced ocular dominance plasticity only when it remained task-relevant, whereas dissociating reward from the ongoing task abolished this effect. fMRI revealed reward-related activation in both the ventromedial prefrontal cortex and frontal eye field. Importantly, cTBS of either region abolished the reward-induced enhancement of ocular dominance plasticity, providing causal evidence that both reward-related and attentional control systems are required for this effect. Together, these findings demonstrate that reward influences visual plasticity indirectly through attentional control rather than through direct modulation. They identify attention as a gateway through which motivational signals shape adult visual plasticity and suggesting a potential framework for combining motivational and attentional strategies to enhance visual rehabilitation.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>The Impact of Prenatal Depression Exposure on Infant Physiological Function: A Systematic Review.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107162</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107162</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Up to one in five pregnant people will experience depression, which can adversely affect offspring across the lifespan. While prenatal depression has been linked to changes in the physiological functioning of infants, these data have not been systematically synthesized to date. This review examines associations between prenatal depression and indices of infant neurological, cardiac, and endocrine functioning, and involved a systematic search of six databases. Of the 9165 studies identified, 41 studies comprising 6006 mother-infant dyads were included. These studies contained data on resting-state brain-based outcomes such as spectral power (i.e., frontal alpha EEG asymmetry); neuroimaging-based connectivity (i.e., fMRI functional connectivity); endocrine outcomes as assessed from blood, hair, urine, and saliva; and cardioautonomic outcomes including heart rate variability. Exposure to prenatal depression was strongly linked to greater right frontal alpha EEG asymmetry, inversely correlated to activity between the amygdala and the prefrontal cortex, and associated with higher baseline levels of cortisol in infants under one month of age. However, prenatal depression appeared to have little effect on infant heart rate variability. While the quality of data varied, studies suggest that prenatal depression exposure is associated with adverse physiological consequences in offspring, particularly in brain-based outcomes linked to emotional regulation and the exhibition of behavioral withdrawal. Knowledge of these physiological changes will help us better understand the mechanisms through which it negatively affects exposed offspring, as well as how to mitigate and prevent the adverse impact of prenatal depression across the lifespan.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Top-down attention enhances deep-layer feedback from IPS to V1: A 300 µm multi-echo bSSFP fMRI study at 7 Tesla.</title>
+      <link>https://doi.org/10.1162/imag.a.1504</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1504</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+Selective attention prioritizes the processing of behaviorally relevant information from a vast amount of sensory input. While previous laminar fMRI studies of attention have primarily focused on the sensory cortex, layer-specific responses within attentional control regions of the frontoparietal network, and their connectivity with the sensory cortex, remain largely unexplored. Here, we investigated how top-down visuospatial attention modulates layer-specific response and connectivity in the intraparietal sulcus (IPS) of the parietal cortex and the primary visual cortex (V1) in humans, using ultra-high-resolution (300 µm in-plane) multi-echo balanced steady-state free precession (ME-bSSFP) fMRI at 7 Tesla. Under high difficulty of the attention task, we found significant activations in both superficial and deep layers of IPS. Moreover, top-down attention enhanced activity in the deep layers of V1 and increased feedback connectivity from the deep layers of IPS to the deep layers of V1. In contrast, under low task difficulty, IPS activity was significant only in the superficial layers, and attentional modulation of V1 responses was markedly reduced. Together, these findings revealed a deep-layer-specific feedback circuit of top-down attention from IPS to V1, whose engagement depends on the task difficulty or attentional load. This study demonstrates the feasibility of ultra-high-resolution ME-bSSFP fMRI at ultra-high field for interleaved imaging laminar circuitry across multiple brain regions underlying high-level cognition.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Neural entrainment in the theta band predicts groove perception in popular music.</title>
+      <link>https://doi.org/10.1162/imag.a.1497</link>
+      <guid isPermaLink="false">doi:10.1162/imag.a.1497</guid>
+      <description>Imaging neuroscience (Cambridge, Mass.)
+
+When humans listen to popular music, they often feel "the groove", which is a pleasurable urge to move along with music. Previous studies suggest that groove arises from the brain's entrainment to rhythmical patterns of music in the delta-theta and beta bands, which enables the brain to predict temporal structures. However, this notion has only been tested using simplified or artificial acoustic stimuli and melodies, rather than naturalistic popular music. In this study, we combined electroencephalography (EEG) measurements with two measures of neural entrainment to test whether neural entrainment in the delta, theta, and beta bands predicts individuals' groove ratings of musical and clapping stimuli, which served as a control. We presented 9 pop music songs and 12 MIDI-based clapping rhythms, which participants rated for their groove perception on a 5-point scale. Our results show that music songs received very variable groove ratings while ratings of clapping stimuli showed less variability. Univariate analyses demonstrated that both music and clapping stimuli consistently entrained neural oscillations in the delta-theta bands, but not beta bands, as measured by inter-trial phase coherence (ITPC) and stimulus-brain coherence (SBC). ITPC and SBC in the theta band correlated weakly, but significantly with groove ratings in fronto-central clusters. Decoding of groove ratings from multivariate spatio-temporal-spectral EEG patterns of entrainment with machine-learning models predicted groove perception within the observed dataset. Under strict leave-one-subject-out cross-validation on averaged data, SBC-based decoding achieved a mean Pearson correlation of r=0.56 , with 14 of 30 participants showing statistically significant individual predictions. However, leave-one-stimulus-out cross-validation showed that decoding did not generalize to unseen songs. This suggests that neural groove signatures based on SBC are sufficiently consistent to generalize across individuals to support between-person generalization for known stimuli, but are highly song specific in their expression. Our univariate results support the theory that the perception of groove is rooted in the brain's ability to entrain to ongoing dynamic temporal structures of music in the theta band. Multivariate decoding models predicted subjective groove from neural entrainment patterns based on stimulus-specific representations. Overall, our results show that groove is rooted in the brain's ability to entrain to ongoing dynamic temporal structures of music in the theta band.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Bodily rhythms as a scaffold for active sensing.</title>
+      <link>https://doi.org/10.1016/j.tics.2026.11.011</link>
+      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.011</guid>
+      <description>Trends in cognitive sciences
+
+Perception guides action, while action determines which information is sampled and becomes available. Active sensing captures the information-directed component of this loop, through which organisms adjust sampling to task demands. Crucially, sampling unfolds alongside cardiac and respiratory cycles, which create time-varying conditions for perception and action. We propose that these rhythms should be incorporated into accounts of action-perception and active sensing because they may organize when and how sensing and action occur. To formalize this, we introduce a three-level framework that distinguishes bodily influences on externally imposed sensory events from those that organize and adapt the acquisition of information itself. This framework treats bodily rhythms as a temporal scaffold with consequences for what organisms sense, learn, and expect to perceive.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Neural correlates of syntactic processing across language, mathematics, and programming.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122410</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122410</guid>
       <description>NeuroImage
 
-Syntactic structure is a defining feature of language, mathematics, and computer programming, yet it remains unclear whether processing these rule-governed systems relies on domain-specific circuits or similar neural mechanisms. To address this question, we manipulated syntactic structure across all three domains and examined whether syntactic processing engages similar neurocognitive processes. Participants completed a syntactic-violation task in which well-formed sequences and corresponding structurally incorrect sequences within each domain were presented using rapid serial visual presentation; participants judged grammatical acceptability while electroencephalography (EEG) was recorded. Event-related potentials (ERPs) were time-locked to the critical element. Across all three domains, syntactic violations elicited a robust late positive deflection relative to well-formed controls. While sharing a similar time course with the P600 component classically associated with syntactic reanalysis and integration difficulty in language, these late positivity exhibited distinct, domain-specific scalp distributions. Multivariate pattern analyses reliably decoded violation-related neural activity within each domain. Cross-classification analyses demonstrated that neural patterns trained to distinguish violations in language generalized to mathematics and programming. These results demonstrate that syntactic processing across domains draws upon overlapping neural representation while retaining domain-unique features.</description>
+Syntactic structure is a defining feature of language, mathematics, and computer programming, yet it remains unclear whether processing these rule-governed systems relies on domain-specific circuits or similar neural mechanisms. To address this question, we manipulated syntactic structure across all three domains and examined whether syntactic processing engages similar neurocognitive processes. Participants completed a syntactic-violation task in which well-formed sequences and corresponding structurally incorrect sequences within each domain were presented using rapid serial visual presentation; participants judged grammatical acceptability while electroencephalography (EEG) was recorded. Event-related potentials (ERPs) were time-locked to the critical element. Across all three domains, syntactic violations elicited a robust late positive deflection relative to well-formed controls. While sharing a similar time course with the P600 component classically associated with syntactic reanalysis and integration difficulty in language, these late positivities exhibited distinct, domain-specific scalp distributions. Multivariate pattern analyses reliably decoded violation-related neural activity within each domain. Cross-classification analyses demonstrated that neural patterns trained to distinguish violations in language generalized to mathematics and programming. These results demonstrate that syntactic processing across domains draws upon overlapping neural representation while retaining domain-unique features.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>其他认知与脑</category>
@@ -147,18 +252,18 @@ Objective The insular cortex is functionally heterogeneous, yet the spatial orga
       <category>其他认知与脑</category>
     </item>
     <item>
-      <title>Effects of Subthalamic Deep Brain Stimulation on Emotion Processing in Parkinson's Disease.</title>
+      <title>Effects of subthalamic deep brain stimulation on emotion processing in Parkinson's disease.</title>
       <link>https://doi.org/10.1016/j.brs.2026.103288</link>
       <guid isPermaLink="false">doi:10.1016/j.brs.2026.103288</guid>
       <description>Brain stimulation
 
-Background Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. Objective To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. Methods 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery and followed up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. Results A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. Conclusion STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered FER after DBS surgery.</description>
+Background Processing of emotion plays a critical role in social interaction. People with Parkinson's Disease (PwPD) may experience impaired facial emotion recognition for negative emotions. Previous evidence regarding the effects of deep brain stimulation in the subthalamic nucleus (STN-DBS) is inconclusive. Objective To investigate the impact of STN-DBS on emotion processing in PwPD controlling for effects of disease progression and DBS-induced changes in cognitive ability. A secondary aim was to explore the effect of post-DBS adjustments of dopamine replacement therapy. Methods 32 cognitively intact PwPD (16 DBS, 16 non-DBS) and 22 healthy controls performed tasks assessing discrimination and recognition of emotions and an emotional Go/No-Go paradigm, complemented by task versions using non-emotional stimuli. Baseline assessments were conducted two months before DBS surgery, with follow-up three months postoperatively. Mixed-effects models analysed group-by-time interactions on task performance measured as accuracy and reaction time. Associations of longitudinal changes in non-motor symptoms and medication dosages with task performance were assessed using bootstrapped Pearson's correlations. Results A significant DBS-associated increase in reaction times was found specifically in the emotional conditions, while there was no evidence for a DBS-effect on the accuracy of emotion recognition or discrimination. Post-DBS dose reduction of dopamine agonists was associated with improvement in emotion recognition. Conclusion STN-DBS does not lead to a generalized decline in emotional processing when controlling for important confounders. Instead, changes in response speed suggest altered processing dynamics. Adjustments in pharmacological treatment regimens contribute to altered emotion processing after DBS surgery.</description>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
     <item>
-      <title>Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers.</title>
+      <title>Evidence for persistent neuropathological changes after blast exposure: Mechanisms and candidate biomarkers.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107154</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107154</guid>
       <description>Neuroscience and biobehavioral reviews
@@ -435,116 +540,6 @@ A subset of patients with disorders of consciousness (DoC) after brain injury de
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Metabolic connectivity gradients of the human brain.</title>
-      <link>https://doi.org/10.1126/sciadv.aef9367</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aef9367</guid>
-      <description>Science advances
-
-The functional architecture of the brain is organized along continuous, macroscale gradients. However, it is unknown whether the metabolic architecture of the brain displays similar gradient characteristics. Here, we use functional positron emission tomography with [F 18]-fluorodeoxyglucose to characterize the brain's metabolic connectivity gradients. We identified four principal metabolic connectivity gradients, with a primary transmodal-to-visual hierarchy. Subsequent gradients characterized association system differentiation, hemispheric asymmetry, and sensory system segregation. These gradients were coupled to neurobiological brain features such that transmodal poles were more metabolically active, had greater cortical thickness, and were more strongly linked to gene expression related to energy production than unimodal and sensory poles. A reduction in gradient strength, particularly at the gradient poles, was associated with older age and predicted worse cognitive performance. We conclude that the brain's metabolic organization constitutes a genetically grounded, structurally and energetically constrained gradient hierarchy that supports cognitive function and undergoes reorganization in aging.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Generative causal testing bridges data-driven models and scientific theories in language neuroscience.</title>
-      <link>https://doi.org/10.1038/s41593-026-02526-3</link>
-      <guid isPermaLink="false">doi:10.1038/s41593-026-02526-3</guid>
-      <description>Nature neuroscience
-
-Representations from large language models (LLMs) are highly effective at predicting BOLD functional magnetic resonance imaging responses to language stimuli. However, these representations are largely opaque-it is unclear what features of the language stimulus drive responses in each brain area. Here we present generative causal testing (GCT), a methodological framework that generates concise natural-language explanations of language selectivity in the brain from predictive models and then tests those explanations in follow-up experiments using LLM-generated stimuli. This approach successfully explains selectivity at both individual voxels and cortical regions of interest (ROIs), including newly identified micro-ROIs in the prefrontal cortex. We show that explanatory accuracy is closely related to the predictive power and stability of the underlying predictive models. Finally, we show that GCT can dissect fine-grained differences between brain areas with similar functional selectivity. These results demonstrate that LLMs can be used to bridge the widening gap between data-driven models and formal scientific hypotheses.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Task-modulated connectivity of inhibitory-control circuits in children with ADHD.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122402</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122402</guid>
-      <description>NeuroImage
-
-How regional activation and task-modulated connectivity differ between ADHD presentations during response inhibition remains unclear. We examined stop-signal task performance, regional activation, and task-modulated connectivity in 91 children, comprising 29 with predominantly inattentive ADHD (ADHD-I), 29 with combined ADHD (ADHD-C), and 33 typically developing (TD) children. Stop-signal reaction time differed across groups, and Go accuracy was lower in the ADHD-C group than in TD children. Pairwise activation comparisons controlling age, sex, IQ, and overall mean FD revealed greater right frontal opercular activation in ADHD-I than in ADHD-C and TD for successful stop &gt; correct Go, and greater bilateral insular/opercular activation in ADHD-I than in ADHD-C for failed stop &gt; correct Go. Using five anatomical seeds in generalized psychophysiological interaction analyses, we found that three pre-supplementary motor area (pre-SMA) connections differed between presentations. The failed stop &gt; correct Go contrast showed stronger connectivity with lingual/pericalcarine and left occipital regions in ADHD-I, whereas successful stop &gt; failed stop showed stronger lingual/pericalcarine connectivity in ADHD-C. Descriptive condition estimates indicated that failed stops primarily contributed to the presentation differences in the three selected connections. Within the 51 children with ADHD, connectivity-symptom associations weakened after adjusting for presentation, and none survived correction. These exploratory findings link ADHD presentation to differences in pre-SMA coupling with visual regions during the stop-signal task. Condition estimates suggest a prominent contribution from failed stopping, while symptom analyses indicate that presentation differences contribute to pooled brain-symptom associations.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Self-relevance influences the expression of interpretation bias and dlPFC activation in high-anxiety adolescents: An fNIRS study.</title>
-      <link>https://doi.org/10.1016/j.dcn.2026.101879</link>
-      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101879</guid>
-      <description>Developmental cognitive neuroscience
-
-Adolescence is a critical developmental period in which anxiety is highly prevalent, yet the cognitive-neural mechanisms underlying anxiety-related interpretation bias remain unclear. This study examined whether self-relevance modulates interpretation bias and its cortical correlates in adolescents with high versus low self-reported anxiety symptoms. Sixty-five adolescents aged 12-14 years were classified into high- and low-anxiety groups based on Screen for Child Anxiety Related Emotional Disorders scores. Participants completed a modified Sentence Word Association Task under self-relevant and non-self-relevant conditions while functional near-infrared spectroscopy signals were recorded. Adolescents with high anxiety symptoms endorsed more negative interpretations across both conditions. Under the self-relevant condition, they also endorsed fewer positive interpretations than adolescents with low anxiety symptoms, suggesting that self-relevance influences the expression rather than simply the magnitude of interpretation bias. Neurally, interpretation processing engaged the dorsolateral and medial prefrontal cortices. Under the self-relevant condition, the high-anxiety group showed greater left dorsolateral prefrontal cortex activation than the low-anxiety group, indicating increased prefrontal involvement in processing personally relevant ambiguity. These findings suggest that adolescents with elevated anxiety symptoms may rely more on affective states than on self-schema specificity when interpreting ambiguity, supporting the affect-as-information account. Altered dorsolateral prefrontal recruitment further highlights the role of self-referential processing in adolescent anxiety-related interpretation bias. These findings may inform interventions targeting affect-driven negative interpretations by incorporating self-relevant materials during adolescence.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Evaluating caregiver-child neural synchrony using ambulatory near-infrared spectroscopy in the home: Best practices and implications for developmental affective neuroscience.</title>
-      <link>https://doi.org/10.1016/j.dcn.2026.101877</link>
-      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101877</guid>
-      <description>Developmental cognitive neuroscience
-
-Hyperscanning, the simultaneous recording of neural activity from two individuals, enables the study of biobehavioral synchrony in caregiver-child dyads, a process central to the development of children's emotional self-regulation. Near-infrared spectroscopy (NIRS) hyperscanning is particularly well-suited for developmental research because it allows dyadic neural activity to be captured during naturalistic social interactions. However, laboratory-based NIRS protocols restrict ecological validity relative to recordings conducted during caregiver-child interactions in the home. In contrast, ambulatory NIRS hyperscanning in the home environment reduces participation barriers, improves retention, and enhances the inclusion of families historically under-represented in developmental neuroscience. Challenges relative to lab-based protocols include the need to standardize home environments and to implement procedures flexibly and respectfully around family needs. Overall, home-based NIRS holds promise for accelerating discovery, broadening participation, and advancing more inclusive and contextually meaningful developmental neuroscience.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>A cortical functional network mediating naturalistic navigation in humans.</title>
-      <link>https://doi.org/10.1038/s41593-026-02528-1</link>
-      <guid isPermaLink="false">doi:10.1038/s41593-026-02528-1</guid>
-      <description>Nature neuroscience
-
-Navigation through the real world requires close coordination of perception, planning and action. Although previous studies have suggested that navigation-related information is represented broadly across the human cerebral cortex, the precise anatomical and functional organization of the navigation network is still unclear. Here we used functional magnetic resonance imaging (fMRI) to record brain activity from participants performing a naturalistic navigation task in virtual reality. Banded ridge regression was used to fit high-dimensional voxelwise encoding models (38 feature spaces, 28,134 features) to the data. We found a network of 11 functionally distinct cortical regions that support navigation: 5 prefrontal and 3 parietal regions and 3 previously identified regions located in the visual cortex. Each of these 11 regions represents a unique combination of navigation-related features, and they are organized along broadly distributed functional cortical gradients. These results provide a unified description of the cortical network that mediates naturalistic navigation and will provide useful targets for future studies.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>The neural basis of face detection.</title>
-      <link>https://doi.org/10.1016/j.tins.2026.11.005</link>
-      <guid isPermaLink="false">doi:10.1016/j.tins.2026.11.005</guid>
-      <description>Trends in neurosciences
-
-Faces convey information about identity, emotion, attention, and intention, making face perception fundamental to primate social behaviour. Face detection is frequently treated as the first stage of face perception and is often assumed to have a single neural locus. In this article, we propose an alternative functional definition of face detection, grounded in natural behaviour, as the process of locating potential faces throughout the visual field. We review studies in humans and non-human primates and evaluate candidate neural mechanisms against three functional criteria: sensitivity to face-defining information, operation across visual space, and a link to behaviour. While few studies have directly investigated the neural mechanisms of face detection, our review of related empirical evidence provides clear theoretical direction for future research.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Resolving conflict over time: a temporal and oscillatory perspective on intertemporal reward decision-making.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122399</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122399</guid>
-      <description>NeuroImage
-
-Intertemporal choices often require a tradeoff between immediate and delayed outcomes, wherein decision conflict is closely intertwined with temporal delay. However, the temporal dynamics by which the brain processes conflict and delay information during intertemporal reward evaluation remain unclear. Here, we addressed this issue by parametrically manipulating the conflict level using an individualized discounting task. In Experiment 1, we investigated how conflict and delay influence behavior. In Experiment 2, we examined the neural mechanism of these effects using electroencephalography (EEG). Behaviorally, high-conflict trials were associated with longer reaction times, while immediate-choice rates showed delay-related differences. Event-related potentials (ERPs) and event-related spectral perturbation (ERSP) analyses revealed significant interactions between conflict level and delay time across ERP components (P2 and N2) and neural oscillatory dynamics (alpha). Representational similarity analysis revealed an early negative association with the delay model using Euclidean distance, but this effect was not replicated using correlation distance. Furthermore, conflict-related P2 difference amplitudes were positively associated with discounting rates. Taken together, these findings highlight the dynamic interplay between delay and decisional conflict during intertemporal reward evaluation.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Mitochondria as Integrative Regulators of Human Brain Development and Function: A Systematic Review and GRADE-Informed Certainty Assessment.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107147</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107147</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Mitochondria regulate brain development through coordinated effects on organelle dynamics, bioenergetics and biogenesis, quality control, and Ca²⁺/redox signaling. This systematic review, reported with reference to PRISMA 2020 with documented deviations (§4.6), evaluates mitochondrial contributions across four mechanistic axes (M1 dynamics; M2 bioenergetics/biogenesis; M3 mitophagy; M4 Ca²⁺/ROS) and five developmental stages, together with two cross-cutting phenotype questions on primary mitochondrial disease and idiopathic neurodevelopmental disorders. Six databases were searched through 31 July 2026 using ten Boolean queries; 1,838 unique records advanced to screening. Of 456 reports assessed at full text in the historical screening tally, 147 were excluded. Certainty was rated using a GRADE-informed, domain-adapted framework on the four canonical categories, alongside design-level narrative risk-of-bias appraisal rather than formal per-study scoring. Fission/fusion machinery (DRP1, MFF, OPA1, MFN1/2) assigned progenitor fate, sized presynaptic terminals, and set parvalbumin-interneuron rhythms (Moderate). The glycolysis-to-OXPHOS switch, oligodendrocyte lactate coupling, activity-dependent synaptic ATP, and PGC-1α/mtDNA biogenesis paced every stage (Moderate). BNIP3L/NIX mitophagy instructed differentiation and PINK1/Parkin shaped synapse number, but mitophagy-axis evidence at myelination and neurotransmitter cycling remained data-poor (Low). Compartmentalized H₂O₂, MCU-dependent synaptic ATP, and MICU2 in migration were instructive Ca²⁺/redox signals (Moderate). Primary mitochondrial diseases produced delay, regression, epilepsy, and leukoencephalopathy (Moderate); a subgroup of common neurodevelopmental disorders showed mitochondrial dysfunction (Low). Mitochondrial competence is stage- and mechanism-specific and depends on continuous stage-invariant homeostatic functions, motivating biomarker-stratified evaluation in selected patients. REGISTRATION: Retrospectively registered with the Open Science Framework (OSF; https://osf.io/h9pxj) concurrent with manuscript submission.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Neural Representations and Functional Connectivity of the Left Temporoparietal Cortex: Insights From Language Learning and Age-Related Differences.</title>
-      <link>https://doi.org/10.1002/hbm.70726</link>
-      <guid isPermaLink="false">doi:10.1002/hbm.70726</guid>
-      <description>Human brain mapping
-
-The left temporoparietal cortex (TPC) is a key brain region for language processing, with its anterior and posterior subregions respectively engaged in phonological and semantic processing. The parietal unified connectivity-biased computation (PUCC) model proposes that the functional organization of the left TPC is determined by both local neurocomputational properties and long-range connectivity. The present study conducted two experiments to characterize the local neural representations of the left TPC associated with language learning, and to examine age-related differences in its functional network organization. In Experiment 1, participants underwent an artificial language learning paradigm that separately targeted phonological and semantic learning. Task-based fMRI combined with representational similarity analysis (RSA) revealed that its anterior and posterior subregions respectively encoded the phonological and semantic information of newly learned words, consistent with the functional organization previously observed for native language processing. In Experiment 2, we investigated age-related differences in the functional connectivity of the left TPC by comparing resting-state functional connectivity (RSFC) between children/adolescents and adults. The results revealed an age-related reorganization of the left TPC network: from localized connectivity with parietal regions to distributed long-range connectivity with frontal and temporal areas. Together, these findings provide new insights into the functional organization of the left TPC, highlighting distinct neural representations associated with phonological and semantic learning, alongside pronounced age-related differences in its large-scale functional network organization.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,62 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:54:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:44:11 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mapping the brain signature of dyslexia risk onto histamine, acetylcholine and glutamate receptor systems</title>
+      <link>https://doi.org/10.21203/rs.3.rs-10975011/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-10975011/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract The brain differences of dyslexia are well described and its genetic risk is now measurable; the brain systems that connect the two are unknown. That link decides which measures complement one another in early identification and which systems intervention research should examine. Here we compared large-scale polygenic score maps of brain structure in dyslexia with normative maps of brain neurotransmitter systems. The structural signature of genetic liability aligned with the cortical distribution of neurotransmitter systems. The strongest and most consistent alignment appeared for the histamine H3 receptor, the vesicular acetylcholine transporter (VAChT) and the N-methyl-D-aspartate (NMDA) glutamate receptor. The alignment was most pronounced in cingulate, medial and superior frontal cortex and the paracentral lobule. The H3 alignment held after adjustment for cortical position and for metabolic and cognitive reference maps. Once the component common to all nineteen maps and position were removed together, no individual system remained significant, while the shared component itself aligned with liability. The signature therefore follows the topography these systems share. In 169 children, per-person alignment with the H3 map related to reading skill with the opposite sign to liability. To our knowledge, this is the first study to relate the structural signature of genetic liability for dyslexia to normative maps of neurotransmitter receptor and transporter density. It places that signature within the shared geography of the systems that set attention, arousal and synaptic plasticity during learning, and gives the genetics of dyslexia a testable biological axis.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Function-specific targeting of repetitive transcranial magnetic stimulation for action, motor control, and cognitive-motor integration.</title>
+      <link>https://doi.org/10.1016/j.neuroscience.2026.12.039</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroscience.2026.12.039</guid>
+      <description>Neuroscience
+
+Repetitive transcranial magnetic stimulation (rTMS) is an established non-invasive neuromodulation technique with growing applications in motor disorder rehabilitation and motor skill enhancement. Accumulating evidence indicates that rTMS efficacy critically depends on function-specific target selection within distributed motor networks, rather than stimulation of isolated cortical regions. This mini-review synthesizes recent evidence on network-informed rTMS targeting across major motor disorders, including Parkinson's disease, post-stroke motor deficits, dystonia, ataxia, and Tourette syndrome, as well as applications in fine motor control, motor learning, and cognitive-motor integration in healthy individuals. We highlight the functional roles of cortical and cerebellar targets and examine how changes in motor network connectivity after stimulation relate to improvements in hand function after stroke and gait in Parkinson's disease. We also consider how functional imaging, white matter connectivity, and subject-specific electric-field modeling can inform target selection and coil placement, while EEG can guide stimulation timing and fNIRS can monitor cortical activity during movement. A key question is whether individual measures of connectivity and brain state can predict motor gains and guide adjustments to stimulation in closed-loop protocols.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Dynamic routing on a static structure: Neuromodulatory gating of cortical wave propagation.</title>
+      <link>https://doi.org/10.1371/journal.pcbi.1015032</link>
+      <guid isPermaLink="false">doi:10.1371/journal.pcbi.1015032</guid>
+      <description>PLoS computational biology
+
+Stimulus-evoked cortical responses range from tightly localized activations to spatially extended traveling waves, yet the mechanisms through which these distinct regimes are flexibly recruited remain unclear. Based on neuroanatomical and neuroimaging evidence, we hypothesize that ascending neuromodulatory systems, which deliver modulatory (gain-changing) rather than driving inputs to cortex, dynamically shape spatiotemporal propagation under a fixed anatomical backbone. To test this hypothesis, we extend an empirically grounded corticothalamic neural field model to incorporate a diffusely projecting modulatory population, parameterized on the noradrenergic (NA) arousal system of the locus coeruleus (LC) as the best-characterized case. We then examine evoked responses under transient stimulus-locked versus sustained modulation-corresponding to phasic and tonic modulation-with geometry given by distance-dependent connectivity plus additional fast-conducting non-local projections (FNPs). Transient modulation produces spatiotemporally sustained traveling waves of cortical activity, whereas sustained modulation yields temporally prolonged but spatially localized responses; without modulation, waves are weak and dissipative. The model shows that the timing and spatial pattern of modulatory engagement gate wave-onset latency and impose anisotropy, restricting stimulus propagation to modulated territories and halting it across unmodulated gaps. In the presence of FNPs, which capture contributions of long-range white matter fiber tracts in the brain, modulation also enables the rapid non-local activation of distant cortical regions required for selective long-distance routing. Our results identify patterned gain control as a parsimonious mechanism for variability in evoked dynamics, and suggest that ascending modulatory systems such as the NA system could transiently privilege specific pathways over a largely static connectome.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Timing matters: MRI-based brain age estimation using deep learning reveals developmental delay in prematurity and postnatally emerging delay in congenital heart disease.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122416</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122416</guid>
+      <description>NeuroImage
+
+The pace of human brain development during early life is tightly regulated, and deviations in maturational timing may contribute to neurodevelopmental outcomes. When deviations from normative development first become detectable, and whether this timing varies across perinatal conditions, remains unclear. Here, we quantify maturational timing using the brain age gap (BAG): the difference between MRI-predicted brain age and chronological age across the fetal-neonatal continuum. We develop a deep learning framework using multi-center normative MRI (n=1056) and apply it to cohorts with preterm birth and congenital heart disease (CHD). Structural MRI-based and segmentation-derived cortical morphology models were used to assess representation effects and cross-center generalisability. In preterm neonates imaged at term-equivalent age, BAG became progressively more negative with increasing prematurity. In CHD no significant BAG differences were detected between fetuses with CHD and their corresponding controls, whereas neonates with CHD exhibited significantly lower BAG relative to controls, with more pronounced deviations in postoperative scans, consistent with a postnatal and perioperative delay. Spatial analyses linked larger BAG to white matter alterations, with focal involvement of deep frontal and peri-Rolandic regions in prematurity and perioperative shifts in neonatal CHD. Our findings demonstrate condition- and developmental stage-specific patterns of BAG alterations in two common conditions affecting millions of infants worldwide, and support BAG as a potential marker of developmental timing, while highlighting the need for improved cross-center generalisability for clinical translation.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Neural Signature of Resilience to Early Life Stress in Youth: A Population-Based Neuroimaging Study.</title>
+      <link>https://doi.org/10.1016/j.jaac.2026.12.016</link>
+      <guid isPermaLink="false">doi:10.1016/j.jaac.2026.12.016</guid>
+      <description>Journal of the American Academy of Child and Adolescent Psychiatry
+
+Objective Early life stress (ELS) is a major risk factor for psychopathology and has been linked to altered brain development. However, structural neuroimaging correlates of resilience to ELS in youth are relatively underexplored. We examined whether resilience at age 10, defined as lower-than-expected psychopathology given cumulative ELS exposure from birth to age 10, was associated with brain structure alterations in early adolescence. Method In this preregistered study, we used longitudinal structural MRI data from the population-based Generation R cohort, including 3,268 children (aged 10-14 years) contributing to 4,293 scans. Resilience was operationalized using a residual-based stressor reactivity score. We combined hypothesis-driven region-of-interest analyses with exploratory whole-brain approaches to test whether brain regions implicated in adult resilience, including reward, prefrontal, and hippocampal/dentate gyrus regions, are similarly associated with resilience in youth. Results Resilience was positively associated with right ventral striatum volume and with surface area of the right ventromedial prefrontal cortex. Associations with anterior dentate gyrus volume were observed only in uncorrected exploratory analyses. Exploratory analyses additionally identified positive associations between resilience and surface area in lateral frontal, temporal, and posterior cortical regions, including bilateral lateral occipital cortex and cuneus. Findings were robust to adjustment for demographic and socioeconomic factors, and associations did not vary as a function of age within the studied age range or child sex. Conclusion These findings suggest that reward- and executive-related brain regions implicated in adult resilience are also associated with resilience during early adolescence, while additional posterior cortical regions may contribute to adaptive functioning at this developmental stage.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Does Music Training Change Brain Structure and Function? A Systematic Review and Voxelwise Meta-Analysis</title>
       <link>https://doi.org/10.31234/vv656_v1</link>
@@ -29,6 +82,16 @@ Music training is often claimed to change brain structure and function, yet most
       <category>结构与功能</category>
     </item>
     <item>
+      <title>Overwork and structural alterations in serotonin-melatonin-related brain systems in healthcare workers.</title>
+      <link>https://doi.org/10.1136/oemed-2026-111006</link>
+      <guid isPermaLink="false">doi:10.1136/oemed-2026-111006</guid>
+      <description>Occupational and environmental medicine
+
+Background Long working hours are linked to sleep disturbance, fatigue and an increased risk of cardiometabolic and mental disorders; however, the neurobiological mechanisms underlying impaired recovery remain unclear. Overwork-related sleep complaints appear to arise primarily from sustained hyperarousal rather than circadian phase disruption. Methods We conducted a multimodal MRI study of 129 healthcare workers from a tertiary hospital cohort, including structural MRI, diffusion tensor imaging and resting-state functional MRI. Overwork was defined as working &gt;52 hours per week. Structural analyses focused on serotonergic brainstem nuclei and the pineal gland, microstructural analyses examined thalamus-medial prefrontal cortex white matter pathways, and resting-state functional connectivity analyses examined networks involving default mode hubs, the brainstem and the pineal gland. Results Overworked workers showed larger periaqueductal gray and dorsal raphe nucleus volumes, smaller total and parenchymal pineal gland volumes and higher mean and radial diffusivity in the right thalamus-medial prefrontal cortex tract than non-overworked workers. No resting-state functional connectivity differences remained statistically significant after false discovery rate correction. Associations between weekly working hours and the structural and microstructural measures were observed in complementary continuous analyses. Conclusions Overwork was associated with structural and microstructural alterations in brain regions and pathways related to arousal and recovery in healthcare workers. These cross-sectional findings are hypothesis-generating and require confirmation in larger longitudinal studies. The observed structural and microstructural findings may be relevant to neural systems involved in arousal and recovery; however, direct measures of sleep, melatonin signalling and longitudinal exposure are needed to clarify their clinical and biological significance.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>Flourishing adolescents: A longitudinal study of school and peer support, social brain development, and positive affect.</title>
       <link>https://doi.org/10.1093/chidev/aacag231</link>
       <guid isPermaLink="false">doi:10.1093/chidev/aacag231</guid>
@@ -45,6 +108,26 @@ This study examined how social support during adolescence is associated with soc
       <description>Psychological medicine
 
 Objectives Left-behind experience (LBE) has been widely recognized as a risk factor for adverse mental health outcomes in children and adolescents, yet the underlying biological mechanisms remain poorly understood. To identify the mediating roles of inflammation, telomere length (TL), and striatal microstructure in the long-term psychological consequences of LBE in youth. Methods A total of 687 students from primary, secondary, and university levels in southwest China were assessed for LBE duration, inflammatory biomarkers (e.g. IL-6 and TNF-α), TL, and mental health outcomes. A subset of college students (n = 60; 29 with long-term LBE and 31 without LBE) underwent MRI scanning to quantify free water imaging in the brain. Multivariate mediation models were used to disentangle the pathways linking LBE, inflammation, telomere attrition, brain microstructure, and psychological distress. Results Longer LBE duration was associated with higher levels of peripheral inflammatory markers, accelerated telomere shortening, and increased striatal free water content, all of which predicted greater psychological distress. Mediation analyses revealed that both peripheral and neural inflammation, as well as telomere attrition, significantly mediated the relationship between LBE and psychological distress, with evidence of cumulative effects across age groups. Conclusions These findings highlight that LBE exerts long-term effects on psychological distress through interconnected inflammatory, cellular aging, and neurostructural pathways. The identification of both peripheral and central inflammation as key mediators provides novel targets for early intervention and prevention strategies in left-behind youth.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Brain changes in children with ADHD: A narrative review of structural and functional magnetic resonance imaging findings.</title>
+      <link>https://doi.org/10.1016/j.pscychresns.2026.112419</link>
+      <guid isPermaLink="false">doi:10.1016/j.pscychresns.2026.112419</guid>
+      <description>Psychiatry research. Neuroimaging
+
+Attention-deficit/hyperactivity disorder (ADHD) affects approximately 5.9 to 7.1 percent of children and adolescents worldwide. Magnetic resonance imaging (MRI) has been used for more than two decades to identify brain differences between affected children and their typically developing peers. This narrative review synthesizes evidence from structural MRI, functional MRI, diffusion tensor imaging (DTI), and magnetic resonance spectroscopy studies in children with ADHD. A literature search was conducted in PubMed and Scopus for peer-reviewed studies published between 2000 and 2025. Earlier meta-analyses reported a global brain volume reduction of three to four percent in affected children, with the most robust effects observed in the cerebellum and prefrontal cortex; however, a large population-based study with rigorous motion correction found substantially smaller effect sizes. Functional imaging reveals atypical activation patterns in frontostriatal circuits and the default mode network, and some studies suggest that medication may attenuate certain ADHD-control differences, although causality cannot yet be inferred. DTI shows disrupted white matter integrity in the corpus callosum and superior longitudinal fasciculus, though findings vary considerably across studies. A major controversy in the field comes from a large population-based study that found only minimal structural differences after controlling for motion and other confounders. This review argues that the inconsistency across studies arises primarily from differences in sample characteristics, imaging protocols, motion correction methods, and medication status. No single MRI marker currently has sufficient sensitivity or specificity for individual-level clinical diagnosis. However, multimodal imaging approaches in well-characterized samples continue to improve our understanding of the neurobiological basis of ADHD .</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Families shaping brains? A series of meta-analyses and critical account of associations between the family environment and amygdala, hippocampus, and anterior cingulate cortex structure in population-based studies.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101880</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101880</guid>
+      <description>Developmental cognitive neuroscience
+
+The family environment constitutes the most important environmental influence on child development. In recent years, the association between family features and brain development has received considerable attention. To analyze and test the evidence of this accumulating field, the current preregistered series of meta-analyses examined associations between four levels of family environmental factors (parent-child interaction, parental characteristics, family socioeconomic status, and neighborhood features) and child brain structure from region-of-interest imaging studies (amygdala, hippocampus, anterior cingulate cortex) in population-based cohorts. Studies from three cohorts, ABCD, Generation R, and ALSPAC (total sample size N = 15,000) provided relevant data. Multilevel meta-analyses with levels Cohort, Study, Measure, and Participant were conducted, and moderator effects were tested for level of family environment, measure of family factor (questionnaire vs observation), study design (prospective vs concurrent), and risk of bias. P-curve analysis was conducted to evaluate evidential value, and multilevel Egger-type analyses were used to examine small-study effects and funnel plot asymmetry. Only for amygdala volume a main effect of family environment was found, r = .011, p = .010, with more positive family environments related to greater amygdala volume. For hippocampus a significant moderator effect suggested that higher SES was associated with increased left hippocampal volume, b= .066, p = .007. No other main or moderating effects survived correction for multiple testing. We discuss limitations with current measurements of the family environment in population-based cohorts, and debate whether continuing studying the association between the family environment and macrostructural regions-of-interest is theoretically meaningful.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -111,6 +194,16 @@ Long-duration spaceflight remodels the human brain, but whether these changes re
       <description>The Knee
 
 Purpose To determine whether femoral and tibial bone tunnel positions measured using the quadrant method on postoperative high-resolution three-dimensional T1-weighted MRI (3D-T1WI) are clinically equivalent to those measured on computed tomography (CT) after double-bundle anterior cruciate ligament reconstruction (ACLR). Methods Fifteen patients who underwent primary double-bundle anterior cruciate ligament reconstruction were prospectively enrolled, and 13 were included in the final analysis. All patients underwent postoperative 3D-T1WI and 3D CT within 7 days of each other. Two blinded orthopaedic surgeons independently measured the positions of the anteromedial bundle and posterolateral bundle tunnels using the quadrant method. The primary outcome was clinical equivalence between CT- and MRI-derived measurements. Equivalence was concluded when the two-sided 95% confidence interval (CI) of the CT-MRI difference lay entirely within the prespecified equivalence margin of ±5%. Agreement was additionally evaluated using Bland-Altman analysis, and intra- and inter-rater reliability were assessed using intraclass correlation coefficients (ICCs). Results All CT-MRI differences met the prespecified equivalence criterion. In the primary analysis, all 95% CI bounds were within ±1.2%, well inside the prespecified ±5% equivalence margin. Bland-Altman analysis showed minimal bias (-0.23% to +0.47%) with 95% limits of agreement within ±2.7%. Intra-rater ICCs ranged from 0.768 to 0.990 and inter-rater ICCs from 0.657 to 0.942. Conclusions High-resolution 3D-T1WI provides measurements clinically equivalent to CT for assessing bone tunnel positions after double-bundle ACLR. This radiation-free imaging technique enables reliable postoperative assessment while simultaneously evaluating soft tissue structures, supporting its potential use as an alternative to CT for postoperative follow up.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>White matter microstructure and macrostructure development in early childhood following preterm birth.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101881</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101881</guid>
+      <description>Developmental cognitive neuroscience
+
+Children born prematurely face elevated risks for neurodevelopmental challenges, often linked to alterations in the brain's white matter. Despite progress in characterizing medium- and longer-term impacts of prematurity, important gaps remain, including a limited understanding of childhood white matter development informed by longitudinal measurement. Here, we investigate associations between gestational age at birth (GA) and the micro- and macrostructure of major fiber bundles, and additionally considered birthweight adjusted for sex and GA (BWadj). We examined fiber density (FD) and cross-section (FC) in a cohort of preterm (N = 83; GA = 24 - 36 weeks; 42 females; 5.44 ± 0.99 years; 37 with 1-year follow-up) and full-term (N = 137; GA ≥ 37 weeks; 79 females; 5.53 ± 0.84 years; 81 with 1-year follow-up) children. Linear mixed-effects models assessed effects of GA and BWadj, as well as their interactions with age-at-scan, across twelve white matter tracts. GA was a significant predictor of FD across most tracts, with limited additional variance explained by BWadj. In contrast, FC was significantly associated with both GA and BWadj. The interaction between age and GA was significant for FD in select tracts, and suggested increasingly diverging FD development with shorter GA. In analyses limited to moderate-to-late preterm participants (32-36 weeks GA), effects of BWadj, but not GA, remained significant. These findings suggest a dissociation between GA and BWadj in their associations with white matter micro- and macrostructure, highlighting the importance of integrating both factors into early screening and intervention strategies.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -205,7 +298,7 @@ Diffusion Magnetic Resonance Imaging (dMRI) plays a critical role in studying mi
       <category>结构与功能</category>
     </item>
     <item>
-      <title>Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers.</title>
+      <title>Evidence for persistent neuropathological changes after blast exposure: Mechanisms and candidate biomarkers.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107154</link>
       <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107154</guid>
       <description>Neuroscience and biobehavioral reviews
@@ -279,6 +372,26 @@ Abstract Sensory, motor, and multisensory differences are common in autism but u
       <category>结构与功能</category>
     </item>
     <item>
+      <title>Dopaminergic modulation of oscillatory synchrony in the right-lateralized stopping network in Parkinson's disease.</title>
+      <link>https://doi.org/10.1038/s41531-026-01583-6</link>
+      <guid isPermaLink="false">doi:10.1038/s41531-026-01583-6</guid>
+      <description>NPJ Parkinson's disease
+
+Parkinsonian bradykinesia, including impaired movement initiation, has been hypothesized to result from hypersynchrony within a right-lateralized inhibitory control network encompassing the (pre-) supplementary motor area (preSMA), inferior frontal gyrus (IFG) and subthalamic nucleus (STN). Deep brain stimulation (DBS) of the STN is an effective treatment for PD and modulates hyperdirect monosynaptic cortico-subthalamic afferents from preSMA and IFG. One putative therapeutic mechanism of dopamine and DBS is suppression of excessive oscillatory synchrony, but the extent to which circuit synchrony follows the right-lateralized stopping network described with fMRI, and whether this network is dopamine-sensitive, remain unclear. To address these questions, this study combines MRI connectomics with magnetoencephalography and invasive neurophysiology in Parkinson's disease patients undergoing STN-DBS. We provide the first evidence that structural connectivity in the stopping network is right-lateralized, in both healthy and PD cohorts. We further show that macroscale circuit synchrony, but not local oscillatory power, follows this lateralization in the hypodopaminergic OFF state. Finally, we demonstrate that dopamine modulates oscillatory synchrony in the right-lateralized stopping network. Taken together, our study highlights the importance of this network in PD pathophysiology and provides new insights that may inspire next-generation brain network interventions with neurotechnology.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Poor episodic autobiographical memory associated with hippocampal structural and functional connectivity alterations in 22q11.2 deletion syndrome.</title>
+      <link>https://doi.org/10.1016/j.nicl.2026.104101</link>
+      <guid isPermaLink="false">doi:10.1016/j.nicl.2026.104101</guid>
+      <description>NeuroImage. Clinical
+
+Episodic autobiographical memory (EAM) enables the recollection of personally experienced events and depends on hippocampal integrity and connectivity. While episodic memory impairments have been reported in 22q11.2 deletion syndrome (22q11DS), their autobiographical memory and neural correlates remain poorly investigated. This study investigated EAM performance and its association with hippocampal structure and functional connectivity in 81 individuals with 22q11DS and 54 healthy controls (HC), aged 11-30 years. Structural and resting-state MRI data were available for a subsample of 105 participants. Compared with HC, individuals with 22q11DS produced significantly fewer episodic autobiographical narratives when recalling past events and imagining future events. Past EAM performance declined with age in 22q11DS, and future thinking was positively associated with intellectual functioning and working memory. Hippocampal analyses revealed reduced volumes in CA1, subiculum, molecular layer, and hippocampal tail subfields, together with atypical developmental volumetric trajectories in 22q11DS participants.Multivariate analyses identified a coordinated structure-function pattern in which better episodic autobiographical memory was associated with larger hippocampal volumes and stronger posterior hippocampal connectivity with medial prefrontal, temporal pole, and parahippocampal regions in healthy controls. Conversely, 22q11DS showed increased anterior hippocampal connectivity associated with reduced hippocampal volumes and poorer episodic autobiographical recollection. This atypical hippocampal structure and connectivity pattern in 22q11DS individuals may indicate suboptimal development of critical brain networks for memory and could explain their poor episodic autobiographical recollection skills.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>Transcriptomic and network-level signatures characterize a blood-brain axis associated with neuropsychiatric vulnerability patterns.</title>
       <link>https://doi.org/10.1016/j.neuroscience.2026.12.025</link>
       <guid isPermaLink="false">doi:10.1016/j.neuroscience.2026.12.025</guid>
@@ -307,7 +420,7 @@ The development of the claustrum and its widespread connectivity depends on subp
       <guid isPermaLink="false">doi:10.1016/j.jpsychires.2026.12.041</guid>
       <description>Journal of psychiatric research
 
-To characterize the anatomical distribution and normative neurotransmitter-related spatial profiles of white matter fractional anisotropy (FA) abnormalities in bipolar disorder (BD) and assess their associations with cognitive performance. Diffusion MRI data from 63 individuals with BD and 63 healthy controls were analyzed using tract-based spatial statistics with permutation-based family-wise error correction. Higher- and lower-FA masks were profiled against connectivity-weighted white matter projections of normative PET receptor and transporter maps using spatial permutations and false discovery rate correction. In the BD group, a general cognitive performance (GCP) factor was derived from seven cognitive domains using principal component analysis. Voxel-wise FA-GCP associations were examined, followed by age-restricted and clinical covariate sensitivity analyses. In BD, a widespread lower-FA pattern was primarily centered on the bilateral anterior thalamic radiation, whereas a focal higher-FA pattern involved posterior association fibers. Spatial-null inference indicated monoaminergic and cholinergic enrichment for the lower-FA abnormalities, most prominently serotonergic markers, while the higher-FA abnormalities were enriched for GABAA and CB1 receptors. Within both abnormality masks, FA was positively associated with GCP in spatially constrained clusters. Following additional adjustment for clinical characteristics, significant FA-GCP associations remained in the lower-FA mask in six of seven models but not in the higher-FA mask. White matter FA abnormalities in BD exhibit direction-dependent spatial correspondence with normative neurotransmitter-related maps. Their cognitive correlates also show regional differences, with localized associations in lower-FA regions persisting across more clinical adjustment models.</description>
+Objectives To characterize the anatomical distribution and normative neurotransmitter-related spatial profiles of white matter fractional anisotropy (FA) abnormalities in bipolar disorder (BD) and assess their associations with cognitive performance. Methods Diffusion MRI data from 63 individuals with BD and 63 healthy controls were analyzed using tract-based spatial statistics with permutation-based family-wise error correction. Higher- and lower-FA masks were profiled against connectivity-weighted white matter projections of normative PET receptor and transporter maps using spatial permutations and false discovery rate correction. In the BD group, a general cognitive performance (GCP) factor was derived from seven cognitive domains using principal component analysis. Voxel-wise FA-GCP associations were examined, followed by age-restricted and clinical covariate sensitivity analyses. Results In BD, a widespread lower-FA pattern was primarily centered on the bilateral anterior thalamic radiation, whereas a focal higher-FA pattern involved posterior association fibers. Spatial-null inference indicated monoaminergic and cholinergic enrichment for the lower-FA abnormalities, most prominently serotonergic markers, while the higher-FA abnormalities were enriched for GABAA and CB1 receptors. Within both abnormality masks, FA was positively associated with GCP in spatially constrained clusters. Following additional adjustment for clinical characteristics, significant FA-GCP associations remained in the lower-FA mask in six of seven models but not in the higher-FA mask. Conclusion White matter FA abnormalities in BD exhibit direction-dependent spatial correspondence with normative neurotransmitter-related maps. Their cognitive correlates also show regional differences, with localized associations in lower-FA regions persisting across more clinical adjustment models.</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
@@ -411,124 +524,6 @@ Noninvasive methods to causally modulate human white matter tracts have proved e
 
 Objective To explore the applicability of bedside ultrasound in the quantitative assessment of neonatal cortical maturity and provide evidence for clinical neurodevelopmental monitoring. Methods In this prospective study, we enrolled 178 neonates (gestational age (GA) range: 28.14 to 39.71weeks) admitted between June 2023 and November 2025. All participants underwent bedside cranial ultrasound examinations within 72 h after birth. Parameters measured in the left cerebral hemisphere included cingulate sulcus depth (CSD), Sylvian fissure depth (SFD), insular cortex height (ICH), parieto-occipital sulcus depth (POSD), insula perimeter (IP), and insula area (IA). We used stepwise multiple linear regression to identify independent predictors of cortical development, quantile regression to establish growth curves and 95% reference intervals, and the intraclass correlation coefficient (ICC) and Bland-Altman analysis to evaluate inter-observer reliability and measurement error. Results All cortical morphological indices were significantly and positively correlated with neonatal growth parameters (r or ρ= 0.540 to 0.939, P &lt; 0.05). We observed no significant difference in any cortical indicator with respect to sex or singleton/twin status (P &gt; 0.05). GA was the sole independent predictor for CSD and SFD (P &lt; 0.001). Both GA and BW were independent predictors for ICH, POSD, IP, and IA (P &lt; 0.05). Among the parameters, CSD demonstrated the strongest correlation with GA (ρ = 0.939) and the most suitable model fit (R2 = 0.887). For CSD, Bland-Altman analysis showed a mean difference of 0.075 mm, with 95% limits of agreement from -0.504 to 0.654 mm. Gestational-age-specific reference curves were successfully established. Conclusion Bedside cranial ultrasound may provide a non-invasive approach for the quantitative assessment of neonatal cortical development. CSD may serve as a candidate biomarker of cortical maturity, while the gestational-age-specific reference curves established in this study provide a preliminary reference for identifying neonates with potentially atypical cortical development.</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Social environments set health trajectories throughout development: Models, mechanisms, outcomes, and new perspectives going beyond deprivation.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107150</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107150</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Early life stress is a profound modulator of physiological and neural development, conferring enduring, lifelong vulnerability to complex medical and psychiatric pathologies. Although classical preclinical stress and social deprivation paradigms have illuminated the long-term consequences of early neonatal adversity, the subsequent juvenile and peri-adolescent periods have received far less empirical attention, despite their cardinal developmental significance and their potential role in programming adult health outcomes. During this unique window of rapid, ongoing neural remodeling, environmental social stimuli are key drivers of brain circuit maturation, structural connectivity enhancement, neuroimmune crosstalk, and behavioral shifts. This narrative review bridges preclinical rodent paradigms and human clinical data to delineate how early life social stress dysregulates a core neuroendocrine trifecta: the hypothalamic-pituitary-adrenal (HPA) axis, oxytocin signaling, and the endogenous opioid system. We examine how different social stressors impact those systems and shape the neuro-behavioral landscape of the developing offspring. Furthermore, we critically evaluate traditional deprivation models against novel, dynamic social paradigms that better capture the environmental complexity of juvenility and middle childhood, often showing a latent biological and behavioral embedding, while addressing pressing limitations such as the lack of sex-specific exploration. We conclude by outlining key methodological considerations to guide future translational research toward socially dynamic and more ecological models of health, disease, and resilience.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Longitudinal Changes in Brain White Matter Microstructure in Subacute Spinal Cord Injury.</title>
-      <link>https://doi.org/10.1016/j.brainresbull.2026.112280</link>
-      <guid isPermaLink="false">doi:10.1016/j.brainresbull.2026.112280</guid>
-      <description>Brain research bulletin
-
-Background Spinal cord injury (SCI) induces neurodegenerative and neuroplastic changes beyond the lesion site, including in the brain. Although chronic brain alterations are well documented, the temporal evolution of white matter microstructural changes during the subacute phase remains poorly understood. This study investigated longitudinal brain white matter changes using diffusion tensor imaging (DTI) and diffusion kurtosis imaging (DKI), their temporal evolution, and their relationship with functional independence. Methods In this prospective exploratory study, participants with subacute SCI underwent brain MRI at three timepoints (16-40, 70-96, and 150-186 days post-injury). Fractional anisotropy (FA), mean diffusivity (MD), mean kurtosis (MK), and kurtosis anisotropy (KA) were extracted from 19 white matter regions. Longitudinal changes were assessed using linear mixed-effects models, and associations with the Spinal Cord Independence Measure III (SCIM III) were evaluated using Spearman correlations. Results Fourteen participants (52.3 ± 18.5 years; 4 complete, 10 incomplete SCI) were included. After correction for multiple comparisons, KA decreased in the right corticospinal tract (corrected p = 0.045, R²m = 0.15). Exploratory findings (uncorrected p &lt; 0.05) indicated decreases in FA in the right middle cerebellar peduncle and MD in the left anterior corona radiata and bilateral cingulum, alongside increased MK in the right cingulum. Most changes occurred between the first and third assessments. Lower MD in the bilateral cingulum and higher MK in the right cingulum were associated with higher SCIM III scores after correction. Diffusion metric changes were not associated with changes in SCIM III. Conclusion Subacute SCI is associated with microstructural changes in the right corticospinal tract, with exploratory evidence of changes in additional supraspinal tracts, particularly the cingulum. Cingulum microstructure was associated with functional independence, although whether these changes reflect adaptive reorganization remains to be investigated in larger longitudinal studies.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>A Review of Climbing Responses in Cerebellar Atrophy and their Therapeutic Potential.</title>
-      <link>https://doi.org/10.1007/s12311-026-02140-w</link>
-      <guid isPermaLink="false">doi:10.1007/s12311-026-02140-w</guid>
-      <description>Cerebellum (London, England)
-
-In normal human subjects, cerebellar brain volume is associated with physical training. Although limited in sample size, case reports indicate that patients with cerebellar atrophy performed climbing responses at a high level and were able to generalize this kind of training to motor control on the ground. When ataxic cerebellar mutant mice were examined for climbing ability dependent on the midline cerebellum, responses improved across trials in Dab1scm and Grid2Lc mice despite deficits relative to their non-ataxic controls. In addition, movement time before reaching the top of a vertical grid were even faster than controls in Agtpbp1pcd mutants despite massive Purkinje cell loss. These experimental results provide a rationale for further investigation in human subjects, even more so when considering that environmental enrichment laden with ladders and ropes ameliorated sensorimotor performances in Grid2Lc , Mecp2tm1Jae , and Mecp2tm1Tam mutant mice with cerebellar involvement as well as rats, either hemicerebellectomized or exposed to prenatal betamethasone administration. Such data should lead researchers to investigate whether climbing alone promotes a similar positive outcome in cerebellar syndromes as that shown for environment enrichment.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Mind-Body Intervention-Induced Brain Changes in the Aging Population: a Systematic Review of Structural and Functional Neuroimaging Findings.</title>
-      <link>https://doi.org/10.1007/s11065-026-09724-7</link>
-      <guid isPermaLink="false">doi:10.1007/s11065-026-09724-7</guid>
-      <description>Neuropsychology review
-
-Mind-body interventions (MBIs) such as meditation, yoga, and Tai Chi have been widely studied for their potential to support healthy aging. While MBIs show promise for improving behavioral outcomes, the underlying neural mechanisms remain poorly understood. Neuroimaging offers a means for identifying how MBIs may influence large-scale brain networks and potential mechanisms of change. This review synthesized current evidence on how MBIs affect brain structure and function in older adults, emphasizing both emerging patterns and methodological limitations. Following PRISMA guidelines and a preregistered protocol ( https://doi.org/10.17605/OSF.IO/QE3AM ), we searched PubMed, Embase, Scopus, and ProQuest through August 2025 for RCTs evaluating MBIs in older adults (aged ≥ 50 years). Eligible reports included those reporting structural or functional neuroimaging outcomes. A total of 61 reports (46 RCTs) were included in the (sample mean ages ranged from approximately 54 to 80 years; overall mean = 68.75 years). Across studies, MBIs were associated with changes in both structural and functional measures, most consistently in prefrontal regions and prefrontal connectivity with memory- and emotion-related systems. These neural changes were often accompanied by positive changes in cognition, emotional regulation, and physical function. However, MBI fidelity and RCT quality varied; many studies did not identify direct links between neuroimaging and behavioral outcomes, and few studies pre-registered clear, directional neuroimaging hypotheses. MBIs may promote neural adaptations that support cognitive, emotional, physical resilience in older adults, but findings remain tentative due to heterogeneity of measures and weak evidence for brain-behavioral coupling. Future studies should employ standardized protocols, rigorous adherence monitoring, and pre-registered imaging analyses to confirm mechanisms, examine dose-response relationships, and establish sensitivity/specificity to different populations and MBI types.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Regional cerebral hyperperfusion and gray matter loss in hemodialysis-treated end-stage renal disease: associations with cognitive performance</title>
-      <link>https://europepmc.org/article/PMC/PMC13874286</link>
-      <guid isPermaLink="false">PMC:PMC13874286</guid>
-      <description>Frontiers in psychiatry
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Assessment of supervised machine learning approaches for distinguishing myalgic encephalomyelitis/chronic fatigue syndrome from healthy controls using MRI-derived brain features</title>
-      <link>https://europepmc.org/article/PMC/PMC13873781</link>
-      <guid isPermaLink="false">PMC:PMC13873781</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Three-Hinge Gyri in the Human Cerebral Cortex: Test-Retest Reliability, Individual Specificity, and Population-Level Reproducibility</title>
-      <link>https://doi.org/10.64898/2026.12.15.774294</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.15.774294</guid>
-      <description>[预印本] bioRxiv
-
-Three-hinge gyri (3HGs) are cortical folding landmarks characterized by the convergence of three gyral crests. Previous studies have documented substantial inter-individual variability in their number, location, and morphology, alongside recurring spatial patterns at the population level. However, the consistency with which individual 3HGs can be identified across repeated MRI acquisitions, and the extent to which their spatial distributions are reproducible, remain poorly understood. Here, we investigated the test–retest reliability, individual specificity, and population-level reproducibility of 3HGs using repeated structural MRI acquisitions from three independent datasets: HCP-YA, Kirby21, and OASIS-1. Across datasets, 87–91% of 3HG landmarks were matched within a geodesic distance of 5 mm between acquisitions, with median localization differences of 1.4–1.7 mm. Regional patterns of landmark reliability were also consistent across datasets. The spatial distributions of 3HGs showed substantially greater similarity within individuals than between individuals, with a mean similarity difference of 0.59 in HCP-YA. This individual specificity persisted after accounting for sulcal depth, mean curvature, and gyral skeleton geometry. At the population level, 3HG density maps showed high test–retest spatial correlation ( r = 0.95 ), whereas the correspondence of template landmarks and agreement between cortical partitions increased with sample size. These findings demonstrate that 3HGs can be reliably identified across repeated MRI acquisitions and exhibit stable individual-specific and population-level spatial organization, although the reproducibility of anatomical templates depends on sample size.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>White Matter Tracts of All Great Apes Reveal Remodeling of Ancestral Circuits for Human Language</title>
-      <link>https://doi.org/10.64898/2026.12.15.774118</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.15.774118</guid>
-      <description>[预印本] bioRxiv
-
-As brain tissue does not fossilize, human cognitive network evolution must be inferred from living species. We recently found the middle-temporal connection of the arcuate fasciculus, the major human language pathway, in chimpanzees, but two species cannot distinguish continuity from convergence. Using ultra-high-resolution diffusion MRI tractography in all great ape genera, we also found it in gorillas and orangutans, whose lineages diverged before the human-chimpanzee split, indicating continuity. This middle-temporal branch, which in humans links inferior frontal regions for hierarchical structure building with lexical-semantic regions, was strongest in humans and intermediate in bonobos, and its leftward asymmetry was not human-specific. The auditory-motor superior-temporal branch remained stable across species. Language builds on strengthening an ancestral pathway, shifting questions from when it appeared to why it strengthened.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Brainstem-centered white matter structure and functional alterations in autism spectrum disorder</title>
-      <link>https://doi.org/10.64898/2026.12.15.26370532</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.15.26370532</guid>
-      <description>[预印本] medRxiv
-
-Autism spectrum disorder (ASD) is a neurodevelopmental condition marked by difficulties in language processing, social communication, along with restricted and repetitive behaviors. Beyond these core behavioral features, individuals with ASD show altered autonomic function. Yet, the contribution of the brainstem remains unclear. Here, we used multimodal neuroimaging data from 375 youth aged 8-20 years, including 162 cases and 213 neurotypical controls, to investigate structural and functional alterations of brainstem white matter in individuals with ASD. Voxel-based morphometry was first used to identify regional differences in brainstem white matter volume. Regions showing significant structural alterations were then used as seeds for resting-state white matter functional connectivity analysis. We further examined the clinical relevance of altered connectivity using ASD symptom measures, characterized the cognitive functions of affected cortical regions using 14,371 studies from Neurosynth, and tested whether ASD-related connectivity patterns were spatially related to positron emission tomography-derived maps of major neuromodulatory systems obtained from 642 healthy individuals. We found that ASD was associated with greater white matter volume in the midbrain and medulla. The midbrain region showed greater functional connectivity with distributed cortical regions, including the lateral temporal, insular, and visual cortices. Midbrain-temporal functional coupling was associated with variation in ASD clinical symptoms. The regions involving altered midbrain connectivity were especially involved in sensory, perceptual, motor, and language-related processes. In addition, the spatial pattern of ASD-related brainstem connectivity was associated with serotonergic, dopaminergic, and noradrenergic chemoarchitecture. Together, these findings suggest that altered brainstem structure and its cortical coupling may contribute to the autonomic and interoceptive alterations observed in ASD. More broadly, this work highlights a brainstem-centered component of brain-body interaction through which internal bodily states may be integrated with cortical systems supporting perception and communication in ASD.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Cell-type-resolved ligand-receptor connectome of the human brain and its disruption in Alzheimer's disease.</title>
-      <link>https://doi.org/10.1126/sciadv.aef9922</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aef9922</guid>
-      <description>Science advances
-
-Connectomics has revealed fundamental principles of brain organization, yet how cellular and molecular signaling relates to large-scale brain networks remains poorly understood. Here, we introduce a cell-type-resolved ligand-receptor connectome (CLRC) of the adult human brain, integrating single-nucleus transcriptomics across 109 regions and 31 cell types to map ligand-receptor-mediated signaling between cell types both within and across brain regions. We find that CLRC inter-regional features predict both the structural and functional connectome, with partly distinct molecular signatures. Structural connectivity is best explained by growth-factor and axon-guidance programs involved in brain wiring, while functional connectivity is best explained by GABAergic inhibition and neuropeptide signaling that coordinate neural synchrony. Applying this framework to 111 individuals across the Alzheimer's disease continuum, we find selective rather than global disruption of molecular communication, converging on three axes: thalamic excitatory neurons, oligodendrocyte precursor cells, and prefrontal-medial-temporal coordination. The CLRC adds a cell-type-resolved molecular layer to the human connectome, resolving communication at both edge and hub scales, and provides a framework for studying the molecular substrates of network organization in health and disease.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Uncovering the basis of human connectome complexity: The role of neuronal morphology.</title>
-      <link>https://doi.org/10.1126/sciadv.aef9853</link>
-      <guid isPermaLink="false">doi:10.1126/sciadv.aef9853</guid>
-      <description>Science advances
-
-Comparative studies have established differences between the electrophysiology and anatomy of human and rodent cortical circuits. A consistent finding is that human neuronal morphologies display more elaborate neurite shapes than those of rodents, a feature that cannot be accounted for merely by their larger size according to recent findings. Here, we study the impact of these neurite shapes on the structure of synaptic connectivity in their local microcircuitry. Our approach is based on the idea that axonal and dendritic geometries constrain the locations of afferent and efferent synaptic contacts (potential connectivity). Although the mechanisms by which potential connectivity translates into actual synaptic connectivity are manifold and complex, the potential connectivity is nevertheless highly informative for the final structure of a biological connectome. We found that connectomes predicted from human reconstructed morphologies have higher complexity according to several measures that have been demonstrated to be functionally relevant. Going beyond a simple comparison, we demonstrate mechanistically how the shapes of neuron morphologies give rise to nonrandom and clustered structures observed in experimentally measured connectomes, and how the specific shapes of human neurons strengthen the process. Last, we conceptually examine how synapse formation processes may interact with potential connectivity, showing that a process compatible with Hebbian plasticity leads to the highest complexity and best matches experimentally observed patterns.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>
   </channel>
