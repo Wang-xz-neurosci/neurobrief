@@ -5,9 +5,29 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=structure-function</link>
     <description>白质纤维束、灰质形态、结构与功能耦合，以及白质中的功能信号与连接</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:44:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:29:33 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-structure-function.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cross-species digital xenocortication model delineates molecular correlates of human brain connectome</title>
+      <link>https://doi.org/10.21203/rs.3.rs-12232825/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-12232825/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract In this contribution, the cross-species digital xenocortication (CSDX) model based on a pairing of a human brain structure with one or more mouse brain structures was constructed and implemented to dissect the molecular correlates of the human brain connectome. Design of the CSDX model is based on the assumption that a human brain region and its named mouse counterpart occupy corresponding positions in an evolutionary conserved mammalian brain connectome plan, so that a projection strength measured between two mouse structures is informative about the relation between the two human structures paired with them. In the CSDX model, gene expression for the node was measured in the human brain, while connection strength between two nodes was measured in the mouse brain. CSDX models of different parcellations were employed to explore the potential regulatory associations of brain connectome patterns and constituents of protein-protein interaction (PPI) cascades of hybrid assembly pathways (HAP) of endogenous multiprotein complexes (EMC). Metrics of continuous engagement of the PPI cascade-nucleated protein dimers of CORUM multiprotein complexes have been identified as statistical components of the multivariate transcriptome-connectome associations. It accounts for additional connectome-associated variations beyond the five measured axes in the 82-node CSDX model. Comparisons of the seven-arm models of transcriptome-connectome associations demonstrate that the mouse-derived model generally fits the mouse brain connectome better, while the human-derived model assigns a significantly larger fraction of its transcriptome-connectome association to unique rather than net shared contributions. This study nominates elite panels of top-scoring candidate protein dimers and CORUM multiprotein complexes for follow-up mechanistic studies of their potential roles in structural-functional features governing mammalian brain connectome.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Inflammatory links to externalizing behaviors: The mediating role of medial prefrontal cortex morphology.</title>
+      <link>https://doi.org/10.1016/j.bbi.2026.107354</link>
+      <guid isPermaLink="false">doi:10.1016/j.bbi.2026.107354</guid>
+      <description>Brain, behavior, and immunity
+
+BACKGROUND: Acute inflammatory activities, such as the release of proinflammatory cytokines, help maintain good health in response to irritants, pathogens, or injury. However, chronic low-grade inflammation is related to detrimental neuropsychological outcomes. For example, inflammatory biomarkers are often associated with smaller prefrontal cortical volumes, and separately, with greater externalizing symptoms. However, it is unknown whether chronic low-grade inflammation may link to externalizing problems via aberrations in prefrontal cortical structure. METHODS: A sample of 108 8-to-15-year-old healthy participants completed structural MRI scans and provided saliva samples from which we measured medial prefrontal cortex (mPFC) volumes, and quantified five biomarkers of inflammation (CRP, IL-1β, IL-6, IL-8, TNF-α), respectively. Parents completed a questionnaire reporting on their children's externalizing problems. We tested whether the inflammatory biomarkers were associated with mPFC volume and, in turn, aggression and conduct problem scores. RESULTS: We identified significant indirect pathways for aggression (CRP: β = 0.05, 95% CI [0.01, 0.08]; IL-8: β = -0.08, 95% CI [-0.13, -0.01]) and conduct problems (CRP: β = 0.06, 95% CI [0.01, 0.10]; IL-8: β = -0.10, 95% CI [-0.14, -0.01]). Specifically, IL-8 was positively associated with mPFC volume (β = 0.27, pFDR = 0.022), whereas CRP trended toward an inverse relationship (β = -0.17, pFDR = 0.053). Youth with larger mPFC volumes tended to have lower reported aggression (β = -0.29, pFDR = 0.030) and conduct problems (β = -0.36, pFDR = 0.013). CONCLUSIONS: Our findings suggest novel neuroinflammatory links, which may portend externalizing problems in typical development.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Mapping the brain signature of dyslexia risk onto histamine, acetylcholine and glutamate receptor systems</title>
       <link>https://doi.org/10.21203/rs.3.rs-10975011/v1</link>
@@ -425,6 +445,16 @@ Objectives To characterize the anatomical distribution and normative neurotransm
       <category>结构与功能</category>
     </item>
     <item>
+      <title>Identifying profiles of neighborhood environmental exposures and estimating their associations with neighborhood disadvantage and children's developmental outcomes.</title>
+      <link>https://doi.org/10.1016/j.envint.2026.110666</link>
+      <guid isPermaLink="false">doi:10.1016/j.envint.2026.110666</guid>
+      <description>Environment international
+
+BACKGROUND: Neighborhoods encompass multidimensional environmental exposures that may jointly relate to youth health, yet prior research often studies single exposures. This study identified neighborhood types (NTs) from multidimensional exposures and examined their associations with neighborhood disadvantage (ND) and with children's health and development across multiple domains. METHODS: Baseline Adolescent Brain Cognitive DevelopmentSM Study (ABCD Study®) data (21 US sites; n = 11,192) were analyzed using latent profile analysis of 26 neighborhood variables, including pollution, heat, greenness, urbanicity, services, and housing. Primary linear mixed-effects models assessed associations between NTs and neurocognition, brain structure, mental health, and physical health after adjustment for age, sex, race/ethnicity, parental education, and family income, and additional models further adjusted for ND. RESULTS: Eight NTs were identified, including nationwide and regionally specific profiles. ND differed across NTs (η2 = 0.51; p &lt; 0.001). NTs were associated with at least one outcome in each domain, including cognition (8/10 measures), cortical surface area (whole-brain and 5 regions), mental health (5/16 measures), and physical health (8/10 measures). Specific NT-outcome associations varied across domains, and no NT exhibited differences across all outcomes. Two NTs showed less favorable patterns on several outcomes: a heat-stressed rural NT showed more sleep and medical problems, lower cortical surface area, and worse cognition, whereas an urban NT showed worse mental health, cognition, and sleep, but not total medical problems. An additional urban NT with high ND exhibited differences in cortical surface area, but better mental health and sleep. After ND adjustment, 19 of the 27 initially significant overall NT-outcome associations remained significant, and the association with total cortical surface area was near the false discovery rate (FDR) threshold (FDR-p = 0.070). CONCLUSION: Multidimensional neighborhood types are associated with both widespread and nuanced differences in child health and development. Research on place-based interventions may benefit from multisystem, regionally tailored approaches to promote healthy environments.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
       <title>White Matter Microstructure in Iranian Adults with Gender Dysphoria: A Diffusion Tensor Imaging Study.</title>
       <link>https://doi.org/10.1007/s10508-026-03681-1</link>
       <guid isPermaLink="false">doi:10.1007/s10508-026-03681-1</guid>
@@ -492,37 +522,6 @@ Abstract Objective To examine how the magnitude and direction of cortical surfac
       <description>Journal of central nervous system disease
 
 Background Sleep is often disrupted after stroke. However, little is known about how stroke lesion extent or location influences sleep, particularly at the chronic stage of recovery. In this pragmatic study, we aimed to explore whether lesion characteristics could explain sleep variability in chronic stroke survivors. Methods In this exploratory pilot study, we analysed previously collected structural brain images (Magnetic Resonance Imaging) from 38 stroke participants (11 female, mean (SD) age 64 (12), mean (SD) time since stroke 95 (66) months) and sleep data (questionnaires (N=38), actigraphy (N=37), and electroencephalography (N=18)) which were collected in their home environment. Results Lesion volume did not significantly predict interindividual variability in subjective or objective sleep measures, and no lesion overlaps with regions of interest (brainstem, basal ganglia, amygdala, hippocampus, thalamus) emerged as prominent candidates for these sleep measures. However, an exploratory data-driven approach revealed clusters of voxels disconnected by the stroke lesions were linked to lower spindle density and amplitude (threshold free cluster enhancement p &lt; 0.050). Conclusions Overall, these results provide preliminary insights that lesion induced brain disconnection, rather than the extent of the lesion with grey matter regions, may be more informative when explaining sleep variability. Given the small sample size and exploratory nature of the study, larger prospective studies are needed to fully understand the effect of stroke lesions on sleep.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Multiscale structural and transcriptional architecture of dispositional envy converges on the default mode network.</title>
-      <link>https://doi.org/10.1093/scan/nsag101</link>
-      <guid isPermaLink="false">doi:10.1093/scan/nsag101</guid>
-      <description>Social cognitive and affective neuroscience
-
-Envy is a complex social emotion that commonly arises from upward social comparison and profoundly influences subjective well-being. However, previous studies have primarily focused on regional brain findings or functional neural mechanisms, leaving its multiscale structural neurobiological basis, particularly the role of the default mode network (DMN), unclear. Using structural magnetic resonance imaging (MRI) data (n = 864), the present study systematically characterized the multiscale structural basis and transcriptomic signatures of dispositional envy. The results showed the prominent involvement of the DMN across multiscale structural features. Further imaging-transcriptomic analyses revealed that gene sets aligned with the spatial pattern of envy-related (gray matter volume) GMV were primarily associated with fundamental biological processes of excitatory neurons from adolescence to young adulthood. Using the Gene Annotation via Macroscale Brain-imaging Association (GAMBA) platform, further annotation revealed spatial correspondence between the regional expression pattern of the gene sets and multiple macroscale brain features. Overall, this study integrates local morphology, morphometric connectivity, macroscale structural hierarchy, and regional transcriptional architecture, providing cross-scale evidence for understanding the neurobiological basis of dispositional envy while highlighting the consistent involvement of the DMN.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Transcranial ultrasound neuromodulation of a human white matter tract.</title>
-      <link>https://doi.org/10.1073/pnas.2601066123</link>
-      <guid isPermaLink="false">doi:10.1073/pnas.2601066123</guid>
-      <description>Proceedings of the National Academy of Sciences of the United States of America
-
-Noninvasive methods to causally modulate human white matter tracts have proved elusive. In vitro and in vivo studies indicate that myelinated axons are sensitive to mechanical perturbations from ultrasound, providing a mechanistic rationale for targeting white matter tracts with ultrasound neuromodulation. Here, we demonstrate that transcranial ultrasound stimulation (TUS) targeted at the human corticospinal tract (CST) induces site-specific changes in motor neurophysiology. In a within-subject study, 15 healthy adults received 5 Hz repetitive TUS targeted at the left CST at the level of the superior internal capsule. The homologous tract in the opposite hemisphere and the ipsilateral motor cortex were targeted as comparison conditions to confirm site specificity. Left CST TUS increased corticomotor excitability and I-wave facilitation, whereas left motor cortex TUS reduced intracortical inhibition. Supporting analysis using diffusion tractography indicated that the magnitude of these changes depended jointly on ultrasound pressure and white matter microstructure (fractional anisotropy). These findings provide causal evidence that ultrasound can modulate white matter neurophysiology and establish TUS as a tool for noninvasive neuromodulation of white matter tracts in health and disorders of white matter.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Ultrasound-based sulcal depth as a bedside biomarker of cortical maturation in newborns: establishment of gestational age-specific reference curves.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122398</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122398</guid>
-      <description>NeuroImage
-
-Objective To explore the applicability of bedside ultrasound in the quantitative assessment of neonatal cortical maturity and provide evidence for clinical neurodevelopmental monitoring. Methods In this prospective study, we enrolled 178 neonates (gestational age (GA) range: 28.14 to 39.71weeks) admitted between June 2023 and November 2025. All participants underwent bedside cranial ultrasound examinations within 72 h after birth. Parameters measured in the left cerebral hemisphere included cingulate sulcus depth (CSD), Sylvian fissure depth (SFD), insular cortex height (ICH), parieto-occipital sulcus depth (POSD), insula perimeter (IP), and insula area (IA). We used stepwise multiple linear regression to identify independent predictors of cortical development, quantile regression to establish growth curves and 95% reference intervals, and the intraclass correlation coefficient (ICC) and Bland-Altman analysis to evaluate inter-observer reliability and measurement error. Results All cortical morphological indices were significantly and positively correlated with neonatal growth parameters (r or ρ= 0.540 to 0.939, P &lt; 0.05). We observed no significant difference in any cortical indicator with respect to sex or singleton/twin status (P &gt; 0.05). GA was the sole independent predictor for CSD and SFD (P &lt; 0.001). Both GA and BW were independent predictors for ICH, POSD, IP, and IA (P &lt; 0.05). Among the parameters, CSD demonstrated the strongest correlation with GA (ρ = 0.939) and the most suitable model fit (R2 = 0.887). For CSD, Bland-Altman analysis showed a mean difference of 0.075 mm, with 95% limits of agreement from -0.504 to 0.654 mm. Gestational-age-specific reference curves were successfully established. Conclusion Bedside cranial ultrasound may provide a non-invasive approach for the quantitative assessment of neonatal cortical development. CSD may serve as a candidate biomarker of cortical maturity, while the gestational-age-specific reference curves established in this study provide a preliminary reference for identifying neonates with potentially atypical cortical development.</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
     </item>

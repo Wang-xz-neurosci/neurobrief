@@ -5,9 +5,50 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/</link>
     <description>语言与大脑、结构与功能、脑疾病机理、静息态与自然刺激的文献观察</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:44:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:29:33 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cross-species digital xenocortication model delineates molecular correlates of human brain connectome</title>
+      <link>https://doi.org/10.21203/rs.3.rs-12232825/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-12232825/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract In this contribution, the cross-species digital xenocortication (CSDX) model based on a pairing of a human brain structure with one or more mouse brain structures was constructed and implemented to dissect the molecular correlates of the human brain connectome. Design of the CSDX model is based on the assumption that a human brain region and its named mouse counterpart occupy corresponding positions in an evolutionary conserved mammalian brain connectome plan, so that a projection strength measured between two mouse structures is informative about the relation between the two human structures paired with them. In the CSDX model, gene expression for the node was measured in the human brain, while connection strength between two nodes was measured in the mouse brain. CSDX models of different parcellations were employed to explore the potential regulatory associations of brain connectome patterns and constituents of protein-protein interaction (PPI) cascades of hybrid assembly pathways (HAP) of endogenous multiprotein complexes (EMC). Metrics of continuous engagement of the PPI cascade-nucleated protein dimers of CORUM multiprotein complexes have been identified as statistical components of the multivariate transcriptome-connectome associations. It accounts for additional connectome-associated variations beyond the five measured axes in the 82-node CSDX model. Comparisons of the seven-arm models of transcriptome-connectome associations demonstrate that the mouse-derived model generally fits the mouse brain connectome better, while the human-derived model assigns a significantly larger fraction of its transcriptome-connectome association to unique rather than net shared contributions. This study nominates elite panels of top-scoring candidate protein dimers and CORUM multiprotein complexes for follow-up mechanistic studies of their potential roles in structural-functional features governing mammalian brain connectome.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Stressing healthspan: sex and gender differences in the interplay among brain, metabolism and behavior.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107169</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107169</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Chronic consumption of ultra-processed foods rich in fats and sugars (Western Diet, WD) may act as a potent metabolic stressor, accelerating aging and impairing brain and metabolic functions through oxidative stress and systemic inflammation. As lifespan gains outpace improvements in healthspan, preventive strategies are urgently needed to mitigate the allostatic burden of nutritional stress. This review examines how chronic WD consumption disrupts brain-body homeostasis and alters aging trajectories, emphasizing sex- and gender-dependent vulnerability to cognitive decline and dementia. We highlight midlife as a critical window for intervention to counteract metabolic stress and promote brain and metabolic plasticity. Given their potential to activate endogenous cellular stress-response pathways (hormesis) and enhance antioxidant, anti-inflammatory, and metabolic resilience mechanisms, we critically evaluate evidence for polyphenol-rich diets and their role in promoting healthy aging. Finally, we discuss the translational potential and limitations of polyphenol-based interventions, advocating a shift from reactive, disease-centred care towards a proactive, lifelong health-care approach based on balanced diets and polyphenol consumption to reduce the burden of age-related diseases.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Mapping brain stimulation targets for human prosocial behaviors with electric field modeling.</title>
+      <link>https://doi.org/10.1016/j.brs.2026.103291</link>
+      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103291</guid>
+      <description>Brain stimulation
+
+INTRODUCTION: Prosocial behaviors like empathy and altruism are fundamental to human interactions, yet a quantitative causal mapping of their neural basis remains limited. While neuroimaging identifies correlational networks, establishing which nodes causally control these functions requires direct intervention with methods such as brain stimulation. However, the efficacy of these techniques has been hindered by inconsistent outcomes, driven largely by variable cortical electric fields (E-fields) arising from different stimulation montages and individual anatomy. MATERIAL AND METHODS: Here, we address this heterogeneity by synthesizing data from 36 placebo-controlled (1,550 participants) transcranial direct current stimulation studies. By simulating the cortical E-field of each study's montage in eleven canonical head models, we mapped stimulation targets to behavioral outcomes. RESULTS: Empathy modulation was linked to the bilateral ventromedial and left ventrolateral prefrontal cortex. Theory of mind (ToM) modulation was linked to the right supramarginal gyrus and sensorimotor cortex. Altruism was not linked to a single focal target, suggesting a distributed neural architecture. Finally, we used these maps to computationally derive candidate stimulation protocols targeting the identified empathy and ToM regions. CONCLUSION: This work provides an exploratory quantitative mapping of cortical targets associated with these prosocial functions and proposes candidate stimulation protocols for empirical validation in future studies.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Inflammatory links to externalizing behaviors: The mediating role of medial prefrontal cortex morphology.</title>
+      <link>https://doi.org/10.1016/j.bbi.2026.107354</link>
+      <guid isPermaLink="false">doi:10.1016/j.bbi.2026.107354</guid>
+      <description>Brain, behavior, and immunity
+
+BACKGROUND: Acute inflammatory activities, such as the release of proinflammatory cytokines, help maintain good health in response to irritants, pathogens, or injury. However, chronic low-grade inflammation is related to detrimental neuropsychological outcomes. For example, inflammatory biomarkers are often associated with smaller prefrontal cortical volumes, and separately, with greater externalizing symptoms. However, it is unknown whether chronic low-grade inflammation may link to externalizing problems via aberrations in prefrontal cortical structure. METHODS: A sample of 108 8-to-15-year-old healthy participants completed structural MRI scans and provided saliva samples from which we measured medial prefrontal cortex (mPFC) volumes, and quantified five biomarkers of inflammation (CRP, IL-1β, IL-6, IL-8, TNF-α), respectively. Parents completed a questionnaire reporting on their children's externalizing problems. We tested whether the inflammatory biomarkers were associated with mPFC volume and, in turn, aggression and conduct problem scores. RESULTS: We identified significant indirect pathways for aggression (CRP: β = 0.05, 95% CI [0.01, 0.08]; IL-8: β = -0.08, 95% CI [-0.13, -0.01]) and conduct problems (CRP: β = 0.06, 95% CI [0.01, 0.10]; IL-8: β = -0.10, 95% CI [-0.14, -0.01]). Specifically, IL-8 was positively associated with mPFC volume (β = 0.27, pFDR = 0.022), whereas CRP trended toward an inverse relationship (β = -0.17, pFDR = 0.053). Youth with larger mPFC volumes tended to have lower reported aggression (β = -0.29, pFDR = 0.030) and conduct problems (β = -0.36, pFDR = 0.013). CONCLUSIONS: Our findings suggest novel neuroinflammatory links, which may portend externalizing problems in typical development.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+    </item>
     <item>
       <title>Narrative Engagement as Audience-Story Alignment Tracked by Gaze Coupling</title>
       <link>https://doi.org/10.31234/phdfu_v1</link>
@@ -48,16 +89,6 @@ Abstract The brain differences of dyslexia are well described and its genetic ri
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Brain Network Plasticity Underlying Tai Chi-Enhanced Dynamic Postural Control in Older Adults with Mild Cognitive Impairment: A Randomized Trial.</title>
-      <link>https://doi.org/10.1249/mss.0000000000004245</link>
-      <guid isPermaLink="false">doi:10.1249/mss.0000000000004245</guid>
-      <description>Medicine and science in sports and exercise
-
-To determine whether a 12-week Tai Chi intervention improves dynamic postural control in older adults with mild cognitive impairment (MCI) and to examine associated cortical network changes using functional near-infrared spectroscopy (fNIRS) and graph-theoretical analysis. Fifty-nine participants with complete pre- and post-intervention data were analyzed (Tai Chi, n = 30; control, n = 29). The Tai Chi group completed four supervised 60-min sessions per week, whereas the control group maintained its usual lifestyle. During walking, postural control was assessed using motion-capture and force-platform data, and cortical hemodynamic signals were recorded using fNIRS. Postural control outcomes were analyzed using mixed-design ANOVA, while correlations between changes in nodal efficiency (Ne) and postural control measures were assessed using Pearson correlation with BH-FDR correction. Significant group × time interactions were observed for anterior-posterior (AP) margin of stability (MOS; p = 0.006) and AP center-of-mass-center-of-pressure inclination angle (p = 0.039). Simple-effects analyses showed that, after the intervention, AP MOS increased (p &lt; 0.001), and AP inclination angle decreased (p = 0.003) in the Tai Chi group. Tai Chi increased Ne in prefrontal and motor cortical regions, with left inferior frontal gyrus (L-IFG) and right primary motor cortex (R-M1) Ne changes positively associated with improvements in AP-Angle (r = 0.458, p &lt; 0.001) and AP MOS (r = 0.448, p &lt; 0.001), respectively. Global network metrics remained unchanged. A 12-week Tai Chi intervention improved dynamic postural control in older adults with MCI, accompanied by increased nodal efficiency in task-relevant prefrontal and motor cortical regions. Changes in L-IFG and R-M1 nodal efficiency were positively associated with improvements in AP Angle and AP MOS, respectively.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
     </item>
     <item>
       <title>Sleep Architecture, Overnight Brain Physiology, and Neurobehavioral Vulnerability in Medical Trainees.</title>
@@ -485,37 +516,6 @@ The human brain encodes spoken and abstract language features at distinct hierar
 Objectives Left-behind experience (LBE) has been widely recognized as a risk factor for adverse mental health outcomes in children and adolescents, yet the underlying biological mechanisms remain poorly understood. To identify the mediating roles of inflammation, telomere length (TL), and striatal microstructure in the long-term psychological consequences of LBE in youth. Methods A total of 687 students from primary, secondary, and university levels in southwest China were assessed for LBE duration, inflammatory biomarkers (e.g. IL-6 and TNF-α), TL, and mental health outcomes. A subset of college students (n = 60; 29 with long-term LBE and 31 without LBE) underwent MRI scanning to quantify free water imaging in the brain. Multivariate mediation models were used to disentangle the pathways linking LBE, inflammation, telomere attrition, brain microstructure, and psychological distress. Results Longer LBE duration was associated with higher levels of peripheral inflammatory markers, accelerated telomere shortening, and increased striatal free water content, all of which predicted greater psychological distress. Mediation analyses revealed that both peripheral and neural inflammation, as well as telomere attrition, significantly mediated the relationship between LBE and psychological distress, with evidence of cumulative effects across age groups. Conclusions These findings highlight that LBE exerts long-term effects on psychological distress through interconnected inflammatory, cellular aging, and neurostructural pathways. The identification of both peripheral and central inflammation as key mediators provides novel targets for early intervention and prevention strategies in left-behind youth.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Bodily rhythms as a scaffold for active sensing.</title>
-      <link>https://doi.org/10.1016/j.tics.2026.11.011</link>
-      <guid isPermaLink="false">doi:10.1016/j.tics.2026.11.011</guid>
-      <description>Trends in cognitive sciences
-
-Perception guides action, while action determines which information is sampled and becomes available. Active sensing captures the information-directed component of this loop, through which organisms adjust sampling to task demands. Crucially, sampling unfolds alongside cardiac and respiratory cycles, which create time-varying conditions for perception and action. We propose that these rhythms should be incorporated into accounts of action-perception and active sensing because they may organize when and how sensing and action occur. To formalize this, we introduce a three-level framework that distinguishes bodily influences on externally imposed sensory events from those that organize and adapt the acquisition of information itself. This framework treats bodily rhythms as a temporal scaffold with consequences for what organisms sense, learn, and expect to perceive.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Brain changes in children with ADHD: A narrative review of structural and functional magnetic resonance imaging findings.</title>
-      <link>https://doi.org/10.1016/j.pscychresns.2026.112419</link>
-      <guid isPermaLink="false">doi:10.1016/j.pscychresns.2026.112419</guid>
-      <description>Psychiatry research. Neuroimaging
-
-Attention-deficit/hyperactivity disorder (ADHD) affects approximately 5.9 to 7.1 percent of children and adolescents worldwide. Magnetic resonance imaging (MRI) has been used for more than two decades to identify brain differences between affected children and their typically developing peers. This narrative review synthesizes evidence from structural MRI, functional MRI, diffusion tensor imaging (DTI), and magnetic resonance spectroscopy studies in children with ADHD. A literature search was conducted in PubMed and Scopus for peer-reviewed studies published between 2000 and 2025. Earlier meta-analyses reported a global brain volume reduction of three to four percent in affected children, with the most robust effects observed in the cerebellum and prefrontal cortex; however, a large population-based study with rigorous motion correction found substantially smaller effect sizes. Functional imaging reveals atypical activation patterns in frontostriatal circuits and the default mode network, and some studies suggest that medication may attenuate certain ADHD-control differences, although causality cannot yet be inferred. DTI shows disrupted white matter integrity in the corpus callosum and superior longitudinal fasciculus, though findings vary considerably across studies. A major controversy in the field comes from a large population-based study that found only minimal structural differences after controlling for motion and other confounders. This review argues that the inconsistency across studies arises primarily from differences in sample characteristics, imaging protocols, motion correction methods, and medication status. No single MRI marker currently has sufficient sensitivity or specificity for individual-level clinical diagnosis. However, multimodal imaging approaches in well-characterized samples continue to improve our understanding of the neurobiological basis of ADHD .</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Neural correlates of syntactic processing across language, mathematics, and programming.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122410</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122410</guid>
-      <description>NeuroImage
-
-Syntactic structure is a defining feature of language, mathematics, and computer programming, yet it remains unclear whether processing these rule-governed systems relies on domain-specific circuits or similar neural mechanisms. To address this question, we manipulated syntactic structure across all three domains and examined whether syntactic processing engages similar neurocognitive processes. Participants completed a syntactic-violation task in which well-formed sequences and corresponding structurally incorrect sequences within each domain were presented using rapid serial visual presentation; participants judged grammatical acceptability while electroencephalography (EEG) was recorded. Event-related potentials (ERPs) were time-locked to the critical element. Across all three domains, syntactic violations elicited a robust late positive deflection relative to well-formed controls. While sharing a similar time course with the P600 component classically associated with syntactic reanalysis and integration difficulty in language, these late positivities exhibited distinct, domain-specific scalp distributions. Multivariate pattern analyses reliably decoded violation-related neural activity within each domain. Cross-classification analyses demonstrated that neural patterns trained to distinguish violations in language generalized to mathematics and programming. These results demonstrate that syntactic processing across domains draws upon overlapping neural representation while retaining domain-unique features.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:44:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:29:33 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stressing healthspan: sex and gender differences in the interplay among brain, metabolism and behavior.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107169</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107169</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Chronic consumption of ultra-processed foods rich in fats and sugars (Western Diet, WD) may act as a potent metabolic stressor, accelerating aging and impairing brain and metabolic functions through oxidative stress and systemic inflammation. As lifespan gains outpace improvements in healthspan, preventive strategies are urgently needed to mitigate the allostatic burden of nutritional stress. This review examines how chronic WD consumption disrupts brain-body homeostasis and alters aging trajectories, emphasizing sex- and gender-dependent vulnerability to cognitive decline and dementia. We highlight midlife as a critical window for intervention to counteract metabolic stress and promote brain and metabolic plasticity. Given their potential to activate endogenous cellular stress-response pathways (hormesis) and enhance antioxidant, anti-inflammatory, and metabolic resilience mechanisms, we critically evaluate evidence for polyphenol-rich diets and their role in promoting healthy aging. Finally, we discuss the translational potential and limitations of polyphenol-based interventions, advocating a shift from reactive, disease-centred care towards a proactive, lifelong health-care approach based on balanced diets and polyphenol consumption to reduce the burden of age-related diseases.</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Temporal interference stimulation: from mechanisms to circuit-based therapeutics.</title>
       <link>https://doi.org/10.1093/brain/awag455</link>
@@ -61,6 +72,18 @@ The habenula (Hb) is a key forebrain-midbrain hub involved in aversion and relap
 
 Therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent clinical trials have produced heterogenous results. Uncertainty in the neuroanatomical target may contribute to this heterogeneity. To derive a neuroanatomical target, we studied verbal episodic memory changes across 1247 patients in 12 independent datasets, including patients with focal lesions (n = 985), DBS sites (n = 180), and TMS sites (n = 82). We found lesion and stimulation sites causing verbal episodic memory changes converged on a common brain network. In 3 held-out datasets, we found that connectivity to this convergent memory network explained more variance than connectivity to modality-specific maps or other neuroanatomy previously implicated in memory. In a meta-analysis of 21 prior brain stimulation trials for Alzheimer Disease, overlap between stimulation site and our convergent memory network correlated with trial effect size. In conclusion, we find Lesions, DBS, and TMS sites influencing verbal episodic memory converge upon a single network, and this network may inform targeting in future neuromodulation trials.</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Stomach-brain communication in affective regulation: Sensory processing across disease and recovery.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107161</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107161</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Gastric physiology and affective symptoms do not always change in parallel. Sensory-neuron classification, circuit-selective manipulation and simultaneous stomach-brain recordings reveal multiple transformations between gastric state and behavioural response. This review synthesises evidence on gastric conditions, afferent encoding and central processing, and examines how descending regulation modifies subsequent sensory feedback. Existing studies demonstrate task- and state-dependent effects of gastroduodenal input on behaviour, dissociations between gastric function and symptoms, and the capacity of previously recruited neural populations to reinstate gastric inflammation after resolution. We propose a disease-stage framework in which the processes sustaining affective symptoms may differ from those initiating gastric pathology. Three candidate mechanisms are considered: continuing abnormal gastric input, altered central processing after peripheral recovery, and renewed descending effects during stress. Tissue healing is distinguished from recovery of gastric mechanics and sensory function. Stimulus-evoked responses and ongoing rhythmic coupling provide complementary measurements for testing these alternatives; coupling alone does not establish a coordinating function. Functional dyspepsia, gastroparesis and gastric mucosal injury offer settings in which organ function, sensory responses and affect can be followed across symptom onset, recovery and renewed stress. Combining longitudinal measurements with selective, reversible interventions could identify which process remains necessary at each stage. Establishing reproducible physiological phenotypes and their prospective relation to treatment response would bring this framework closer to clinical stratification.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
       <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
@@ -538,29 +561,6 @@ This study investigated the associations among Full Scale Intelligence Quotient 
 
 来源未提供摘要。</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Clinical characteristics and neuroimaging and electroencephalographic features of pediatric MOG-ab and NMDAR-ab overlapping syndrome: a single-center retrospective study.</title>
-      <link>https://doi.org/10.3389/fneur.2026.1983166</link>
-      <guid isPermaLink="false">doi:10.3389/fneur.2026.1983166</guid>
-      <description>Frontiers in neurology
-
-Objective To investigate the clinical characteristics, auxiliary examinations, treatment, and outcomes of children with myelin oligodendrocyte glycoprotein (MOG) antibody and N-methyl-D-aspartate receptor (NMDAR) antibody overlapping syndrome (MNOS). Methods We retrospectively analyzed the clinical data of 12 children with MNOS and compared them with those of 32 children with myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD) and 20 children with N-methyl-D-aspartate receptor antibody encephalitis (NMDAR-Ab-E). Clinical manifestations, laboratory findings, neuroimaging features, electroencephalographic (EEG) findings, treatment response, and relapse were compared among the three groups. Results The mean age at onset in the MNOS group was 7.67 ± 2.81 years, and 75.0% of the patients were female. The most common clinical manifestations included headache, fever, psycho-behavioral abnormality, consciousness disturbance, sleep disorder, and seizures. Type II cerebrospinal fluid (CSF) oligoclonal bands (OCBs) were detected in 83.3% of children with MNOS. Magnetic resonance imaging (MRI) abnormalities were observed in 83.3%, predominantly involving the deep white matter, hippocampus, and brainstem. EEG abnormalities were present in 91.7%, most commonly characterized by background slowing and slow-wave or epileptiform discharges. Compared with the MOG-ab (+) /NMDAR-ab (-) group, children with MNOS more frequently exhibited psycho-behavioral abnormality, hippocampal involvement, type II CSF OCBs, and posteriorly distributed EEG abnormalities. Compared with the NMDAR-ab (+)/MOG-ab (-) group, patients with MNOS were younger at disease onset and showed more prominent CSF inflammatory findings and MRI abnormalities. All patients with MNOS received acute-phase immunotherapy, with improvement in neurological function following treatment. During a median follow-up of 43.5 months, the relapse rate was 75.0% in the MNOS group, compared with 40.6% in the MOGAD group and 0% in the NMDAR-Ab-E group. Conclusion Pediatric MNOS exhibits overlapping features of MOGAD and NMDAR-Ab-E, with potentially distinguishing findings in CSF, MRI, and EEG. Most patients respond favorably to acute-phase immunotherapy; however, relapses are common, highlighting the importance of early recognition and long-term follow-up.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Toward a composite framework of consciousness: Integrating brain-body interactions, sentience, and neuroimaging in disorders of consciousness.</title>
-      <link>https://doi.org/10.1162/imag.a.1477</link>
-      <guid isPermaLink="false">doi:10.1162/imag.a.1477</guid>
-      <description>Imaging neuroscience (Cambridge, Mass.)
-
-The accurate assessment of consciousness in non-communicative patients remains a major challenge for neuroscience and clinical care. While behavioral scales such as the Coma Recovery Scale-Revised (CRS-R) provide standardized tools for diagnosis, they are limited by patients' motor impairments and the absence of subjective report. Neuroimaging and electrophysiological methods, including EEG, fMRI, and PET, have transformed this landscape, revealing covert consciousness in up to 40% of patients previously judged unresponsive. However, these approaches primarily target cognitive aspects of awareness (sapience) and largely overlook sentience, the capacity for feeling and affective experience. Recent evidence indicates that brain-body interactions, including heart-brain, breath-brain, and gut-brain dynamics, carry clinically relevant information about consciousness and emotion, often in a dynamic and state-dependent manner. These autonomic and interoceptive measures may provide additional diagnostic and prognostic value, reflecting embodied and affective dimensions of conscious experience. Integrating such measures with established neuroimaging correlates could yield a more comprehensive, individualized profile of consciousness-one that bridges neural, behavioral, and emotional domains by providing insights into dimensions of consciousness that typically rely on subjective report. Rather than seeking a single "gold standard," this perspective proposes a composite framework for consciousness assessment that unites behavioral observation, neural imaging, and bodily physiology. Such a multidimensional approach could enhance diagnostic precision, guide personalized treatment, and deepen understanding of sentience in patients with prolonged disorders of consciousness.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
   </channel>

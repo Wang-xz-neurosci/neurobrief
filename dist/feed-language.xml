@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:44:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:29:33 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -171,6 +171,18 @@ The development of language and complex toolmaking abilities are considered hall
       <category>语言与脑</category>
       <category>其他认知与脑</category>
       <category>结构与功能</category>
+    </item>
+    <item>
+      <title>Stomach-brain communication in affective regulation: Sensory processing across disease and recovery.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107161</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107161</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Gastric physiology and affective symptoms do not always change in parallel. Sensory-neuron classification, circuit-selective manipulation and simultaneous stomach-brain recordings reveal multiple transformations between gastric state and behavioural response. This review synthesises evidence on gastric conditions, afferent encoding and central processing, and examines how descending regulation modifies subsequent sensory feedback. Existing studies demonstrate task- and state-dependent effects of gastroduodenal input on behaviour, dissociations between gastric function and symptoms, and the capacity of previously recruited neural populations to reinstate gastric inflammation after resolution. We propose a disease-stage framework in which the processes sustaining affective symptoms may differ from those initiating gastric pathology. Three candidate mechanisms are considered: continuing abnormal gastric input, altered central processing after peripheral recovery, and renewed descending effects during stress. Tissue healing is distinguished from recovery of gastric mechanics and sensory function. Stimulus-evoked responses and ongoing rhythmic coupling provide complementary measurements for testing these alternatives; coupling alone does not establish a coordinating function. Functional dyspepsia, gastroparesis and gastric mucosal injury offer settings in which organ function, sensory responses and affect can be followed across symptom onset, recovery and renewed stress. Combining longitudinal measurements with selective, reversible interventions could identify which process remains necessary at each stage. Establishing reproducible physiological phenotypes and their prospective relation to treatment response would bring this framework closer to clinical stratification.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
     </item>
     <item>
       <title>Neural discrimination of objects, faces, and print in dyslexic and typical readers: A steady-state visual evoked potential study</title>
@@ -516,17 +528,6 @@ ABSTRACT Managing multiple languages is expected to place substantial demands on
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Surprise in the Mind and Brain Tracks Representational Prediction Error in Large Language Models</title>
-      <link>https://doi.org/10.64898/2026.12.10.772918</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.10.772918</guid>
-      <description>[预印本] bioRxiv
-
-Surprise in language occurs when incoming linguistic information, such as an event in a story, violates expectations. Here we ask what computation drives people’s surprise in narratives. We introduce a measure, representational prediction error, which leverages large language models (LLMs) to quantify similarity between predicted and actual story text. Across two audio stories (one in English, and a second presented in English, Mandarin Chinese, and French), we quantified event-level surprise using human self-reported ratings and a brain-based model of surprise applied to fMRI data. Representational prediction error correlated with self-reported and brain signatures of surprise across events in both stories, suggesting that surprise during narratives is driven by mismatch between representations of expectation and reality in semantic space. Significance Prediction error, the difference between what we expect and what happens, is a fundamental signal in cognition. Although it is straightforward to compute in situations with a few well-defined outcomes, such as a coin flip, it is difficult in naturalistic settings such as language comprehension, where predictions are more open-ended and high-dimensional. We introduce representational prediction error, which uses large language models to measure the distance between predicted and actual text in a semantic embedding space. Representational prediction error tracked listeners’ self-reported and neural signatures of surprise during stories, while word probability did not. This approach provides a framework for quantifying linguistic surprise in the wild and may extend to other domains where AI models can use internal representations to generate predictions.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>静息态与自然刺激</category>
     </item>
   </channel>
 </rss>
