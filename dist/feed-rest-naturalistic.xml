@@ -5,9 +5,19 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=rest-naturalistic</link>
     <description>静息态，以及电影、故事、自然语音与语篇理解中的脑活动</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 22:29:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:41:34 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-rest-naturalistic.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Enhanced temporal predominance and transitions to microstate class D during resting state in high test anxiety.</title>
+      <link>https://doi.org/10.1016/j.biopsycho.2026.109456</link>
+      <guid isPermaLink="false">doi:10.1016/j.biopsycho.2026.109456</guid>
+      <description>Biological psychology
+
+Current research on the neural mechanisms of test anxiety has predominantly examined task-related electroencephalography (EEG) activity, yet findings remain inconsistent, spanning from impaired top-down attentional control to excessive resource recruitment. Resting-state EEG circumvents task-related confounds and may therefore provide a cleaner neural measure, but evidence remains limited. The present study aimed to investigate the baseline neurophysiological representations of test anxiety by comparing the resting-state EEG microstate characteristics between high test anxiety (HTA) and low test anxiety (LTA) individuals. A total of 310 participants completed the Test Anxiety Scale (TAS). From these, 60 were selected via extreme-group selection: 30 HTA (TAS &gt; 20) and 30 LTA (TAS &lt; 12). Only four-minute eyes-closed resting-state EEG was analyzed using microstate analysis to compare the temporal parameters and transition probabilities of microstate classes A-D between the two groups. Compared to the LTA group, the HTA group exhibited significantly increased time coverage, occurrence of microstate class D, and a higher transition probability from other states to microstate class D. Furthermore, most parameters of microstate class D were positively associated with TAS in exploratory pooled analyses. Individuals with HTA showed greater temporal predominance of microstate class D and increased transition probabilities toward microstate class D during resting state. These exploratory results may be consistent with theoretical accounts of persistent worry in test anxiety. Whether the observed microstate pattern differs from that in generalized anxiety or depressive disorders remains to be determined in future studies including clinical comparison groups. This study is not preregistered.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Narrative Engagement as Audience-Story Alignment Tracked by Gaze Coupling</title>
       <link>https://doi.org/10.31234/phdfu_v1</link>
@@ -169,6 +179,16 @@ The habenula (Hb) is a key forebrain-midbrain hub involved in aversion and relap
       <description>Journal of neural engineering
 
 Objective cEEGrid, a C-shaped flexible electrode array worn around the ear, has been applied across auditory, cognitive, brain-computer interface, clinical, and sleep applications. We ask what cEEGrid measures, how reliably it does so, and what separates laboratory feasibility from real-world use. Approach. In this scoping review and quantitative methodological audit, we examined 67 studies using cEEGrid or its direct variants. We assessed acquisition hardware, analysis algorithms, and conventions for channel naming, montages, and re-referencing, and compared reported performance with simultaneously recorded reference systems when paired data were available. Main results. Under controlled conditions, cEEGrid detected most target EEG signals, and also non-EEG signals like eye movements, heartbeats, and facial activities. Compared with the reference systems, however, task performance, amplitude, and signal-to-noise ratio were mostly lower. Mechanisms that account for these differences hinge on channel geometry: event-related potential (ERP) differences from cEEGrid largely disappeared for a cap electrode pair of similar position, spacing, and orientation. Auditory ERPs were replicated across several independent datasets, whereas evidence for other target signals remains limited. Participants were mostly healthy adults, sample sizes were small, and test-retest stability was rarely examined. Although the cEEGrid array geometry has not changed since 2015, amplifiers, channel naming, re-referencing, and artefact handling vary, and key methodological parameters are underreported, limiting cross-study comparison. Nonlinear methods often improved both cEEGrid and scalp-EEG decoding, narrowing the performance gap between the two approaches for short-window steady-state visual evoked potentials and automatic sleep scoring. Outside the laboratory, cEEGrid still captured auditory ERPs and supported home sleep staging, but few studies involved patients (7/67) or out-of-lab settings (11/67), and naturalistic sounds and movement often degraded signal quality. Significance. Current evidence supports group-level cEEGrid research under controlled conditions. Individual diagnosis and everyday monitoring require cross-day retests, individual-level results, paradigms redesigned around everyday settings, and standardised reporting. These requirements extend to wider ear-EEG research.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Aperiodic components of human development exhibit an interaction between age and sex: A resting-state EEG study.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101883</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101883</guid>
+      <description>Developmental cognitive neuroscience
+
+Resting-state electroencephalography (EEG) undergoes marked developmental change, yet whether sex differences in aperiodic and periodic components vary with age remains unclear. We examined resting-state EEG in 6536 Chinese children and adolescents (53.8% male; aged 6-18 years) recruited across 22 testing sites in China from 2023 to 2025 during eyes-closed and eyes-open conditions. Aperiodic and periodic activity were characterized using spectral parameterization and two-Gaussian modeling. In this cross-sectional sample, the aperiodic exponent and offset showed nonlinear age-related declines, with steeper declines during adolescence. Exponent values were higher in girls during late childhood but higher in boys throughout much of adolescence. In the parietal region, periodic alpha peak frequency increased nonlinearly and was higher in males only under eyes-closed, with beta peak frequency showing condition-dependent developmental patterns. These cross-sectional findings provide evidence for an age-dependent reversal of sex differences in aperiodic EEG activity; longitudinal data are needed to determine whether this pattern reflects within-person developmental change.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
     </item>
@@ -496,26 +516,6 @@ Aim Randomized clinical trials have renewed interest in psychedelic compounds su
 
 来源未提供摘要。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>From topography to connectome: Toward an integrated understanding of the resting brain</title>
-      <link>https://europepmc.org/article/PMC/PMC13876576</link>
-      <guid isPermaLink="false">PMC:PMC13876576</guid>
-      <description>Science advances
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>A geometry-inspired method to estimate within-network synchronization from functional Magnetic Resonance Imaging data.</title>
-      <link>https://doi.org/10.64898/2026.12.17.774812</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.17.774812</guid>
-      <description>[预印本] bioRxiv
-
-Quantifying time-resolved synchronization within large-scale brain networks is central to contemporary functional neuroimaging, yet most phase-based approaches emphasize pairwise relationships or local summaries rather than the collective phase organization of all parcels within a network. In this work, we introduce a geometry-inspired method for estimating within-network synchronization from instantaneous phase fMRI data. Based on a von Mises Mixture Modeling (vMMM) framework, we derive time-resolved estimates of within-network synchronization in a large cohort of participants from the Human Connectome Project during a working memory task and resting-state conditions. For each network and at each point in time, the vMMM framework evaluated candidate fits using uniform, unimodal, bimodal and trimodal mixtures of von Mises distributions, with optimal model selection determined by the Bayesian Information Criterion (BIC). We demonstrate that, across participants, within-network phase distributions in the visual, somatomotor, dorsal attention, and ventral attention networks are optimally described in roughly equal proportions by unimodal and bimodal fits during baseline, but shift during working memory task blocks to being predominantly described by a unimodal distribution, reflecting an increase in within-network synchronization. A weaker transition from bimodal/unimodal phase configurations to unimodal distributions was observed in the frontoparietal and default mode networks. Within-network synchronization in the limbic and basal ganglia and thalamic networks remained largely unaffected by task demands. During resting-state, network-specific phase distributions exhibited stationary profiles, maintained primarily in uniform, unimodal or bimodal configurations. We discuss the methodological applicability, potential limitations and biological interpretability of von Mises Mixture Modeling of within-network synchronization based on fMRI data.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
     </item>
   </channel>
