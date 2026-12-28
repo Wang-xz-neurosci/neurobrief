@@ -5,9 +5,40 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:41:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:45:19 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Clinical Reasoning: A 15-Year-Old Boy Presenting With Progressive Hearing Impairment.</title>
+      <link>https://doi.org/10.1212/wnl.0000000000218917</link>
+      <guid isPermaLink="false">doi:10.1212/wnl.0000000000218917</guid>
+      <description>Neurology
+
+We report a 15-year-old adolescent boy with progressive hearing impairment over 3 months, characterized by the inability to comprehend spoken words despite preserved perception of environmental sounds and an intact response to written commands. Neurologic examination was unremarkable except for impaired auditory comprehension. Brainstem auditory evoked potentials were normal. Cranial MRI revealed bilateral symmetrical white matter hyperintensities involving the geniculotemporal auditory pathways, and neuroimaging findings were suggestive of demyelination of the auditory radiations. We discuss the clinical localization, differential diagnoses, radiologic approach, and management of auditory agnosia in a child.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Do the Right (Hemispheric) Thing: Early Screening for Communication Deficits After Right-Sided Strokes.</title>
+      <link>https://doi.org/10.1212/cpj.0000000000200710</link>
+      <guid isPermaLink="false">doi:10.1212/cpj.0000000000200710</guid>
+      <description>Neurology. Clinical practice
+
+来源未提供摘要。</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Cortical Mechanisms of Speech Perception in Pediatric Cochlear Implant Users: A Developmental Network Perspective From Functional Near-Infrared Spectroscopy Studies.</title>
+      <link>https://doi.org/10.1044/2026_aja-26-00083</link>
+      <guid isPermaLink="false">doi:10.1044/2026_aja-26-00083</guid>
+      <description>American journal of audiology
+
+PURPOSE: The aim of this study was to summarize current evidence on cortical mechanisms underlying speech perception in pediatric cochlear implant (CI) users using functional near-infrared spectroscopy (fNIRS). METHOD: A systematic search of PubMed, Scopus, and Web of Science identified studies published up to February 2026 that used fNIRS to investigate speech perception or speech-related auditory processing in pediatric CI users. Ten studies met the inclusion criteria. RESULTS: Across studies, speech perception tasks consistently elicited activation in temporal auditory cortices. Additional involvement of frontal, parietal, and multisensory cortical regions was frequently reported. Frontal activation was commonly interpreted as reflecting increased listening effort or compensatory cognitive processing, particularly in challenging listening conditions. Evidence of cross-modal and audiovisual interactions suggested that visual and multisensory mechanisms may support speech perception when auditory input is degraded. Longitudinal findings further indicated that cortical activation patterns change with increasing auditory experience following implantation. CONCLUSION: Speech perception in pediatric CI users appears to depend on experience-driven reorganization of distributed cortical networks rather than isolated auditory cortical activity, highlighting the role of higher order and multisensory processes in supporting speech understanding after implantation.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
     <item>
       <title>Mapping the brain signature of dyslexia risk onto histamine, acetylcholine and glutamate receptor systems</title>
       <link>https://doi.org/10.21203/rs.3.rs-10975011/v1</link>
@@ -496,38 +527,6 @@ Abstract Individuals exhibiting a left visual field advantage (LVFA) are presume
 来源未提供摘要。</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Neural speech tracking across adulthood: Effects of background noise and associations with auditory and cognitive abilities</title>
-      <link>https://doi.org/10.64898/2026.12.12.773544</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.12.773544</guid>
-      <description>[预印本] bioRxiv
-
-Neural speech tracking (NST) reflects how ongoing neural activity follows specific features of continuous speech. Previous studies show that cortical tracking of the speech envelope can increase with advancing age and under challenging listening conditions. However, the relationship between these changes in NST and individual auditory and cognitive abilities remains poorly understood. This study examined the effects of background noise on NST and its associations with auditory and cognitive abilities in 62 adults aged 21–76 years, divided into young, middle-aged, and older groups. EEG was recorded during continuous speech listening in clear and noise conditions, using individually adjusted signal-to-noise ratios for comparable speech intelligibility in noise. NST was assessed using forward modeling (temporal response functions (TRFs) and EEG prediction accuracy) and backward modeling (speech envelope reconstruction accuracy). Hearing sensitivity, speech-in-noise performance, and temporal and spectral auditory processing were assessed alongside cognitive measures of working memory, inhibitory control, and cognitive flexibility. NST increased with age across all measures. Noise increased P2–N1 TRF amplitudes across all age groups, whereas P1–N1 amplitudes remained unchanged. EEG prediction and envelope reconstruction accuracy increased in noise among middle-aged and older adults, but not younger adults. After age adjustment, better psychoacoustic performance was associated with larger TRF amplitudes and higher EEG prediction accuracy, whereas hearing thresholds, speech-in-noise performance, and cognitive abilities showed no significant associations with NST. These associations did not differ significantly between conditions. These findings highlight age- and measure-dependent noise effects on NST and the importance of psychoacoustic abilities in NST interpretation.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Depth-dependent organization of cortical tissue differences associated with preterm birth</title>
-      <link>https://doi.org/10.64898/2026.12.11.773444</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.11.773444</guid>
-      <description>[预印本] bioRxiv
-
-Late gestation is marked by rapid differentiation of the human cerebral cortex. Its laminar organization makes radial position a meaningful dimension of maturation. Preterm birth shifts part of this development into the extrauterine environment, where dysmaturation may occur without overt brain injury. We examined diffusion MRI profiles across cortical depth in 64 preterm- and 281 term-born infants at comparable postmenstrual ages, alongside myelin-sensitive structural MRI profiles in a subset of 304 infants. Prematurity-associated differences varied across depth and MRI contrasts: diffusion profile shape differed between groups even when the regional depth averages were similar; group differences in free-water-eliminated mean diffusivity were more pronounced toward the cortex–white matter boundary; and T1w/T2w ratio was lower throughout the cortical ribbon in preterm-born infants. At matched scan age, these phenotypes also varied with birth timing. Neonatal diffusion profiles showed region-specific associations with receptive language at approximately 19 months. These findings reveal prematurity-associated alterations in the radial organization of the cerebral cortex and provide a basis for investigating its subsequent developmental trajectories and functional significance.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Beyond bilingualism: multilingual experience, interference control and regional grey matter volume</title>
-      <link>https://doi.org/10.64898/2026.12.11.773201</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.11.773201</guid>
-      <description>[预印本] bioRxiv
-
-ABSTRACT Managing multiple languages is expected to place substantial demands on executive functions, yet despite extensive research on the relationships between these functions, bilingualism, and brain structure, relatively little is known about how these relationships extend, across the multilingual spectrum. The present study investigated the relationships between multilingual experience, interference control, and the grey matter volume of brain regions supporting inhibition, as well as the shape of these relationships (i.e., linear or nonlinear). A sample of 112 adults with a wide variety of multilingual backgrounds (2 to 13 known languages) was assessed using a continuous multilingual speaking measure and interference control performance derived from the ANT-I task. Grey matter volumes were extracted from 18 cortical and subcortical regions implicated in inhibitory control, and generalised additive (mixed) models (GAMs) were used to characterise the shape of the relationships. Greater multilingual experience was significantly associated with poorer interference control performance through a linear relationship. In contrast, multilingual experience was not associated with grey matter volume in inhibitory control-related brain regions and did not modulate the relationship between interference control performance and regional brain volume. Interference control performance itself was nonlinearly associated with the volume of the right anterior insula and right putamen, characterised by a negative plateauing and a U-shaped relationship, respectively. These findings indicate a behavioural association between multilingual experience and interference control without a corresponding association with ROI volume, and highlight that relationships beyond bilingualism may differ from those commonly proposed by the bilingual advantage literature. More broadly, they emphasize the importance of characterising multilingualism as a continuous and heterogeneous experience and of examining both linear and nonlinear relationships when investigating its cognitive and neuroanatomical correlates.</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
     </item>
   </channel>
 </rss>

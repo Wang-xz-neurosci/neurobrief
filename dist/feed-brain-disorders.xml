@@ -5,9 +5,20 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:41:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:45:19 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Clinical Reasoning: A 15-Year-Old Boy Presenting With Progressive Hearing Impairment.</title>
+      <link>https://doi.org/10.1212/wnl.0000000000218917</link>
+      <guid isPermaLink="false">doi:10.1212/wnl.0000000000218917</guid>
+      <description>Neurology
+
+We report a 15-year-old adolescent boy with progressive hearing impairment over 3 months, characterized by the inability to comprehend spoken words despite preserved perception of environmental sounds and an intact response to written commands. Neurologic examination was unremarkable except for impaired auditory comprehension. Brainstem auditory evoked potentials were normal. Cranial MRI revealed bilateral symmetrical white matter hyperintensities involving the geniculotemporal auditory pathways, and neuroimaging findings were suggestive of demyelination of the auditory radiations. We discuss the clinical localization, differential diagnoses, radiologic approach, and management of auditory agnosia in a child.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>Stressing healthspan: sex and gender differences in the interplay among brain, metabolism and behavior.</title>
       <link>https://doi.org/10.1016/j.neubiorev.2026.107169</link>
@@ -279,6 +290,17 @@ Background and objectives Cognitive impairment is a major source of disability i
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>A voxel-based morphometry study of gray matter volume in patients with multiple sclerosis.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1930504</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1930504</guid>
+      <description>Frontiers in neurology
+
+BACKGROUND: Gray matter (GM) alterations are increasingly recognized as critical pathological features of multiple sclerosis (MS). However, the clinical relevance of regional GM changes remains poorly understood. This study investigated voxel-wise and region-of-interest (ROI)-based GM volume changes in MS patients. METHODS: A total of 46 patients with MS and 38 age- and sex-matched healthy controls (NC group) were enrolled. T1-weighted MRI data were processed using voxel-based morphometry (VBM) to identify GM volume differences. Mean GM volumes of the identified ROIs were extracted and compared using analysis of covariance (ANCOVA), adjusting for age, sex, and total intracranial volume (TIV). RESULTS: Compared with the NC group, the MS group showed significantly decreased GM volume in the bilateral caudate nucleus and left putamen, and regional GM volume increases in the right lingual gyrus and right medial frontal gyrus. Exploratory partial correlation analyses showed no significant associations between these regional GM volumes and disease duration, EDSS, relapse number, MMSE, or HAMA after FDR correction. CONCLUSION: Patients with MS exhibit regional GM volume alterations, particularly atrophy in the basal ganglia. These structural changes provide insights into the regional distribution of GM involvement in MS and warrant further investigation in larger, longitudinal studies.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>Behavioral and neural comparison of blindsight and conscious visual perception: A case study on orientation discrimination.</title>
       <link>https://doi.org/10.1016/j.neuropsychologia.2026.109647</link>
       <guid isPermaLink="false">doi:10.1016/j.neuropsychologia.2026.109647</guid>
@@ -287,6 +309,60 @@ Background and objectives Cognitive impairment is a major source of disability i
 Hemianopia is a visual field defect caused by lesions in the post-chiasmatic brain regions, compromising vision of the contralateral portion of the visual field. Different patients may exhibit different subjective experiences or behavioral phenomena related to visual awareness and residual unconscious visual abilities. The aim of this study is to investigate a unique case of a patient with hemianopia exhibiting blindsight for orientation discrimination, alongside variable levels of conscious perceptual awareness in the blind field. During EEG recording, the patient with hemianopia performed a behavioral task in the blind field. Each trial assessed visual discrimination between straight and oblique stimuli, followed by an indication of the level of perceptual awareness. Behavioral results showed above-chance discrimination when no visual experience was reported. When some visual experience was reported, accuracy was the same but was not statistically distinguishable from chance. Accuracy was higher for straight than for oblique stimuli. Stimulus-absent catch trials revealed a preference for the straight response, mainly when some visual experience was reported; this preference may contribute to the straight-oblique asymmetry, but it cannot account for the above-chance overall accuracy. ERP analysis revealed a significant Late Positivity (LP) associated with reports of visual experience, although a contribution of response-related processes cannot be excluded. An N300 component was observed during trials with above-chance discrimination in the absence of subjective visual experience, although this effect was restricted to straight orientations. Time-frequency analysis revealed increased gamma power when partial awareness was reported, within the time range of the LP component. These findings provide evidence for distinct neural activity associated with subjective awareness and successful discrimination in the absence of subjective visual experience, while the specificity of the latter effect to blindsight remains to be determined. Thus, this study sheds light on the complex interplay between perceptual awareness and discrimination abilities and their neurophysiological background.</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Spatial correspondence between structural atrophy and normative serotonergic distribution in mild cognitive impairment with anosognosia.</title>
+      <link>https://doi.org/10.3389/fneur.2026.2025453</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.2025453</guid>
+      <description>Frontiers in neurology
+
+OBJECTIVE: To examine gray matter volume (GMV) atrophy patterns and their spatial correspondence with normative 5-HT1a receptor distribution in MCI patients with and without anosognosia. METHODS: We performed voxel-based morphometry (VBM) to compare GMV between groups, followed by JuSpace spatial correlation analyses to assess spatial correspondence between atrophy patterns and normative 5-HT1a receptor maps. MCI patients were divided into anosognosia and non-anosognosia groups using the Everyday Cognition (ECog) discrepancy score. A sensitivity analysis adding MMSE as a covariate was implemented to test the robustness of VBM group differences. RESULTS: Anosognosic MCI showed temporal-lobe GMV reduction that survived GRF correction but did not pass whole-brain FWE correction. This focal GMV group difference was attenuated after adjusting for MMSE. Spatial correlation analyses revealed a spatial correspondence between the atrophy pattern and normative 5-HT1a receptor maps, which persisted after this adjustment. CONCLUSION: These exploratory findings demonstrate that temporal atrophy in anosognosic MCI shows spatial correspondence with normative 5-HT1a distribution. The focal temporal GMV difference was dependent on cognitive severity. The spatial association cannot be interpreted as a specific signature of anosognosia, and no definitive inference about in-vivo serotonergic dysfunction can be drawn.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Linking social cognition to quality of life in temporal lobe epilepsy: a systematic review.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1982361</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1982361</guid>
+      <description>Frontiers in neurology
+
+INTRODUCTION: Social cognition, particularly emotion recognition and theory of mind (ToM), depends on distributed "social brain" networks that are central to neurocognitive function and vulnerable to age- and disease-related change. Deficits in this area may negatively impact quality of life. Temporal lobe epilepsy (TLE) is consistently associated with impairment of these functions, yet whether this social cognitive impairment actually translates into poorer quality of life has never been examined systematically. OBJECTIVE: This systematic review aimed to evaluate the relationship between social cognitive functioning and quality of life in adult patients with TLE who had not undergone epilepsy surgery. METHODS: A systematic search was conducted in the PubMed, Scopus, and Web of Science databases in March 2025. Studies were included if they investigated adult patients with TLE, assessed social cognition (emotion recognition and/or ToM) as well as quality of life using validated instruments, and included a healthy control group. Methodological quality was evaluated using a modified version of the Downs and Black checklist. RESULTS: Seven studies were included. All reported impaired social cognition in patients with TLE compared to controls, particularly in recognizing fear and disgust and in complex theory of mind tasks (e.g., Faux Pas Test, sarcasm comprehension). However, the relationship between social cognition and quality of life was weak and inconsistent. While some subscales (e.g., social functioning, emotional well-being) showed statistically significant correlations, the overall predictive value of social cognition was low. CONCLUSION: Social cognitive deficits are common in TLE, yet their association with self-reported quality of life was weak and inconsistent, and, in mixed epilepsy samples, social cognition did not independently predict overall quality of life once clinical factors were considered. This may partly reflect the limited sensitivity of epilepsy-specific quality of life questionnaires to social outcomes and an indirect relationship mediated by social functioning and mood. However, the evidence rests on a small number of heterogeneous studies. Future research should combine subjective quality of life with functional and clinician-rated measures and test potential mediators directly. SYSTEMATIC REVIEW REGISTRATION: Open Science Framework (OSF), Identifier https://doi.org/10.17605/OSF.IO/5GXN4.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Cerebral hemodynamic changes during language processing in subacute post-stroke aphasia: a functional near-infrared spectroscopy pilot study.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1978705</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1978705</guid>
+      <description>Frontiers in neurology
+
+Understanding cortical activation underlying language function in subacute post-stroke aphasia (PSA) could support portable neuroimaging biomarkers for assessing language recovery at the bedside. We characterized task-related cortical hemodynamic activity and its relationship with language function in patients with subacute PSA using functional near-infrared spectroscopy (fNIRS). Eleven patients with subacute PSA and 11 age- and sex-matched healthy controls completed picture-naming and auditory-comprehension tasks while cortical activity was monitored using a 20-channel fNIRS system. Between-group and within-group differences in oxygenated hemoglobin (HbO) responses, and correlations between HbO responses and PK-WAB Aphasia Quotient and subtest scores, were assessed with false discovery rate correction across channels per task. Healthy controls showed significant task-related HbO increases in multiple channels during both tasks, whereas the PSA group showed none. After correction, between-group comparisons showed a significant reduction in the PSA group in one left-hemisphere channel during picture naming only. No correlation between channel-wise HbO responses and PK-WAB scores remained significant after correction. In this exploratory cohort, no statistically significant task-related cortical HbO responses were detected in the PSA group under the present acquisition and analysis conditions, a pattern that may reflect impaired recruitment of language networks, stroke-related alterations in neurovascular coupling and cerebral hemodynamics, and/or incomplete task performance. Task-based fNIRS could be administered at the bedside in subacute stroke, supporting the practicality of bedside acquisition, while its validity for evaluating language function and monitoring recovery remains to be established in larger longitudinal cohorts.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Virtual reality for post-stroke cognitive rehabilitation: clinical evidence, neuroplastic mechanisms, technological considerations, and future directions.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1969754</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1969754</guid>
+      <description>Frontiers in neurology
+
+Post-stroke cognitive impairment (PSCI) affects a substantial proportion of stroke survivors and represents an important contributor to long-term functional dependence. Virtual reality (VR) has emerged as an evolving rehabilitation modality that combines ecologically relevant task simulation with individualized training, real-time feedback, and objective performance monitoring. This narrative review critically synthesizes evidence from randomized controlled trials, pilot and feasibility studies, systematic reviews, and meta-analyses, with a primary focus on cognitive outcomes after stroke. It examines global cognition and domain-specific outcomes, including memory, attention, executive function, visuospatial abilities, and unilateral spatial neglect, together with immersive and non-immersive approaches, neuroplastic mechanisms, dosing strategies, and adjunctive neuromodulation. Technological considerations are discussed where they directly affect cognitive task delivery, measurement validity, usability, or interpretation of outcomes. Current evidence reports improvements in global cognition and in selected domain-specific outcomes, including attention and executive function, although findings vary across cognitive domains and studies. Neuroimaging and electrophysiological studies suggest VR-associated cortical modulation, but mechanistic evidence directly linking these changes to cognitive recovery remains limited. Direct comparisons of immersive and non-immersive systems for cognitive rehabilitation are scarce, and findings from motor rehabilitation or non-stroke populations cannot be assumed to generalize to PSCI. Small samples, heterogeneous protocols, inconsistent cognitive outcome measures, and limited long-term follow-up further constrain interpretation. Further evaluation in adequately powered trials with standardized cognitive outcomes, clearer reporting of intervention parameters, and technology-derived measures validated for their intended cognitive rehabilitation context is warranted.</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Language paradigms used in fMRI for the assessment of language lateralization in drug-resistant focal-onset epilepsy: a systematic review.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1893266</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1893266</guid>
+      <description>Frontiers in neurology
+
+OBJECTIVE: To identify, characterize, and critically analyze the language paradigms employed in functional magnetic resonance imaging (fMRI) studies for the assessment of language lateralization in patients with drug-resistant focal-onset epilepsy. METHODS: A systematic review was conducted in accordance with PRISMA guidelines, following a protocol prospectively registered in PROSPERO. A comprehensive literature search was performed in PubMed, Scopus, Web of Science, MEDLINE, BVS/LILACS, and ProQuest for studies published between 2000 and April 2026. After duplicate removal and application of predefined eligibility criteria, 26 studies were included, all of which assessed language lateralization using task-based fMRI in patients with drug-resistant epilepsy. RESULTS: The included studies comprised heterogeneous patient populations, and only 35% included healthy control groups. Language paradigms were classified as expressive, receptive, or mixed. Verbal fluency tasks were the most frequently used (42.86%), followed by semantic, listening, naming, and reading tasks. Most studies employed block designs and reported predominant activation of the inferior frontal gyrus, followed by the superior temporal gyrus and parietal regions. Considerable variability was observed across paradigms and activation patterns. Eight studies (30.8%) included external comparisons or corroborative evidence; however, their heterogeneity precluded drawing conclusions regarding the validity or superiority of specific paradigms. DISCUSSION: The heterogeneity of the language paradigms and procedures used across studies hinders the comparison of results and the establishment of standardized fMRI protocols for presurgical language mapping in drug-resistant focal-onset epilepsy. Verbal fluency tasks were the most frequently used; however, the available evidence does not allow us to determine whether any particular paradigm provides greater validity or accuracy for determining hemispheric language dominance. Studies directly comparing different paradigms using comparable external reference methods are needed to determine their concordance and utility in presurgical evaluation. SYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/PROSPERO/view/CRD420251142731, identifier PROSPERO (CRD420251142731).</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
       <category>脑疾病机理</category>
     </item>
     <item>
@@ -309,6 +385,17 @@ Ketamine produces rapid antidepressant effects in treatment-resistant major depr
 The subthalamic nucleus (STN) plays a critical role in response selection during high-conflict or uncertain motor-based and perceptual decisions. Yet, conflict and uncertainty are also common in more complex real-world decisions that rely on memory. Indeed, effective decision-making often requires retrieving information from past experiences to select the appropriate response for the current context. This is particularly important for context-dependent decisions, in which the correct response differs between contexts and, thus, may evoke uncertainty as evidence accumulates from memory. The role of the STN in these context-dependent decisions is less understood. We recorded intraoperative electrophysiology from the STN in Parkinson's patients undergoing neurosurgery for the implantation of deep brain stimulation electrodes as they performed a novel memory decision task with both context-dependent and context-free decisions. Context-dependent decisions produce more errors and slower correct responses, indicating greater uncertainty. Akin to high-conflict motor tasks, context-dependent decisions also exhibit increased STN spiking relative to context-free decisions. Modeling task behavior using a drift diffusion model suggests that these behavioral effects are due to slower evidence accumulation, i.e., drift rates, during the decision. Additionally, trials with greater STN spiking prior to decision execution correspond to slower drift rates, suggesting STN spiking tracks evidence accumulation and is amplified in uncertain decisions even when the source of uncertainty is from memory rather than perceptual information. Thus, beyond its known role in motor and perceptual decisions, these results implicate the STN in decisions that require retrieving information from memory and flexibly adapting responses across contexts.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>The neuropathology of mild traumatic brain injury: cellular, molecular, vascular, and network-level mechanisms.</title>
+      <link>https://doi.org/10.3389/fneur.2026.2019331</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.2019331</guid>
+      <description>Frontiers in neurology
+
+Mild traumatic brain injury (mTBI) is the most prevalent form of traumatic brain injury and a major contributor to both transient and persistent neurological morbidity; it overlaps with, but is not fully synonymous with, concussion. Although routine computed tomography and conventional magnetic resonance imaging are frequently normal, converging human imaging, biomarker, and neuropathological evidence, together with experimental data, indicates that mTBI can induce complex and evolving biological injury. These changes may include microstructural axonal and microvascular damage, disruption of the neurovascular unit and blood-brain barrier, neuroinflammatory activation, and, according to largely experimental data, altered glymphatic clearance. In this narrative review, we propose a multiscale mechanistic framework for mTBI pathology that integrates biomechanical forces with molecular, cellular, vascular, and large-scale network-level alterations across the acute, subacute, and chronic phases, and we explicitly label the evidence behind each proposed link, distinguishing direct human mTBI findings from data obtained in repetitive head-impact cohorts, broader-severity TBI, post-mortem series, animal models, and computational studies. We synthesize evidence for traumatic axonal and microvascular injury and its ionic, mitochondrial, and cytoskeletal sequelae; blood-brain barrier dysfunction; glial activation and inflammatory signaling; synaptic and dendritic remodeling; and impaired clearance pathways, and we discuss blast-related injury and the strengths and limitations of experimental models. We further examine tau and TDP-43 proteinopathies, which are associated mainly with cumulative repetitive head-impact exposure rather than with isolated mTBI, and compare single with repetitive injury and mild with moderate-severe injury. Finally, we discuss imaging-pathology correlations using diffusion tensor imaging, susceptibility-weighted imaging, perfusion imaging, and resting-state functional connectivity, alongside fluid biomarkers-including tau species, neurofilament light, glial fibrillary acidic protein, and inflammatory mediators-distinguishing the few clinically validated applications from investigational tools. Collectively, the evidence supports viewing mTBI not as a uniformly transient functional disturbance, but as a heterogeneous, time-dependent disorder of axonal-vascular-glial homeostasis and brain network integrity, while recognizing that many proposed causal pathways in humans remain associational and that most individuals recover.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
       <category>脑疾病机理</category>
     </item>
     <item>
@@ -473,94 +560,6 @@ Concussion causes a cascade of potentially damaging neural effects. Biomarkers o
 Individuals with autism spectrum disorder (ASD) showed impairments in both structural and functional connectivity (FC); however, whether morphological-functional coupling (MFC) is disrupted in ASD and the mechanisms underlying such disruption, remains unclear. T1-weighted and resting-state fMRI data from 84 high-functioning ASD (HF-ASD) individuals and 129 typically developing controls (TDCs) were obtained from the Autism Brain Imaging Data Exchange (ABIDE) I. Morphological structural covariance (SC) and FC were calculated to derive individual MFC profiles. Group differences in MFC were assessed using two-sample t-tests. Correlation analyses were used to assess associations between MFC and clinical symptoms as well as neurotransmitter distributions. Compared to TDCs, HF-ASD individuals exhibited reduced MFC in the frontoparietal cortex, lingual gyrus, middle temporal gyrus, fusiform gyrus, and amygdala. Notably, reduced MFC in the left inferior parietal lobe was significantly negatively correlated with impaired communication performance. Moreover, group-level MFC differences showed significant negative spatial associations with serotonin receptor distributions (5-HT1A, 5-HT1B, and 5-HT2A). These receptor maps also exhibited significant modulation on the relationship between SC and FC alterations in HF-ASD. Collectively, our findings link morphological-functional decoupling in HF-ASD to communication difficulties and the spatial distribution of serotonin receptors, providing a basis for further investigation of their potential neurochemical relevance.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The neurobiology of social eating: Why it matters who is at the table.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107140</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107140</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Eating alone is increasingly common in high-income societies and is associated with poorer wellbeing, yet feeding research has rarely considered meal context as a biological variable. This integrative narrative review examines how eating alone versus with others may alter the neural and physiological control of ingestion. We synthesise human epidemiological, neuroimaging and physiological evidence with circuit-level animal studies and early intervention trials. Across vagal and brainstem pathways, hypothalamic and hippocampal circuits, mesolimbic reward systems, cortical networks, the gut microbiome and gut hormones, social context may alter the magnitude, and sometimes the direction, of signals governing intake, reward, satiety, stress and affiliation. Oxytocin provides the clearest example: although generally anorexigenic, hippocampal oxytocin can facilitate eating in the presence of a familiar conspecific. More broadly, companion familiarity and relationship quality may matter more than co-presence alone, but we advance this as an organising hypothesis rather than an established property of every pathway. We discuss disruptions of meal context in depression, autism spectrum disorder and eating disorders, as well as associations of shared meals with cognitive ageing and longevity. We further evaluate behavioural, pharmacological and public-health approaches that target meal context and identify priorities for experiments that measure social and ingestive processes within the same meal. Finally, we propose that habitual solitary eating is not simply the absence of company, but the loss of a recurring context in which ingestive and affiliative systems are jointly engaged. Meal context should therefore be treated as a modifiable biobehavioural variable in neuroscience, psychiatry and public health.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions.</title>
-      <link>https://doi.org/10.1016/j.biopsych.2026.11.014</link>
-      <guid isPermaLink="false">doi:10.1016/j.biopsych.2026.11.014</guid>
-      <description>Biological psychiatry
-
-Background Cortical thickness (CT) alterations are frequently observed across neuropsychiatric disorders and often show similar spatial patterns, suggesting shared structural vulnerability. How these alteration patterns are organized across disorders remains incompletely characterized. Methods We performed a vertex-wise mega-analysis of CT in 7,366 patients and 7,338 healthy controls across ten neuropsychiatric disorders: attention-deficit/hyperactivity disorder (ADHD), anxiety disorders (ANX), autism spectrum disorder (ASD), bipolar disorder (BD), major depressive disorder (MDD), insomnia (INS), obsessive-compulsive disorder (OCD), schizoaffective disorder (SCA), schizophrenia (SCZ), and substance use disorder (SUD). Pairwise spatial correlations between disorder-specific effect-size maps quantified cross-disorder CT similarity. Cross-disorder cortical alterations were quantified and compared with normative receptor-density and task-fMRI maps. Cross-disorder similarity was further compared across CT, surface area, and cortical volume. Results All disorders showed significant CT alterations (vertex-wise Cohen's d=-0.62 to 0.40, pcluster &lt;0.05, multiple-comparison corrected). CT alteration patterns converged across BD, MDD, SCA, SCZ, and SUD (mean r=0.36). Alterations across these five disorders mainly reflected cortical thinning, with greatest cross-disorder involvement in the frontal pole, superior frontal cortex, and pars opercularis, and within the salience ventral attention and default-mode networks. The cross-disorder involvement map corresponded with several normative receptor-density maps, including mu-opioid and GABAA α5, and with task-fMRI maps related to social function, executive/cognitive control, and emotion. Cross-disorder similarity patterns were correlated between CT and cortical volume (r=0.53, p=0.006). Conclusion These findings characterize the organization of shared cortical alterations across neuropsychiatric conditions and provide insight into their molecular and cognitive spatial associations.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Cortical surface area in developmental language disorder and relation to vocabulary knowledge and word learning.</title>
-      <link>https://doi.org/10.1016/j.bandl.2026.105878</link>
-      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105878</guid>
-      <description>Brain and language
-
-Word learning difficulties in children with developmental language disorder (DLD) have been consistently reported in past research. However, the neural correlates underlying these word learning difficulties remain less clear. The present study investigates how cortical surface area structure is associated with overall language and vocabulary skills, as well as auditory verbal learning and novel verb learning performance, and whether this relation differs between children with DLD and typically developing children. Twenty-one Dutch-speaking children with DLD and 20 typically developing children aged 8-12 years were assessed in a range of language and word learning tasks. Regions of interest that differed in surface area structure between participant groups were identified in an exploratory, data-driven approach based on random forest analyses. Subsequent linear models revealed that in typically developing children, smaller cortical surface area in the right ventromedial prefrontal region and, preliminarily, in the left inferior frontal gyrus (orbital part) was associated with better performance in vocabulary tasks. In contrast, children with DLD showed distinct patterns while consistently performing worse than the typically developing peers in behavioural tasks. It is argued that the group differences in the found brain-behaviour relations may be due to differences in brain maturation in children with DLD compared to typically developing peers. However, further research involving a longitudinal investigation of neural development in DLD is required to confirm this hypothesis.</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The cerebellum in late-life depression: An overlooked node in cognitive-affective networks. A scoping review.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107138</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107138</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Late-life depression (LLD) combines affective symptoms with cognitive impairment, psychomotor slowing, apathy and vascular brain changes, yet its neurobiological models remain largely supratentorial. This scoping review maps the neuroimaging evidence on the cerebellum in LLD and appraises its adequacy for cerebellar inference. Following PRISMA-ScR, four databases were searched from inception to 9 October 2026 for in vivo neuroimaging studies reporting cerebellar results in major depression in adults aged 60 years or older, late-onset depression, or community samples with depressive symptoms. Cerebellum-specific methodological features were charted, and reported coordinates were relabelled on a probabilistic cerebellar atlas. Twenty-one reports from approximately fifteen independent cohorts were included, predominantly resting-state fMRI studies, alongside task fMRI, PET, SPECT and arterial spin labelling studies. Patient samples ranged from 9 to 64, and none of the studies measured cerebellar volume or white matter. Findings were bidirectional, most often involved Crus I/II and their coupling with prefrontal, cingulate, parietal and temporal regions, and repeatedly involved the anterior cerebellum. Cerebellar alterations were also reported after treatment and in remission. Associations with mood and cognition were inconsistent and largely uncorrected for multiple testing, and several published cerebellar labels did not match their coordinates. Meta-analyses showed no robust cerebellar convergence, and no functional study used cerebellum-optimised pipelines. Current evidence does not support a cerebellar signature of LLD and has no direct clinical application, but it justifies hypothesis-driven, cerebellum-optimised, multimodal and longitudinal studies, including diffusion imaging of cerebellar pathways within the vascular depression framework.</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Cognitive regulation and recovery from alcohol use disorder: a neural circuit perspective.</title>
-      <link>https://doi.org/10.1038/s41380-026-03994-6</link>
-      <guid isPermaLink="false">doi:10.1038/s41380-026-03994-6</guid>
-      <description>Molecular psychiatry
-
-The regulation of cravings for alcohol is a fundamental process employed by persons in recovery from alcohol use disorder (AUD). Whether and how alcohol craving regulation strategies change over the course of recovery, and whether these changes involve different neural substrates, remains largely unknown. In this Perspective, we examine evidence from studies involving two approaches to craving regulation that may engage different regions of the dorsolateral prefrontal cortex (DLPFC). Reappraisal of alcohol cues through thinking about the negative consequences of drinking, in which individuals directly modify the value of an alcohol stimulus, is associated with activity in the posterior middle frontal gyrus (pMFG). In contrast, prayer in long-term members of Alcoholics Anonymous (AA), despite not explicitly referencing alcohol, is associated with reduced alcohol craving and activity in the anterior middle frontal gyrus (aMFG). We consider evidence that cognitive processes associated with pMFG may contribute to regulation of responses to specific alcohol stimuli, whereas aMFG is associated with stable cognitive control across task sets and the evaluation of internally generated information. We propose that the latter processes may support more generalized forms of cognitive control that are not explicitly tied to the evaluation of a specific external stimulus. Together, these findings suggest that the addition of aMFG-associated regulation of craving alongside pMFG-associated regulation may contribute to sustained recovery from AUD and provide a framework for longitudinal studies examining how these processes and their neural correlates change during recovery.</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Brain Involvement Precedes Symptoms in Vanishing White Matter Leukodystrophy.</title>
-      <link>https://doi.org/10.1212/wnl.0000000000218886</link>
-      <guid isPermaLink="false">doi:10.1212/wnl.0000000000218886</guid>
-      <description>Neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The suppression effect of prefrontal activation on objective attention in ADHD children with varying intelligence levels: An fNIRS study.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122385</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122385</guid>
-      <description>NeuroImage
-
-This study investigated the associations among Full Scale Intelligence Quotient (FSIQ), objective attentional performance, and task-evoked prefrontal oxygenation in medication-naive children with attention-deficit/hyperactivity disorder (ADHD).Sixty-five children completed caregiver ratings (SNAP-IV, BRIEF), the Integrated Visual and Auditory Continuous Performance Test (IVA-CPT), and functional near-infrared spectroscopy (fNIRS) measuring oxygenated hemoglobin (ΔHbO) during a Go/No-go task, grouped into cognitive vulnerability (FSIQ 70-89, n = 31) and cognitive advantage (FSIQ ≥ 90, n = 34) strata. Adjusting for age and sex, no significant group differences were detected in parent-rated symptoms, everyday executive difficulties, or Go/No-go commission errors (p = 0.913), whereas the cognitive advantage group showed higher Go accuracy (p = 0.001), faster Go reaction times (p = 0.011), and higher IVA-CPT Full Scale Attention Quotients (FSAQ, p = 0.009). During Go/No-go execution, the cognitive advantage group showed lower right dorsolateral prefrontal ΔHbO (p = 0.007, pFDR = 0.043); after additionally adjusting for task accuracy and reaction time, the effect direction and magnitude remained similar (uncorrected p = 0.016, qFDR = 0.094). In an exploratory age- and sex-adjusted path model (10,000 bootstrap resamples), FSIQ associated negatively with left medial prefrontal (LmPFC) ΔHbO (p = 0.007) and LmPFC ΔHbO associated positively with FSAQ controlling for FSIQ (p = 0.043; indirect effect = -0.1322, 95% BCa CI [-0.3842, -0.0067]; direct c' = 0.548 vs. total c = 0.416). Children with ADHD without significant differences in caregiver ratings nonetheless show FSIQ-related variation in laboratory vigilance and prefrontal recruitment.</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Large vessel occlusion incidence score (LVO-IS): the development and external validation of a model to estimate the proportion of large vessel occlusion among admitted ischemic stroke patients without CTA</title>
-      <link>https://europepmc.org/article/PMC/PMC13830059</link>
-      <guid isPermaLink="false">PMC:PMC13830059</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
     </item>
   </channel>
