@@ -5,9 +5,29 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:45:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:09:37 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Beyond representational capacity: Lessons from the multilingual brain.</title>
+      <link>https://doi.org/10.1017/s0140525x26107365</link>
+      <guid isPermaLink="false">doi:10.1017/s0140525x26107365</guid>
+      <description>The Behavioral and brain sciences
+
+Dubova and Sloman propose that excess representational capacity enables learning systems to preserve experiences while generalizing to novel situations. We suggest that multilingual neurocognition provides a biologically grounded framework for testing this proposal. Functional neuroimaging demonstrates that multilingual brains retain excessive and compressed neural representations, providing a tractable model for investigating how memorization and generalization coexist within one cognitive architecture.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Polyphenols, arginine-based nanoparticles, bioactive metabolites, and exercise in brain aging: emerging evidence for microbiome–gut–brain communication, inflammaging, and immune–neural interactions</title>
+      <link>https://europepmc.org/article/PMC/PMC13916433</link>
+      <guid isPermaLink="false">PMC:PMC13916433</guid>
+      <description>Frontiers in aging neuroscience
+
+来源未提供摘要。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
     <item>
       <title>Clinical Reasoning: A 15-Year-Old Boy Presenting With Progressive Hearing Impairment.</title>
       <link>https://doi.org/10.1212/wnl.0000000000218917</link>
@@ -507,26 +527,6 @@ The present study investigated how increased right-hemisphere (RH) responses in 
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>结构与功能</category>
-    </item>
-    <item>
-      <title>Interhemispheric Interaction in Visual Word Processing Under Atypical Hemispheric Dominance</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11969146/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11969146/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Individuals exhibiting a left visual field advantage (LVFA) are presumed to show atypical hemispheric dominance for visual word processing, but little is known about how this affects interhemispheric interaction. The present study compared individuals with the typical right visual field advantage (RVFA) and those with LVFA using a masked primed-lateralized lexical decision task. Participants were classified into RVFA and LVFA groups based on a laterality index, and interhemispheric repetition priming was examined by manipulating target visual field and stimulus onset asynchrony (SOA; 0 vs. 240 ms). The laterality-index classification was validated by opposite unilateral visual-field advantages in the two groups. More importantly, the direction of interhemispheric repetition priming differed according to hemispheric laterality. RVFA participants showed greater priming from the left hemisphere to the right hemisphere, whereas LVFA participants showed the opposite pattern. In addition, repetition priming was greater under the sequential presentation condition (SOA 240 ms) than under simultaneous bilateral presentation (SOA 0 ms), particularly for words. These findings indicate that the direction of interhemispheric lexical facilitation is determined by functional hemispheric dominance rather than fixed anatomical hemispheric specialization, providing new evidence for distinct mechanisms of interhemispheric interaction in visual word processing.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Detecting reading-induced confusion using EEG and eye tracking</title>
-      <link>https://europepmc.org/article/PMC/PMC13864633</link>
-      <guid isPermaLink="false">PMC:PMC13864633</guid>
-      <description>Frontiers in neuroscience
-
-来源未提供摘要。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
     </item>
   </channel>
 </rss>

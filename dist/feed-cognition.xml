@@ -5,9 +5,41 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=cognition</link>
     <description>除语言外，其他认知功能的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:45:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:09:37 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-cognition.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Understanding actions across species: Integrating human and animal neuroscience through ideomotor theory.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107172</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107172</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+Anticipating the sensory consequences of actions can guide adaptive behavior. Ideomotor theory proposes that activation of a learned effect representation can retrieve the associated action. The Theory of Event Coding and the Binding and Retrieval in Action Control framework distinguish the representation, formation, and retrieval of perception-action episodes. Building on earlier accounts linking human ideomotor learning with animal instrumental control, we examine how these distinctions can be connected to neural mechanisms and extended behavioral histories. We separate sensory-effect identity from current outcome value, and action retrieval from selection and motor execution. Across conditioning, reinforcement learning, spatial navigation, sensory prediction, and social behavior, we outline tests of effect-specific reinstatement and remapping. These distinguish proposed retrieval mechanisms from direct stimulus-response or scalar-value accounts while identifying predictions shared with outcome-based planning. Cortico-striatal and hippocampal-entorhinal circuits, distributed sensory and motor representations, oscillatory coordination, and cellular plasticity provide candidate implementations for targeted neural tests. Longitudinal studies connect self-generated action histories over weeks to biological plasticity and motivate tests of how temporary episodes contribute to enduring repertoires and individuality. Computational comparisons ask whether explicit retrieval and updating processes improve predictions beyond alternative models. Reciprocal translation allows human experiments to define process distinctions and animal research to refine, challenge, and biologically constrain them. This approach establishes a testable research program for determining when anticipated effects contribute to action across species.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+    </item>
+    <item>
+      <title>Cognitive and motor reserve as dimensions of clinical resilience in neurodegenerative disorders: A scoping review.</title>
+      <link>https://doi.org/10.1016/j.neubiorev.2026.107166</link>
+      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107166</guid>
+      <description>Neuroscience and biobehavioral reviews
+
+BACKGROUND: Neurodegenerative disorders often show variability in clinical expression despite comparable pathological burden. Cognitive reserve (CR) and motor reserve (MR) were conceptualised to explain this resilience, but they have been studied separately. This scoping review mapped how CR and MR are conceptualised, measured, and applied to prognosis, rehabilitation response, and neural mechanisms in neurodegenerative disorders. METHODS: Following JBI and PRISMA-ScR, we searched PubMed, Embase, Cochrane CENTRAL, and Web of Science. English-language primary studies involving adults with neurodegenerative disorders or chronic progressive neurological conditions with recognised neurodegenerative components were eligible. Data were extracted using a standardised table and synthesised narratively. RESULTS: Seventy-nine papers were included. Most examined CR (n = 70), whereas fewer investigated MR (n = 7) or both (n = 2). CR was mainly operationalised through proxy-based indicators, while residual approaches were less frequent. MR was more often assessed using residual methods, although premorbid physical activity was also used. Higher CR was associated with delayed symptom onset, slower progression, lower risk of conversion to dementia, and better cognitive performance despite comparable neurodegeneration. MR showed similar protective associations for motor and cognitive outcomes, but evidence was limited. Neural mechanisms at the structural, functional and metabolic levels were identified. Evidence on rehabilitation response was sparse. CONCLUSIONS: CR and MR appear to represent partly distinct but interacting dimensions of clinical resilience, which should be considered together. Standardised multidimensional measures and longitudinal interventional studies are needed to clarify mechanisms and clinical utility.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Individual-Level Associations of Cognition and Personality-Related Traits With Adolescent Mental Health Vary Across Brain and Environmental Profiles.</title>
+      <link>https://doi.org/10.1016/j.biopsych.2026.12.015</link>
+      <guid isPermaLink="false">doi:10.1016/j.biopsych.2026.12.015</guid>
+      <description>Biological psychiatry
+
+BACKGROUND: Associations between psychopathology, cognition, and personality-related traits are well established. However, they unfold within a broader developmental context shaped by brain maturation, environmental exposures and pubertal transitions, whose contributions remain poorly understood. Here, we characterized these behavioral associations within this developmental context. METHODS: Using data from the Adolescent Brain Cognitive Development Study (N = 4501), we screened 16610 brain structural, environmental, and pubertal measures to examine 165 behavioral pairs linking 6 cognitive abilities and 9 personality-related traits with 11 mental health symptoms. Combining multifactorial mediation with longitudinal interaction-inclusive models, we evaluated whether developmental changes in cognition/personality relate to mental health at the individual level, and whether these associations vary across brain, environmental, and pubertal profiles. An independent cohort (N = 280) provided an exploratory construct-level evaluation. RESULTS: Most behavioral pairs showing significant mediation effects likewise exhibited significant longitudinal associations. These pairs were associated with neurobiological and environmental measures, most prominently cortical frontal and temporal regions supporting cognitive control and emotional regulation, as well as family and lifestyle contexts such as family conflict and weekend screen use. After accounting for inter-individual heterogeneity, impulsivity and inhibition/activation traits were implicated more than cognition. All 7 pairs mappable in the independent cohort, mostly by proxy, showed directionally consistent individualized associations. CONCLUSIONS: These findings show that associations linking cognition and personality-related traits with adolescent mental health vary across brain and environmental profiles. The study advances understanding of behavioral development and provides a framework for identifying candidate traits relevant to psychopathology prevention research.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
     <item>
       <title>A shift from active inhibition to selective rehearsal: Neural mechanisms of directed forgetting in older adults.</title>
       <link>https://doi.org/10.1016/j.neuroimage.2026.122411</link>
@@ -504,39 +536,6 @@ Early life stress is a profound modulator of physiological and neural developmen
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
       <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Pre-stimulus alpha burst timing predicts stimulus detection across sensory systems and temporally couples to bodily rhythms.</title>
-      <link>https://doi.org/10.1016/j.cub.2026.11.052</link>
-      <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.052</guid>
-      <description>Current biology : CB
-
-Conscious awareness fluctuates with the brain's internal state at the moment of perception, yet how these states are organized in time remains unclear. We investigated whether internal brain states and their relationship to perception are temporally linked to bodily rhythms. We simultaneously recorded neural, cardiac, and respiratory activity while participants detected auditory, tactile, or visual stimuli presented at perceptual threshold. Across sensory modalities, stimulus detection was preceded by transient bursts of neural alpha-band (8-13 Hz) activity with earlier burst timing on detected than missed trials. Cardiac cycles were temporally coupled to neural burst onset but showed no systematic temporal relationships to stimulus onset. By contrast, respiratory dynamics were most strongly linked to stimulus timing while also coupling with burst and cardiac timing. Together, these findings reveal temporally structured relationships between ongoing neural activity, bodily rhythms, and sensory events providing a temporal context for conscious perception.</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>Assessment of supervised machine learning approaches for distinguishing myalgic encephalomyelitis/chronic fatigue syndrome from healthy controls using MRI-derived brain features</title>
-      <link>https://europepmc.org/article/PMC/PMC13873781</link>
-      <guid isPermaLink="false">PMC:PMC13873781</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>PROMISE-AD: subset-evidence probabilistic inference for multimodal prediction of mild cognitive impairment conversion under missing modalities</title>
-      <link>https://europepmc.org/article/PMC/PMC13873618</link>
-      <guid isPermaLink="false">PMC:PMC13873618</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
   </channel>
