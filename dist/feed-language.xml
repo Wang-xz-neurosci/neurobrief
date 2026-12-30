@@ -5,9 +5,30 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:09:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:41:16 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Learning Pseudoword-Action Associations: Neural Changes during Passive Listening across Learning, Sleep, and Retrieval</title>
+      <link>https://doi.org/10.64898/2026.12.17.774583</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.17.774583</guid>
+      <description>[预印本] bioRxiv
+
+During word learning, novel phonological word forms become associated with specific referents, but it remains unclear how offline consolidation and subsequent practice contribute to the incorporation of newly acquired associations into neural responses to the pseudowords themselves. Here, 26 participants learned eight pseudoword-action associations through trial-and-error learning with feedback, distributed across two days. Four auditory pseudowords were associated with movements involving specific body parts, whereas another four served as controls. MEG evoked responses to passively presented pseudowords were recorded before and after learning on Day 1, after overnight sleep, and following additional retrieval practice on Day 2. Source reconstruction was performed using individual structural MRI scans. Following Day 1 learning, evoked responses to both pseudoword types showed comparable attenuation, localized primarily to bilateral auditory cortex, consistent with familiarization with the newly learned phonological forms. This attenuation was markedly reduced after overnight sleep, but re-emerged with greater intensity following further retrieval on Day 2, exceeding its magnitude at the end of Day 1. Against this background of reduced population-level activity, a differential response to action-related pseudowords emerged after overnight sleep and further retrieval: movement-associated pseudowords elicited stronger evoked responses than control pseudowords in the left anterior temporal and somatosensory cortices. These findings suggest that familiarization-related response suppression can coexist with increasingly differentiated neural activity to the individual pseudowords. They further demonstrate that additional retrieval following an overnight interval is necessary for acquired action associations to become spontaneously reactivated during passive processing of the corresponding spoken word forms.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Brain Signal Variability and Brain–Behavior Coupling in Adults with Dyslexia</title>
+      <link>https://doi.org/10.21203/rs.3.rs-12065559/v1</link>
+      <guid isPermaLink="false">doi:10.21203/rs.3.rs-12065559/v1</guid>
+      <description>[预印本] Research Square
+
+Abstract Brain signal variability indexed by fMRI has emerged as a promising transdiagnostic biomarker for neurodevelopmental disorders, demonstrating better predictive utility than time-averaged metrics for diagnosis, yet it remains underexplored in adult dyslexia. The Neural Noise Hypothesis of dyslexia proposes that genetic risk disrupts cortical excitation/inhibition balance, elevating neural noise and affecting processes essential for reading. Here, we examine resting-state fMRI BOLD variability, a metric linked to neural noise, in adults with dyslexia and investigate its links with behavior. In 30 adults with dyslexia (DY) and 76 typical readers (TR), we computed three complementary BOLD variability metrics: standard deviation (SD) and mean squared successive differences (MSSD) to quantify BOLD amplitude fluctuations, and dynamic regional homogeneity (dReHo) to quantify local temporal coordination. Voxel-wise group comparisons and partial least squares correlation analyses examined brain–behavior associations across a comprehensive behavioral battery spanning reading (e.g., word reading, phonological processing), math, oral language, working memory, and executive function domains. DY showed higher SD and MSSD in the left ventral occipitotemporal pathway and higher MSSD in the cerebellum, whereas TR showed higher dReHo in frontal and temporoparietal regions. SD/MSSD in visual, somatomotor, cerebellar, and subcortical networks significantly covaried with multi-domain behavioral profiles. Adults with dyslexia showed localized, metric-specific differences in brain signal variability and brain–behavior covariance, indicating region-specific rather than global alterations. These results suggest that brain signal variability is a promising candidate task-free phenotype that could potentially index target engagement in interventions for adult dyslexia.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Beyond representational capacity: Lessons from the multilingual brain.</title>
       <link>https://doi.org/10.1017/s0140525x26107365</link>
@@ -17,6 +38,27 @@
 Dubova and Sloman propose that excess representational capacity enables learning systems to preserve experiences while generalizing to novel situations. We suggest that multilingual neurocognition provides a biologically grounded framework for testing this proposal. Functional neuroimaging demonstrates that multilingual brains retain excessive and compressed neural representations, providing a tractable model for investigating how memorization and generalization coexist within one cognitive architecture.</description>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Precise extraction of neural motifs reveals multiscale, parallel encoding schemes of task variables.</title>
+      <link>https://doi.org/10.1016/j.celrep.2026.118527</link>
+      <guid isPermaLink="false">doi:10.1016/j.celrep.2026.118527</guid>
+      <description>Cell reports
+
+Information in the brain can be represented at the single neurons or population scales. Here we study the codes carried by neural motifs (stereotyped and recurring neural population activity patterns) and single neurons in a two-alternative forced choice (2AFC) tone discrimination task. We develop motif detection algorithms to achieve high temporal precision, and identify widespread stimulus-encoding motifs and a small number of motifs jointly encoding stimulus and choice in layer 2/3 of primary auditory cortex (A1). Interestingly, the encoding properties of active neurons only partly match those of the motifs they participate in, with fewer than a third of the neurons in joint-encoding motifs encoding the same stimulus and choice jointly. These findings, which we show generalize to a second independent dataset, indicate that single-unit and motif-level activity form parallel, complementary information encoding schemes.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Prosodic cues guide incremental syntactic processing in real time: ERP evidence from 7- to 10-year-old children.</title>
+      <link>https://doi.org/10.1016/j.bandl.2026.105866</link>
+      <guid isPermaLink="false">doi:10.1016/j.bandl.2026.105866</guid>
+      <description>Brain and language
+
+Prosodic information, such as intonational phrasing, provides powerful cues for syntactic structuring. While adults are known to rely on intonational phrases (IPhs) to support incremental syntactic processing and ambiguity resolution, less is known about how and when children integrate prosodic structure into sentence comprehension. This study investigates the neural mechanisms underlying prosody-syntax integration in German primary school children using event-related potentials (ERPs). Children aged 7-10 years listened to sentences containing either two or three IPhs that were aligned or misaligned with syntactic structure. Two questions were addressed: (1) how children process IPh boundaries in complex sentences, and (2) how prosody influences incremental syntactic analysis. To examine IPh boundary processing, we analyzed the Closure Positive Shift (CPS) in prosodically and syntactically aligned sentences. A CPS was observed at each IPh boundary, indicating that children use prosodic cues to segment linguistic input in an adult-like manner. To assess how prosody affects syntactic analysis, we used garden-path sentences in which prosody either resolved an ambiguous structure or induced a prosody-syntax mismatch. Sentences with prosody-syntax misalignment elicited a biphasic N400/P600 pattern, reflecting increased semantic integration demands and structural reanalysis triggered by violations of prosodically induced argument structure expectations. Overall, the results show that children use prosodic information to guide incremental argument structure building during syntactic processing. ERP effects were slightly delayed and more frontally distributed than those typically observed in adults, consistent with ongoing maturation of the neural systems supporting prosody-syntax integration.</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
     </item>
     <item>
       <title>Polyphenols, arginine-based nanoparticles, bioactive metabolites, and exercise in brain aging: emerging evidence for microbiome–gut–brain communication, inflammaging, and immune–neural interactions</title>
@@ -55,8 +97,18 @@ We report a 15-year-old adolescent boy with progressive hearing impairment over 
       <guid isPermaLink="false">doi:10.1044/2026_aja-26-00083</guid>
       <description>American journal of audiology
 
-PURPOSE: The aim of this study was to summarize current evidence on cortical mechanisms underlying speech perception in pediatric cochlear implant (CI) users using functional near-infrared spectroscopy (fNIRS). METHOD: A systematic search of PubMed, Scopus, and Web of Science identified studies published up to February 2026 that used fNIRS to investigate speech perception or speech-related auditory processing in pediatric CI users. Ten studies met the inclusion criteria. RESULTS: Across studies, speech perception tasks consistently elicited activation in temporal auditory cortices. Additional involvement of frontal, parietal, and multisensory cortical regions was frequently reported. Frontal activation was commonly interpreted as reflecting increased listening effort or compensatory cognitive processing, particularly in challenging listening conditions. Evidence of cross-modal and audiovisual interactions suggested that visual and multisensory mechanisms may support speech perception when auditory input is degraded. Longitudinal findings further indicated that cortical activation patterns change with increasing auditory experience following implantation. CONCLUSION: Speech perception in pediatric CI users appears to depend on experience-driven reorganization of distributed cortical networks rather than isolated auditory cortical activity, highlighting the role of higher order and multisensory processes in supporting speech understanding after implantation.</description>
+Purpose The aim of this study was to summarize current evidence on cortical mechanisms underlying speech perception in pediatric cochlear implant (CI) users using functional near-infrared spectroscopy (fNIRS). Method A systematic search of PubMed, Scopus, and Web of Science identified studies published up to February 2026 that used fNIRS to investigate speech perception or speech-related auditory processing in pediatric CI users. Ten studies met the inclusion criteria. Results Across studies, speech perception tasks consistently elicited activation in temporal auditory cortices. Additional involvement of frontal, parietal, and multisensory cortical regions was frequently reported. Frontal activation was commonly interpreted as reflecting increased listening effort or compensatory cognitive processing, particularly in challenging listening conditions. Evidence of cross-modal and audiovisual interactions suggested that visual and multisensory mechanisms may support speech perception when auditory input is degraded. Longitudinal findings further indicated that cortical activation patterns change with increasing auditory experience following implantation. Conclusion Speech perception in pediatric CI users appears to depend on experience-driven reorganization of distributed cortical networks rather than isolated auditory cortical activity, highlighting the role of higher order and multisensory processes in supporting speech understanding after implantation.</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Cerebral hemodynamic response variability in neonates hearing parental voices: a trial-by-trial clustering analysis.</title>
+      <link>https://doi.org/10.1117/1.nph.13.4.045005</link>
+      <guid isPermaLink="false">doi:10.1117/1.nph.13.4.045005</guid>
+      <description>Neurophotonics
+
+SIGNIFICANCE: Functional near-infrared spectroscopy is a convenient tool for neonatal neurocognitive research, but previous studies using the block design paradigm suffered from variability in averaged stimulus-evoked hemodynamic responses (HRs) caused by factors such as stimulus familiarity. AIM: The study aims to classify a variety of neonatal HRs on a trial-by-trial basis using combined oxygenated and deoxygenated hemodynamic responses (CodHR) and to clarify the relationship between response variability and stimulus familiarity. APPROACH: Following a block design, neonates were exposed to speech stimuli from their mother or father (familiar stimuli) and an unfamiliar female or male (unfamiliar stimuli). Peak amplitudes and latencies of oxygenated and deoxygenated hemoglobin concentration changes (oxy-Hb and deoxy-Hb) in each trial-termed CodHR features-were classified using nonhierarchical clustering. RESULTS: Neonatal HRs were classified into four patterns: positive in-phase (both oxy- and deoxy-Hb increased); negative in-phase (both decreased); atypical antiphase (oxy-Hb decreased, deoxy-Hb increased); and typical antiphase (oxy-Hb increased, deoxy-Hb decreased). CodHR classification provided new insights beyond conventional averaging. It revealed that regional averaged HRs exhibiting similar waveforms comprised distinct underlying pattern compositions-specifically, a predominant atypical antiphase pattern in the left DLPFC versus a negative in-phase pattern in the frontal pole during maternal speech. Furthermore, CodHR analysis uncovered developmental shifts undetected by conventional averaging, including a postmenstrual age-dependent frequency decrease in atypical antiphase patterns and peak latency prolongations in negative in-phase patterns under maternal speech, alongside a significant macro-scale spatial correlation between maternal and paternal voices. CONCLUSIONS: This trial-by-trial CodHR framework offers complementary information that adds new insights to conventional averaged responses, providing a useful approach for evaluating neonatal cerebral hemodynamics and early neurodevelopment.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
     <item>
@@ -474,59 +526,6 @@ Comprehending spoken language requires extracting syntactic structure and meanin
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
       <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Neural Ramping Dynamics Scale with Relative Progress in Sentences, Not Elapsed Time.</title>
-      <link>https://doi.org/10.1523/jneurosci.0949-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0949-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-Sentence comprehension unfolds over variable timescales. It is unclear whether sentence-level neural dynamics track elapsed time or the relative progress of sentential structure building. Prior work reported ramping activity during sentence processing, but most studies relied on a fixed sentence length or presentation time, which does not allow distinguishing between absolute and relative temporal coding. Here, we analyzed magnetoencephalography (MEG) recordings from 71 participants (38 females) listening to natural Dutch sentences and word lists (MOUS dataset; Schoffelen et al., 2019). Using a data-driven encoding approach, we isolated sustained and transient components spanning the full trial. We then tested whether sentence-long dynamics were better explained by absolute duration or by relative sentence progress. A dominant sustained component showed logarithmic ramping throughout sentences, was absent in word lists, and reached a similar maximum amplitude regardless of sentence length, suggesting that it scales with relative progress through the sentence rather than with elapsed time. Model comparison further confirmed that a relative-time account explained the MEG data better than an absolute-time account throughout the language network. Besides this, the ramp was not monotonic: it contained cycles of ramping and resetting aligned to linguistic structure, such as the opening and closing of syntactic nodes. Other sentence-long components responded more strongly to lexical features than to relative position, indicating a functional dissociation between components. These findings indicate that sentence comprehension is organized by a temporally scaled neural trajectory that tracks progress toward sentence completion rather than elapsed time.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Developing facial and speech digital tools for clinical assessments of patients with Huntington's disease: An exploratory study.</title>
-      <link>https://doi.org/10.1371/journal.pdig.0001636</link>
-      <guid isPermaLink="false">doi:10.1371/journal.pdig.0001636</guid>
-      <description>PLOS digital health
-
-Facial dyskinesia and speech abnormalities are prominent clinical features of Huntington's disease (HD), yet their objective quantification remains largely limited in routine clinical practice. In this exploratory study, we implemented a standardized Python-based digital assessment protocol to extract quantitative facial and speech features from individuals with manifest HD and healthy controls (HCs). Digital biomarkers are defined as quantitative behavioral metrics automatically extracted from video-recorded facial movements and audio-recorded speech signals via dedicated computational algorithms. We analyzed 17 facial features across four facial regions and 42 speech features spanning fundamental frequency, loudness regulation, phonation instability, and temporal dynamics. Compared with HCs, participants with HD exhibited significantly elevated variability in voluntary facial movements, aberrant blink dynamics, diminished speech fluency, impaired loudness modulation control, and pronounced phonatory instability. Receiver operating characteristic (ROC) analyses showed that several individual facial and speech features had apparent discriminative ability between HD and healthy controls. Leakage-controlled machine-learning analyses with age and sex adjustment further showed very strong apparent discriminative performance for speech and multimodal models in this small exploratory cohort; however, these estimates may remain optimistic and require validation in larger independent cohorts. Notably, many of these digital biomarkers demonstrated significant association with well-established clinical outcome measures, including motor severity, functional capacity, and cognitive performance, indicating that these metrics capture clinically relevant dimensions of HD manifestation. To further explore the neurobiological underpinnings of these digital biomarkers, we conducted correlation analyses between selected key digital features and multimodal neuroimaging metrics in a subgroup of participants. These neuroimaging measures included T1-weighted MRI and functional brain indices obtained from resting-state fMRI, namely regional homogeneity (ReHo) and degree centrality (DC). Exploratory imaging analyses suggested associations between digital metrics and structural or functional characteristics of cerebellar, temporal, insular, and basal ganglia regions. Collectively, our findings support the feasibility of computationally derived facial and speech digital metrics as accessible, objective, and quantifiable tools that may complement clinical evaluation and support future longitudinal monitoring studies in HD.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Generative causal testing bridges data-driven models and scientific theories in language neuroscience.</title>
-      <link>https://doi.org/10.1038/s41593-026-02526-3</link>
-      <guid isPermaLink="false">doi:10.1038/s41593-026-02526-3</guid>
-      <description>Nature neuroscience
-
-Representations from large language models (LLMs) are highly effective at predicting BOLD functional magnetic resonance imaging responses to language stimuli. However, these representations are largely opaque-it is unclear what features of the language stimulus drive responses in each brain area. Here we present generative causal testing (GCT), a methodological framework that generates concise natural-language explanations of language selectivity in the brain from predictive models and then tests those explanations in follow-up experiments using LLM-generated stimuli. This approach successfully explains selectivity at both individual voxels and cortical regions of interest (ROIs), including newly identified micro-ROIs in the prefrontal cortex. We show that explanatory accuracy is closely related to the predictive power and stability of the underlying predictive models. Finally, we show that GCT can dissect fine-grained differences between brain areas with similar functional selectivity. These results demonstrate that LLMs can be used to bridge the widening gap between data-driven models and formal scientific hypotheses.</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>其他认知与脑</category>
-    </item>
-    <item>
-      <title>White-matter microstructure of the splenium modulates right hemisphere ERP correlates of syntactic processing in older adults</title>
-      <link>https://doi.org/10.31234/osf.io/6wnr9_v2</link>
-      <guid isPermaLink="false">doi:10.31234/osf.io/6wnr9_v2</guid>
-      <description>[预印本] PsyArXiv
-
-The present study investigated how increased right-hemisphere (RH) responses in healthy older adults during syntactic processing, a highly left-lateralized function in younger adults, are modulated by callosal integrity. Syntactic phrase violations in Taiwan Mandarin were presented to either the left or right visual field with event-related potentials (ERPs) measured. Individual participant’s microstructural tissue integrity of the corpus callosum was measured with diffusion tensor imaging (DTI). Younger and older adults elicited left-hemisphere (LH) P600 responses to grammatical violations, but only older adults additionally elicited an RH P600 grammaticality effect. Larger RH P600 effects in older adults were associated with larger fractional anisotropy (FA) values of the splenium. This association was not observed for the genu, which evinced significantly lower FA in older relative to younger adults. These findings extend evidence from English and German for LH-like syntax-related responses in the RH of older adults to Taiwan Mandarin, supporting the cross-linguistic generalizability of this pattern. Critically, these findings underscore the role of posterior callosal integrity in modulating right hemisphere involvement in syntactic processing with aging.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
-    </item>
-    <item>
-      <title>White-matter microstructure of the splenium modulates right hemisphere ERP correlates of syntactic processing in older adults</title>
-      <link>https://doi.org/10.31234/osf.io/6wnr9</link>
-      <guid isPermaLink="false">doi:10.31234/osf.io/6wnr9</guid>
-      <description>[预印本] PsyArXiv
-
-The present study investigated how increased right-hemisphere (RH) responses in healthy older adults during syntactic processing, a highly left-lateralized function in younger adults, are modulated by callosal integrity. Syntactic phrase violations in Taiwan Mandarin were presented to either the left or right visual field with event-related potentials (ERPs) measured. Individual participant’s microstructural tissue integrity of the corpus callosum was measured with diffusion tensor imaging (DTI). Younger and older adults elicited left-hemisphere (LH) P600 responses to grammatical violations, but only older adults additionally elicited an RH P600 grammaticality effect. Larger RH P600 effects in older adults were associated with larger fractional anisotropy (FA) values of the splenium. This association was not observed for the genu, which evinced significantly lower FA in older relative to younger adults. These findings extend evidence from English and German for LH-like syntax-related responses in the RH of older adults to Taiwan Mandarin, supporting the cross-linguistic generalizability of this pattern. Critically, these findings underscore the role of posterior callosal integrity in modulating right hemisphere involvement in syntactic processing with aging.</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>结构与功能</category>
     </item>
   </channel>
 </rss>
