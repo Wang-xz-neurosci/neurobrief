@@ -5,9 +5,98 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=brain-disorders</link>
     <description>关注期刊中，借助脑疾病与脑损伤研究认知、脑发育和功能可塑性</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:52:56 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-brain-disorders.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Losing the Ability to Stay: Brain-State Stability as a Functional Magnetic Resonance Imaging Marker for Cognitive Decline in Alzheimer's Disease.</title>
+      <link>https://doi.org/10.1016/j.biopsych.2026.10.015</link>
+      <guid isPermaLink="false">doi:10.1016/j.biopsych.2026.10.015</guid>
+      <description>Biological psychiatry
+
+来源未提供摘要。</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>State-Guided ICA of Functional Network Connectivity Reveals Temporal Signatures of Alzheimer's Disease.</title>
+      <link>https://doi.org/10.1002/hbm.70727</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70727</guid>
+      <description>Human brain mapping
+
+Identifying robust neuroimaging biomarkers for Alzheimer's disease (AD) and mild cognitive impairment (MCI) is important for improving disease characterization and potentially facilitating earlier detection. In this study, we introduce a fully automated, guided dynamic functional network connectivity (dFNC) framework for characterizing subject-specific connectivity states and their temporal properties in MCI/AD and cognitively normal (CN) individuals. Resting-state fMRI data were used to extract subject-specific intrinsic connectivity networks using spatially constrained independent component analysis (scICA). Dynamic FNC was then estimated using a sliding-window approach. ICA was applied to concatenated dFNC matrices from 1000 healthy participants in the UK Biobank (UKBB) to identify five canonical connectivity states. These UKBB-derived states were subsequently used as priors in state-constrained ICA (st-cICA) to estimate subject-specific dFNC states in OASIS-3 and ADNI. To characterize the temporal organization of these states, each dFNC window was assigned a primary state, defined as the closest state based on Euclidean distance, and a secondary state, defined as the second-closest state. Dwell time, occupancy rate, and transition probabilities were calculated separately from the primary and secondary state representations. Group comparisons revealed significant differences between MCI/AD and CN participants across multiple dynamic measures. MCI/AD participants exhibited significantly longer primary and secondary dwell times across all five states. Group differences were also observed in state occupancy and transition probabilities, including differences in cross-state and self-transitions. A classification model incorporating 6960 state-specific connectivity and temporal features achieved a mean area under the curve (AUC) of approximately 0.85 across repeated resampling. Together, these findings demonstrate that the proposed state-guided dFNC framework captures subject-specific alterations in both connectivity patterns and temporal state organization in MCI/AD and may provide a useful framework for investigating dynamic functional connectivity alterations across the AD continuum.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Large-Sample Case-Control Multimodal Integration of Structural-Functional Connectivity and Cortical Functional Gradients in Primary Dystonia.</title>
+      <link>https://doi.org/10.1002/hbm.70712</link>
+      <guid isPermaLink="false">doi:10.1002/hbm.70712</guid>
+      <description>Human brain mapping
+
+Dystonia (DYT) is a heterogeneous movement disorder involving widespread network dysfunction across basal ganglia-cerebellum-thalamus-cortex circuits. Structural-functional coupling (SFC) may serve as a marker of such dysfunction, but its spatial distribution and relation to cortical hierarchy remain unclear. To characterize regional SFC abnormalities and assess their alignment with cortical gradients, aiming to clarify network-level pathophysiology in DYT. We enrolled 208 patients with primary DYT, including 101 blepharospasm (BSP), 41 blepharospasm-oromandibular dystonia (BOM), 53 cervical dystonia (CD), and 13 other subtypes of dystonia, as well as 150 matched healthy controls (HCs). All underwent multimodal MRI. Connectomes were constructed using the Schaefer 400-parcel atlas. SFC was quantified via Spearman correlations between structural and functional connectivity. Cortical gradients were derived using diffusion map embedding. Group differences were assessed with general linear models (FDR-corrected). Compared to HCs, DYT patients showed significant altered SFC in 11 cortical regions spanning salience, attention, limbic, visual, and default mode networks. Functional gradients revealed reduced values in visual and default networks, but increased values in attention and control networks in the DYT patients. Structural gradients were not significantly altered in the DYT but altered in several brain regions in the BSP. We also found significant associations between SFC and functional gradients one/functional gradients two/structural gradients one in HCs, DYT, and its subtypes. DYT involves widespread altered SFC and cortical hierarchy, indicating impaired integrative processing across distributed networks. These findings support a hierarchical dysfunction model of DYT and highlight gradient-informed SFC mapping as a potential framework for network-based classification and therapeutic targeting.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>From parietofrontal grasp networks to candidate biomarkers of post-stroke upper-limb recovery: task-state probes and incremental prognostic value</title>
+      <link>https://europepmc.org/article/PMC/PMC13924838</link>
+      <guid isPermaLink="false">PMC:PMC13924838</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>The mental practice variants model for upper limb rehabilitation after stroke. Part 1: terminology, conceptual foundations and neurophysiological mechanisms</title>
+      <link>https://europepmc.org/article/PMC/PMC13922314</link>
+      <guid isPermaLink="false">PMC:PMC13922314</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Brain functional MRI features of coronary heart disease patients with depression and the immediate brain functional changes following acupuncture at Neiguan–Shenmen acupoints</title>
+      <link>https://europepmc.org/article/PMC/PMC13920307</link>
+      <guid isPermaLink="false">PMC:PMC13920307</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Higher cortical morphometric similarity in women with fibromyalgia: a morphometric inverse divergence network study</title>
+      <link>https://europepmc.org/article/PMC/PMC13919958</link>
+      <guid isPermaLink="false">PMC:PMC13919958</guid>
+      <description>Frontiers in neurology
+
+来源未提供摘要。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>One workout transiently modulates entorhinal coding in adults at genetic risk for Alzheimer's disease.</title>
+      <link>https://doi.org/10.1523/jneurosci.0401-26.2026</link>
+      <guid isPermaLink="false">doi:10.1523/jneurosci.0401-26.2026</guid>
+      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
+
+Alzheimer's disease (AD) pathology begins decades before symptoms appear, with early disruptions targeting entorhinal-hippocampal circuits, essential for spatial navigation. As young adult carriers of the apolipoprotein ε4 (APOE4) allele, the strongest genetic risk factor for late-onset AD already show reduced grid-cell-like representations (GCLR) in the entorhinal cortex. Whether this early neural vulnerability is modifiable has remained unknown. Using a within-subject crossover fMRI design, we tested 49 healthy young adults (ε3/ε3 controls; ε3/ε4 APOE4 carriers, 31 females, 18 males) across three visits: a maximal exercise test to assess cardiorespiratory fitness levels, and two experimental sessions in which participants performed a virtual navigation task following either 30 minutes of rest or moderate-intensity cycling. Replicating prior findings, APOE4 carriers exhibited disrupted right entorhinal GCLR after rest. Strikingly, a single bout of exercise selectively strengthened entorhinal GCLR in carriers, eliminating group differences. This effect was strongest in less fit individuals, indicating heightened sensitivity to acute exercise among sedentary participants. Spatial memory performance was preserved across groups and conditions. However, hippocampal activation during recall covaried inversely with entorhinal GCLR in APOE4 carriers, consistent with a putative functional interplay between hippocampal engagement when entorhinal coding is reduced. These findings demonstrate that entorhinal grid-cell coding differs in young APOE4 carriers and can be rapidly influenced by brief aerobic exercise. By combining genetic risk stratification, fMRI-based grid metrics, and an acute intervention, this study reveals a circuit-level effect of physical activity in at-risk individuals and positions entorhinal GCLR as a sensitive marker of early vulnerability and plasticity.Significance Statement The entorhinal cortex is affected early in Alzheimer's disease pathology, and fMRI-derived grid-cell-like representations (GCLR) provide a sensitive index of its functional integrity. Decades before clinical onset, young asymptomatic APOE4 carriers show disrupted entorhinal GCLR. Here, we show that a single bout of moderate aerobic exercise attenuates the APOE4-associated GCLR deficit, resulting in no significant post-exercise difference between APOE4 carriers and non-carriers, with the largest effects observed in less fit individuals. This provides the first evidence that a modifiable lifestyle factor may acutely alter grid-cell representations in individuals at genetic risk for AD. These findings highlight entorhinal GCLR as a potential marker of preclinical vulnerability and support further investigation of brief accessible interventions for early prevention.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
     <item>
       <title>Potential neuroimaging signatures of non-motor Parkinson’s disease subtypes</title>
       <link>https://europepmc.org/article/PMC/PMC13918341</link>
@@ -267,6 +356,50 @@ Early life stress is a profound modulator of physiological and neural developmen
       <category>脑疾病机理</category>
     </item>
     <item>
+      <title>Higher cortical morphometric similarity in women with fibromyalgia: a morphometric inverse divergence network study.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1996844</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1996844</guid>
+      <description>Frontiers in neurology
+
+BACKGROUND: Functional magnetic resonance imaging (MRI) studies have linked connectivity between salience-related systems and the default mode network to pain in fibromyalgia (FM), but whether cortical morphometric similarity between these networks differs in FM is unknown. We addressed this question using morphometric inverse divergence (MIND). METHODS: We constructed MIND networks (Schaefer 200 parcellation) from T1-weighted MRI for each of 33 women with FM and 33 healthy women. Mean MIND was compared between groups for two network pairs: salience/ventral attention-default mode and salience/ventral attention-dorsal attention. We also compared whole-cortex mean MIND and assessed the sensitivity of the pair-level estimates to adjustment for mean MIND outside each target pair, intracranial volume, image quality, parcellation resolution and conventional morphometric measures. RESULTS: Mean MIND was higher in FM for the salience/ventral attention-default mode pair (Hedges' g = 0.53; Holm-corrected p = 0.033) and the salience/ventral attention-dorsal attention pair (g = 0.73; Holm-corrected p = 0.007). Whole-cortex mean MIND was also higher (p = 0.034). The difference for the dorsal attention pair remained significant at the 100- and 300-parcel resolutions and after separate adjustment for intracranial volume, image quality or network-level cortical thickness. Across six models adjusting for network-level cortical thickness, surface area or gray matter volume, group coefficients remained positive and were 7%-20% smaller than in the primary models. Voxel-based morphometry identified a single five-voxel cluster with higher gray matter volume in FM, in the left parietal cortex. None of the 12 exploratory clinical associations within the FM group survived false discovery rate correction. CONCLUSION: Women with FM showed higher morphometric similarity between the salience/ventral attention network and both the default mode and dorsal attention networks, as well as across the cortex, with the most consistent difference for the dorsal attention pair.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Individualized T1-weighted texture similarity network reorganization in type 2 diabetes mellitus: associations with focal gray matter vulnerability and processing speed.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1988397</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1988397</guid>
+      <description>Frontiers in neurology
+
+BACKGROUND: Type 2 diabetes mellitus (T2DM) is associated with brain structural alterations and an increased risk of cognitive decline. T1-weighted texture features characterize local tissue-intensity heterogeneity beyond conventional volumetric measures. However, whether individualized T1-weighted texture similarity network reorganization occurs in T2DM and how it relates to focal gray matter vulnerability remain unclear. METHODS: We enrolled 102 T2DM patients and 44 healthy controls with T1 MRI and neuropsychological tests. Gray matter volume (GMV) differences were detected via voxel-based morphometry. Individualized TSNs were built across 246 Brainnetome regions using 3D gray-level co-occurrence matrix texture features. We compared global and nodal network metrics and used network-based statistics (NBS) to detect altered edges. Partial correlations, adjusted for confounders, evaluated links among GMV, network metrics, cognition and laboratory indicators; a matched subsample validated robustness. RESULTS: No intergroup cognitive differences were found (all P &gt;0.05). Compared with controls, T2DM patients showed reduced GMV in the left caudate/periventricular region and left medial occipital cortex (FWE-corrected P &lt; 0.05), and higher nodal local efficiency in the right orbitofrontal cortex and left caudal middle temporal gyrus (PFDR &lt; 0.05). Global TSN and most graph metrics were comparable (all P &gt; 0.05). NBS identified two TSN components with decreased and increased strength in T2DM (P = 0.013, 0.030): one involved thalamic, frontal, sensorimotor, cingulate and cuneus regions; the other comprised cortico-subcortical connections linking cuneus, medial prefrontal cortex, basal ganglia and thalamus. In T2DM, left caudate/periventricular GMV correlated positively with the HC &gt; T2DM component (r = 0.363, PFDR = 0.001) and negatively with the T2DM &gt; HC component (r = -0.243, PFDR = 0.033). Component strengths were associated with Symbol Digit Modalities Test scores (r =0.314, PFDR = 0.020; r = -0.268, PFDR = 0.022). Matched subsample analyses partially validated these findings. CONCLUSIONS: T2DM showed focal GMV loss and selective TSN nodal and edge abnormalities, with stable global TSN metrics. Correlations between NBS TSN components, GMV and processing speed suggest TSN detects texture alterations missed by conventional morphometry and global network analysis.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>结构与功能</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>Brain functional MRI features of coronary heart disease patients with depression and the immediate brain functional changes following acupuncture at Neiguan-Shenmen acupoints.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1936661</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1936661</guid>
+      <description>Frontiers in neurology
+
+OBJECTIVE: To determine whether the resting-state functional MRI (rs-fMRI) profile of patients with coronary heart disease and depression (CHDD) contains a component distinguishable from that of coronary heart disease (CHD) alone, and to describe the immediate brain functional changes that follow a single session of acupuncture at Neiguan-Shenmen. METHODS: Twenty-eight patients with CHDD, 39 with CHD, and 49 healthy controls underwent rs-fMRI. Amplitude of low-frequency fluctuation (ALFF), regional homogeneity (ReHo) and seed-based functional connectivity (FC) were compared across groups with age and sex as covariates (voxel-level p &lt; 0.005 with cluster-level AlphaSim correction). Of the 28 CHDD patients, 19 completed pre- and post-acupuncture scans; paired comparisons used voxel-level p &lt; 0.001 with cluster-level family-wise error correction. RESULTS: Both patient groups showed higher ReHo than controls in the cerebellar vermis (lobule VIII) and the midbrain/brainstem, whereas no between-group difference in ALFF survived correction. The two patient groups did not differ from each other, and ReHo in these clusters was not correlated with depression severity within any group, indicating an alteration shared with CHD rather than a depression-specific signature. Relative to controls, seed-based FC was reduced in limbic-prefrontal and default-mode circuits-anterior cingulate-parahippocampal, amygdala-insular and amygdala-prefrontal in CHDD, and hippocampal-prefrontal in CHD-with a single connection increased in each patient group. After a single session of acupuncture, ALFF increased in the right cerebellar Crus I and the triangular part of the left inferior frontal gyrus and decreased in the right calcarine and inferior occipital cortex, ReHo decreased in the left calcarine cortex, and FC decreased in several emotion- and pain-related circuits, with no connection increasing. CONCLUSION: In this sample the resting-state abnormality accompanying CHDD was shared with CHD and no depression-specific signature was detectable, whereas a single session of acupuncture was followed by amplitude-level and connectivity changes in emotion- and pain-related regions. These correlative, hypothesis-generating findings do not establish a specific or clinical effect of the acupoints; sham-controlled and longitudinal studies are required.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>The mental practice variants model for upper limb rehabilitation after stroke. Part 1: terminology, conceptual foundations and neurophysiological mechanisms.</title>
+      <link>https://doi.org/10.3389/fneur.2026.1863830</link>
+      <guid isPermaLink="false">doi:10.3389/fneur.2026.1863830</guid>
+      <description>Frontiers in neurology
+
+In stroke rehabilitation, the term mental practice typically refers to motor imagery, while action observation is treated as a separate intervention. In contrast, cognitive neuroscience conceptualizes these interventions as two sub-domains within the broader construct of action simulation, due to their shared neurophysiological basis. This divergence in terminology has led to action observation and motor imagery being considered independently in clinical contexts, overlooking their synergistic potential. Here we propose the Mental Practice Variants (MPV) model: an integrative framework designed to reduce terminological fragmentation and support translation of neuroscientific evidence into stroke rehabilitation. Within the model, four mental practice variants are organised along a proposed continuum of increasing cognitive demand. This spans from action observation (relatively low demand), across two combined formats; alternating between action observation and motor imagery (AO + MI), and synchronous AO + MI, both of which tax cognitive processes differently, and finally to independent motor imagery (comparatively high demand). While action observation and motor imagery each confer unique benefits, their combination is advantageous for increasing sensorimotor engagement. Despite converging evidence and recommendations across international guidelines, primarily for motor imagery, mental practice remains underused in stroke rehabilitation. One reason may be the lack of guidance on implementation in clinical settings, creating a missed opportunity to enhance recovery. Across two linked review papers we propose an evidence-informed approach to mental practice and clinical implementation. Our aim in this first paper is to provide conceptual clarity regarding terminology and the neurophysiological rationale for mental practice variants. The aim of the second paper to apply the principles of the MPV model across a 6-step implementation framework, including a Rapid Test protocol to support patient selection. In the second paper we also critically synthesise the meta-analytic evidence for each mental practice variant. We then translate this evidence into a practical how-to guide, using patient-friendly terminology to support clinical- and community-based implementation. Finally, we outline future research directions to further substantiate both efficacy development and implementation of the MPV model. Together, these two linked reviews provide both conceptual clarification and practical guidance to help clinicians align rehabilitation practice with international recommendations.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
       <title>Training-Induced Recovery of Motion Perception Is Linked to Stronger Visual-Attentional Neural Connectivity in Post-Stroke Vision Loss.</title>
       <link>https://doi.org/10.1523/jneurosci.1069-26.2026</link>
       <guid isPermaLink="false">doi:10.1523/jneurosci.1069-26.2026</guid>
@@ -339,8 +472,9 @@ Adolescence is a critical developmental period in which anxiety is highly preval
       <guid isPermaLink="false">doi:10.3389/fneur.2026.2014034</guid>
       <description>Frontiers in neurology
 
-Cognitive impairment (CI) is highly clinically relevant in multiple sclerosis (MS), yet its dynamics during acute relapse versus stable disease remain unclear. This study aimed to assess CI during acute relapse and its evolution over 6 months. People with MS (pwMS) experiencing acute relapse were recruited in the neurological outpatient clinic at Medical University of Vienna. Assessments prior to high-dose methylprednisolone comprised the Expanded Disability Status Scale (EDSS), neuropsychological testing including the Symbol Digit Modalities Test (SDMT) as well as patient-reported outcomes (PRO) including self-assessment of cognition (MSNQ), Fatigue (FSMC), Depression and Anxiety (HADS). Further, volumetric magnetic resonance imaging (MRI), optical coherence tomography, visual evoked potentials as well as serum biomarkers, including neurofilament light chain (NfL), were longitudinally examined over 6 months. We included 53 pwMS (75.5% female, mean age 35.4 years [SD 10.6], median disease duration 4.3 years [IQR 0-11.7], median EDSS 3.0 [2.5-3.5]). Based on SDMT, 15.1% were cognitively impaired (z &lt; -1.5) and 39.6% had a borderline result (-1.5 ≤ z ≤ -0.5) at relapse. PwMS with SDMT-based CI had higher T2-lesion volume on MRI at baseline (7.72 cm3 vs. 2.49 cm3; p = 0.007). At 6 months, 57.7% displayed SDMT improvement by ≥4 points. Improvers reported lower subjective CI (p = 0.008) and no differences regarding the interactors fatigue, depression and anxiety. Further, improvers showed greater reduction T2-lesion volume (p = 0.04) and higher baseline NfL z-scores (p = 0.033). Finally, improvers were more often not on disease-modifying therapy at relapse (60% vs. 45.5%) and were more commonly treated with highly effective therapy at follow-up (53.3% vs. 22.7%). CI observed at the time of acute MS relapse and its subsequent SDMT improvement were associated with markers of inflammatory disease activity, but not significantly with fatigue, depression or anxiety. These findings suggest that the observed cognitive changes may be more closely associated with inflammatory disease activity than with sickness behavior, although relapse-induced CI cannot be established without pre-relapse assessments. Long-term follow-up of this cohort is already on-going in order to explore this more in depth.</description>
+Background Cognitive impairment (CI) is highly clinically relevant in multiple sclerosis (MS), yet its dynamics during acute relapse versus stable disease remain unclear. This study aimed to assess CI during acute relapse and its evolution over 6 months. Methods People with MS (pwMS) experiencing acute relapse were recruited in the neurological outpatient clinic at Medical University of Vienna. Assessments prior to high-dose methylprednisolone comprised the Expanded Disability Status Scale (EDSS), neuropsychological testing including the Symbol Digit Modalities Test (SDMT) as well as patient-reported outcomes (PRO) including self-assessment of cognition (MSNQ), Fatigue (FSMC), Depression and Anxiety (HADS). Further, volumetric magnetic resonance imaging (MRI), optical coherence tomography, visual evoked potentials as well as serum biomarkers, including neurofilament light chain (NfL), were longitudinally examined over 6 months. Results We included 53 pwMS (75.5% female, mean age 35.4 years [SD 10.6], median disease duration 4.3 years [IQR 0-11.7], median EDSS 3.0 [2.5-3.5]). Based on SDMT, 15.1% were cognitively impaired (z &lt; -1.5) and 39.6% had a borderline result (-1.5 ≤ z ≤ -0.5) at relapse. PwMS with SDMT-based CI had higher T2-lesion volume on MRI at baseline (7.72 cm3 vs. 2.49 cm3 ; p = 0.007). At 6 months, 57.7% displayed SDMT improvement by ≥4 points. Improvers reported lower subjective CI (p = 0.008) and no differences regarding the interactors fatigue, depression and anxiety. Further, improvers showed greater reduction T2-lesion volume (p = 0.04) and higher baseline NfL z-scores (p = 0.033). Finally, improvers were more often not on disease-modifying therapy at relapse (60% vs. 45.5%) and were more commonly treated with highly effective therapy at follow-up (53.3% vs. 22.7%). Conclusion CI observed at the time of acute MS relapse and its subsequent SDMT improvement were associated with markers of inflammatory disease activity, but not significantly with fatigue, depression or anxiety. These findings suggest that the observed cognitive changes may be more closely associated with inflammatory disease activity than with sickness behavior, although relapse-induced CI cannot be established without pre-relapse assessments. Long-term follow-up of this cohort is already on-going in order to explore this more in depth.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
     <item>
@@ -349,7 +483,7 @@ Cognitive impairment (CI) is highly clinically relevant in multiple sclerosis (M
       <guid isPermaLink="false">doi:10.3389/fneur.2026.1921244</guid>
       <description>Frontiers in neurology
 
-Recovery after stroke reflects large-scale network reorganization rather than single-connection changes, but compact and interpretable summaries of this process remain scarce. We conducted a randomized comparison of virtual-reality therapy (VRT) versus conventional physiotherapy (PT) in 35 patients with sub-acute ischemic stroke, obtaining resting-state fMRI at baseline and at 3-months of follow-up. We propose two theory-driven composite metrics of network reconfiguration: the Active Engagement Index (AEI), which indexes increased Motor↔Frontoparietal/Dorsal-Attention coupling relative to Motor↔Default-Mode coupling, and the Subcortical Dominant Index (SDI), which indexes increased Motor↔Thalamus/Basal-Ganglia coupling relative to Motor↔Frontoparietal coupling. Within the VRT arm, motor gains were associated with change in AEI (r = 0.34, 95% CI -0.11 to 0.67, n = 21), and within the PT arm with change in SDI (r = 0.48, 95% CI -0.07 to 0.81, n = 14); the two arm-specific associations were not statistically distinguishable at this sample size (Fisher z = 0.44, p = 0.66). Multiple regression analysis controlling for baseline impairment, age, and clinical covariates, revealed that AEI and SDI contributed to a non-redundant explanatory signal for follow-up motor status (model R2≈0.61; adjusted R2 = 0.54) and yielded calibrated out-of-sample predictions under 10-fold cross-validation, with arm-dependent performance (PT R2 = 0.647; VRT R2 = 0.388). Together, these results propose two low-dimensional indices that summarize connectome reconfiguration in interpretable terms. The analyses are exploratory and hypothesis-generating, and the indices were defined and evaluated within a single small cohort; validation in an independent sample is required before any clinical reading is warranted.</description>
+Introduction Recovery after stroke reflects large-scale network reorganization rather than single-connection changes, but compact and interpretable summaries of this process remain scarce. Methods We conducted a randomized comparison of virtual-reality therapy (VRT) versus conventional physiotherapy (PT) in 35 patients with sub-acute ischemic stroke, obtaining resting-state fMRI at baseline and at 3-months of follow-up. We propose two theory-driven composite metrics of network reconfiguration: the Active Engagement Index (AEI) , which indexes increased Motor↔Frontoparietal/Dorsal-Attention coupling relative to Motor↔Default-Mode coupling, and the Subcortical Dominant Index (SDI) , which indexes increased Motor↔Thalamus/Basal-Ganglia coupling relative to Motor↔Frontoparietal coupling. Results Within the VRT arm, motor gains were associated with change in AEI (r = 0.34, 95% CI -0.11 to 0.67, n = 21), and within the PT arm with change in SDI (r = 0.48, 95% CI -0.07 to 0.81, n = 14); the two arm-specific associations were not statistically distinguishable at this sample size (Fisher z = 0.44, p = 0.66). Multiple regression analysis controlling for baseline impairment, age, and clinical covariates, revealed that AEI and SDI contributed to a non-redundant explanatory signal for follow-up motor status (model R 2 ≈0.61; adjusted R 2 = 0.54) and yielded calibrated out-of-sample predictions under 10-fold cross-validation, with arm-dependent performance (PT R 2 = 0.647; VRT R 2 = 0.388). Discussion Together, these results propose two low-dimensional indices that summarize connectome reconfiguration in interpretable terms. The analyses are exploratory and hypothesis-generating, and the indices were defined and evaluated within a single small cohort; validation in an independent sample is required before any clinical reading is warranted.</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
       <category>静息态与自然刺激</category>
@@ -374,6 +508,19 @@ Background and objectives Cognitive impairment is a major source of disability i
 来源未提供摘要。</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+    </item>
+    <item>
+      <title>From broken symbols to sketches: A case of orthographic and numerical dysfunction in Chinese primary progressive aphasia.</title>
+      <link>https://doi.org/10.1016/j.cortex.2026.12.004</link>
+      <guid isPermaLink="false">doi:10.1016/j.cortex.2026.12.004</guid>
+      <description>Cortex; a journal devoted to the study of the nervous system and behavior
+
+Primary progressive aphasia (PPA) is characterized by progressive impairment of speech and language. Although our understanding of the syndrome has advanced considerably over the past decades, considerably less is known about how neurodegeneration affects writing and numerical cognition, particularly in speakers of logographic languages such as Chinese. We report a 62-year-old Cantonese-speaking man with a mixed logopenic/nonfluent variant PPA phenotype. Comprehensive behavioural and neuroimaging assessments were performed. Orthographic dictation revealed severe dysgraphia characterized predominantly by visual and stroke-based errors. Most notably, he frequently replaced target characters of concrete objects with sketches during dictation. Numerical testing demonstrated relative preservation of quantity-to-symbol mapping across both Arabic and Chinese numeral systems but marked impairment in non-symbolic magnitude processing, numerical relationships and number-line estimation. Structural MRI revealed bilateral frontotemporoparietal atrophy centred on the left temporoparietal junction and inferior parietal lobule, with relative sparing of the right parietal cortex. Together, these findings are consistent with left parietal involvement in both the orthographic and the numerical impairments. The emergence of drawing substitutions further suggests that semantic knowledge and visuospatial representations remain available when orthographic retrieval is impaired.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+      <category>其他认知与脑</category>
+      <category>结构与功能</category>
       <category>脑疾病机理</category>
     </item>
     <item>
@@ -418,147 +565,6 @@ Introduction Social cognition, particularly emotion recognition and theory of mi
 Understanding cortical activation underlying language function in subacute post-stroke aphasia (PSA) could support portable neuroimaging biomarkers for assessing language recovery at the bedside. We characterized task-related cortical hemodynamic activity and its relationship with language function in patients with subacute PSA using functional near-infrared spectroscopy (fNIRS). Eleven patients with subacute PSA and 11 age- and sex-matched healthy controls completed picture-naming and auditory-comprehension tasks while cortical activity was monitored using a 20-channel fNIRS system. Between-group and within-group differences in oxygenated hemoglobin (HbO) responses, and correlations between HbO responses and PK-WAB Aphasia Quotient and subtest scores, were assessed with false discovery rate correction across channels per task. Healthy controls showed significant task-related HbO increases in multiple channels during both tasks, whereas the PSA group showed none. After correction, between-group comparisons showed a significant reduction in the PSA group in one left-hemisphere channel during picture naming only. No correlation between channel-wise HbO responses and PK-WAB scores remained significant after correction. In this exploratory cohort, no statistically significant task-related cortical HbO responses were detected in the PSA group under the present acquisition and analysis conditions, a pattern that may reflect impaired recruitment of language networks, stroke-related alterations in neurovascular coupling and cerebral hemodynamics, and/or incomplete task performance. Task-based fNIRS could be administered at the bedside in subacute stroke, supporting the practicality of bedside acquisition, while its validity for evaluating language function and monitoring recovery remains to be established in larger longitudinal cohorts.</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Virtual reality for post-stroke cognitive rehabilitation: clinical evidence, neuroplastic mechanisms, technological considerations, and future directions.</title>
-      <link>https://doi.org/10.3389/fneur.2026.1969754</link>
-      <guid isPermaLink="false">doi:10.3389/fneur.2026.1969754</guid>
-      <description>Frontiers in neurology
-
-Post-stroke cognitive impairment (PSCI) affects a substantial proportion of stroke survivors and represents an important contributor to long-term functional dependence. Virtual reality (VR) has emerged as an evolving rehabilitation modality that combines ecologically relevant task simulation with individualized training, real-time feedback, and objective performance monitoring. This narrative review critically synthesizes evidence from randomized controlled trials, pilot and feasibility studies, systematic reviews, and meta-analyses, with a primary focus on cognitive outcomes after stroke. It examines global cognition and domain-specific outcomes, including memory, attention, executive function, visuospatial abilities, and unilateral spatial neglect, together with immersive and non-immersive approaches, neuroplastic mechanisms, dosing strategies, and adjunctive neuromodulation. Technological considerations are discussed where they directly affect cognitive task delivery, measurement validity, usability, or interpretation of outcomes. Current evidence reports improvements in global cognition and in selected domain-specific outcomes, including attention and executive function, although findings vary across cognitive domains and studies. Neuroimaging and electrophysiological studies suggest VR-associated cortical modulation, but mechanistic evidence directly linking these changes to cognitive recovery remains limited. Direct comparisons of immersive and non-immersive systems for cognitive rehabilitation are scarce, and findings from motor rehabilitation or non-stroke populations cannot be assumed to generalize to PSCI. Small samples, heterogeneous protocols, inconsistent cognitive outcome measures, and limited long-term follow-up further constrain interpretation. Further evaluation in adequately powered trials with standardized cognitive outcomes, clearer reporting of intervention parameters, and technology-derived measures validated for their intended cognitive rehabilitation context is warranted.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Language paradigms used in fMRI for the assessment of language lateralization in drug-resistant focal-onset epilepsy: a systematic review.</title>
-      <link>https://doi.org/10.3389/fneur.2026.1893266</link>
-      <guid isPermaLink="false">doi:10.3389/fneur.2026.1893266</guid>
-      <description>Frontiers in neurology
-
-Objective To identify, characterize, and critically analyze the language paradigms employed in functional magnetic resonance imaging (fMRI) studies for the assessment of language lateralization in patients with drug-resistant focal-onset epilepsy. Methods A systematic review was conducted in accordance with PRISMA guidelines, following a protocol prospectively registered in PROSPERO. A comprehensive literature search was performed in PubMed, Scopus, Web of Science, MEDLINE, BVS/LILACS, and ProQuest for studies published between 2000 and April 2026. After duplicate removal and application of predefined eligibility criteria, 26 studies were included, all of which assessed language lateralization using task-based fMRI in patients with drug-resistant epilepsy. Results The included studies comprised heterogeneous patient populations, and only 35% included healthy control groups. Language paradigms were classified as expressive, receptive, or mixed. Verbal fluency tasks were the most frequently used (42.86%), followed by semantic, listening, naming, and reading tasks. Most studies employed block designs and reported predominant activation of the inferior frontal gyrus, followed by the superior temporal gyrus and parietal regions. Considerable variability was observed across paradigms and activation patterns. Eight studies (30.8%) included external comparisons or corroborative evidence; however, their heterogeneity precluded drawing conclusions regarding the validity or superiority of specific paradigms. Discussion The heterogeneity of the language paradigms and procedures used across studies hinders the comparison of results and the establishment of standardized fMRI protocols for presurgical language mapping in drug-resistant focal-onset epilepsy. Verbal fluency tasks were the most frequently used; however, the available evidence does not allow us to determine whether any particular paradigm provides greater validity or accuracy for determining hemispheric language dominance. Studies directly comparing different paradigms using comparable external reference methods are needed to determine their concordance and utility in presurgical evaluation. Systematic review registration https://www.crd.york.ac.uk/PROSPERO/view/CRD420251142731, identifier PROSPERO (CRD420251142731).</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Ketamine induces changes in neural complexity: A multi-metric cross-over EEG study analyzed with mixed, bayesian, and permutation approaches.</title>
-      <link>https://doi.org/10.1016/j.neuroimage.2026.122395</link>
-      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122395</guid>
-      <description>NeuroImage
-
-Ketamine produces rapid antidepressant effects in treatment-resistant major depressive disorder (TR-MDD) and offers a unique window into the neural dynamics of treatment response. We examined dose‑ and time‑dependent changes in EEG‑derived neural complexity following ketamine using a randomized, active-controlled, within-subject, crossover design. Twenty participants with TR-MDD received 50 µg fentanyl, 0.5 mg/kg ketamine, and 1.0 mg/kg ketamine intramuscularly across separate sessions. Resting-state EEG was recorded at baseline, 2 h, and 24 h post-dose. Neural complexity was quantified using Higuchi's Fractal Dimension (HFD), Lempel-Ziv Complexity (LZC), and Multiscale Entropy (MSE; across fine, intermediate, and coarse temporal scales). Data were analyzed using linear mixed-effects models, Bayesian hierarchical models, and permutation testing. Across all the analytical frameworks, complexity was higher at 2 h than at 24 h, consistent with a transient increase at 2 h, most evident for HFD, LZC, and fine‑scale MSE. After standardization of scores, a combined ANOVA of the method differences found a significant Dose (linear) × Time (quadratic) interaction; interactions with method did not achieve significance. Exploratory analyses suggested that fine- and intermediate-scale MSE were more sensitive to ketamine dose than coarse-scale MSE. Correlation analyses indicated that complexity measures were not directly interchangeable yet showed similar temporal changes within individuals, suggesting partly overlapping information, with substantial shared variation between HFD and LZC. These findings indicate transient changes in EEG signal irregularity following ketamine. EEG complexity measures may therefore provide a non‑invasive index of ketamine's pharmacodynamic effects with potential utility for mechanistic and translational research in TR‑MDD.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Spiking activity in the human subthalamic nucleus increases during memory-dependent decisions.</title>
-      <link>https://doi.org/10.1016/j.cub.2026.11.035</link>
-      <guid isPermaLink="false">doi:10.1016/j.cub.2026.11.035</guid>
-      <description>Current biology : CB
-
-The subthalamic nucleus (STN) plays a critical role in response selection during high-conflict or uncertain motor-based and perceptual decisions. Yet, conflict and uncertainty are also common in more complex real-world decisions that rely on memory. Indeed, effective decision-making often requires retrieving information from past experiences to select the appropriate response for the current context. This is particularly important for context-dependent decisions, in which the correct response differs between contexts and, thus, may evoke uncertainty as evidence accumulates from memory. The role of the STN in these context-dependent decisions is less understood. We recorded intraoperative electrophysiology from the STN in Parkinson's patients undergoing neurosurgery for the implantation of deep brain stimulation electrodes as they performed a novel memory decision task with both context-dependent and context-free decisions. Context-dependent decisions produce more errors and slower correct responses, indicating greater uncertainty. Akin to high-conflict motor tasks, context-dependent decisions also exhibit increased STN spiking relative to context-free decisions. Modeling task behavior using a drift diffusion model suggests that these behavioral effects are due to slower evidence accumulation, i.e., drift rates, during the decision. Additionally, trials with greater STN spiking prior to decision execution correspond to slower drift rates, suggesting STN spiking tracks evidence accumulation and is amplified in uncertain decisions even when the source of uncertainty is from memory rather than perceptual information. Thus, beyond its known role in motor and perceptual decisions, these results implicate the STN in decisions that require retrieving information from memory and flexibly adapting responses across contexts.</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>The neuropathology of mild traumatic brain injury: cellular, molecular, vascular, and network-level mechanisms.</title>
-      <link>https://doi.org/10.3389/fneur.2026.2019331</link>
-      <guid isPermaLink="false">doi:10.3389/fneur.2026.2019331</guid>
-      <description>Frontiers in neurology
-
-Mild traumatic brain injury (mTBI) is the most prevalent form of traumatic brain injury and a major contributor to both transient and persistent neurological morbidity; it overlaps with, but is not fully synonymous with, concussion. Although routine computed tomography and conventional magnetic resonance imaging are frequently normal, converging human imaging, biomarker, and neuropathological evidence, together with experimental data, indicates that mTBI can induce complex and evolving biological injury. These changes may include microstructural axonal and microvascular damage, disruption of the neurovascular unit and blood-brain barrier, neuroinflammatory activation, and, according to largely experimental data, altered glymphatic clearance. In this narrative review, we propose a multiscale mechanistic framework for mTBI pathology that integrates biomechanical forces with molecular, cellular, vascular, and large-scale network-level alterations across the acute, subacute, and chronic phases, and we explicitly label the evidence behind each proposed link, distinguishing direct human mTBI findings from data obtained in repetitive head-impact cohorts, broader-severity TBI, post-mortem series, animal models, and computational studies. We synthesize evidence for traumatic axonal and microvascular injury and its ionic, mitochondrial, and cytoskeletal sequelae; blood-brain barrier dysfunction; glial activation and inflammatory signaling; synaptic and dendritic remodeling; and impaired clearance pathways, and we discuss blast-related injury and the strengths and limitations of experimental models. We further examine tau and TDP-43 proteinopathies, which are associated mainly with cumulative repetitive head-impact exposure rather than with isolated mTBI, and compare single with repetitive injury and mild with moderate-severe injury. Finally, we discuss imaging-pathology correlations using diffusion tensor imaging, susceptibility-weighted imaging, perfusion imaging, and resting-state functional connectivity, alongside fluid biomarkers-including tau species, neurofilament light, glial fibrillary acidic protein, and inflammatory mediators-distinguishing the few clinically validated applications from investigational tools. Collectively, the evidence supports viewing mTBI not as a uniformly transient functional disturbance, but as a heterogeneous, time-dependent disorder of axonal-vascular-glial homeostasis and brain network integrity, while recognizing that many proposed causal pathways in humans remain associational and that most individuals recover.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>A Bayesian account of line bisection in spatial neglect.</title>
-      <link>https://doi.org/10.1371/journal.pcbi.1014930</link>
-      <guid isPermaLink="false">doi:10.1371/journal.pcbi.1014930</guid>
-      <description>PLoS computational biology
-
-Spatial neglect is a neuropsychological syndrome characterized by an asymmetry of attention and behavior away from one side of space, following unilateral brain damage. We develop a Bayesian framework for understanding a specific manifestation of spatial neglect: the characteristic pattern of responses observed on line bisection tasks. When asked to mark the middle of a horizontal line, patients with neglect often bisect lines away from the neglected side, but can also show paradoxical "cross-over" responses, deviating toward the neglected side under some stimulus conditions. We model bisection as perceptual inference under uncertainty, in which an observer combines noisy estimates of the line endpoints with prior expectations about line length. In this framework, increased uncertainty about the left endpoint reduces the constraining influence of sensory evidence from that side, increasing the role of a task-level prior expectation about line length in shaping the direction and magnitude of bisection errors, including crossover effects. Applied to patient and control data, we found that neglect patients showed greater estimated uncertainty for the left endpoint than healthy controls, whereas right-endpoint uncertainty was comparatively similar across groups. Model-derived parameters were also associated with established measures of neglect and distinguished previously classified neglect patients from controls. These findings suggest that Bayesian perceptual inference provides a useful quantitative account of line bisection behavior in neglect, enriching our understanding of spatial neglect through the lens of perceptual uncertainty and top-down influences on perception.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Innate and adaptive immunity interactions: Implications of neuroinflammation in cognitive impairment.</title>
-      <link>https://doi.org/10.1016/j.neubiorev.2026.107143</link>
-      <guid isPermaLink="false">doi:10.1016/j.neubiorev.2026.107143</guid>
-      <description>Neuroscience and biobehavioral reviews
-
-Cognitive Impairment (CI) represents a growing burden in modern society with little to no effective treatments currently available. The mechanisms underlying CI remain poorly understood, though neuroinflammation has emerged as a key driver across multiple disorders of the Central Nervous System (CNS). Historically, the CNS was viewed as immune-privileged, fully isolated from our immune system, as the presence of peripheral immune cells in the brain was always associated with a pathological event. Decades of research have refined our understanding of the immune privilege status of the brain, showing that these systems are under continuous and bidirectional communication, supporting neuroimmune functions beyond immune surveillance and protection. Specifically, the crosstalk between CNS-specific T cells and microglia appears to positively contribute to cognitive functions, such as learning and memory. However, under various inflammatory conditions, this crosstalk might be disrupted, with profound implications in cognitive functions. In this review, we explore the evidence of this crosstalk in sustained neuroinflammation as well as in other brain alterations such as demyelination and altered synaptic activity that are intimately associated with CI. We highlight the role of the innate and adaptive immune systems in the CNS, particularly microglia and T cells, respectively, and how their abnormal crosstalk may be a potential driver of the alterations observed in CI across different inflammatory conditions including Aging; Alzheimer´s Disease; Multiple Sclerosis and Viral infections.</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Multimodal MRI characterization of cingulate structural and functional abnormalities and their clinical associations in multiple sclerosis</title>
-      <link>https://europepmc.org/article/PMC/PMC13847904</link>
-      <guid isPermaLink="false">PMC:PMC13847904</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>结构与功能</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Corticomuscular coupling reveals hierarchical motor control reversion after stroke: a hypothesis and theory</title>
-      <link>https://europepmc.org/article/PMC/PMC13847877</link>
-      <guid isPermaLink="false">PMC:PMC13847877</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Pathogenesis, biomarkers, imaging, and pharmacological intervention of repeated low-level blast-induced traumatic brain injury</title>
-      <link>https://europepmc.org/article/PMC/PMC13845724</link>
-      <guid isPermaLink="false">PMC:PMC13845724</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Comparative short-term outcomes of three transcranial magnetic stimulation strategies in patients with prolonged disorders of consciousness following severe acquired brain injury: a two-center retrospective cohort study</title>
-      <link>https://europepmc.org/article/PMC/PMC13845646</link>
-      <guid isPermaLink="false">PMC:PMC13845646</guid>
-      <description>Frontiers in neurology
-
-来源未提供摘要。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Heterogeneous Encoding Patterns of Dynamic Audiovisual Social Stimuli in Autism Spectrum Disorder (Heterogeneous Encoding Patterns in Autism).</title>
-      <link>https://doi.org/10.1523/jneurosci.0055-26.2026</link>
-      <guid isPermaLink="false">doi:10.1523/jneurosci.0055-26.2026</guid>
-      <description>The Journal of neuroscience : the official journal of the Society for Neuroscience
-
-The neural basis of social difficulties in autism spectrum disorder (ASD) remains uncertain. Prior studies typically used static stimuli or reduced complex stimuli to only a few dimensions, obscuring real-world complexity. Here, we used videos with social content to engage brain networks and trained encoding models to predict brain activity from high-dimensional audio, visual, and more abstract socially relevant features (e.g., valence). We hypothesized that brain activity in autistic adults would be less accurately predicted and more heterogeneous within and across individuals than in neurotypical (NT) participants, particularly for socially relevant features. Participants [48 ASD (13 female), 90 NT (25 female)] viewed six videos (5-20 min). Brain activity was measured using fMRI. Cross-validated encoding models were assessed on prediction accuracy, variance, and pattern similarity. Brain activity was predicted significantly above chance across brain networks and videos with striking consistency between groups. Auditory and language networks were most accurately predicted. Within-participant predictions were equally variable between groups; however, autistic participants exhibited lower within-group encoding pattern similarity than NT participants and greater across-group than within-group similarity. Analyses using only socially relevant features showed the largest across-group differences in encoding pattern similarity. The novel application of encoding models to multiple videos in ASD suggests greater heterogeneity in neural representations of social information in ASD. Although group-averaged encoding accuracies were comparable across groups, ASD participants showed more heterogeneous regional encoding patterns. These idiosyncratic patterns underscore the need to incorporate individual variation in brain representations when developing translational neuroimaging approaches in autism.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
-      <category>脑疾病机理</category>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Intermittent theta burst stimulation modulates working memory-related theta-gamma coupling in adolescents with ADHD.</title>
-      <link>https://doi.org/10.1016/j.brs.2026.103276</link>
-      <guid isPermaLink="false">doi:10.1016/j.brs.2026.103276</guid>
-      <description>Brain stimulation
-
-Objective Working memory (WM) deficits are a co-occurring feature to numerous neuropsychiatric disorders, particularly attention-deficit/hyperactivity disorder (ADHD), and there remain no treatments that directly target WM. The coupling between the phase of theta band activity and amplitude of gamma band activity (i.e., TGC) is an established neural correlate of WM. However, no studies have examined WM-related TGC in ADHD or whether neuromodulation can modulate these oscillatory dynamics in youth. This set of studies examined the effects of intermittent theta burst stimulation (iTBS) to the left dorsolateral prefrontal cortex (DLPFC) and left posterior parietal cortex (PPC) on TGC in youth with ADHD. Methods In two randomized, double-blind, sham-controlled crossover trials, adolescents with ADHD and clinically significant parent-reported WM symptoms first completed a single-session study comparing DLPFC versus PPC iTBS targeting (n = 47) and then a multi-session clinical trial comparing 10 sessions of active versus sham left DLPFC iTBS (n = 29). Participants completed a computerized visuospatial Sternberg WM task with concurrent electroencephalography (EEG) before and after the single sessions, as well as at baseline, midway through treatment, and approximately 24 h after the final session within the multi-session trial. Phase-amplitude coupling between theta phase and gamma amplitude was quantified using the Kullback-Leibler modulation index at frontoparietal electrodes. Linear mixed-effects models examined treatment effects and associations between change in TGC and WM status (including accuracy, reaction time, and clinical symptoms). This manuscript reports the prespecified primary EEG analyses from these two studies of iTBS in adolescents with ADHD. Results Across participants, lower TGC was associated with lower symptoms and better WM performance, including higher accuracy, faster and more consistent RT. Active iTBS increased frontoparietal TGC relative to sham stimulation, with effects observed both acutely after a single session and ∼24 h after multiple sessions. DLPFC-targeted iTBS increased TGC, whereas PPC-iTBS had no measurable effect. Change in TGC was associated with change in WM, such that a decrease in TGC was associated with faster RT and decreased RT variability. Higher baseline TGC was associated with greater improvement in WM. Active iTBS decoupled the TGC-WM association observed during sham iTBS, and greater electric field intensity of iTBS was associated with greater improvement in WM accuracy and greater decrease in TGC. Conclusions Active iTBS to the left DLPFC modulated WM-related TGC in youth with ADHD. These findings provide preliminary evidence that iTBS modulates oscillatory dynamics within frontoparietal networks and that individual differences in this modulation are related to WM outcomes. Larger clinical trials with higher stimulation doses are needed to determine whether targeting oscillatory coupling represents a potential therapeutic strategy for WM deficits.</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>其他认知与脑</category>
       <category>脑疾病机理</category>
     </item>
   </channel>
