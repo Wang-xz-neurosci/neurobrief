@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=rest-naturalistic</link>
     <description>静息态，以及电影、故事、自然语音与语篇理解中的脑活动</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:52:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:17:31 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-rest-naturalistic.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -102,6 +102,48 @@ Hostile attribution bias (HAB) is associated with aggressive behaviors, includin
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Seeing social interaction differently: Attachment avoidance and idiosyncratic neural representations during naturalistic viewing</title>
+      <link>https://doi.org/10.64898/2026.12.29.775115</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.29.775115</guid>
+      <description>[预印本] bioRxiv
+
+Attachment avoidance, a tendency to avoid intimacy and dependence on others, predicts poorer relationship functioning and lower well-being. These difficulties may partly stem from differences in how social experiences are understood, given that close relationships are linked to shared understanding and greater neural similarity during common experiences. However, it remains unknown whether attachment avoidance contributes to idiosyncratic neural representations of interpersonal interactions involving affection and conflict, potentially making shared understanding difficult to establish. Here, 53 participants underwent fMRI while viewing naturalistic videos of positive and negative romantic interactions and neutral scenes. We examined how attachment avoidance relates to interindividual similarity in temporal trajectories of multivoxel representations—that is, how distributed neural patterns are organized over time. Individuals low in attachment avoidance showed similar trajectories to one another, whereas those higher in avoidance showed more idiosyncratic trajectories in the dorsomedial prefrontal cortex (dmPFC). This convergence–idiosyncrasy pattern was evident both within and across scenes. The same pattern emerged in appraisals of how happy the scenes appeared, but not in subjective valence or arousal ratings. Mediation analysis further suggested that intersubject neural dissimilarity in the dmPFC partially mediated the association between attachment avoidance and intersubject dissimilarity in happiness appraisals. Given the proposed role of the dmPFC in integrating social information with prior knowledge, these findings suggest that higher attachment avoidance is linked to more idiosyncratic frameworks for interpreting emotionally meaningful interpersonal interactions. Such divergence may hinder shared understanding, offering new insight into how attachment avoidance may undermine relationship functioning.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Socioeconomic disadvantage moderates the association between air pollution and functional brain organisation in late childhood</title>
+      <link>https://doi.org/10.64898/2026.12.07.771875</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.07.771875</guid>
+      <description>[预印本] bioRxiv
+
+Background: Ambient air pollution can disrupt brain maturation during development, with amplified neurobehavioral outcomes in socioeconomically disadvantaged areas. Whether socioeconomic disadvantage modifies associations between air pollution and functional brain organisation remains unclear. We investigated associations between prenatal and late-childhood air pollution exposure and functional brain organisation, the moderating role of socioeconomic disadvantage, and whether functional connectivity mediates associations with neurobehavioral outcomes. Methods. Resting-state fMRI, neighbourhood disadvantage (ADI), mental health (CBCL), and cognition (NIH Toolbox) were assessed in 3,298 9-to-11 years-old children from the ABCD Study. Residential PM2.5, O3, and NO2 exposure was estimated for prenatal and late-childhood periods. Functional connectivity was characterized using Functional Connectome Harmonics (FCH) and Leading Eigenvector Dynamics Analysis (LEiDA). Bayesian multilevel models tested pollutant-brain associations, ADI moderation, and mediations with neurobehavioral outcomes. Findings. Prenatal and late-childhood air pollution exposure was associated with altered functional connectivity within default-mode, visual, frontoparietal, and limbic-temporal networks for FCH power and energy, and LEiDA fractional occupancy, confined to children living in the most deprived neighbourhoods. Dwell-times associations with pollution were independent of ADI. Default-mode network dynamics showed small indirect effects linking exposure to neurobehavioral measures. Interpretation. Associations between air pollution and children's functional brain organisation varied with neighbourhood disadvantage, extending prior evidence beyond behavioural and cognitive outcomes. Addressing air quality and neighbourhood disadvantage jointly may promote a better understanding of the complex environmental milieus that steer brain development. Funding. Sigrid Juselius Foundation, Emil Aaltonen Foundation, Finnish Medical Foundation, State Grants for Clinical Research (VTR), and Signe and Ane Gyllenberg Foundation.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Linking mind states to brain states: a within-subject examination of thought contents during rest in relation to coactivation patterns.</title>
+      <link>https://doi.org/10.1093/nc/niag100</link>
+      <guid isPermaLink="false">doi:10.1093/nc/niag100</guid>
+      <description>Neuroscience of consciousness
+
+Brain states represent recurrent patterns of activation that are hypothesized to influence behavior. Despite the ever-growing interest in examining brain states in the context of psychopathology, these brain states have been poorly characterized and understood in psychological terms. To this end, we examined whether within-person differences across multiple resting-state fMRI runs in brain-state characteristics are significantly associated with different dimensions of resting-state thought contents (rsTC). We analyzed 654 resting-state fMRI runs from 170 subjects; each subject completed one or more fMRI runs. Each fMRI run was annotated with ratings for 12 rsTC dimensions, which were subsequently reduced to five components using principal component analysis. We used coactivation pattern analysis to cluster activation patterns across all runs into five brain states. For each run, we then calculated fractional occupancy (FO), dwell time (DT), and transition probabilities (TP). Mass univariate linear mixed-effects models, fitted to the within-subject data, revealed significant associations, after stringent multiple-testing corrections, between rsTC components and brain states' FO, but not DT or TP. Furthermore, likelihood ratio testing revealed that DT and TP did not contribute meaningfully beyond FO in predicting rsTC components. These results suggest that rsTC is generally associated with the time spent in various brain states, regardless of their fragmentation and ordering. Overall, brain states can be thought of as probabilistic neural contexts that bias spontaneous cognition toward particular modes of experience.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Altered Brain-Cerebrospinal Fluid Coupling and Memory Network Remodeling in Young Adults with Type 2 Diabetes.</title>
+      <link>https://doi.org/10.1016/j.neuroimage.2026.122422</link>
+      <guid isPermaLink="false">doi:10.1016/j.neuroimage.2026.122422</guid>
+      <description>NeuroImage
+
+BACKGROUND: Type 2 diabetes mellitus (T2DM) is associated with cognitive vulnerability, but the early brain mechanisms linking metabolic dysfunction to cognitive alterations remain unclear. The glymphatic system (GS) may represent a potential pathway linking metabolic disturbances to brain dysfunction. METHODS: We investigated GS-related alterations in 35 young adults with early-stage T2DM and 32 age-matched healthy controls using multimodal MRI. Global glymphatic-related dynamics were assessed using the global blood-oxygen-level-dependent (gBOLD)- cerebrospinal fluid (CSF) coupling index, while the diffusion tensor imaging analysis along the perivascular space (DTI-ALPS) index and free-water (FW) imaging provided complementary diffusion-based measures. We examined regional alterations, associations with metabolic and memory measures, and longitudinal changes after glycemic improvement in 20 participants with T2DM followed for approximately 20 months. RESULTS: T2DM participants showed reduced gBOLD-CSF coupling compared with controls (p = 0.002), which was associated with higher glycated hemoglobin levels and poorer memory performance. In contrast, coupling was increased in the hippocampus (p = 0.007) and default mode network (DMN; p = 0.042), with both regional measures associated with memory performance. DMN coupling partially mediated the association between global gBOLD-CSF coupling and memory performance. Neither DTI-ALPS nor FW differed between groups. Despite substantial glycemic improvement, global, hippocampal, and DMN coupling showed no significant change at follow-up. CONCLUSIONS: These findings provide preliminary imaging evidence of spatially heterogeneous and persistent alterations in brain-CSF dynamics in young adults with early-stage T2DM. These functional alterations may represent an early feature of diabetes-related brain vulnerability in the absence of detectable cognitive decline or diffusion-based changes.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Brain functional MRI features of coronary heart disease patients with depression and the immediate brain functional changes following acupuncture at Neiguan–Shenmen acupoints</title>
       <link>https://europepmc.org/article/PMC/PMC13920307</link>
       <guid isPermaLink="false">PMC:PMC13920307</guid>
@@ -110,6 +152,16 @@ Hostile attribution bias (HAB) is associated with aggressive behaviors, includin
 来源未提供摘要。</description>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>脑疾病机理</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Transient whole-brain neural dynamics during auditory processing are associated with externalising behaviour in childhood</title>
+      <link>https://doi.org/10.64898/2026.12.29.777328</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.29.777328</guid>
+      <description>[预印本] bioRxiv
+
+Background: Transient whole-brain dynamics can be characterised at the millisecond timescale with magnetoencephalography (MEG) as a sequence of brief, recurring brain states, yet it remains unclear how they relate to individual differences in behaviour during childhood. Methods: We applied a seven-state hidden Markov model (HMM) to source-reconstructed MEG data recorded from 39 children aged 8 to 13 years during a passive auditory oddball paradigm. For each child, we measured the time spent in each state, the rate of transitions into it, the duration of its visits and the interval between them, together with the entropy rate of the state sequence. We then related these measures to externalising behaviour, our primary question, and to internalising behaviour and fluid reasoning. Results: Children with higher externalising scores spent less time in, and entered less often, states defined by regionally specific patterns of activity, including left frontotemporal and occipital configurations. They spent more time in, and entered more often, two states defined by a global shift in amplitude: a globally low-amplitude state, in which they also remained for longer, and a globally high-amplitude state. In contrast, entropy rate was not associated with externalising behaviour, and no state measure was associated with internalising behaviour or fluid reasoning. Late event-related responses distinguished deviant from standard stimuli, but their amplitudes were not associated with the state measures. Conclusion: These findings indicate that externalising behaviour in childhood is expressed in how time is distributed across specific whole-brain configurations, information that averaged evoked responses do not capture.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
     </item>
     <item>
@@ -150,6 +202,16 @@ Reduced neural synchrony during naturalistic processing is a prominent feature o
       <description>[预印本] bioRxiv
 
 The brain is known to reorganize its networks in response to stimuli such as training-based learning. However, the impacts of specific learning modalities on whole-brain topology are less widely understood. In this study, we present a novel longitudinal analysis of fMRI data from the LEARNING BRAIN dataset (Olszewska et al. 2026a) across three training conditions: cross-modal Braille reading (n = 16), within-modality piano training (n = 24), and Control with no targeted training (n = 17). Functional connectivity matrices were calculated using the Schaefer 456 atlas to create networks at various densities based on proportional thresholds. Global measures of network topology and regional nodal betweenness were calculated. We conducted longitudinal comparisons between the groups from the baseline time point to the end of training. Our findings revealed that, relative to the Control group, piano training was associated with lower normalized clustering and small-worldness, and longer characteristic and normalized path length in the network topological change analysis. However, these effects were not detected by the primary linear mixed model. Comparatively, Braille training did not differ from the Control group on global measures. However, a significant difference emerged between the Music and Braille groups in characteristic and normalized path length. These results suggest that within-modality sensorimotor training may be associated with less locally segregated and more widespread network organization, while cross-modal Braille learning may be associated with more localized changes. At the regional level, no nodes survived correction, though several nominal nodes emerged. We performed an exploratory brain-behavior analysis which nominally linked regional reorganization to Braille reading performance. Thus, graph theoretical analysis applied in this context offers a valuable, task-independent approach to examine learning-induced plasticity in different types of skills. By distinguishing how distinct learning modalities reorganize brain networks, this approach may, in the long term, help inform how training-based interventions are matched to different patterns of reorganization.</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
+      <title>Decoding and Interpreting Design States from Continuous fMRI during Sketching</title>
+      <link>https://doi.org/10.64898/2026.12.19.775303</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.19.775303</guid>
+      <description>[预印本] bioRxiv
+
+Decoding cognitive and behavioral states from continuous functional magnetic resonance imaging (fMRI) presents methodological challenges arising from temporal dependence, hemodynamic delays, class imbalance, and interindividual variability. Here, we present a framework for interpretable cross-subject decoding of continuously annotated fMRI data, using creative problem solving as a naturalistic experimental testbed. The dataset comprises 112 runs from 19 participants performing open-ended design tasks. Two complementary annotation streams captured observable actions (e.g., sketching, writing, and viewing task instructions) from video recordings and reported design states (e.g., searching for ideas, developing ideas, and seeking inspiration) from retrospective think-aloud reports. We trained gated recurrent unit (GRU) models on temporally aligned windows of regional BOLD signals and evaluated generalization using nested participant-held-out cross-validation. Mean participant-level macro ROC AUC reached 0.774 for six action classes and 0.705 for 15 design states, with recurrent models yielding higher design-state AUC point estimates than matched linear decoders. In separate fixed-configuration analyses, all six action classes and 12 of 15 design states exceeded structured temporal surrogates after multiple-comparison correction. Temporal alignment differences were more pronounced at annotated state transitions, where macro AUC was 0.628 and 0.575 for windows providing greater and lesser post-annotation coverage, respectively. Using inspiration-seeking ( inspire ; AUC = 0.829, precision = 0.282, recall = 0.441) as a case study, we applied signed integrated gradients to characterize the spatial and temporal contributions to held-out predictions. Despite prominent visual-network attributions, decoding remained informative after excluding visual-network parcels and retraining (AUC = 0.804). Together, these analyses demonstrate the feasibility of interpretable cross-subject decoding of continuous design activity and provide a methodological framework for evaluating neural decoders in naturalistic experimental settings.</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
     </item>
@@ -391,6 +453,17 @@ Background The neural mechanisms of chronic insomnia disorder (CID) remain uncle
       <category>静息态与自然刺激</category>
     </item>
     <item>
+      <title>Neural feature spaces: Characterizing the geometry of brain activity across development.</title>
+      <link>https://doi.org/10.1016/j.dcn.2026.101886</link>
+      <guid isPermaLink="false">doi:10.1016/j.dcn.2026.101886</guid>
+      <description>Developmental cognitive neuroscience
+
+The human brain undergoes profound changes from childhood to adulthood. These changes are foundational to cognitive, affective and social development, and measuring them is essential for identifying atypical development. A common approach consists of analyzing metrics derived from brain activity, such as spectral power, aperiodic activity and signal complexity. However, individual metrics are sensitive to external factors unrelated to development, contributing to inconsistent findings in the literature. Moreover, these metrics are not independent; they show some degree of intrinsic redundancy, which itself evolves across development. Here, we propose a novel approach that focuses on the relationships between neural features rather than their values, defining a "neural feature space" that captures the geometry of brain activity. We analyzed the neural feature spaces of children (4-12 years) and adults (30-45 years), based on 128-channel EEG recordings during naturalistic movie viewing. Specifically, we computed a range of spectral, aperiodic and complexity features and quantified pairwise distances between them using latent variable modeling. Neural feature spaces were significantly different between age groups. Notably, high frequency bands were less differentiated in children and distances between spectral and complexity features differed. Crucially, distances were highly stable across tasks, in contrast to feature values, which varied substantially. These findings suggest that the geometry of neural feature spaces provides robust, interpretable markers of neurodevelopment, offering a complementary approach to feature-based analyses.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>其他认知与脑</category>
+      <category>静息态与自然刺激</category>
+    </item>
+    <item>
       <title>Temporally constrained brain network dynamics in repetitive negative thinking across multiple domains of psychopathology: Evidence from co-activation pattern analysis.</title>
       <link>https://doi.org/10.1016/j.bpsc.2026.12.009</link>
       <guid isPermaLink="false">doi:10.1016/j.bpsc.2026.12.009</guid>
@@ -448,76 +521,6 @@ Individuals with autism vary profoundly in symptom severity, co-occurring psychi
 
 Background Panic disorder (PD) is associated with distributed abnormalities in brain networks involved in emotional and cognitive processing. However, how global signal (GS) dynamics relate to large-scale functional network organization in PD remains unclear. This study investigated GS abnormalities and network reorganization in PD. Methods Resting-state functional magnetic resonance imaging data were obtained from 30 patients with PD and 46 healthy controls (HC). Multiple GS-related measures were used to characterize global synchronization, functional integration, and temporal coordination. Low- and high-order connectivity, graph theory, and machine learning analyses were performed. Exploratory correlations examined connectivity and clinical symptoms. Results Compared with HC, patients with PD showed widespread abnormalities in GS-related measures involving the cingulate gyrus as well as the visual, default mode, and cerebellar systems. Altered interactions were observed across major functional networks. Graph-theoretical analysis revealed abnormal nodal properties in salience-related regions. Connectivity alterations were associated with symptom severity. A random forest classifier based on GS-related features achieved an area under the curve of 0.81 in distinguishing patients with PD from HC. Conclusions PD is characterized by multidimensional abnormalities in GS dynamics and multi-level functional network reorganization, highlighting disrupted large-scale brain organization and its clinical relevance.</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Enhanced temporal predominance and transitions to microstate class D during resting state in high test anxiety.</title>
-      <link>https://doi.org/10.1016/j.biopsycho.2026.109456</link>
-      <guid isPermaLink="false">doi:10.1016/j.biopsycho.2026.109456</guid>
-      <description>Biological psychology
-
-Background Current research on the neural mechanisms of test anxiety has predominantly examined task-related electroencephalography (EEG) activity, yet findings remain inconsistent, spanning from impaired top-down attentional control to excessive resource recruitment. Resting-state EEG circumvents task-related confounds and may therefore provide a cleaner neural measure, but evidence remains limited. Objective The present study aimed to investigate the baseline neurophysiological representations of test anxiety by comparing the resting-state EEG microstate characteristics between high test anxiety (HTA) and low test anxiety (LTA) individuals. Methods A total of 310 participants completed the Test Anxiety Scale (TAS). From these, 60 were selected via extreme-group selection: 30 HTA (TAS &gt; 20) and 30 LTA (TAS &lt; 12). Only four-minute eyes-closed resting-state EEG was analyzed using microstate analysis to compare the temporal parameters and transition probabilities of microstate classes A-D between the two groups. Results Compared to the LTA group, the HTA group exhibited significantly increased time coverage, occurrence of microstate class D, and a higher transition probability from other states to microstate class D. Furthermore, most parameters of microstate class D were positively associated with TAS in exploratory pooled analyses. Conclusion Individuals with HTA showed greater temporal predominance of microstate class D and increased transition probabilities toward microstate class D during resting state. These exploratory results may be consistent with theoretical accounts of persistent worry in test anxiety. Whether the observed microstate pattern differs from that in generalized anxiety or depressive disorders remains to be determined in future studies including clinical comparison groups. Preregistration This study is not preregistered.</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Altered functional connectivity in resting-state fMRI among chemsex users: An explorative pilot study.</title>
-      <link>https://doi.org/10.1016/j.addbeh.2026.108951</link>
-      <guid isPermaLink="false">doi:10.1016/j.addbeh.2026.108951</guid>
-      <description>Addictive behaviors
-
-Chemsex refers to a subtype of sexualized substance use that has been gaining popularity, particularly among men who have sex with men (MSM). While the mental and physical risks associated with chemsex have been widely discussed, its neurofunctional aspects are still not well understood. In this preliminary fMRI study, we investigated changes in resting-state functional connectivity (RSFC) among chemsex users compared to non-chemsex users. Based on existing literature, we focused on 17 regions of interest (ROIs) linked to sexuality, impulsivity, and reward processing. We conducted an ROI-to-ROI analysis involving 26 MSM-participants (chemsex n = 13, non-chemsex n = 13). Psychometric measures included the Compulsive Sexual Behavior Disorder Scale (CSBD-19) and the Hypersexuality Behavior Inventory (HBI). Our results showed that chemsex users scored significantly higher on both the HBI and CSBD-19 compared with non-users. Additionally, chemsex users exhibited significantly reduced RSFC between the left frontal operculum and a right-sided anterior hypothalamic ROI, although this finding was not statistically significant in the bilateral ROI sensitivity analysis. These findings provide preliminary evidence of altered functional connectivity between brain regions implicated in sexual arousal and behavior in chemsex users and warrant further investigation in larger, adequately powered studies.</description>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Narrative Engagement as Audience-Story Alignment Tracked by Gaze Coupling</title>
-      <link>https://doi.org/10.31234/phdfu_v1</link>
-      <guid isPermaLink="false">doi:10.31234/phdfu_v1</guid>
-      <description>[预印本] PsyArXiv
-
-Narratives take hold of and engage audiences, yet how this phenomenon arises and how it can be objectively measured remain unclear. We propose that narrative engagement is an alignment process between audiences’ ongoing information processing, from perception to higher-level cognition, and the unfolding story. Because viewers share the same story, this account predicts that greater engagement is accompanied by greater coupling among viewers’ responses. In two behavioral studies, gaze coupling tracked group-average engagement ratings of a TV episode and predicted enjoyment, interest, hypothetical willingness to pay, and emotional arousal for movie trailers. In two fMRI datasets, gaze coupling and self-reported engagement were associated with spatially convergent brain activation, and gaze coupling was accompanied by neural coupling in the default mode network in both datasets and visual cortex in one, spanning processing from perception to post-sensory integration. These findings support an algorithmic account of engagement as alignment, observable through audience coupling.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Narrative Engagement as Audience-Story Alignment Tracked by Gaze Coupling</title>
-      <link>https://doi.org/10.31234/phdfu</link>
-      <guid isPermaLink="false">doi:10.31234/phdfu</guid>
-      <description>[预印本] PsyArXiv
-
-Narratives take hold of and engage audiences, yet how this phenomenon arises and how it can be objectively measured remain unclear. We propose that narrative engagement is an alignment process between audiences’ ongoing information processing, from perception to higher-level cognition, and the unfolding story. Because viewers share the same story, this account predicts that greater engagement is accompanied by greater coupling among viewers’ responses. In two behavioral studies, gaze coupling tracked group-average engagement ratings of a TV episode and predicted enjoyment, interest, hypothetical willingness to pay, and emotional arousal for movie trailers. In two fMRI datasets, gaze coupling and self-reported engagement were associated with spatially convergent brain activation, and gaze coupling was accompanied by neural coupling in the default mode network in both datasets and visual cortex in one, spanning processing from perception to post-sensory integration. These findings support an algorithmic account of engagement as alignment, observable through audience coupling.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Global versus regional hippocampal functional connectome analysis of extended psychosis phenotypes in healthy subjects</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11947281/v1</link>
-      <guid isPermaLink="false">doi:10.21203/rs.3.rs-11947281/v1</guid>
-      <description>[预印本] Research Square
-
-Abstract Schizotypy is a useful framework for studying the psychosis spectrum as it is considered a marker for psychosis proneness. Yet, no clear pattern of functional connectivity reflecting schizotypy has emerged. We tested the hypothesis that schizotypal facets are associated with functional connectivity on different resting-state-network-levels: atlas-based whole-brain-connectome-, ICA-network-, and hippocampal subdivisional-level. We assessed resting-state fMRI and schizotypy in 330 psychiatrically and neurologically healthy participants. We used the CONN-toolbox to analyse the association between O-LIFE and resting-state functional connectivity within the cortical Glasser atlas, within and between three main resting-state networks defined by Independent Component Analysis (ICA), and hippocampal subdivisions. O-LIFE dimensions were differently associated with different levels of functional connectivity: Introvertive anhedonia negatively to functional connectivity within an occipital-inferior-parietal-subnetwork of the whole-brain connectome, unusual experiences negatively to functional connectivity in a regional posterior-hippocampal subnetwork. None of the three main schizotypy facets was linked to ICA-resting-state-network-connectivity, but Impulsive Nonconformity was positively associated with DMN-SN connectivity. Our study supports a neurobiological model of psychosis spectrum functional connectivity in which more localised hubs, e.g. parieto-occipital or posterior-hippocampal connectivity, are already linked to psychosis proneness in the general population, while larger network changes occur only later with manifest schizophrenia.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Sleep Architecture, Overnight Brain Physiology, and Neurobehavioral Vulnerability in Medical Trainees.</title>
-      <link>https://doi.org/10.1111/jsr.70562</link>
-      <guid isPermaLink="false">doi:10.1111/jsr.70562</guid>
-      <description>Journal of sleep research
-
-Medical trainees work under schedules that can fragment sleep and alter circadian timing. We used an exploratory paired evening-to-morning design to examine associations among polysomnography (PSG)-defined sleep architecture, overnight diffusion-derived fluid-related MRI measures, cingulate neurochemistry, and neurobehavioral characteristics. Sixty medical trainees (24 interns, 36 residents) underwent evening MRI and MR spectroscopy (MRS), overnight PSG, and morning MRI/MRS. Diffusion MRI provided diffusion tensor image analysis along the perivascular space (DTI-ALPS) indices and white-matter free-water fraction (FWF); Mescher-Garwood point-resolved spectroscopy (MEGA-PRESS) provided gamma-aminobutyric acid (GABA) and glutamate plus glutamine (Glx) measures in the anterior cingulate cortex (ACC) and posterior cingulate cortex (PCC) and an exploratory cross-cingulate neurochemical coordination index. Neither normalized ALPS change (mean Δnorm = 0.0186, p = 0.161) nor normalized FWF change (mean Δnorm = -0.0033, p = 0.656) showed a uniform cohort-wide shift, whereas ACC Glx decreased overnight (mean Δ = -0.0420, p = 0.0069, q = 0.027). Longer slow-wave sleep (SWS) was associated with higher Δnorm FWF (partial r = 0.311, p = 0.011), longer rapid eye movement (REM) sleep with lower neurochemical coordination (r = -0.383, p = 0.003), Δnorm ALPS with lower coordination (r = -0.366, p = 0.005), and stronger coordination with higher Memory Quotient (r = 0.351, p = 0.007). Several exploratory indirect-effect models had bootstrap 95% confidence intervals excluding zero, but were not multiplicity-adjusted or consistently robust in baseline-adjusted sensitivity analyses. Individual differences in sleep architecture were associated with overnight diffusion-derived and neurochemical measures and with memory, chronotype, and affective characteristics. These findings provide a foundation for longitudinal investigations of sleep-related brain physiology in medical trainees.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>静息态与自然刺激</category>
-    </item>
-    <item>
-      <title>Intrinsic Functional Brain Organization and Auditory Outcomes in Children With Prelingual Single-Sided Deafness: A Resting-State Functional Magnetic Resonance Imaging Study.</title>
-      <link>https://doi.org/10.1097/aud.0000000000001930</link>
-      <guid isPermaLink="false">doi:10.1097/aud.0000000000001930</guid>
-      <description>Ear and hearing
-
-Objectives To characterize resting-state functional connectivity (FC), amplitude of low-frequency fluctuations (ALFF), auditory performance, and hearing-related quality of life in children with prelingual single-sided deafness (SSD), and to examine the potential influence of the side of deafness on neural findings. Design Sixteen children with prelingual SSD (11 left-sided and 5 right-sided; age range, 7 to 18 years), none of whom had received prior auditory intervention, and 18 normal-hearing controls of comparable age underwent resting-state functional magnetic resonance imaging. FC and ALFF analyses were conducted to assess large-scale network connectivity and local spontaneous activity, respectively. Analyses compared the entire SSD group and the left-sided SSD subgroup with controls. Behavioral outcomes included sound localization, speech-in-noise recognition, and hearing-related quality of life. Results No significant FC differences were detected between the entire SSD group and normal-hearing controls after correction for multiple comparisons. In contrast, children with left-sided SSD demonstrated significantly reduced FC involving the right Heschl's gyrus, right anterior superior temporal gyrus, right intracalcarine cortex, right supracalcarine cortex, right lingual gyrus, and right superior sensorimotor network seeds, with target regions distributed across auditory, visual, cerebellar, and sensorimotor areas (voxel-level p &lt; 0.001; cluster-level false discovery rate-corrected p &lt; 0.05). No detectable between-group differences in ALFF were observed. Both the entire SSD group and the left-sided SSD subgroup showed poorer sound localization and speech-in-noise performance and lower hearing-related quality-of-life scores than controls (all Bonferroni-corrected p &lt; 0.001). Conclusions Children with prelingual SSD exhibited substantial deficits in spatial hearing, speech-in-noise perception, and hearing-related quality of life. Significant FC reductions involving auditory, visual, and sensorimotor regions were confined to the left-sided SSD subgroup, whereas no significant FC differences were detected in the entire SSD group. These findings show that laterality should be considered when interpreting functional network differences in children with SSD.</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>静息态与自然刺激</category>
     </item>
   </channel>

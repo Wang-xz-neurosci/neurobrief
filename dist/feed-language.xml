@@ -5,7 +5,7 @@
     <link>https://wang-xz-neurosci.github.io/neurobrief/?topic=language</link>
     <description>语言的神经机制与结构基础</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:52:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:17:31 +0000</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://wang-xz-neurosci.github.io/neurobrief/feed-language.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -59,6 +59,26 @@ This study investigates how early and balanced bilingual instruction shapes chil
 
 Understanding speech requires the human brain to dynamically track hierarchical linguistic structures such as syllables, phrases, and sentences. How this hierarchical processing develops, and how attention shapes it across linguistic levels, remains unclear. Here, we applied magnetoencephalography and a frequency-tagging paradigm to examine neural tracking of multi-level linguistic structures in 21 children and 23 adults under quiet listening, cross-modal distraction, and auditory competition. Both groups showed robust multi-level tracking in quiet listening. Critically, developmental differences were most evident at the phrasal and syllabic levels: children showed weaker phrase-level tracking than adults in quiet listening, but stronger syllable-level tracking in the quiet and silent movie conditions. Under cross-modal distraction, hierarchical tracking was largely preserved, whereas auditory competition disrupted higher level tracking in both groups. Attentional gain analyses further indicated a redistribution of attentional resources under auditory competition, with reduced phrase-level gain and relatively enhanced syllable-level gain in children. Together, these findings suggest that hierarchical speech processing is established in childhood, but its attentional modulation continues to mature, with development marked by reduced higher level integration and greater reliance on lower level acoustic processing.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Cortical Activation and HbO-Based Correlation Patterns Across Different Reading Conditions: An fNIRS Study.</title>
+      <link>https://doi.org/10.1002/brb3.72054</link>
+      <guid isPermaLink="false">doi:10.1002/brb3.72054</guid>
+      <description>Brain and behavior
+
+The objectives of the study are to investigate the effects of different reading modes, identify efficient methods of knowledge acquisition, and provide preliminary insights into their underlying neural mechanisms. Forty-eight participants read texts under all three reading modes: normal reading, misspelling reading, and highlighting reading. The effects of these modes on comprehension were assessed by analysing the relationship between reading mode and memory recall level. During task performance, functional near-infrared spectroscopy (fNIRS) was used to record dynamic changes in haemoglobin levels in the brain. In addition, participants' facial expressions and physiological parameters were captured in real time. In the fixed presentation sequence, the highlighting reading condition showed the highest frequency in the 〉5 recall-count band. Under the highlighting reading condition, the channel-level oxyhaemoglobin concentration change (ΔHbO) in CH39 (V') was significantly higher than under normal reading. Under the highlighting reading condition, ΔHbO in CH44 (pre-motor and supplementary motor cortex) was significantly higher than under the misspelling reading condition. Compared with normal reading, both the highlighting reading condition and the misspelling reading condition showed lower HbO-based functional connectivity (FC) strength across multiple channel pairs. However, none of these omnibus or post-hoc connectivity effects survived Benjamini-Hochberg FDR correction, and all connectivity findings were therefore exploratory. None of these functional connectivity changes were significantly correlated with memory recall test performance. The facial expression data revealed that, compared to normal reading, both modified reading modes showed a decreasing trend in neutral-labelled facial expression intensity and an increasing trend in surprise-labelled facial expression intensity. These findings underscore the importance of highlighting main components in promoting reading comprehension. They provide a theoretical foundation for developing more efficient reading strategies.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Beta activity gates speech production in millimeter-scale articulatory patches in the human primary motor cortex</title>
+      <link>https://doi.org/10.64898/2026.12.29.777036</link>
+      <guid isPermaLink="false">doi:10.64898/2026.12.29.777036</guid>
+      <description>[预印本] bioRxiv
+
+Speech is produced by coordinated movements of the lips, tongue, jaw and larynx, controlled from ventral sensorimotor cortex. Recordings from the cortical surface have shown that this cortex is organized somatotopically by articulator, an organization that now supports neuroprostheses that decode attempted speech. Beta oscillations in sensorimotor cortex are thought to maintain the current motor state, and they are suppressed when speech begins. How articulatory information is organized at the scale of millimeters, and how beta relates to it, remain unclear. Here we recorded from human primary motor cortex with a high-density thin-film array while three participants heard and repeated sentences during awake surgery. We show that the place of articulation of spoken consonants can be decoded in all three participants, and that this information forms millimeter-scale patches. In the participant with the strongest decoding, the tongue tip was represented in several separate patches, and manner of articulation formed patches of its own. Pooled across participants, beta was higher while participants attended to the sentence they would repeat, and during speech it fell further on electrodes carrying articulatory information. These findings reveal a millimeter-scale organization of articulation in motor cortex, and suggest that beta acts as a gate over it, sustained while a heard sentence is taken in and released where speech is articulated.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
     <item>
@@ -213,6 +233,16 @@ We report a 15-year-old adolescent boy with progressive hearing impairment over 
       <description>American journal of audiology
 
 Purpose The aim of this study was to summarize current evidence on cortical mechanisms underlying speech perception in pediatric cochlear implant (CI) users using functional near-infrared spectroscopy (fNIRS). Method A systematic search of PubMed, Scopus, and Web of Science identified studies published up to February 2026 that used fNIRS to investigate speech perception or speech-related auditory processing in pediatric CI users. Ten studies met the inclusion criteria. Results Across studies, speech perception tasks consistently elicited activation in temporal auditory cortices. Additional involvement of frontal, parietal, and multisensory cortical regions was frequently reported. Frontal activation was commonly interpreted as reflecting increased listening effort or compensatory cognitive processing, particularly in challenging listening conditions. Evidence of cross-modal and audiovisual interactions suggested that visual and multisensory mechanisms may support speech perception when auditory input is degraded. Longitudinal findings further indicated that cortical activation patterns change with increasing auditory experience following implantation. Conclusion Speech perception in pediatric CI users appears to depend on experience-driven reorganization of distributed cortical networks rather than isolated auditory cortical activity, highlighting the role of higher order and multisensory processes in supporting speech understanding after implantation.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>语言与脑</category>
+    </item>
+    <item>
+      <title>Red blood cell-derived extracellular vesicles in multiple sclerosis: A mechanistic bridge between genetic-environmental interactions, peripheral immune dysregulation, and neuroinflammation.</title>
+      <link>https://doi.org/10.1016/j.msard.2026.108305</link>
+      <guid isPermaLink="false">doi:10.1016/j.msard.2026.108305</guid>
+      <description>Multiple sclerosis and related disorders
+
+As the landscape of multiple sclerosis research evolves, introducing biomarkers is crucial to reveal what is happening beyond visible clinical symptoms. Among the many biological messengers circulating through the blood, red blood cell-derived extracellular vesicles are emerging as a potent candidate for exploring their benefits that remain unexplored. Erythrocytes, considered oxygen carriers, play an important role in intercellular communication through the release of extracellular vesicles containing miRNAs, proteins, and other bioactive molecules. This review brings out the emerging role of red blood cell-derived extracellular vesicles (RBC-EVs) as potential liquid-biopsy biomarkers linking peripheral immune dysregulation with neuroinflammation in MS. It discusses how oxidative stress, systemic inflammation, and altered erythrocyte physiology may influence the abundance and molecular cargo of RBC-EVs. Particular attention is drawn to selective mRNA packaging, which includes disease-associated erythrocyte miRNA signatures and their potential relevance to MS pathophysiology. Comparative assessments are done with circulating EVs and RBC-EVs, showing how cellular enrichment may reduce source ambiguity and provide greater biological resolution while acknowledging the additional technical requirements for reliable isolation and characterization. Additionally, potential applications of RBC-EVs include disease activity assessment, monitoring of therapeutic responses, and disease-stage discrimination. Their accessibility through peripheral blood sampling, stability of vesicle-associated cargo, cellular-source information, and capacity to carry multiple molecular classes make RBC-EVs attractive candidates for longitudinal biomarker development. In contrast, there is a limitation regarding methodological heterogeneity in the clinical transition, which includes differences in isolation strategies, contamination control, erythrocyte-origin confirmation, sample handling, and cargo normalization. Overall, RBC-EVs represent a promising but still emerging biomarker platform that may complement conventional clinical, MRI, and established blood-based markers such as neurofilament light chain. Future longitudinal and multicenter studies are required to determine whether RBC-EVs can provide reproducible, clinically meaningful molecular signatures of MS disease activity, progression, and treatment response.</description>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <category>语言与脑</category>
     </item>
@@ -496,36 +526,6 @@ Identifying early predictors of language recovery in people with post-stroke aph
       <category>语言与脑</category>
       <category>结构与功能</category>
       <category>脑疾病机理</category>
-    </item>
-    <item>
-      <title>Neural tracking of continuous visual and audiovisual speech reflects the predictability of visual and auditory linguistic units</title>
-      <link>https://doi.org/10.64898/2026.12.18.775064</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.18.775064</guid>
-      <description>[预印本] bioRxiv
-
-Abstract Seeing a speaker’s face improves speech comprehension, particularly in noisy environments. Trained lip readers can even understand a talker solely by watching them talk, without hearing the voice. The underlying neural processes employ cortical tracking of acoustic and linguistic speech features. For auditory-only speech, the neural tracking has been shown to reflect predictions of phoneme and word sequences. However, little is known about the role of such predictions in the processing of audiovisual and visual-only speech. Here we recorded magnetoencephalographic (MEG) responses in humans who perceived continuous audiobooks through hearing, vision, or both. We employed linear modeling to relate the neural responses to acoustic and visual features, to the onsets of phonemes and visemes, as well as to their predictability. We find that, for audiovisual speech, neural tracking reflects the predictability of phonemes and visemes in auditory cortex, and that the predictability informs on audiovisual integration. In addition, we identify an early neural response to viseme predictability in visual cortex. This response arises for visual-only speech as well, which also elicits a later response to viseme predictability in auditory cortex. Our findings underline the role of predictions in the multisensory integration of audiovisual speech and uncover an early correlate of the linguistic predictability of lip movements in visual cortex.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Functional organization of social cognition and language in the human hippocampus</title>
-      <link>https://doi.org/10.64898/2026.12.17.774931</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.17.774931</guid>
-      <description>[预印本] bioRxiv
-
-Beyond its established role in declarative memory, the hippocampus has been argued to contribute to a range of high-level cognitive domains including social cognition and language processing. However, the functional organization of hippocampal responses to high-level cognition in humans remains poorly understood. In association cortex, distinct large-scale networks support domains such as social and spatial cognition and language, but it remains unclear whether this organization is recapitulated in the hippocampus. Here, we addressed this question using precision fMRI in individual participants scanned extensively across a broad task battery. The hippocampus contained functionally distinct subregions responsive to places and people, as well as a language-responsive subregion which, unlike neocortical language regions, was not selective for linguistic content. Subregions were organized along the long axis, with place-and language-preferring subregions concentrated in the hippocampal head and person-preferring subregions in the body. Person-and place-preferring subregions were preferentially coupled with cortical networks of matching content preference. Together, these findings indicate that the social–spatial dissociation that organizes the default network extends into the hippocampus, whereas the language selectivity of neocortex does not. These results inform models of how the hippocampus interacts with association cortex to support high-level cognition.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
-    </item>
-    <item>
-      <title>Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management</title>
-      <link>https://doi.org/10.64898/2026.12.16.774668</link>
-      <guid isPermaLink="false">doi:10.64898/2026.12.16.774668</guid>
-      <description>[预印本] bioRxiv
-
-This study combined simultaneous functional near-infrared spectroscopy (fNIRS), electroencephalography (EEG), and behavioral measures to compare deep neural network noise reduction with traditional noise reduction in a realistic, simulated cocktail-party environment. Twenty-nine experienced hearing aid users completed an 8-week crossover field trial in which the hearing aid devices were configured such that speech in loud noise engaged either the deep-learning or the traditional noise reduction program. During a speech stream segregation task cognitive load was manipulated by varying the lexical frequency of target words presented in a complex diffuse background of café noise, music, and steady-state noise. Outcomes included word-identification accuracy and response latency, 31-channel fNIRS, and 32-channel EEG. Real-world listening preference for hearing aid settings was assessed via small-group turn-taking conversations. Relative to traditional noise reduction, deep neural network noise reduction significantly improved word identification, reduced response latency, attenuated the effect of lexical difficulty on accuracy and reduced oxygenated hemoglobin responses in prefrontal and temporal cortical regions, indicating lower neural demands on cognitive, language, and auditory processing. Concurrent EEG showed greater alpha and gamma activity with deep neural network than with traditional noise reduction, consistent with enhanced selective attention and speech tracking. LEAP results demonstrated a 3.1 to 1 preference for deep neural network over traditional noise reduction These results provide converging behavioral, neurophysiological, and preference-based evidence to support that the tested deep neural network noise reduction program resulted in better listening performance, accompanied by more efficient neural processing, compared to the traditional denoising program. To our knowledge, this is the first field-trial study to show brain-function benefits associated with deep neural network noise reduction in commercially available hearing aids for hearing impaired listeners.</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>语言与脑</category>
     </item>
   </channel>
 </rss>
